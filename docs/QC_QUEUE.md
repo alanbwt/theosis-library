@@ -15,3 +15,5 @@
 - DONE: clement: Greek proofread in full against Lake 1912 (75 printed pages; OCR alignment, every difference checked on the page image); 108 corrections in import_clement.py PRINT_FIXES (2026-11-12).
 - DONE: didache: accents, breathings and punctuation checked mark by mark against Lake 1912; 17 further corrections in import_didache.py PRINT_FIXES (2026-11-12).
 - DONE: akhmim-codex: Apocalypse of Peter (pages 19-13, 34 sections, Lods transcription + M. R. James 1924) and Greek 1 Enoch 1-32 (pages 21-66, 31 sections, Swete 1905 proofread with 137 corrections + Charles 1917) added (2026-11-12). Open: Enoch doublet 19.3-21.9 (pages 21-23) wording not given separately.
+- DONE: ignatius: new key, seven letters (98 sections) on Laur. Plut. 57.7 fol. 242r-250v and Paris gr. 1451 fol. 111r-113v (Romans); Lake 1912 Greek with 58 print corrections, Lightfoot 1891 English (2026-11-12). Open: ~100 OCR-disputed words not individually checked; Rom. inscr. Ἰγνατιος accent unchecked.
+- ignatius: ~100 words where two OCR passes of Lake 1912 disagreed were not looked up one by one; check their accents against the printed pages.
