@@ -172,6 +172,13 @@ matched. Keep HTML minimal (`<p>`, `<br>`, `<sup>`, `<em>`, `<span class="lacuna
 
 `order` sets prev/next reading order inside the collection (1..N, the work's natural order).
 
+## Fixes live in the importer
+
+Never patch a published JSON by hand or with a one-off script that the importer does not call: the next
+run of the importer silently undoes it (this happened to the 1 Clement fixes). Put every correction in the
+importer (a corrections table, a re-runnable fix step it calls) so `python3 scripts/import_<key>.py` always
+reproduces the corrected entries.
+
 ## Checking your work
 
 ```bash
