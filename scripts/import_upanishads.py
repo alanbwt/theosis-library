@@ -26,9 +26,15 @@ Chain of evidence:
               Mandukya: R. E. Hume, The Thirteen Principal Upanishads (1921), transcribed from the
               archive.org page images (public domain in the US).
 
-Not published (reported in docs/collections/upanishads.md): Kena and Mundaka (fol. 2r-3v, 12v-15v of the
-same manuscript, mapped in the notes) because no openly licensed, reliable Sanskrit e-text was found
-(GRETIL has none; the Sanskrit Wikisource texts carry many misprints and a non-standard verse division).
+Kena (fol. 2v-3v) and Mundaka (fol. 12v-15v) of the same manuscript: no openly licensed, reliable Sanskrit e-text
+exists (GRETIL points to TITUS, which forbids republication; the Sanskrit Wikisource texts carry many misprints; the
+DCS CoNLL-U files give only a sandhi-resolved analysis), so their Sanskrit was typed from the page images of the
+Nirnaya Sagar edition of 1925 (public domain in the US; archive.org copy
+kqhp-ishadi-ashtottara-shata-upanishad-edited-by-vasude, leaves n11-n12 and n23-n27) into
+data/sources/upanishads/ns1925/{kena,mundaka}.txt (Devanagari, as printed) and is transliterated here letter by
+letter (deva2iast). Every word was compared with the archive.org OCR of the same print; disagreements were read again
+on the page images. English: Müller SBE 1 (Kena) and SBE 15 (Mundaka) from Wikisource, compared word by word with the
+archive.org OCR of the printed books; three slips in the Mundaka were corrected on the page images (WS_FIXES).
 
 Usage:
     python3 scripts/import_upanishads.py                 # build (downloads TIFFs only for missing scans)
@@ -89,6 +95,15 @@ ITEMS["1216"] = {"name": "Penn Ms. Coll. 390 Item 1216", "tif": "5409_{:04d}.tif
                  "url": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item1216.html",
                  "master": "https://openn.library.upenn.edu/Data/0002/mscoll390_item1216/data/master/5409_{:04d}.tif",
                  "notes": "data/sources/upanishads/mapping_notes_1216.txt", "width": 2000}
+ITEMS["1203"] = {"name": "Penn Ms. Coll. 390 Item 1203", "tif": "5429_{:04d}.tif", "single": {0, 9}, "narrow": set(),
+                 "url": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item1203.html",
+                 "master": "https://openn.library.upenn.edu/Data/0002/mscoll390_item1203/data/master/5429_{:04d}.tif",
+                 "notes": "data/sources/upanishads/mapping_notes_1203.txt", "width": 2400}
+NEEDED_1203 = ["f01v", "f02r", "f02v", "f03r", "f03v", "f04r", "f04v", "f05r", "f05v", "f06r", "f06v", "f07r", "f07v",
+               "f08r", "f08v", "f09r"]
+MS_DESC_1203 = ("University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Item 1203 "
+                "(Svetasvataropanisad), 9 paper leaves, 11 x 25 cm, 9-10 lines per side, Devanagari, with verse numbers "
+                "and marginal corrections; colophon on fol. 9r; undated (catalogued 18th/19th c.)")
 NEEDED_1216 = ["f01v", "f02r", "f02v", "f03r", "f03v", "f04r", "f04v", "f05r", "f05v", "f06r", "f06v", "f07r"]
 MS_DESC_1216 = ("University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Item 1216 "
                 "(Aitareyopanisad, followed by the opening of a Narayanopanisad), 7 paper leaves, 10 x 24 cm, 7 lines per "
@@ -107,8 +122,9 @@ NEEDED_1213 = ["f01v", "f02r", "f02v", "f03r", "f03v", "f04r", "f04v", "f05r", "
 MS_DESC_1213 = ("University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Item 1213 "
                 "(Chandogyopanisad, sixth prapathaka), 7 paper leaves, 11 x 24 cm, 9-10 lines per side, Devanagari, "
                 "with red accent marks; dated saka 1758 (1836 CE) in the colophon on fol. 7v")
-NEEDED = ["f01v", "f02r", "f03v", "f04r", "f04v", "f05r", "f05v", "f06r", "f06v", "f07r", "f07v",
-          "f08r", "f08v", "f09r", "f09v", "f10r", "f10v", "f11r", "f11v", "f12r", "f12v", "f16r", "f16v"]
+NEEDED = ["f01v", "f02r", "f02v", "f03r", "f03v", "f04r", "f04v", "f05r", "f05v", "f06r", "f06v", "f07r", "f07v",
+          "f08r", "f08v", "f09r", "f09v", "f10r", "f10v", "f11r", "f11v", "f12r", "f12v", "f13r", "f13v", "f14r",
+          "f14v", "f15r", "f15v", "f16r", "f16v"]
 # spreads where the two leaves touch: search the cut in a narrow band
 NARROW = {2, 4, 6}
 
@@ -163,7 +179,8 @@ def split_spread(tif_path, n_leaves, narrow, width=2400, band=(0.47, 0.53)):
 
 def make_scans(tif_dirs, force):
     SCAN_DIR.mkdir(parents=True, exist_ok=True)
-    for item, needed in (("869", NEEDED), ("1213", NEEDED_1213), ("945", needed_945()), ("1216", NEEDED_1216)):
+    for item, needed in (("869", NEEDED), ("1213", NEEDED_1213), ("945", needed_945()), ("1216", NEEDED_1216),
+                         ("1203", NEEDED_1203)):
         cfg = ITEMS[item]
         spreads = {}
         for fol in needed:
@@ -419,6 +436,8 @@ WS_PAGES = {
     "chandogya5": "Sacred Books of the East/Volume 1/Khândogya-upanishad/Fifth Prapâthaka",
     "chandogya7": "Sacred Books of the East/Volume 1/Khândogya-upanishad/Seventh Prapâthaka",
     "chandogya8": "Sacred Books of the East/Volume 1/Khândogya-upanishad/Eighth Prapâthaka",
+    "kena": "Sacred Books of the East/Volume 1/Talavakâra-upanishad",
+    "mundaka": "Sacred Books of the East/Volume 15/Mundaka-upanishad",
 }
 ORD = {"FIRST": 1, "SECOND": 2, "THIRD": 3, "FOURTH": 4, "FIFTH": 5, "SIXTH": 6, "SEVENTH": 7, "EIGHTH": 8,
        "NINTH": 9, "TENTH": 10, "ELEVENTH": 11, "TWELFTH": 12, "THIRTEENTH": 13, "FOURTEENTH": 14,
@@ -487,6 +506,10 @@ WS_FIXES = {
     ("katha", (6, 15)): [("Whean all the ties", "When all the ties")],
     # SBE 1 p. 100 (archive.org OCR of the printed page agrees: 'a second')
     ("chandogya6", (11, 2)): [("if it leaves at second", "if it leaves a second")],
+    # SBE 15 pp. 27, 31, 37 (archive.org p2upanishads00mluoft leaves 84, 88, 94, checked on the page images)
+    ("mundaka", (1, 1, 1)): [("knowlede of Brahman", "knowledge of Brahman")],
+    ("mundaka", (1, 2, 4)): [("Vi<em>s</em>varûtpî", "Vi<em>s</em>varûpî")],
+    ("mundaka", (2, 2, 9)): [("the light of light,", "the light of lights,")],
 }
 
 
@@ -611,6 +634,116 @@ def eng_chandogya_raw(pr):
 def eng_mandukya():
     d = json.loads((SRC / "english" / "hume1921_mandukya.json").read_text(encoding="utf-8"))
     return {int(k): v for k, v in d["verses"].items()}
+
+
+def eng_kena():
+    """Müller, SBE 1 (1879), 'Talavakâra-upanishad': four khandas of 9, 5, 12 and 9 paragraphs."""
+    out = {}
+    for hs, n, t in ws_units("kena"):
+        ks = [h for h in hs if h[1].startswith("KHANDA")]
+        out[(ORD[ks[-1][0]], n)] = t
+    counts = {k: max(x[1] for x in out if x[0] == k) for k in range(1, 5)}
+    assert counts == {1: 9, 2: 5, 3: 12, 4: 9}, counts
+    assert len(out) == 35
+    return out
+
+
+def eng_mundaka():
+    """Müller, SBE 15 (1884), 'Mundaka-upanishad': mundaka, khanda, verse."""
+    out, m = {}, 0
+    for hs, n, t in ws_units("mundaka"):
+        ms = [h for h in hs if h[1].startswith("MU")]
+        ks = [h for h in hs if h[1].startswith("KHANDA")]
+        if ms:
+            m = ORD[ms[-1][0]]
+        out[(m, ORD[ks[-1][0]], n)] = t
+    counts = {(a, b): max(x[2] for x in out if x[:2] == (a, b)) for a in (1, 2, 3) for b in (1, 2)}
+    assert counts == {(1, 1): 9, (1, 2): 13, (2, 1): 10, (2, 2): 11, (3, 1): 10, (3, 2): 11}, counts
+    return apply_fixes("mundaka", out)
+
+
+# --------------------------------------------------------------------------------------------
+# Sanskrit for the Kena and Mundaka: Nirnaya Sagar 1925 print, typed from the page images (Devanagari),
+# transliterated here letter by letter into IAST.
+# --------------------------------------------------------------------------------------------
+NS1925 = ("Isadyastottarasatopanisadah (108 Upanishads), ed. Vasudev Laxman Sharma Panshikar (Bombay: Nirnaya Sagar "
+          "Press, 1925), typed from the page images of archive.org copy "
+          "https://archive.org/details/kqhp-ishadi-ashtottara-shata-upanishad-edited-by-vasude")
+NS1925_LIC = ("public domain in the US (published 1925); archive.org copy marked CC0 1.0; transcription made for this "
+              "collection")
+_DV_CONS = dict(zip("कखगघङचछजझञटठडढणतथदधनपफबभमयरलळवशषसह",
+                    ["k", "kh", "g", "gh", "ṅ", "c", "ch", "j", "jh", "ñ", "ṭ", "ṭh", "ḍ", "ḍh", "ṇ", "t", "th", "d",
+                     "dh", "n", "p", "ph", "b", "bh", "m", "y", "r", "l", "ḷ", "v", "ś", "ṣ", "s", "h"]))
+_DV_VOW = dict(zip("अआइईउऊऋॠऌएऐओऔ", ["a", "ā", "i", "ī", "u", "ū", "ṛ", "ṝ", "ḷ", "e", "ai", "o", "au"]))
+_DV_SIGN = dict(zip("ािीुूृॄॢेैोौ", ["ā", "i", "ī", "u", "ū", "ṛ", "ṝ", "ḷ", "e", "ai", "o", "au"]))
+_DV_OTHER = {"ं": "ṃ", "ः": "ḥ", "ँ": "m̐", "ꣳ": "ṃ", "ऽ": "'", "ॐ": "oṃ", "।": "|", "॥": "||"}
+
+
+def deva2iast(t):
+    out, i = [], 0
+    while i < len(t):
+        c = t[i]
+        if c in _DV_CONS:
+            out.append(_DV_CONS[c])
+            nxt = t[i + 1] if i + 1 < len(t) else ""
+            if nxt == "्":
+                i += 2
+                continue
+            if nxt in _DV_SIGN:
+                out.append(_DV_SIGN[nxt])
+                i += 2
+                continue
+            out.append("a")
+        elif c in _DV_VOW:
+            out.append(_DV_VOW[c])
+        elif c in _DV_OTHER:
+            out.append(_DV_OTHER[c])
+        elif "०" <= c <= "९":
+            out.append(str(ord(c) - ord("०")))
+        elif c in "\u200c\u200d":
+            pass
+        else:
+            assert not ("\u0900" <= c <= "\u097f"), (c, t)
+            out.append(c)
+        i += 1
+    return "".join(out)
+
+
+def load_svetasvatara():
+    """GRETIL Svetasvataropanisad (input by S. H., proofread by John Manetta): verses SvetUp_a.v, one <lg> each."""
+    s = gretil("sa_zvetAzvataropaniSad")
+    s = s[s.find("<body"):]
+    out = {}
+    for m in re.finditer(r'<lg xml:id="SvetUp_(\d+)\.(\d+)">(.*?)</lg>', s, re.S):
+        ls = [clean(x) for x in re.findall(r"<l>(.*?)</l>", m.group(3), re.S)]
+        out[(int(m.group(1)), int(m.group(2)))] = lines_html(ls)
+    counts = {a: max(k[1] for k in out if k[0] == a) for a in range(1, 7)}
+    assert counts == {1: 16, 2: 17, 3: 21, 4: 22, 5: 14, 6: 23}, counts
+    return out
+
+
+def eng_svetasvatara():
+    """Müller, SBE 15 (1884), transcribed from the page images (english/muller1884_svetasvatara.txt)."""
+    out = {}
+    for ln in (SRC / "english" / "muller1884_svetasvatara.txt").read_text(encoding="utf-8").splitlines():
+        if not ln.strip() or ln.startswith("#"):
+            continue
+        ref, txt = ln.split("\t")
+        a, v = ref.split(".")
+        out[(int(a), int(v))] = txt
+    assert len(out) == 113
+    return out
+
+
+def load_ns1925(name):
+    out = {}
+    for ln in (SRC / "ns1925" / f"{name}.txt").read_text(encoding="utf-8").splitlines():
+        if not ln.strip() or ln.startswith("#"):
+            continue
+        ref, txt = ln.split("\t")
+        parts = [p.strip() for p in re.split(r"(?<=[।॥])\s+", txt) if p.strip()]
+        out[ref] = "<br>".join(deva2iast(p) for p in parts)
+    return out
 
 
 # --------------------------------------------------------------------------------------------
@@ -812,6 +945,132 @@ MANDUKYA_MAP = [
 ]
 
 
+# Kena (Item 869 fol. 2v-3v) and Mundaka (fol. 12v-15v), read on the images (Nov. 2026); see mapping_notes_869.txt.
+# (first verse, last verse, pages, note); verse keys as in data/sources/upanishads/ns1925/*.txt
+KENA_MAP = [
+    ("1.1", "1.9", ["f02v"],
+     "fol. 2v (12 lines): line 1 ends the invocation 'oṃ āpyāyantu ...' begun on fol. 2r line 11 (‹... te mayi santu›, "
+     "‹oṃ śāntiḥ 3›); 1.1 begins in the same line ‹keneṣitaṃ patati preṣitaṃ ma-›; 1.9 ends in line 9 ‹yena prāṇaḥ "
+     "praṇīyate tad eva [brahma] ne[daṃ]›. From 1.6 on the scribe shortens the refrain to ‹tad eva bra. ne.›. In 1.9 the "
+     "manuscript reads praṇīyate (line 9), as do most editions; the printed text shown has prāṇīyate."),
+    ("2.1", "2.3", ["f02v"],
+     "fol. 2v line 9: 2.1 begins ‹yadi manyase suvedeti›; 2.3 ends in line 12 ‹vijñātam avijānatām›. In 2.1 the "
+     "manuscript reads daharam where the printed text has dabhram."),
+    ("2.4", "2.5", ["f02v", "f03r"],
+     "2.4 begins at the end of fol. 2v line 12 ‹pratibodhaviditaṃ› and ends at fol. 3r line 1 ‹vidyayā vindate 'mṛtam›; "
+     "2.5 follows in lines 1-2 and ends ‹amṛtā bhavanti›, marked ‹||1||›."),
+    ("3.1", "3.10", ["f03r"],
+     "fol. 3r line 2: 3.1 begins ‹brahma ha devebhyo vijigye›; 3.10 ends in line 12 ‹yad etad yakṣam iti›. In 3.5 the "
+     "manuscript reads tasmiṃs tvayi (line 6), as in 3.9; the printed text shown has yasmiṃstvayi."),
+    ("3.11", "3.12", ["f03r", "f03v"],
+     "3.11 begins at fol. 3r line 12 ‹athendram abruvan maghavann› and ends at fol. 3v line 1 ‹-rodadhe›; 3.12 follows "
+     "to line 2 ‹kim etad yakṣam iti›, after which the scribe writes ‹brahmeti hovāca ||3||›, closing the khanda with the "
+     "first words of 4.1."),
+    ("4.1", "4.9", ["f03v"],
+     "fol. 3v line 2: 4.1 goes on ‹brahmaṇo vā etad vijaye mahīyadhvam›; 4.9 ends in line 10 ‹pratitiṣṭhati "
+     "pratitiṣṭhati›, followed by the colophon ‹iti kenopaniṣat samāptaḥ paramānanda ||4||›. The manuscript reads "
+     "‹uktā ta upaniṣad› in 4.7 (line 8) and ‹pāpmānam anante› in 4.9 (lines 10-11), where the printed text shown has "
+     "'uktā ya' and 'pāpmānamante'."),
+]
+
+MUNDAKA_MAP = {
+    1: [("1.1.1", "1.1.4", ["f12v"],
+         "fol. 12v (12 lines) line 7: after the colophon of the Prasna and the invocation ‹saha nāv avatu ... oṃ śāntiḥ›, "
+         "1.1.1 begins ‹oṃ brahmā devānāṃ prathamaḥ saṃbabhūva›; 1.1.4 ends in line 11 ‹parā caivāparā ca›."),
+        ("1.1.5", "1.1.9", ["f12v", "f13r"],
+         "1.1.5 begins at the end of fol. 12v line 11 ‹tatrāparā› and ends at fol. 13r line 1 ‹tad akṣaram adhigamyate›; "
+         "the scribe adds itihāsa, purāṇa, nyāya, mīmāṃsā and dharmaśāstra to the list of lower sciences. 1.1.6-1.1.9 "
+         "follow to line 5 ‹nāma rūpam annaṃ ca jāyate›; line 6 has ‹tad etat satyaṃ ||1||›, the words with which the "
+         "printed text opens 1.2.1."),
+        ("1.2.1", "1.2.6", ["f13r"],
+         "fol. 13r line 6: 1.2.1 goes on ‹mantreṣu karmāṇi kavayo›; 1.2.6 ends in line 13 ‹sukṛto brahmalokaḥ›. In line 9 "
+         "a few words of 1.2.3 are struck through by the scribe."),
+        ("1.2.7", "1.2.13", ["f13r", "f13v"],
+         "1.2.7 begins at fol. 13r line 13 ‹plavā hy ete adṛḍhā yajñarūpā› and ends at fol. 13v line 1 ‹punar evāpi "
+         "yanti›; 1.2.8-1.2.13 follow to line 9 ‹tattvato brahmavidyāṃ›, then ‹tad etat satyaṃ ||2||›."),
+        ],
+    2: [("2.1.1", "2.1.3", ["f13v"],
+         "fol. 13v line 9: 2.1.1 begins ‹yathā sudīptāt pāvakād› (after ‹tad etat satyaṃ ||2||›); 2.1.3 ends in line 12 "
+         "‹viśvasya dhāriṇī›."),
+        ("2.1.4", "2.1.10", ["f13v", "f14r"],
+         "2.1.4 begins at the end of fol. 13v line 12 ‹agnir mūrdhā cakṣu-› and ends at fol. 14r line 2 "
+         "‹sarvabhūtāntarātmā›; 2.1.5-2.1.10 follow to line 9 ‹vikiratīha somya ||3||›. In 2.1.9 (line 8) the manuscript reads "
+         "‹rasāś ca›, as does the printed text shown."),
+        ("2.2.1", "2.2.2", ["f14r"],
+         "fol. 14r line 9: 2.2.1 begins ‹āviḥ saṃnihitaṃ guhācaraṃ›; 2.2.2 ends in line 12 ‹tad veddhavyaṃ somya viddhi›."),
+        ("2.2.3", "2.2.11", ["f14r", "f14v"],
+         "2.2.3 begins at fol. 14r line 12 ‹dhanur gṛhītvaupaniṣadaṃ mahāstraṃ› and ends at fol. 14v line 1 ‹somya "
+         "viddhi›; 2.2.4 ‹praṇavo dhanuḥ› follows in lines 1-2. In lines 2-4 the scribe adds two verses that are not in "
+         "the printed text (‹lakṣyaṃ sarvagataṃ caiva śarīre sarvatomukhaḥ ...› and ‹ṛg dhanur yajur bāṇena ...›); "
+         "2.2.5 ‹yasmin dyauḥ› begins in line 4, and 2.2.11 ends in line 13 ‹viśvam idaṃ variṣṭhaṃ›, followed by the "
+         "colophon ‹iti dvitīyamuṇḍakaṃ›."),
+        ],
+    3: [("3.1.1", "3.1.10", ["f14v", "f15r"],
+         "3.1.1 begins at the end of fol. 14v line 13 ‹dvā suparṇā sayujā sakhāyā samānaṃ vṛ-› and ends at fol. 15r "
+         "line 1 ‹anyo abhicākaśīti›; 3.1.2-3.1.10 follow to line 12 ‹arcayed bhūtikāmaḥ ||5||›."),
+        ("3.2.1", "3.2.11", ["f15r", "f15v"],
+         "3.2.1 begins at fol. 15r line 12 ‹sa vedaitat paramaṃ brahma dhāma› and ends at fol. 15v line 1 ‹ativartanti "
+         "dhīrāḥ›; 3.2.2-3.2.11 follow to line 12 ‹namaḥ paramaṛṣibhyaḥ›, then the colophon ‹iti tṛtīyamuṇḍake samāptā "
+         "muṇḍakopaniṣat paramānanda›."),
+        ],
+}
+
+
+# Svetasvatara on Item 1203 (adhyaya, first verse, last verse, pages, note); readings in mapping_notes_1203.txt
+SVETASVATARA_MAP = [
+    (1, 1, 6, ["f01v"], "fol. 1v (9 lines): line 1 ‹śrīgaṇeśāya namaḥ || brahmavādino vadanti kiṃkāraṇaṃ brahma›; 1.6 ends at "
+                        "the end of line 8 ‹tenāmṛtatvam eti›, numbered ‹6› at the start of line 9."),
+    (1, 7, 13, ["f01v", "f02r"], "1.7 begins at fol. 1v line 9 ‹udgītam etat paramaṃ tu brahma› and ends at fol. 2r line 1 "
+                                 "‹tatparā yonimuktāḥ 7›; 1.8-1.13 follow to line 9 ‹praṇavena dehe 13›. A word omitted in 1.7 "
+                                 "is added in the upper margin of fol. 2r."),
+    (1, 14, 16, ["f02r", "f02v"], "1.14 begins at fol. 2r line 9 ‹svadeham araṇiṃ kṛtvā› and ends at fol. 2v line 1 ‹devaṃ "
+                                  "paśyen nigūḍhavat 14›; 1.15-1.16 follow to line 3 ‹brahmopaniṣat paraṃ ||16||›, then the "
+                                  "colophon ‹iti prathamo 'dhyāyaḥ›."),
+    (2, 1, 6, ["f02v"], "fol. 2v line 3: 2.1 begins ‹yuñjānaḥ prathamaṃ manas tattvāya›; 2.6 ends in line 9 ‹tatra saṃjāyate "
+                        "manaḥ›. From here the scribe's verse numbers run behind those of the edition."),
+    (2, 7, 12, ["f02v", "f03r"], "2.7 begins at the end of fol. 2v line 9 ‹savi-› and goes on at fol. 3r line 1 ‹-trā prasavena "
+                                 "juṣeta brahma pūrvyaṃ›, ending ‹akṣipat ||5||›; 2.8-2.12 follow to line 8 ‹yogāgnimayaṃ "
+                                 "śarīraṃ›."),
+    (2, 13, 17, ["f03r", "f03v"], "2.13 begins at fol. 3r line 8 ‹laghutvam ārogyam alolupatvaṃ› and ends at fol. 3v line 1 "
+                                  "‹yogapravṛttiṃ prathamāṃ vadanti›; 2.14-2.17 follow to line 6 ‹tasmai devāya namo namaḥ›. "
+                                  "The colophon of the second adhyaya is written in the lower margin of fol. 3v."),
+    (3, 1, 2, ["f03v"], "fol. 3v line 6: 3.1 begins ‹ya eko jālavān īśata īśanībhiḥ›; 3.2 ends in line 9 ‹viśvā bhuvanāni gopāḥ "
+                        "||2||›."),
+    (3, 3, 10, ["f03v", "f04r"], "3.3 begins at fol. 3v line 9 ‹viśvataś cakṣur uta viśvatomukho› and ends at fol. 4r line 1 "
+                                 "‹janayan deva ekaḥ 3›; 3.4-3.10 follow to line 9 ‹duḥkham evāpiyanti 10›."),
+    (3, 11, 20, ["f04r", "f04v"], "3.11 begins at the end of fol. 4r line 9 ‹sarvānana-› and ends at fol. 4v line 1 ‹sarvagataḥ "
+                                  "śivaḥ 11›; 3.12-3.20 follow to line 9 ‹prasādān mahimānam īśaṃ 20›. The scribe gives 3.14 and "
+                                  "3.15 only by their first and last words (line 4 ‹sahasraśīrṣā ... gulaṃ›, ‹puruṣa evedaṃ ... "
+                                  "hati›)."),
+    (3, 21, 21, ["f04v", "f05r"], "3.21 begins at the end of fol. 4v line 9 ‹vedā-› and ends at fol. 5r line 2 ‹pravadanti nityaṃ "
+                                  "21›, followed by ‹iti tṛtīyaḥ›."),
+    (4, 1, 8, ["f05r"], "fol. 5r line 2: 4.1 begins ‹ya eko 'varṇo bahudhā śaktiyogād›; 4.8 ends in line 9. The scribe abbreviates "
+                        "4.6 (‹dvā suparṇā sa... śīti›, line 8) and 4.8 (‹ṛco akṣare ... samāsate›, line 9)."),
+    (4, 9, 16, ["f05v"], "fol. 5v (10 lines): 4.9 begins in line 1 ‹chandāṃsi yajñāḥ kratavo vratāni›; 4.16 ends in line 10 "
+                         "‹mucyate sarvapāśaiḥ 16›."),
+    (4, 17, 22, ["f05v", "f06r"], "4.17 begins at fol. 5v line 10 ‹eṣa devo viśvakarmā mahātmā› and ends at fol. 6r line 1 ‹amṛtās "
+                                  "te bhavanti 17›; 4.18-4.22 follow to line 7 ‹sadam it tvā havāmahe›, then the colophon ‹iti "
+                                  "caturtho 'dhyāyaḥ 22›."),
+    (5, 1, 1, ["f06r"], "fol. 6r line 7: 5.1 begins ‹dve akṣare brahmapare tv anante› and ends in line 8 ‹so 'nyaḥ›."),
+    (5, 2, 8, ["f06r", "f06v"], "5.2 begins at fol. 6r line 8 ‹yo yoniṃ yonim adhitiṣṭhaty eko› and ends at fol. 6v line 1 "
+                                "‹jāyamānaṃ ca paśyet ||2||›; 5.3-5.8 follow to line 9 ‹aparo 'pi dṛṣṭaḥ 8›."),
+    (5, 9, 14, ["f06v", "f07r"], "5.9 begins at fol. 6v line 9 ‹bālāgraśatabhāgasya› and ends at fol. 7r line 1 ‹ānantyāya "
+                                 "kalpate 9›; 5.10-5.14 follow to line 7 ‹te jahus tanuṃ ||13||›, then the colophon ‹iti pañcamo "
+                                 "'dhyāyaḥ›."),
+    (6, 1, 2, ["f07r"], "fol. 7r line 7: 6.1 begins ‹svabhāvam eke kavayo vadanti›; 6.2 ends in line 9 ‹pṛthivyaptejonilakhāni "
+                        "cintyaṃ 2›."),
+    (6, 3, 8, ["f07r", "f07v"], "6.3 begins at the end of fol. 7r line 9 ‹tat ka-› and goes on at fol. 7v line 1 ‹-rma kṛtvā "
+                                "vinivartya bhūyaḥ›; 6.4-6.8 follow to line 9 ‹jñānabalakriyā ca 8›."),
+    (6, 9, 15, ["f07v", "f08r"], "6.9 begins at fol. 7v line 9 ‹na tasya kaścit patir asti loke› and ends at fol. 8r line 1 ‹na "
+                                 "cādhipaḥ 9›; 6.10-6.15 follow to line 9 ‹vidyate 'yanāya›."),
+    (6, 16, 23, ["f08r", "f08v", "f09r"], "6.16 begins at fol. 8r line 9 ‹sa viśvakṛd viśvavid ātmayoniḥ› and ends at fol. 8v line "
+                                          "1 ‹saṃsāramokṣasthitibandhahetuḥ›; 6.17-6.23 follow to line 9 ‹prakāśante mahātmanaḥ "
+                                          "||24||›. The repeated closing words ‹prakāśante mahātma-› run over to fol. 9r, which "
+                                          "has only ‹-na iti || oṃ ||› and the colophon ‹iti śvetāśvataropaniṣadi ṣaṣṭho "
+                                          "'dhyāyaḥ›."),
+]
+
+
 # --------------------------------------------------------------------------------------------
 def sup_join(pairs):
     return "<br>".join(f"<sup>{n}</sup>{t}" for n, t in pairs)
@@ -831,7 +1090,7 @@ def build_section(sid, ref, sa, en, pages, note, extra="", item="869"):
 
 
 def entry_json(tid, title, description, intro, notes, sections, sa_src, sa_lic, en_src, en_lic, translator, mapping_urls,
-               item="869"):
+               item="869", sa_label="GRETIL Sanskrit"):
     cfg = ITEMS[item]
     pages = []
     for s in sections:
@@ -841,7 +1100,7 @@ def entry_json(tid, title, description, intro, notes, sections, sa_src, sa_lic, 
     return {
         "id": tid, "slug": tid, "title": title,
         "language": "Sanskrit (IAST) / English",
-        "source": f"{cfg['name']} (OPenn, public domain) + GRETIL Sanskrit + {translator} English",
+        "source": f"{cfg['name']} (OPenn, public domain) + {sa_label} + {translator} English",
         "description": description,
         "introduction": intro,
         "translator_notes": notes,
@@ -849,7 +1108,8 @@ def entry_json(tid, title, description, intro, notes, sections, sa_src, sa_lic, 
         "verification": {
             "scan_source": f"University of Pennsylvania Libraries, OPenn: {cfg['url']}",
             "scan_license": SCAN_LICENSE.replace("Item 869", f"Item {item}"),
-            "scan_manuscript": {"869": MS_DESC, "1213": MS_DESC_1213, "945": MS_DESC_945, "1216": MS_DESC_1216}[item],
+            "scan_manuscript": {"869": MS_DESC, "1213": MS_DESC_1213, "945": MS_DESC_945, "1216": MS_DESC_1216,
+                                "1203": MS_DESC_1203}[item],
             "scan_mapping": "Each section was located by reading the manuscript page images (the manuscript has no verse "
                             "numbers; verses were identified by their words, chapter ends by the scribe's colophons and "
                             "numbers). Line-level readings are recorded in each scan_note and in "
@@ -995,6 +1255,10 @@ def chandogya_sections(pr, sa, en_lab, pages):
     return out, sorted(omitted)
 
 
+# reading order of the works in the collection (the first six in the order of Item 869)
+WORK_SEQUENCE = ["isa", "kena", "katha", "prasna", "mundaka", "mandukya", "aitareya", "taittiriya", "svetasvatara",
+                 "chandogya", "brihadaranyaka"]
+
 MS_INTRO = (
     "<p>The page images come from a single paper manuscript in the University of Pennsylvania Libraries, "
     "Ms. Coll. 390 Item 869, catalogued as 'Six early upanisads'. It has 16 leaves (13 x 27 cm) written in Devanagari, "
@@ -1046,6 +1310,166 @@ def main():
         f"F. Max Müller, The Upanishads I, SBE 1 (Oxford, 1879), {WS}{WS_PAGES['isa'].replace(' ', '_')}",
         "public domain (1879); Wikisource transcription CC BY-SA 4.0", "F. Max Müller (1879)", mapping_urls)))
     rows.append((tid, "Isa Upanishad (Isavasya)", 1, "isa", "Isa Upanishad, 18 verses (Kanva recension)"))
+
+    # ---------------- Kena and Mundaka (Sanskrit: Nirnaya Sagar 1925, typed from the page images) ----------------
+    ns_notes = (
+        "Words are divided as in the print, which writes Sanskrit with sandhi and joins words in the usual Devanagari way; "
+        "its sign for anusvara before a sibilant or h is given as ṃ. The printed verse numbers and colophons are left out.")
+    sa, en = load_ns1925("kena"), eng_kena()
+    keys = list(sa)
+    secs = []
+    for a, b, pages, note in KENA_MAP:
+        ks = keys[keys.index(a):keys.index(b) + 1]
+        kh = int(a.split(".")[0])
+        v1, v2 = int(a.split(".")[1]), int(b.split(".")[1])
+        secs.append(build_section(f"{kh}.{v1}-{v2}", f"Kena Upaniṣad {kh}.{v1}-{v2}",
+                                  sup_join((k, sa[k]) for k in ks),
+                                  sup_join((f"{kh}.{v}", en[(kh, v)]) for v in range(v1, v2 + 1)), pages, note))
+    tid = PREFIX + "kena"
+    entries.append((tid, entry_json(
+        tid, "Kena Upanishad (Talavakara)",
+        "The Kena Upanishad of the Samaveda, 'by whom is the mind sent forth?', in Sanskrit and Max Müller's English, "
+        "on three pages of a Sanskrit manuscript at the University of Pennsylvania.",
+        "<p>The Kena Upanishad takes its name from its first word, kena, 'by whom?'. It belongs to the Samaveda and is "
+        "also called the Talavakara Upanishad, because it forms part of the Upanishad Brahmana of the Jaiminiya or "
+        "Talavakara school. Its first two sections are in verse: a pupil asks by whose will the mind, the breath, speech, "
+        "the eye and the ear do their work, and the teacher answers that it is Brahman, which is not the thing people "
+        "worship as an object and which is known only by one who does not claim to know it. The last two sections are "
+        "in prose. They tell how Brahman won a victory for the gods and appeared to them as a spirit (yaksha) that "
+        "Agni could not burn and Vayu could not lift, and how Uma, daughter of Himavat, told Indra that it was Brahman.</p>"
+        + MS_INTRO +
+        "<p>The Kena follows the Isa in the manuscript. Its opening invocation begins at the foot of fol. 2r; the text "
+        "itself runs from fol. 2v line 1 to fol. 3v line 10, where the scribe closes it with the colophon 'iti "
+        "kenopaniṣat samāptaḥ'. Each section below holds the verses of one khanda that end on one page; a verse that "
+        "begins at the foot of the previous page is shown with both pages.</p>"
+        "<p>No openly licensed digital text of the Sanskrit Kena was found, so the Sanskrit here was typed from the "
+        "page images of a printed edition of 1925 and transliterated. The manuscript's readings differ from it in a few "
+        "places; the scan notes name those checked on the pages.</p>",
+        ["Sanskrit: Isadyastottarasatopanisadah (108 Upanishads), ed. V. L. Sharma Panshikar (Bombay: Nirnaya Sagar "
+         "Press, 1925), pp. 2-3, typed for this collection from the page images of the archive.org copy and transliterated "
+         "from Devanagari into IAST letter by letter (data/sources/upanishads/ns1925/kena.txt). GRETIL has no Kena of "
+         "its own and points to TITUS, whose files may not be republished. " + ns_notes,
+         "The edition prints verses 1.3 and 1.4 as one verse (its no. 3), joined by sandhi (anuśiṣyād anyad eva); they "
+         "are shown together as 1.3-4. Müller numbers them 3 and 4.",
+         "Readings of this printing that differ from most editions are kept as printed: 1.9 prāṇīyate (praṇīyate), 3.5 "
+         "yasmiṃstvayi (tasmiṃs tvayi, as in 3.9), 4.7 uktā ya upaniṣad (uktā ta upaniṣad), 4.9 pāpmānamante (pāpmānam "
+         "anante). The manuscript has the usual readings in all four places (see the scan notes).",
+         "English: F. Max Müller, 'Talavakara-upanishad', The Upanishads part I, Sacred Books of the East 1 (1879), "
+         "pp. 147-152, from the proofread English Wikisource transcription, compared word by word with the archive.org OCR "
+         "of the printed book (copy upanishads01mluoft); no differences other than OCR errors were found. Footnotes are not "
+         "reproduced.",
+         "The invocation 'oṃ āpyāyantu mamāṅgāni ...' that opens the Kena in the edition and in the manuscript (fol. 2r "
+         "line 11 to fol. 2v line 1) is not translated by Müller and is not shown."],
+        secs, NS1925 + ", pp. 2-3", NS1925_LIC,
+        f"F. Max Müller, The Upanishads I, SBE 1 (Oxford, 1879), {WS}{WS_PAGES['kena'].replace(' ', '_')}",
+        "public domain (1879); Wikisource transcription CC BY-SA 4.0", "F. Max Müller (1879)", mapping_urls,
+        sa_label="Nirnaya Sagar 1925 Sanskrit")))
+    rows.append((tid, "Kena Upanishad (Talavakara)", 1.5, "kena", "Kena Upanishad"))
+
+    sa, en = load_ns1925("mundaka"), eng_mundaka()
+    keys = list(sa)
+    mtitle = {1: "the higher and the lower knowledge", 2: "the imperishable Person and the bow of Om",
+              3: "the two birds; truth alone conquers"}
+    msum = {1: "The first mundaka gives the line of teachers from Brahma to Angiras, Saunaka's question 'what is that "
+               "through which, when it is known, everything else becomes known?', and the answer: there are two "
+               "kinds of knowledge, the lower (the four Vedas and the six auxiliary sciences) and the higher, by which the "
+               "imperishable is apprehended. It then describes the fire sacrifice and its seven tongues of flame and "
+               "warns that sacrifices are frail boats; the wise go to a teacher, fuel in hand, to learn of Brahman.",
+            2: "The second mundaka teaches that all things come forth from the imperishable Person as sparks from a "
+               "fire, describes the cosmic body of that Person, and compares meditation to archery: the Upanishad is the "
+               "bow, Om the bow-string, the self the arrow, Brahman the target.",
+            3: "The third mundaka opens with the two birds on one tree, one eating the fruit and one looking on, and "
+               "contains the line 'truth alone conquers, not untruth' (satyam eva jayate, 3.1.6), now the national motto "
+               "of India. It ends with the sage freed from name and form as rivers lose name and form in the sea."}
+    for mu in (1, 2, 3):
+        secs = []
+        for a, b, pages, note in MUNDAKA_MAP[mu]:
+            ks = keys[keys.index(a):keys.index(b) + 1]
+            kh = int(a.split(".")[1])
+            v1, v2 = int(a.split(".")[2]), int(b.split(".")[2])
+            secs.append(build_section(f"{mu}.{kh}.{v1}-{v2}", f"Muṇḍaka Upaniṣad {mu}.{kh}.{v1}-{v2}",
+                                      sup_join((k, sa[k]) for k in ks),
+                                      sup_join((f"{mu}.{kh}.{v}", en[(mu, kh, v)]) for v in range(v1, v2 + 1)),
+                                      pages, note))
+        tid = PREFIX + f"mundaka-{mu}"
+        title = f"Mundaka Upanishad, Mundaka {mu} ({mtitle[mu]})"
+        fols = {1: "fol. 12v-13v", 2: "fol. 13v-14v", 3: "fol. 14v-15v"}[mu]
+        entries.append((tid, entry_json(
+            tid, title,
+            f"The Mundaka Upanishad, chapter {mu} of 3, in Sanskrit and Max Müller's English, mapped to the pages of an "
+            "18th or 19th century Sanskrit manuscript at the University of Pennsylvania.",
+            "<p>The Mundaka Upanishad belongs to the Atharvaveda. In three chapters (mundakas) of two sections (khandas) "
+            "each, the sage Angiras answers the householder Saunaka, who has asked what it is that, once known, makes "
+            f"everything known. This entry gives chapter {mu}. {msum[mu]}</p>" + MS_INTRO +
+            "<p>The Mundaka follows the Prasna in the manuscript and runs from fol. 12v line 7 to fol. 15v line 12; this "
+            f"chapter stands on {fols}. The scribe numbers the khandas continuously (||1|| to ||6||, the fourth written "
+            "below the last line of fol. 14v) and closes the second and third chapters with colophons. Each section below "
+            "holds the verses of one khanda that end on one page; a verse that begins at the foot of the previous page is "
+            "shown with both pages.</p>"
+            "<p>No openly licensed digital text of the Sanskrit Mundaka was found, so the Sanskrit here was typed from the "
+            "page images of a printed edition of 1925 and transliterated.</p>",
+            ["Sanskrit: Isadyastottarasatopanisadah (108 Upanishads), ed. V. L. Sharma Panshikar (Bombay: Nirnaya Sagar "
+             "Press, 1925), pp. 14-18, typed for this collection from the page images of the archive.org copy and "
+             "transliterated from Devanagari into IAST letter by letter (data/sources/upanishads/ns1925/mundaka.txt). "
+             "GRETIL has no Mundaka of its own and points to TITUS, whose files may not be republished; the Sanskrit "
+             "Wikisource text has many misprints. " + ns_notes,
+             "Readings of this printing that differ from most editions are kept as printed, among them 2.1.8 praṇā "
+             "(prāṇā), 2.1.9 rasāś ca (rasaś ca; the manuscript also has rasāś ca) and 3.2.6 parāmṛtāt (parāmṛtāḥ).",
+             "English: F. Max Müller, 'Mundaka-upanishad', The Upanishads part II, Sacred Books of the East 15 (1884), "
+             "pp. 27-42, from the English Wikisource transcription, compared word by word with the archive.org OCR of the "
+             "printed book (copy p2upanishads00mluoft). Three transcription slips are corrected to the printed page "
+             "(checked on the page images, pp. 27, 31, 37): 1.1.1 'knowlede', 1.2.4 'Visvarutpi' (printed Visvarupi), "
+             "2.2.9 'the light of light' (printed 'the light of lights'). Footnotes are not reproduced."],
+            secs, NS1925 + ", pp. 14-18", NS1925_LIC,
+            f"F. Max Müller, The Upanishads II, SBE 15 (Oxford, 1884), {WS}{WS_PAGES['mundaka'].replace(' ', '_')}",
+            "public domain (1884); Wikisource transcription CC BY-SA 4.0", "F. Max Müller (1884)", mapping_urls,
+            sa_label="Nirnaya Sagar 1925 Sanskrit")))
+        rows.append((tid, title, 13 + mu / 10, "mundaka", f"Mundaka Upanishad {mu}"))
+
+    # ---------------- Svetasvatara (Item 1203) ----------------
+    sa, en = load_svetasvatara(), eng_svetasvatara()
+    secs = []
+    for a, v1, v2, pages, note in SVETASVATARA_MAP:
+        sid = f"{a}.{v1}" if v1 == v2 else f"{a}.{v1}-{v2}"
+        secs.append(build_section(sid, f"Śvetāśvatara Upaniṣad {sid}", sup_join((f"{a}.{v}", sa[(a, v)]) for v in range(v1, v2 + 1)),
+                                  sup_join((f"{a}.{v}", en[(a, v)]) for v in range(v1, v2 + 1)), pages, note, item="1203"))
+    tid = PREFIX + "svetasvatara"
+    m1203 = ["https://openn.library.upenn.edu/Data/0002/html/mscoll390_item1203.html",
+             "https://openn.library.upenn.edu/Data/0002/mscoll390_item1203/data/mscoll390_item1203_TEI.xml"]
+    entries.append((tid, entry_json(
+        tid, "Svetasvatara Upanishad",
+        "The Svetasvatara Upanishad of the Black Yajurveda, on the one god Rudra-Siva who rules the wheel of Brahman, in "
+        "Sanskrit and Max Müller's English, mapped verse by verse to a Sanskrit manuscript at the University of Pennsylvania.",
+        "<p>The Svetasvatara Upanishad belongs to the Black Yajurveda and is named after the sage Svetasvatara, who is said "
+        "in its last chapter to have taught it. In six chapters (adhyayas) of verse it asks what the cause of the world is, "
+        "and answers with a personal god, Rudra or Siva, the lord who rules nature (prakriti) as a magician rules his art "
+        "(maya) and who is known in the heart through meditation and yoga. Its second chapter gives the earliest description "
+        "of yogic practice in the Upanishads; its last verses speak of devotion (bhakti) to God and to the teacher. Several "
+        "verses are shared with the Katha and Mundaka Upanishads and with the Vedic hymns.</p>"
+        "<p>The page images come from University of Pennsylvania Libraries, Ms. Coll. 390 Item 1203, a paper manuscript of "
+        "nine leaves (11 x 25 cm) in Devanagari, 9 lines to a side, undated (catalogued 18th or 19th century). Mistakes are "
+        "blacked out and a few omitted words are added in the margins. The scribe numbers most verses and closes each "
+        "adhyaya with a colophon; his numbers run behind the edition's in some chapters, so the verses were identified by "
+        "their words. He abbreviates four verses that occur elsewhere (3.14, 3.15, 4.6, 4.8) to their first and last words. "
+        "Each section below holds the verses of one adhyaya that end on one page; a verse that begins on the previous page "
+        "is shown with both pages.</p>",
+        ["Sanskrit: GRETIL, Svetasvataropanisad (input by S. H., proofread by John Manetta, after the electronic text of "
+         "Sanskrit Documents), verse numbers adhyaya.verse. The opening words 'oṃ brahmavādino vadanti', which the file "
+         "prints before 1.1, are not shown; the manuscript has them at the start of fol. 1v.",
+         "Verses 3.14, 3.15, 4.6 and 4.8 are given in full in the Sanskrit and English, but the manuscript writes only their "
+         "first and last words (see the scan notes).",
+         "English: F. Max Müller, 'Svetasvatara-upanishad', The Upanishads part II, Sacred Books of the East 15 (1884), "
+         "pp. 231-267. No proofread transcription exists online, so the text was transcribed for this collection from the "
+         "page images of the archive.org copy p2upanishads00mluoft and checked word by word against the OCR of that copy and "
+         "of a second copy (upanishads02ml); every difference was looked up on the page images "
+         "(data/sources/upanishads/english/muller1884_svetasvatara.txt). Footnotes are not reproduced. Müller's verse "
+         "numbers agree with the Sanskrit edition throughout."],
+        secs,
+        GRETIL + "sa_zvetAzvataropaniSad.xml", gretil_lic,
+        "F. Max Müller, The Upanishads II, SBE 15 (Oxford, 1884), pp. 231-267, transcribed from the page images: "
+        "https://archive.org/details/p2upanishads00mluoft/page/n288",
+        "public domain (1884)", "F. Max Müller (1884)", m1203, item="1203")))
+    rows.append((tid, "Svetasvatara Upanishad", 0, "svetasvatara", "Svetasvatara Upanishad"))
 
     # ---------------- Katha ----------------
     sa, en = load_katha(), eng_katha()
@@ -1317,7 +1741,9 @@ def main():
         (PUB_DIR / f"{tid}.json").write_text(json.dumps(e, indent=2, ensure_ascii=False), encoding="utf-8")
     by_id = dict(entries)
     texts = []
-    for tid, title, order, work, short in sorted(rows, key=lambda r: r[2]):
+    rank = {w: i for i, w in enumerate(WORK_SEQUENCE)}
+    rows = sorted(rows, key=lambda r: (rank[r[3]], r[2]))
+    for order, (tid, title, _, work, short) in enumerate(rows, start=1):
         e = by_id[tid]
         texts.append({
             "id": tid, "slug": tid, "order": order, "title": title, "author_id": "upanishads",
@@ -1337,17 +1763,18 @@ def main():
             "group": "India", "date_sort": -600,
             "author_name": "Principal Upanishads (c. 700-200 BCE; Penn manuscripts, 18th-19th c.)",
             "source_url": OPENN_ITEM,
-            "critical_edition": "GRETIL Sanskrit e-texts (Isa, Katha, Prasna, Mandukya, Aitareya, Chandogya)",
+            "critical_edition": "GRETIL Sanskrit e-texts (Isa, Katha, Prasna, Mandukya, Aitareya, Svetasvatara, Chandogya); Nirnaya "
+                                "Sagar edition of 1925, transcribed (Kena, Mundaka)",
             "translator_name": "F. Max Müller (1879, 1884); R. E. Hume (1921) for the Mandukya",
-            "original_lang_label": "Sanskrit · GRETIL (IAST)",
+            "original_lang_label": "Sanskrit (IAST)",
             "original_lang_code": "sa",
             "edition_label": "",
-            "search_terms": "upanishad upanisad isa isavasya katha kathopanishad naciketas prasna pippalada mandukya aitareya prajnanam brahma chandogya uddalaka svetaketu tat tvam asi om atman brahman vedanta",
+            "search_terms": "upanishad upanisad svetasvatara rudra siva maya yoga isa isavasya kena talavakara katha kathopanishad naciketas prasna pippalada mundaka angiras saunaka satyam eva jayate two birds mandukya aitareya prajnanam brahma chandogya uddalaka svetaketu tat tvam asi om atman brahman vedanta",
             "description": "Principal Upanishads in Sanskrit and English, each passage mapped to its page in Sanskrit "
-                           "manuscripts at the University of Pennsylvania: the Isa, the Katha (six vallis), the Prasna "
-                           "(six questions) and the Mandukya from Ms. Coll. 390 Item 869, the Aitareya from Item 1216, "
-                           "and the complete Chandogya in eight chapters from Item 945 (chapter 6, 'thou art that', from "
-                           "Item 1213, copied in 1836).",
+                           "manuscripts at the University of Pennsylvania: the Isa, the Kena, the Katha (six vallis), the "
+                           "Prasna (six questions), the Mundaka (three chapters) and the Mandukya from Ms. Coll. 390 Item "
+                           "869, the Aitareya from Item 1216, the Svetasvatara from Item 1203, and the complete Chandogya "
+                           "in eight chapters from Item 945 (chapter 6, 'thou art that', from Item 1213, copied in 1836).",
         },
         "texts": texts,
         "authors": [{
@@ -1360,11 +1787,13 @@ def main():
     COLL.write_text(json.dumps(coll, indent=2, ensure_ascii=False), encoding="utf-8")
 
     # mapping log
-    log = {"manuscripts": {"869": MS_DESC, "1213": MS_DESC_1213, "945": MS_DESC_945, "1216": MS_DESC_1216},
-           "images": [ITEMS[k]["url"] for k in ("869", "1213", "945", "1216")],
+    log = {"manuscripts": {"869": MS_DESC, "1213": MS_DESC_1213, "945": MS_DESC_945, "1216": MS_DESC_1216,
+                           "1203": MS_DESC_1203},
+           "images": [ITEMS[k]["url"] for k in ("869", "1213", "945", "1216", "1203")],
            "notes_869": (SRC / "mapping_notes_869.txt").read_text(encoding="utf-8").splitlines(),
            "notes_1213": (SRC / "mapping_notes_1213.txt").read_text(encoding="utf-8").splitlines(),
            "notes_1216": (SRC / "mapping_notes_1216.txt").read_text(encoding="utf-8").splitlines(),
+           "notes_1203": (SRC / "mapping_notes_1203.txt").read_text(encoding="utf-8").splitlines(),
            "pages_945": "see data/sources/upanishads/mapping_945.json (first and last words of every page, read on "
                         "the images, and the resulting page spans)",
            "sections": {tid: [{"section": s["section"], "scan_pages": s["scan_pages"], "scan_note": s["scan_note"]}

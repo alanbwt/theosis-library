@@ -17,8 +17,9 @@ Rummindei (Lumbini) section also shows a photograph of the stone.
 | 5 | Rummindei (Lumbini) pillar | 1 | complete (5 lines) |
 | 6 | Nigali Sagar pillar | 1 | 4 lines, beginnings of lines 3-4 lost |
 | 7 | Calcutta-Bairat (Bhabru) inscription | 1 | complete (8 lines) |
+| 8 | Rupnath: Minor Rock Edict I | 1 | complete (6 lines, a few damaged letters) |
 
-Total: 7 entries, 43 sections.
+Total: 8 entries, 44 sections.
 
 ## Sources
 
@@ -60,8 +61,15 @@ in Brahmi against the transcription.
   (rock edicts and its two Separate Edicts),
   the Bombay-Sopara fragment, the other pillars (Delhi-Mirath, Lauriya-Araraj, Lauriya-Nandangarh, Rampurva,
   Allahabad-Kosam with the Queen's and Kausambi edicts), the Sanchi and Sarnath schism edicts, the Minor Rock Edicts
-  (Rupnath, Sahasram, Bairat, Maski, Brahmagiri, Siddapura, Jatinga-Ramesvara) and the Barabar caves. All are in
-  Hultzsch 1925 and can be added the same way.
+  other than Rupnath (Sahasram, Bairat, Maski, Brahmagiri, Siddapura, Jatinga-Ramesvara) and the Barabar caves. All are in
+  Hultzsch 1925 and can be added the same way; the leaf numbers of the scan are in `hultzsch/leaf_index.tsv`.
+- Points found while adding Rupnath (Nov. 2026): Hultzsch prints no translation after his text of the fragmentary
+  Bairat rock inscription (p. 172), a version of the Rupnath edict, so Bairat has no English of its own in this source. His Sahasram plate (facing p. 170) is captioned 'from Mr. Beglar's photograph' and must be checked on
+  the image before use (a hand-retouched photograph or a drawing would not qualify).
+- Rupnath: the plate prints the impression in two halves, one above the other. The left half has six rows of letters, the
+  right half five, with Hultzsch's line numbers 2 and 4 beside its third and fifth rows; the section points at the whole
+  plate, which carries the entire inscription. Text pp. 166-167 and English pp. 167-169 were read on the page images and
+  aligned with the OCR word by word; no disagreement other than OCR noise remained.
 - Not in Hultzsch (found later): the Kandahar Greek-Aramaic bilingual and other Afghan and Indian finds after 1925. No
   public-domain or openly licensed English was found for the Kandahar bilingual, so it is not published.
 - Girnar: the two short fragments below edict XIII (one names 'the entirely white elephant') are not included.
@@ -72,4 +80,4 @@ in Brahmi against the transcription.
 
 ## Check
 
-`python3 scripts/check_collection.py ashoka-edicts` -> `ashoka-edicts: 7 entries, 43 sections, 0 hard failures, 0 warnings`
+`python3 scripts/check_collection.py ashoka-edicts` -> `ashoka-edicts: 8 entries, 44 sections, 0 hard failures, 0 warnings`

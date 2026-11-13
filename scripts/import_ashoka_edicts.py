@@ -121,6 +121,7 @@ PLATES = {
     "topra-circular": (295, "Delhi-Topra pillar: circular inscription", "facing p. 134"),
     "rummindei": (339, "Rummindei pillar-inscription / Nigali Sagar pillar-inscription", "facing p. 164"),
     "calcutta-bairat": (351, "Calcutta-Bairat rock-inscription", "facing p. 173"),
+    "rupnath": (342, "Rupnath rock-inscription", "facing p. 166"),
 }
 
 # Photographs of the stones (Wikimedia Commons), used where the lines can be read on the photograph.
@@ -314,6 +315,25 @@ SITES = [
             "Calcutta-Bairat": (("calcutta-bairat", 850, 620, 2100, 3260), "the whole impression; Hultzsch prints it sideways, and the crop is turned a quarter turn clockwise so that the lines run across the image, line 1 at the top, with his line numbers 2, 4, 6, 8 now in the left and right margins: 8 lines"),
         },
     },
+    {
+        "slug": "rupnath",
+        "proof": "rupnath.txt",
+        "title": "Ashoka's Rupnath minor rock edict: a lay follower's zeal",
+        "place": "Rupnath, Jabalpur district, Madhya Pradesh",
+        "object": "rock",
+        "script": "Brahmi",
+        "ref_names": {"Rupnath": "Minor Rock Edict I (Rupnath version)"},
+        "date_approx": "c. 260-257 BCE (early in Ashoka's reign; undated)",
+        "manuscript": "Rupnath rock (near the Rupnath linga shrine, Sleemanabad, Jabalpur district, Madhya Pradesh): six-line "
+                      "Brahmi version of Ashoka's first Minor Rock Edict; impression reproduced in Hultzsch 1925",
+        "desc": "The Rupnath version of Ashoka's first Minor Rock Edict, in which the king says he has been a Buddhist lay "
+                "follower for more than two and a half years and zealous for more than one: Hultzsch's transliteration and "
+                "1925 English, with the inked impression of the rock.",
+        "themes": ["minor-rock-edicts", "sangha", "zeal"],
+        "sections": {
+            "Rupnath": (("rupnath", 156, 650, 2677, 2937), "the whole plate, which holds the entire inscription in two parts: the left half of the impression (above; six rows of letters, Hultzsch's line numbers 2, 4, 6 in its left margin beside rows 2, 4 and 6) and the right half (below; five rows of letters, the line numbers 2 and 4 in its right margin beside its third and fifth rows, the rock broken away at the upper right)"),
+        },
+    },
 ]
 
 SECTION_REF_NAMES = {
@@ -500,6 +520,18 @@ def intro_for(site, eds):
             "edict that names Buddhist texts, and the earliest list of Buddhist scripture. Several of the seven have been "
             "identified with suttas of the Pali canon (for example the Lāghulovāda with the Ambalaṭṭhika-Rāhulovāda Sutta, which "
             "speaks of lying). The eight lines are complete except for a few damaged letters.</p>")
+    elif slug == "rupnath":
+        body = (
+            "<p>The Rupnath rock lies near a shrine of Siva (the Rupnath linga) at the foot of the Kaimur hills, about 35 miles "
+            "(56 km) north of Jabalpur in Madhya Pradesh. It carries the Rupnath version of Ashoka's first Minor Rock Edict, an "
+            "early text known from more than a dozen sites (Sahasram, Bairat, Maski, Brahmagiri and others). In it the king "
+            "says that for more than two and a half years he has been a lay follower of the Buddha (here 'a Sakya') without "
+            "much zeal, but for more than a year, since he went to the Samgha, he has been very zealous; that gods and men "
+            "have been brought together in India; that even a humble man who exerts himself can reach heaven; and that the "
+            "proclamation is to be engraved on rocks and stone pillars. The closing words give the figure 256, which Hultzsch "
+            "takes as the number of nights the king had spent on tour.</p>"
+            "<p>The six lines are long and the impression is printed in two halves, one above the other. Hultzsch reads all six "
+            "lines; a few letters are damaged.</p>")
     else:
         body = ""
     obj = site.get("object", "rock")
@@ -645,8 +677,8 @@ def build():
             "original_lang_label": "Ashokan Prakrit · Hultzsch transliteration",
             "original_lang_code": "pra",
             "edition_label": "",
-            "search_terms": "ashoka asoka edicts rock edicts pillar edicts maurya brahmi prakrit dhamma dharma kalinga "
-                            "girnar kalsi devanampiya piyadasi buddhist inscriptions",
+            "search_terms": "ashoka asoka edicts rock edicts pillar edicts minor rock edict maurya brahmi prakrit dhamma "
+                            "dharma kalinga girnar kalsi rupnath devanampiya piyadasi buddhist inscriptions",
             "description": ("The edicts of the Maurya king Ashoka (c. 260-232 BCE), the earliest datable writing in India, "
                             "rock by rock: E. Hultzsch's 1925 transliteration and English, each edict shown on the inked "
                             "impression of the stone that carries it."),

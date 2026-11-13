@@ -7,13 +7,13 @@
     "date_sort": -600,
     "author_name": "Principal Upanishads (c. 700-200 BCE; Penn manuscripts, 18th-19th c.)",
     "source_url": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item869.html",
-    "critical_edition": "GRETIL Sanskrit e-texts (Isa, Katha, Prasna, Mandukya, Aitareya, Chandogya)",
+    "critical_edition": "GRETIL Sanskrit e-texts (Isa, Katha, Prasna, Mandukya, Aitareya, Svetasvatara, Chandogya); Nirnaya Sagar edition of 1925, transcribed (Kena, Mundaka)",
     "translator_name": "F. Max Müller (1879, 1884); R. E. Hume (1921) for the Mandukya",
-    "original_lang_label": "Sanskrit · GRETIL (IAST)",
+    "original_lang_label": "Sanskrit (IAST)",
     "original_lang_code": "sa",
     "edition_label": "",
-    "search_terms": "upanishad upanisad isa isavasya katha kathopanishad naciketas prasna pippalada mandukya aitareya prajnanam brahma chandogya uddalaka svetaketu tat tvam asi om atman brahman vedanta",
-    "description": "Principal Upanishads in Sanskrit and English, each passage mapped to its page in Sanskrit manuscripts at the University of Pennsylvania: the Isa, the Katha (six vallis), the Prasna (six questions) and the Mandukya from Ms. Coll. 390 Item 869, the Aitareya from Item 1216, and the complete Chandogya in eight chapters from Item 945 (chapter 6, 'thou art that', from Item 1213, copied in 1836)."
+    "search_terms": "upanishad upanisad svetasvatara rudra siva maya yoga isa isavasya kena talavakara katha kathopanishad naciketas prasna pippalada mundaka angiras saunaka satyam eva jayate two birds mandukya aitareya prajnanam brahma chandogya uddalaka svetaketu tat tvam asi om atman brahman vedanta",
+    "description": "Principal Upanishads in Sanskrit and English, each passage mapped to its page in Sanskrit manuscripts at the University of Pennsylvania: the Isa, the Kena, the Katha (six vallis), the Prasna (six questions), the Mundaka (three chapters) and the Mandukya from Ms. Coll. 390 Item 869, the Aitareya from Item 1216, the Svetasvatara from Item 1203, and the complete Chandogya in eight chapters from Item 945 (chapter 6, 'thou art that', from Item 1213, copied in 1836)."
   },
   "texts": [
     {
@@ -54,9 +54,50 @@
       }
     },
     {
+      "id": "verified-upanishads-kena",
+      "slug": "verified-upanishads-kena",
+      "order": 2,
+      "title": "Kena Upanishad (Talavakara)",
+      "author_id": "upanishads",
+      "language": "Sanskrit",
+      "era": "Axial Age",
+      "tradition": "hindu",
+      "category": "sacred-text",
+      "date_approx": "c. 700-200 BCE (composition); 18th or 19th c. (Penn manuscript)",
+      "century": -5,
+      "source": "Penn Ms. Coll. 390 Item 869 (OPenn, public domain) + Nirnaya Sagar 1925 Sanskrit + F. Max Müller (1879) English",
+      "description": "The Kena Upanishad of the Samaveda, 'by whom is the mind sent forth?', in Sanskrit and Max Müller's English, on three pages of a Sanskrit manuscript at the University of Pennsylvania.",
+      "themes": [
+        "upanishads",
+        "kena",
+        "vedanta",
+        "sanskrit",
+        "manuscript",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "upanishads/penn869-f02v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 869, fol. 2v"
+          },
+          {
+            "file": "upanishads/penn869-f03r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 869, fol. 3r"
+          },
+          {
+            "file": "upanishads/penn869-f03v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 869, fol. 3v"
+          }
+        ]
+      }
+    },
+    {
       "id": "verified-upanishads-katha-1",
       "slug": "verified-upanishads-katha-1",
-      "order": 2,
+      "order": 3,
       "title": "Katha Upanishad, Adhyaya I, Valli 1",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -101,7 +142,7 @@
     {
       "id": "verified-upanishads-katha-2",
       "slug": "verified-upanishads-katha-2",
-      "order": 3,
+      "order": 4,
       "title": "Katha Upanishad, Adhyaya I, Valli 2",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -142,7 +183,7 @@
     {
       "id": "verified-upanishads-katha-3",
       "slug": "verified-upanishads-katha-3",
-      "order": 4,
+      "order": 5,
       "title": "Katha Upanishad, Adhyaya I, Valli 3",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -179,7 +220,7 @@
     {
       "id": "verified-upanishads-katha-4",
       "slug": "verified-upanishads-katha-4",
-      "order": 5,
+      "order": 6,
       "title": "Katha Upanishad, Adhyaya II, Valli 1",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -220,7 +261,7 @@
     {
       "id": "verified-upanishads-katha-5",
       "slug": "verified-upanishads-katha-5",
-      "order": 6,
+      "order": 7,
       "title": "Katha Upanishad, Adhyaya II, Valli 2",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -257,7 +298,7 @@
     {
       "id": "verified-upanishads-katha-6",
       "slug": "verified-upanishads-katha-6",
-      "order": 7,
+      "order": 8,
       "title": "Katha Upanishad, Adhyaya II, Valli 3",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -294,7 +335,7 @@
     {
       "id": "verified-upanishads-prasna-1",
       "slug": "verified-upanishads-prasna-1",
-      "order": 8,
+      "order": 9,
       "title": "Prasna Upanishad, Question 1",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -335,7 +376,7 @@
     {
       "id": "verified-upanishads-prasna-2",
       "slug": "verified-upanishads-prasna-2",
-      "order": 9,
+      "order": 10,
       "title": "Prasna Upanishad, Question 2",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -372,7 +413,7 @@
     {
       "id": "verified-upanishads-prasna-3",
       "slug": "verified-upanishads-prasna-3",
-      "order": 10,
+      "order": 11,
       "title": "Prasna Upanishad, Question 3",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -409,7 +450,7 @@
     {
       "id": "verified-upanishads-prasna-4",
       "slug": "verified-upanishads-prasna-4",
-      "order": 11,
+      "order": 12,
       "title": "Prasna Upanishad, Question 4",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -450,7 +491,7 @@
     {
       "id": "verified-upanishads-prasna-5",
       "slug": "verified-upanishads-prasna-5",
-      "order": 12,
+      "order": 13,
       "title": "Prasna Upanishad, Question 5",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -487,7 +528,7 @@
     {
       "id": "verified-upanishads-prasna-6",
       "slug": "verified-upanishads-prasna-6",
-      "order": 13,
+      "order": 14,
       "title": "Prasna Upanishad, Question 6",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -522,9 +563,132 @@
       }
     },
     {
+      "id": "verified-upanishads-mundaka-1",
+      "slug": "verified-upanishads-mundaka-1",
+      "order": 15,
+      "title": "Mundaka Upanishad, Mundaka 1 (the higher and the lower knowledge)",
+      "author_id": "upanishads",
+      "language": "Sanskrit",
+      "era": "Axial Age",
+      "tradition": "hindu",
+      "category": "sacred-text",
+      "date_approx": "c. 700-200 BCE (composition); 18th or 19th c. (Penn manuscript)",
+      "century": -5,
+      "source": "Penn Ms. Coll. 390 Item 869 (OPenn, public domain) + Nirnaya Sagar 1925 Sanskrit + F. Max Müller (1884) English",
+      "description": "The Mundaka Upanishad, chapter 1 of 3, in Sanskrit and Max Müller's English, mapped to the pages of an 18th or 19th century Sanskrit manuscript at the University of Pennsylvania.",
+      "themes": [
+        "upanishads",
+        "mundaka",
+        "vedanta",
+        "sanskrit",
+        "manuscript",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "upanishads/penn869-f12v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 869, fol. 12v"
+          },
+          {
+            "file": "upanishads/penn869-f13r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 869, fol. 13r"
+          },
+          {
+            "file": "upanishads/penn869-f13v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 869, fol. 13v"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-upanishads-mundaka-2",
+      "slug": "verified-upanishads-mundaka-2",
+      "order": 16,
+      "title": "Mundaka Upanishad, Mundaka 2 (the imperishable Person and the bow of Om)",
+      "author_id": "upanishads",
+      "language": "Sanskrit",
+      "era": "Axial Age",
+      "tradition": "hindu",
+      "category": "sacred-text",
+      "date_approx": "c. 700-200 BCE (composition); 18th or 19th c. (Penn manuscript)",
+      "century": -5,
+      "source": "Penn Ms. Coll. 390 Item 869 (OPenn, public domain) + Nirnaya Sagar 1925 Sanskrit + F. Max Müller (1884) English",
+      "description": "The Mundaka Upanishad, chapter 2 of 3, in Sanskrit and Max Müller's English, mapped to the pages of an 18th or 19th century Sanskrit manuscript at the University of Pennsylvania.",
+      "themes": [
+        "upanishads",
+        "mundaka",
+        "vedanta",
+        "sanskrit",
+        "manuscript",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "upanishads/penn869-f13v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 869, fol. 13v"
+          },
+          {
+            "file": "upanishads/penn869-f14r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 869, fol. 14r"
+          },
+          {
+            "file": "upanishads/penn869-f14v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 869, fol. 14v"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-upanishads-mundaka-3",
+      "slug": "verified-upanishads-mundaka-3",
+      "order": 17,
+      "title": "Mundaka Upanishad, Mundaka 3 (the two birds; truth alone conquers)",
+      "author_id": "upanishads",
+      "language": "Sanskrit",
+      "era": "Axial Age",
+      "tradition": "hindu",
+      "category": "sacred-text",
+      "date_approx": "c. 700-200 BCE (composition); 18th or 19th c. (Penn manuscript)",
+      "century": -5,
+      "source": "Penn Ms. Coll. 390 Item 869 (OPenn, public domain) + Nirnaya Sagar 1925 Sanskrit + F. Max Müller (1884) English",
+      "description": "The Mundaka Upanishad, chapter 3 of 3, in Sanskrit and Max Müller's English, mapped to the pages of an 18th or 19th century Sanskrit manuscript at the University of Pennsylvania.",
+      "themes": [
+        "upanishads",
+        "mundaka",
+        "vedanta",
+        "sanskrit",
+        "manuscript",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "upanishads/penn869-f14v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 869, fol. 14v"
+          },
+          {
+            "file": "upanishads/penn869-f15r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 869, fol. 15r"
+          },
+          {
+            "file": "upanishads/penn869-f15v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 869, fol. 15v"
+          }
+        ]
+      }
+    },
+    {
       "id": "verified-upanishads-mandukya",
       "slug": "verified-upanishads-mandukya",
-      "order": 14,
+      "order": 18,
       "title": "Mandukya Upanishad",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -561,7 +725,7 @@
     {
       "id": "verified-upanishads-aitareya",
       "slug": "verified-upanishads-aitareya",
-      "order": 15,
+      "order": 19,
       "title": "Aitareya Upanishad",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -636,9 +800,102 @@
       }
     },
     {
+      "id": "verified-upanishads-svetasvatara",
+      "slug": "verified-upanishads-svetasvatara",
+      "order": 20,
+      "title": "Svetasvatara Upanishad",
+      "author_id": "upanishads",
+      "language": "Sanskrit",
+      "era": "Axial Age",
+      "tradition": "hindu",
+      "category": "sacred-text",
+      "date_approx": "c. 700-200 BCE (composition); 18th or 19th c. (Penn manuscript)",
+      "century": -5,
+      "source": "Penn Ms. Coll. 390 Item 1203 (OPenn, public domain) + GRETIL Sanskrit + F. Max Müller (1884) English",
+      "description": "The Svetasvatara Upanishad of the Black Yajurveda, on the one god Rudra-Siva who rules the wheel of Brahman, in Sanskrit and Max Müller's English, mapped verse by verse to a Sanskrit manuscript at the University of Pennsylvania.",
+      "themes": [
+        "upanishads",
+        "svetasvatara",
+        "vedanta",
+        "sanskrit",
+        "manuscript",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "upanishads/penn1203-f01v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 1v"
+          },
+          {
+            "file": "upanishads/penn1203-f02r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 2r"
+          },
+          {
+            "file": "upanishads/penn1203-f02v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 2v"
+          },
+          {
+            "file": "upanishads/penn1203-f03r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 3r"
+          },
+          {
+            "file": "upanishads/penn1203-f03v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 3v"
+          },
+          {
+            "file": "upanishads/penn1203-f04r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 4r"
+          },
+          {
+            "file": "upanishads/penn1203-f04v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 4v"
+          },
+          {
+            "file": "upanishads/penn1203-f05r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 5r"
+          },
+          {
+            "file": "upanishads/penn1203-f05v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 5v"
+          },
+          {
+            "file": "upanishads/penn1203-f06r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 6r"
+          },
+          {
+            "file": "upanishads/penn1203-f06v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 6v"
+          },
+          {
+            "file": "upanishads/penn1203-f07r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 7r"
+          },
+          {
+            "file": "upanishads/penn1203-f07v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 7v"
+          },
+          {
+            "file": "upanishads/penn1203-f08r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 8r"
+          },
+          {
+            "file": "upanishads/penn1203-f08v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 8v"
+          },
+          {
+            "file": "upanishads/penn1203-f09r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 1203, fol. 9r"
+          }
+        ]
+      }
+    },
+    {
       "id": "verified-upanishads-chandogya-1",
       "slug": "verified-upanishads-chandogya-1",
-      "order": 16,
+      "order": 21,
       "title": "Chandogya Upanishad, Prapathaka 1 (the udgitha and the syllable Om)",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -755,7 +1012,7 @@
     {
       "id": "verified-upanishads-chandogya-2",
       "slug": "verified-upanishads-chandogya-2",
-      "order": 17,
+      "order": 22,
       "title": "Chandogya Upanishad, Prapathaka 2 (the Saman, fivefold and sevenfold)",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -856,7 +1113,7 @@
     {
       "id": "verified-upanishads-chandogya-3",
       "slug": "verified-upanishads-chandogya-3",
-      "order": 18,
+      "order": 23,
       "title": "Chandogya Upanishad, Prapathaka 3 (the honey of the gods; Sandilya; Ghora Angirasa)",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -961,7 +1218,7 @@
     {
       "id": "verified-upanishads-chandogya-4",
       "slug": "verified-upanishads-chandogya-4",
-      "order": 19,
+      "order": 24,
       "title": "Chandogya Upanishad, Prapathaka 4 (Raikva; Satyakama Jabala; Upakosala)",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -1062,7 +1319,7 @@
     {
       "id": "verified-upanishads-chandogya-5",
       "slug": "verified-upanishads-chandogya-5",
-      "order": 20,
+      "order": 25,
       "title": "Chandogya Upanishad, Prapathaka 5 (the breath; the five fires; Asvapati and the universal self)",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -1167,7 +1424,7 @@
     {
       "id": "verified-upanishads-chandogya-6",
       "slug": "verified-upanishads-chandogya-6",
-      "order": 21,
+      "order": 26,
       "title": "Chandogya Upanishad, Prapathaka 6 (Tat tvam asi)",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -1248,7 +1505,7 @@
     {
       "id": "verified-upanishads-chandogya-7",
       "slug": "verified-upanishads-chandogya-7",
-      "order": 22,
+      "order": 27,
       "title": "Chandogya Upanishad, Prapathaka 7 (Narada and Sanatkumara: the infinite (bhuman))",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -1353,7 +1610,7 @@
     {
       "id": "verified-upanishads-chandogya-8",
       "slug": "verified-upanishads-chandogya-8",
-      "order": 23,
+      "order": 28,
       "title": "Chandogya Upanishad, Prapathaka 8 (the space in the heart; Indra and Virocana)",
       "author_id": "upanishads",
       "language": "Sanskrit",
