@@ -4,11 +4,10 @@
 shelf Greece, era Classical. Each section is the text of one page of the manuscript (or the part of a page that
 falls within the entry's chapters). Built by `scripts/import_herodotus.py` from `data/sources/herodotus/page_map.json`.
 
-Status: books 1-3 complete (42 entries, 325 sections, fol. 1r-146v; `check_collection.py herodotus`: 0 hard
-failures, 0 warnings). Books 4-9 are not built. Book 4 begins on fol. 147r; its page breaks are verified (continuous
-joins) from fol. 147r to 175v (`verified_through` in the page map), and partial readings exist to about fol. 188r.
-To continue: read the remaining breaks, raise `verified_through`, add book 4 to `complete_books` and its chapter
-groups to GROUPS, and rerun the importer.
+Status: books 1-4 complete (57 entries, 437 sections, fol. 1r-197v; `check_collection.py herodotus`: 0 hard
+failures, 0 warnings). Books 5-9 are not built. Book 5 begins on fol. 198r (title Τερψιχόρη ε´); the page map has
+readings for 198r only. To continue: read the remaining breaks, raise `verified_through` in the page map, add the
+book to `complete_books` and its chapter groups to GROUPS, and rerun the importer.
 
 Prefix: `verified-herodotus-book-`, not `verified-herodotus-`, because the shorter prefix would also match the
 existing `verified-herodotus-egypt-*` files (the checker would report them as orphans and `collections_lib` would
@@ -20,6 +19,7 @@ count them as rows of this collection).
 | 1 | 1.1-14, 15-25, 26-45, 46-56, 57-70, 71-85, 86-94, 95-106, 107-122, 123-130, 131-140, 141-151, 152-161, 162-177, 178-187, 188-200, 201-216 | 1r-55v |
 | 2 | 2.1-18, 19-34, 35-53, 54-64, 65-76, 77-90, 91-98, 99-110, 111-123, 124-136, 137-150, 151-169, 170-182 | 56r-102r |
 | 3 | 3.1-16, 17-29, 30-38, 39-49, 50-60, 61-79, 80-88, 89-105, 106-117, 118-138, 139-149, 150-160 | 102v-146v |
+| 4 | 4.1-15, 16-36, 37-45, 46-58, 59-75, 76-82, 83-98, 99-117, 118-131, 132-142, 143-158, 159-167, 168-185, 186-199, 200-205 | 147r-197v |
 
 ## Sources
 - Scans: Florence, Biblioteca Medicea Laurenziana, Plut. 70.3 (codex A, 10th c., 374 fols., 31 lines a page),
@@ -57,7 +57,7 @@ Each note gives the exact Greek and English ranges.
 Many pages carry readers' notes in the lower or upper margin (summaries such as "on Solon and Croesus", a list of
 the seven conspirators at 3.70, an oracle in hexameters at 1.65); these are mentioned in the notes. On fol. 64v three
 lines in the lower margin give words of 2.36.1. Books end with the red subscription Ἡροδότου α´ (55v), β´ (102r),
-γ´ (146v); books begin under red titles with the Muse names (Εὐτέρπη 56r, Θάλεια 102v, Μελπομένη 147r).
+γ´ (146v), δ´ (197v, with a stichometric figure); books begin under red titles with the Muse names (Εὐτέρπη 56r, Θάλεια 102v, Μελπομένη 147r, Τερψιχόρη 198r). Book 4 breaks at 4.67.2 (καὶ διαλύων χρᾷ) and 4.78.4 (ἐφύλασσον) are noted as not at the page break.
 
 ## Uncertainties
 - 1.203.1 (fol. 52r/52v): the edition's ἐστὶ before ἑτέρη was not read at the break; 3.117.3 (fol. 134r/134v): τοῦ
