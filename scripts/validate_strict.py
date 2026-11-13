@@ -64,7 +64,9 @@ def validate_entry(tid, pub_data):
 
         # Rule 2: original must have real content (not just sup tags/numbers)
         orig_clean = re.sub(r"<[^>]+>", "", orig).strip()
-        if len(orig_clean) < 10:
+        # CJK characters are words: six characters can be a complete line statement
+        min_len = 3 if re.search(r"[\u3400-\u9fff]", orig_clean) else 10
+        if len(orig_clean) < min_len:
             failures.append(f"STUB_ORIGINAL (section {i}): only {len(orig_clean)} chars")
             break
 
