@@ -238,7 +238,7 @@ def main():
         "official returning from an expedition to the south: he once sailed for the king's mines, was wrecked, and was "
         "cast up alone on an island ruled by a great serpent, who told him his own story and sent him home with "
         "gifts. Its only copy is papyrus Hermitage 1115 in St Petersburg, 189 lines of hieratic of the 12th Dynasty "
-        "(about 1990-1800 BCE), of unknown provenance, published by W. Golenischeff in 1913.</p>"
+        "(about 1990-1800 BCE), of unknown provenance, first made known by W. Golenischeff in 1881 and published in full facsimile by him in 1913.</p>"
         "<p>This entry gives lines 24-50, the sailor's voyage and shipwreck and his first day on the island. They are "
         "the only lines of the papyrus with openly licensed photographs: two photographs of the roll in its display "
         "case, each showing one run of vertical columns. Lines 1-23 and 51-189 (the meeting with the serpent and the "

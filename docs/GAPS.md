@@ -35,6 +35,10 @@ translation of the same passage. These important texts do not yet meet that bar.
 - Orphic gold tablets other than Petelia: no open photographs, or no public-domain edition (tablets found after 1930).
 - Pindar, Pythian 10 outside lines 25-44 (the readable witnesses are too dark or bury the verse in scholia; the Ambrosian codex has no downloadable images).
 
+## Old Testament (Greek)
+- Judges in Greek on Codex Alexandrinus: withdrawn, because the codex carries the A text of Judges and no public-domain digital A text with a matching English is available (Swete prints and Brenton translates the B text).
+- Psalms, Job, Proverbs, Ecclesiastes, Song, Wisdom and Sirach on Codex Alexandrinus (Royal MS 1 D. VII): not yet built (Codex Sinaiticus has them).
+
 ## Dead Sea Scrolls and Second Temple
 - War Scroll, Thanksgiving Hymns, Genesis Apocryphon, Temple Scroll, Copper Scroll: no public-domain or open English translation.
 

@@ -2232,6 +2232,9 @@ def write_collection(ids):
     print(f"  {COLL.relative_to(ROOT)}: {len(rows)} rows")
 
 
+EXCLUDED_BOOKS = {"judges"}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check-pages", action="store_true")
@@ -2244,6 +2247,9 @@ def main():
         sys.exit("page table check failed; fix PAGES first")
     pages = page_coverage()
     books = args.book or (ORDER if args.all else [])
+    # Judges is excluded: Alexandrinus carries the A text of Judges, while Swete prints (and Brenton
+    # translates) the B text, so the Greek shown would not be the text on the page (QC wave 2, 2026-11-13).
+    books = [b for b in books if b not in EXCLUDED_BOOKS]
     today = str(date.today())
     for b in books:
         code, _, title, nch, _ = BOOKS[b]

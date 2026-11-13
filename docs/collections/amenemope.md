@@ -8,7 +8,7 @@ Key `amenemope`, importer `scripts/import_amenemope.py`, shelf Egypt.
 |---|---|---|---|
 | `verified-amenemope-pages-11-14` | 4 (one per page: 11, 12, 13, 14) | 11,1 to 14,19 (Budge lines 195-271): end of chapter 8, chapters 9 and 10, start of chapter 11 | `bm-ea10474-frame4-pages-11-14.jpg` |
 
-Partial: 4 of the 27 pages of the papyrus (78 of 551 lines). Pages 1-10 and 15-27 are not included because no openly reachable photograph of them was found (see Gaps).
+Partial: 4 of the 27 pages of the papyrus (77 of 551 lines). Pages 1-10 and 15-27 are not included because no openly reachable photograph of them was found (see Gaps).
 
 ## Sources
 

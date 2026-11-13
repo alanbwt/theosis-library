@@ -18,3 +18,5 @@
 - DONE: ignatius: new key, seven letters (98 sections) on Laur. Plut. 57.7 fol. 242r-250v and Paris gr. 1451 fol. 111r-113v (Romans); Lake 1912 Greek with 58 print corrections, Lightfoot 1891 English (2026-11-12). Open: ~100 OCR-disputed words not individually checked; Rom. inscr. Ἰγνατιος accent unchecked.
 - ignatius: ~100 words where two OCR passes of Lake 1912 disagreed were not looked up one by one; check their accents against the printed pages.
 - odes-of-solomon: Syriac is Charlesworth's text as an uncorrected Digital Syriac Corpus file; proofread against Harris's printed Syriac (1911) and the facsimile; verify the 33 Ode openings not yet checked on the facsimile images (mapping follows the 1916 facsimile captions).
+- avesta-gathas and vendidad: each chapter/fargard is one section listing all its pages (7-18); split into per-page sections by locating verses on each page (the Sanskrit or Pahlavi rubrics may allow it).
+- yijing: note the 掩/揜 equivalence at xici-2-05 §c122l and correct the 'facing page' wording at hexagram 57 §c95r; amenemope: crop each section's image to its page of the 4-page frame.
