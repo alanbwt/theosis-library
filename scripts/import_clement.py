@@ -31,9 +31,15 @@ Chain of evidence
               located in the Greek text (H_PAGES).
 5. GREEK      Kirsopp Lake, The Apostolic Fathers I (Loeb, 1912), First1KGreek
               tlg1271.tlg001 / tlg002 .1st1K-grc1 (CC BY-SA 4.0). Footnotes and
-              scripture references left out; tokens the digital text corrupted
-              (non-Greek characters) corrected from the printed page; elision
-              encodings normalised to an apostrophe.
+              scripture references left out; elision encodings normalised to an
+              apostrophe. Proofread in full against the printed pages (2026-11-12):
+              each Greek page of the archive.org scan (theapostolicfath00unknuoft,
+              leaves 20-132 and 140-174, leaf = page + 12) was OCR'd with Tesseract
+              (grc) and aligned word by word with the digital text; every
+              disagreement was looked up on the page image, and forms that cannot be
+              right (smooth breathing on relative pronouns, unaccented words, graves
+              inside a word) were searched for and checked. 110 corrections are in
+              GREEK_FIXES and PRINT_FIXES; misprints of Lake's own are in PRINT_NOTES.
 6. ENGLISH    J. B. Lightfoot, The Apostolic Fathers (1891), transcription at
               earlychristianwritings.com (public domain); Lightfoot's italics kept.
 
@@ -130,6 +136,131 @@ GREEK_FIXES = [
     (1, "4.11", "ʼΛαρὼν", "Ἀαρὼν"),
     (1, "32.4", "ʽ??ʼ", "ὁ"),
 ]
+# Proofreading of the whole Greek text against the printed pages of Lake 1912 (2026-11-12):
+# every page was OCR'd with Tesseract (grc) and aligned word by word with the digital text;
+# every disagreement in letters, accents, breathings and punctuation was looked up on the page
+# image, and impossible forms (e.g. smooth breathing on relative pronouns) were searched for and
+# checked. (work, section, digital text, printed text) -- applied after the elision/colon
+# normalisation, so the strings are in the form the site shows.
+PRINT_FIXES = [
+    (1, '0.1', 'Ῥώμην τῆ ἐκκλησίᾳ', 'Ῥώμην τῇ ἐκκλησίᾳ'),
+    (1, '2.1', 'μᾶλλον ἦ ὑποτάσσοντες', 'μᾶλλον ἢ ὑποτάσσοντες'),
+    (1, '2.1', 'ἥτε', 'ἦτε'),
+    (1, '2.3', 'ἵλέως', 'ἱλέως'),
+    (1, '3.4', 'δι’ οὖ καὶ', 'δι’ οὗ καὶ'),
+    (1, '4.5', 'σὲ ή ἀποστροφὴ', 'σὲ ἡ ἀποστροφὴ'),
+    (1, '4.10', 'Λἰγύπτιον', 'Αἰγύπτιον'),
+    (1, '5.4', 'Πέτρον, ὅς', 'Πέτρον, ὃς'),
+    (1, '7.5', 'ἔδωκεν ὀ δεσπότης', 'ἔδωκεν ὁ δεσπότης'),
+    (1, '8.1', 'μετανοίας ἐλάλησαν.', 'μετανοίας ἐλάλησαν,'),
+    (1, '10.4', 'τόπου, οὖ νῦν', 'τόπου, οὗ νῦν'),
+    (1, '13.1', 'ἀλλ’ ἡ ὁ καυχώμενος', 'ἀλλ’ ἢ ὁ καυχώμενος'),
+    (1, '14.1', 'τῷ θεῷ ἡ τοῖς', 'τῷ θεῷ ἢ τοῖς'),
+    (1, '14.4', 'ἐπ αὐτῆς', 'ἐπ’ αὐτῆς'),
+    (1, '15.5', 'χείηλ', 'χείλη'),
+    (1, '16.3', 'Κύριε. τίς', 'Κύριε, τίς'),
+    (1, '16.17', 'ὁρᾶτε, ἅνδρες', 'ὁρᾶτε, ἄνδρες'),
+    (1, '17.5', 'Μωυσῆς', 'Μωϋσῆς'),
+    (1, '17.5', 'Λἴγυπτον', 'Αἴγυπτον'),
+    (1, '18.4', 'λόγοις σου. καὶ', 'λόγοις σου, καὶ'),
+    (1, '18.12', 'σωτηρίου σου. καὶ', 'σωτηρίου σου, καὶ'),
+    (1, '18.16', 'ἠθέλησας θυσίαν. ἔδωκα', 'ἠθέλησας θυσίαν, ἔδωκα'),
+    (1, '21.3', 'ἴδωμεν. πῶς', 'ἴδωμεν, πῶς'),
+    (1, '23.4', 'ὧ ἀνόητοι', 'ὦ ἀνόητοι'),
+    (1, '24.2', 'ἴδωμεν, ἀγαπητοί. τὴν', 'ἴδωμεν, ἀγαπητοί, τὴν'),
+    (1, '28.1', 'αὐτοῦσκεπασθῶμεν', 'αὐτοῦ σκεπασθῶμεν'),
+    (1, '28.3', 'τῆς γῆς. ἐκεῖ', 'τῆς γῆς, ἐκεῖ'),
+    (1, '30.1', 'Αγίου', 'Ἁγίου'),
+    (1, '32.4', 'ἔργων ὦν κατειργασάμεθα', 'ἔργων ὧν κατειργασάμεθα'),
+    (1, '32.4', 'δι’ ἦς πάντας', 'δι’ ἧς πάντας'),
+    (1, '33.1', 'προθυμίας πᾶς ἔργον', 'προθυμίας πᾶν ἔργον'),
+    (1, '34.1', 'ἔργου αὐτοῦ, ὁ', 'ἔργου αὐτοῦ. ὁ'),
+    (1, '34.8', 'καὶ οὕς οὐκ', 'καὶ οὖς οὐκ'),
+    (1, '35.6', 'ἀλλά καὶ', 'ἀλλὰ καὶ'),
+    (1, '35.8', 'καὶ ή γλῶσσα', 'καὶ ἡ γλῶσσα'),
+    (1, '35.8', 'ἐθεώρεις κλέπτην. συνέτρεχες', 'ἐθεώρεις κλέπτην, συνέτρεχες'),
+    (1, '35.11', 'τοῦ θεοῦ. μήποτε', 'τοῦ θεοῦ, μήποτε'),
+    (1, '36.1', 'ἐν ᾖ εὕρομεν', 'ἐν ᾗ εὕρομεν'),
+    (1, '36.2', 'ὃς ὦν ἀπαύγασμα', 'ὃς ὢν ἀπαύγασμα'),
+    (1, '36.5', 'Κάθον', 'Κάθου'),
+    (1, '37.1', 'προστώγμασιν', 'προστάγμασιν'),
+    (1, '39.1', 'Ἅφρονες', 'Ἄφρονες'),
+    (1, '39.7', 'ἤ εἴ τινα', 'ἢ εἴ τινα'),
+    (1, '39.7', 'ἀναιρεῖ ὀργή. πεπλανημένον', 'ἀναιρεῖ ὀργή, πεπλανημένον'),
+    (1, '40.1', 'θείας γνώσεως. πάντα', 'θείας γνώσεως, πάντα'),
+    (1, '40.3', 'αὐτοῦ βουλήσει. ἵν’', 'αὐτοῦ βουλήσει, ἵν’'),
+    (1, '40.5', 'λαῖκοῖς', 'λαϊκοῖς'),
+    (1, '42.3', 'μέλλειν ἔρχεσθαι,', 'μέλλειν ἔρχεσθαι.'),
+    (1, '43.4', 'ἦς ἂν φυλῆς', 'ἧς ἂν φυλῆς'),
+    (1, '43.4', 'Ἅνδρες', 'Ἄνδρες'),
+    (1, '43.6', 'ᾦ ἡ δόξα', 'ᾧ ἡ δόξα'),
+    (1, '44.2', 'ἅνδρες', 'ἄνδρες'),
+    (1, '44.2', 'δεδοκιμασμὲνοι', 'δεδοκιμασμένοι'),
+    (1, '44.2', 'μπταξὺ', 'μεταξὺ'),
+    (1, '44.3', 'συνενδοκησάσης', 'συνευδοκησάσης'),
+    (1, '46.3', 'ἀνδρὸς ἀθῷον', 'ἀνδρὸς ἀθῴου'),
+    (1, '46.3', 'ἐκλεκτὸς ἔσῃ. καὶ', 'ἐκλεκτὸς ἔσῃ, καὶ'),
+    (1, '46.6', 'ἔνα Χριστὸν', 'ἕνα Χριστὸν'),
+    (1, '46.8', 'ἦ ἕνα', 'ἢ ἕνα'),
+    (1, '46.8', 'κρεῖττον ἢν', 'κρεῖττον ἦν'),
+    (1, '46.8', 'καταπον τισθῆναι', 'καταποντισθῆναι'),
+    (1, '46.8', 'μου σκανδαλίσαι κρεῖττον', 'μου σκανδαλίσαι· κρεῖττον'),
+    (1, '46.9', 'ἐπίμονος ἀμῶν', 'ἐπίμονος ὑμῶν'),
+    (1, '48.1', 'προσπεσωμεν', 'προσπέσωμεν'),
+    (1, '50.4', 'ἕως οὖ', 'ἕως οὗ'),
+    (1, '50.6', 'ὦν ἀφέθησαν', 'ὧν ἀφέθησαν'),
+    (1, '50.6', 'ἀνήρ, οὖ οὐ', 'ἀνήρ, οὗ οὐ'),
+    (1, '51.5', 'Μωῦσέως', 'Μωϋσέως'),
+    (1, '53.2', 'Μωῦσέως', 'Μωϋσέως'),
+    (1, '55.2', 'εἰς δουλείαν. καὶ', 'εἰς δουλείαν, καὶ'),
+    (1, '56.15', 'καθ’ ὤραν', 'καθ’ ὥραν'),
+    (1, '57.7', 'ἀνθ’ ὦν', 'ἀνθ’ ὧν'),
+    (1, '58.2', 'δι’ οὖ ἐστὶν', 'δι’ οὗ ἐστὶν'),
+    (1, '59.3', 'ἐν ἀγίοις', 'ἐν ἁγίοις'),
+    (1, '59.4', 'τὰ ἔθνη. ὅτι', 'τὰ ἔθνη, ὅτι'),
+    (1, '61.1', 'οἶς δός', 'οἷς δός'),
+    (1, '61.1', 'ὁμόνοιαν, εὐστάθειαν. εἰς', 'ὁμόνοιαν, εὐστάθειαν, εἰς'),
+    (1, '63.2', 'τὴν ἔντευξιν. ἣν', 'τὴν ἔντευξιν, ἣν'),
+    (1, '63.4', 'τὸ ὲν τάχει', 'τὸ ἐν τάχει'),
+    (1, '63.4', 'ἵνα εἰδῆτε. ὅτι', 'ἵνα εἰδῆτε, ὅτι'),
+    (1, '64.1', 'ό ἐκλεξάμενος', 'ὁ ἐκλεξάμενος'),
+    (1, '64.1', 'τῶν αἰώνων ἀμήν.', 'τῶν αἰώνων. ἀμήν.'),
+    (1, '65.2', 'δι’ αὐτοῦ. δι’', 'δι’ αὐτοῦ, δι’'),
+    (2, '1.3', 'ἄξιον οὖ', 'ἄξιον οὗ'),
+    (2, '1.5', 'δώσομεν ἡ μισθὸν', 'δώσομεν ἢ μισθὸν'),
+    (2, '1.5', 'ἀντιμισθίας ὦν', 'ἀντιμισθίας ὧν'),
+    (2, '2.1', 'στείρα ἦ οὐ', 'στεῖρα ἡ οὐ'),
+    (2, '2.2', 'τὸν θεόν. μὴ', 'τὸν θεόν, μὴ'),
+    (2, '2.3', 'δ δὲ εἶπεν', 'ὃ δὲ εἶπεν'),
+    (2, '2.3', 'λαὸς ἡμῶν. νυνὶ', 'λαὸς ἡμῶν, νυνὶ'),
+    (2, '3.1', 'δι’ οὖ ἔγνωμεν', 'δι’ οὗ ἔγνωμεν'),
+    (2, '3.2', 'τῶν ἀνθρώπων. ὁμολογήσω', 'τῶν ἀνθρώπων, ὁμολογήσω'),
+    (2, '3.3', 'δι’ οὖ ἐσώθημεν', 'δι’ οὗ ἐσώθημεν'),
+    (2, '6.9', 'ἣ τίς', 'ἢ τίς'),
+    (2, '7.1', 'καταπλέουσα·', 'καταπλέουσιν'),
+    (2, '8.2', 'διαστραφῇ ἣ συντριβῇ', 'διαστραφῇ ἢ συντριβῇ'),
+    (2, '8.3', 'τοῦ κόσμον', 'τοῦ κόσμου'),
+    (2, '10.3', 'ἀπόλαυσιν ἡ τὴν', 'ἀπόλαυσιν ἢ τὴν'),
+    (2, '11.6', 'ἐκάστῳ', 'ἑκάστῳ'),
+    (2, '11.7', 'ἅς οὖς', 'ἃς οὖς'),
+    (2, '12.1', 'καθ’ ῶραν', 'καθ’ ὥραν'),
+    (2, '12.2', 'οὔτε ἅρσεν', 'οὔτε ἄρσεν'),
+    (2, '12.4', 'τὸ ἕσω', 'τὸ ἔσω'),
+    (2, '14.2', 'τὸν ἅνθρωπον ἅρσεν', 'τὸν ἄνθρωπον ἄρσεν'),
+    (2, '14.4', 'πνεῦμα Χριστόν. ἄρα', 'πνεῦμα Χριστόν, ἄρα'),
+    (2, '17.3', 'τοῦ κυρίον. ἵνα', 'τοῦ κυρίου, ἵνα'),
+    (2, '17.5', 'πάσῃ σαρκί,', 'πάσῃ σαρκί.'),
+    (2, '19.4', 'ὁ εὐσεβής. ἐὰν', 'ὁ εὐσεβής, ἐὰν'),
+]
+# Places where Lake's print has an obvious misprint or a broken accent and the digital text was
+# left as it is (listed in the translator notes, not changed).
+PRINT_NOTES = {
+    1: ["1 Clem 42.2 'Χριστος', 44.2 'δεδωκασιν', 61.1 'δεσποτα', 51.1 'δια', 23.1 'διανοιᾳ', 50.1 'μεγα' and 'ἀγαπητοι', "
+        "48.1 'Ἐξαρωμεν', 36.6 'ἀντιτασσομενοι', 35.5 'ἐστηριγμενη' are printed without an accent in Lake (worn type) and are kept as printed."],
+    2: ["2 Clem 7.1 'ἀδελφοι' is printed without an accent in Lake and is kept as printed; at 12.1 the print shows 'ὧραν' "
+        "(rough breathing with circumflex), which is given as 'ὥραν'."],
+}
+
 WORKS = {
     1: {"slug": "1-clement", "tei": "tlg1271.tlg001.1st1K-grc1.xml", "html": "1clement-lightfoot.html", "label": "1Clem",
         "chapters": 65},
@@ -248,6 +379,10 @@ def greek(work):
     out = {}
     for (c, s), t in sorted(secs.items()):
         t = normalize_elision(t).replace(":", "·")
+        for w, ref, wrong, right in PRINT_FIXES:
+            if w == work and ref == f"{c}.{s}":
+                assert t.count(wrong) == 1, (work, ref, wrong)
+                t = t.replace(wrong, right)
         assert not re.search(r"[A-Za-z?ʽʼ]", t), (work, c, s, t)
         out.setdefault(c, []).append((s, t))
     return out
@@ -397,12 +532,13 @@ def main():
             "English: J. B. Lightfoot, The Apostolic Fathers (1891), as transcribed at earlychristianwritings.com; Lightfoot's italics (scripture quotations) are kept. "
             "Lightfoot translated his own Greek text, which differs from Lake's in places, and his verse numbers differ from Lake's in a few chapters.",
         ]
-        fixes = [f for f in GREEK_FIXES if f[0] == work]
-        if fixes:
-            notes.append("Tokens of the digital Greek text with corrupted characters were corrected from Lake's printed page: "
-                         + "; ".join(f"{r} '{w}' to '{c}'" for _, r, w, c in fixes) + ". The rest of the digital text was not proofread against the print.")
-        else:
-            notes.append("The digital Greek text was not proofread against Lake's printed page.")
+        fixes = [f for f in GREEK_FIXES if f[0] == work] + [f for f in PRINT_FIXES if f[0] == work]
+        notes.append("The whole digital Greek text was proofread against the printed pages of Lake 1912 (archive.org theapostolicfath00unknuoft): "
+                     "every page was read by OCR and compared word by word with the digital text, and every difference in letters, accents, "
+                     "breathings and punctuation was checked on the page image. These "
+                     f"{len(fixes)} errors of the digital text were corrected to the printed reading: "
+                     + "; ".join(f"{r} '{w}' to '{c}'" for _, r, w, c in fixes) + ".")
+        notes += PRINT_NOTES[work]
         if eng_notes:
             notes.append("Alternative renderings that the English transcription gives in braces are left out of the text: " + " | ".join(eng_notes))
         if work == 1:

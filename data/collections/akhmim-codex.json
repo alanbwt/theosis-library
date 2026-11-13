@@ -2,18 +2,18 @@
   "collection": {
     "key": "akhmim-codex",
     "prefix": "verified-akhmim-codex-",
-    "label": "Akhmim Codex (Gospel of Peter)",
+    "label": "Akhmim Codex (Gospel and Apocalypse of Peter)",
     "group": "Early Christian",
     "date_sort": 150,
-    "author_name": "Gospel of Peter (2nd c. AD; Akhmim codex, 6th-9th c.)",
+    "author_name": "Gospel of Peter and Apocalypse of Peter (2nd c. AD; Akhmim codex, 6th-9th c.)",
     "source_url": "https://archive.org/details/MMAF9.3",
     "critical_edition": "A. Lods, diplomatic transcription and heliogravure facsimile (1893)",
-    "translator_name": "J. Armitage Robinson (1896)",
+    "translator_name": "J. Armitage Robinson (1896); M. R. James (1924)",
     "original_lang_label": "Greek · Lods 1893 (diplomatic)",
     "original_lang_code": "grc",
     "edition_label": "",
-    "search_terms": "gospel of peter akhmim panopolis codex panopolitanus apocrypha passion resurrection pilate herod",
-    "description": "The Gospel of Peter from the Akhmim codex, the only manuscript of the work, page by page in Lods's 1893 photographic plates with his line-by-line transcription and Robinson's English."
+    "search_terms": "gospel of peter apocalypse of peter akhmim panopolis codex panopolitanus apocrypha passion resurrection pilate herod heaven hell punishments",
+    "description": "The Gospel of Peter and the Greek fragment of the Apocalypse of Peter from the Akhmim codex, page by page in Lods's 1893 photographic plates with his line-by-line transcription, Robinson's English (Gospel) and James's English (Apocalypse)."
   },
   "texts": [
     {
@@ -85,6 +85,280 @@
           }
         ]
       }
+    },
+    {
+      "id": "verified-akhmim-codex-apocalypse-of-peter",
+      "slug": "verified-akhmim-codex-apocalypse-of-peter",
+      "order": 2,
+      "title": "Apocalypse of Peter (Akhmim codex, pages 19-13)",
+      "author_id": "apocalypse-of-peter",
+      "language": "Greek",
+      "era": "Apostolic",
+      "tradition": "christian",
+      "category": "sacred-text",
+      "date_approx": "early 2nd century AD (composition); Akhmim codex 6th-9th century",
+      "century": 2,
+      "source": "Akhmim codex (P. Cair. 10759) pages 19-13 in A. Lods's heliogravure plates (1893, Internet Archive) + Lods's diplomatic transcription + English of M. R. James, The Apocryphal New Testament (1924, public domain)",
+      "description": "The Greek fragment of the Apocalypse of Peter from the Akhmim codex: a vision of the righteous in a bright land and of sinners punished, each verse linked to the photographed codex page that carries it.",
+      "themes": [
+        "apocalypse-of-peter",
+        "akhmim",
+        "apocalypse",
+        "heaven",
+        "hell",
+        "apocrypha",
+        "greek",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "akhmim-codex/akhmim-p19.jpg",
+            "caption": "Akhmim codex, page 19 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p18.jpg",
+            "caption": "Akhmim codex, page 18 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p17.jpg",
+            "caption": "Akhmim codex, page 17 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p16.jpg",
+            "caption": "Akhmim codex, page 16 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p15.jpg",
+            "caption": "Akhmim codex, page 15 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p14.jpg",
+            "caption": "Akhmim codex, page 14 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p13.jpg",
+            "caption": "Akhmim codex, page 13 (Lods 1893)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-akhmim-codex-enoch-1-32",
+      "slug": "verified-akhmim-codex-enoch-1-32",
+      "order": 3,
+      "title": "1 Enoch 1-32 in Greek (Akhmim codex, pages 21-66)",
+      "author_id": "enoch-greek",
+      "language": "Greek",
+      "era": "Second Temple",
+      "tradition": "jewish",
+      "category": "sacred-text",
+      "date_approx": "3rd century BC (composition); Greek translation before the 1st century AD; Akhmim codex 6th-9th century",
+      "century": -3,
+      "source": "Akhmim codex (P. Cair. 10759) pages 21-66 in A. Lods's heliogravure plates (1893, Internet Archive) + Greek of H. B. Swete, The Old Testament in Greek III (1905; First1KGreek, proofread against the print) + English of R. H. Charles (1917, public domain)",
+      "description": "The Book of the Watchers (1 Enoch 1-32) in the Greek of the Akhmim codex, the longest Greek witness to the book, chapter by chapter on the photographed pages.",
+      "themes": [
+        "enoch",
+        "1-enoch",
+        "book-of-the-watchers",
+        "watchers",
+        "akhmim",
+        "apocrypha",
+        "greek",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "akhmim-codex/akhmim-p23.jpg",
+            "caption": "Akhmim codex, page 23 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p24.jpg",
+            "caption": "Akhmim codex, page 24 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p25.jpg",
+            "caption": "Akhmim codex, page 25 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p26.jpg",
+            "caption": "Akhmim codex, page 26 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p27.jpg",
+            "caption": "Akhmim codex, page 27 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p28.jpg",
+            "caption": "Akhmim codex, page 28 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p29.jpg",
+            "caption": "Akhmim codex, page 29 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p30.jpg",
+            "caption": "Akhmim codex, page 30 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p31.jpg",
+            "caption": "Akhmim codex, page 31 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p32.jpg",
+            "caption": "Akhmim codex, page 32 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p33.jpg",
+            "caption": "Akhmim codex, page 33 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p34.jpg",
+            "caption": "Akhmim codex, page 34 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p35.jpg",
+            "caption": "Akhmim codex, page 35 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p36.jpg",
+            "caption": "Akhmim codex, page 36 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p37.jpg",
+            "caption": "Akhmim codex, page 37 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p38.jpg",
+            "caption": "Akhmim codex, page 38 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p39.jpg",
+            "caption": "Akhmim codex, page 39 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p40.jpg",
+            "caption": "Akhmim codex, page 40 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p41.jpg",
+            "caption": "Akhmim codex, page 41 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p42.jpg",
+            "caption": "Akhmim codex, page 42 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p43.jpg",
+            "caption": "Akhmim codex, page 43 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p44.jpg",
+            "caption": "Akhmim codex, page 44 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p45.jpg",
+            "caption": "Akhmim codex, page 45 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p46.jpg",
+            "caption": "Akhmim codex, page 46 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p47.jpg",
+            "caption": "Akhmim codex, page 47 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p48.jpg",
+            "caption": "Akhmim codex, page 48 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p49.jpg",
+            "caption": "Akhmim codex, page 49 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p50.jpg",
+            "caption": "Akhmim codex, page 50 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p51.jpg",
+            "caption": "Akhmim codex, page 51 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p52.jpg",
+            "caption": "Akhmim codex, page 52 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p53.jpg",
+            "caption": "Akhmim codex, page 53 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p54.jpg",
+            "caption": "Akhmim codex, page 54 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p55.jpg",
+            "caption": "Akhmim codex, page 55 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p56.jpg",
+            "caption": "Akhmim codex, page 56 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p57.jpg",
+            "caption": "Akhmim codex, page 57 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p21.jpg",
+            "caption": "Akhmim codex, page 21 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p22.jpg",
+            "caption": "Akhmim codex, page 22 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p58.jpg",
+            "caption": "Akhmim codex, page 58 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p59.jpg",
+            "caption": "Akhmim codex, page 59 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p60.jpg",
+            "caption": "Akhmim codex, page 60 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p61.jpg",
+            "caption": "Akhmim codex, page 61 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p62.jpg",
+            "caption": "Akhmim codex, page 62 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p63.jpg",
+            "caption": "Akhmim codex, page 63 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p64.jpg",
+            "caption": "Akhmim codex, page 64 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p65.jpg",
+            "caption": "Akhmim codex, page 65 (Lods 1893)"
+          },
+          {
+            "file": "akhmim-codex/akhmim-p66.jpg",
+            "caption": "Akhmim codex, page 66 (Lods 1893)"
+          }
+        ]
+      }
     }
   ],
   "authors": [
@@ -97,6 +371,26 @@
       "tradition": "christian",
       "language": "Greek",
       "bio": "Anonymous gospel written in the name of Simon Peter, known from early church writers and from one fragment found at Akhmim in Egypt in 1886-87."
+    },
+    {
+      "id": "apocalypse-of-peter",
+      "name": "Apocalypse of Peter",
+      "dates": "early 2nd c. AD (composition)",
+      "century": 2,
+      "era": "Apostolic",
+      "tradition": "christian",
+      "language": "Greek",
+      "bio": "Anonymous early Christian revelation in the name of Simon Peter, describing heaven and the punishments of sinners; known in Greek from the Akhmim codex and in full from an Ethiopic version."
+    },
+    {
+      "id": "enoch-greek",
+      "name": "1 Enoch (Greek translation)",
+      "dates": "3rd c. BC (Book of the Watchers)",
+      "century": -3,
+      "era": "Second Temple",
+      "tradition": "jewish",
+      "language": "Greek",
+      "bio": "The Greek translation of the Book of the Watchers (1 Enoch 1-36), preserved for chapters 1-32 in the Akhmim codex."
     }
   ]
 }

@@ -30,7 +30,10 @@ Chain of evidence
             scripture references are left out. Words the digital text gets
             wrong were corrected against the printed page of Lake 1912
             (archive.org item theapostolicfath00unknuoft); every correction is
-            listed in GREEK_FIXES and in the entry's translator notes.
+            listed in GREEK_FIXES / PRINT_FIXES and in the entry's translator notes.
+            Accents, breathings and punctuation were proofread mark by mark on
+            2026-11-12 (OCR alignment plus a look at every disagreement on the page
+            image; see PRINT_FIXES).
 4. ENGLISH  J. B. Lightfoot, The Apostolic Fathers (1891), transcription at
             earlychristianwritings.com (public domain). Phrases the
             transcription marks with braces (scriptural quotations and
@@ -112,6 +115,34 @@ GREEK_FIXES = [
     ("14.2", "ὁ??ʼ", "οὗ"),
     ("14.3", "ὑπὸ κυρίον", "ὑπὸ κυρίου"),
 ]
+
+# Accent-by-accent proofreading against Lake's printed pages (2026-11-12): each page (leaves
+# 320-344 of the archive.org scan, leaf = page + 12) was OCR'd with Tesseract (grc) and aligned
+# word by word with the digital text; every disagreement in letters, accents, breathings and
+# punctuation was looked up on the page image at 4-5x zoom, with breathing shapes calibrated on
+# words whose breathing is certain. (section, digital text, printed text), applied after the
+# elision/colon normalisation.
+PRINT_FIXES = [
+    ('2.5', 'μεμεστωμένος πράξει,', 'μεμεστωμένος πράξει.'),
+    ('2.7', 'περὶ δὲ ὦν', 'περὶ δὲ ὧν'),
+    ('3.4', 'γίνου οἰωνοσκόπος. ἐπειδὴ', 'γίνου οἰωνοσκόπος, ἐπειδὴ'),
+    ('3.5', 'γίνου ψεύστης. ἐπειδὴ', 'γίνου ψεύστης, ἐπειδὴ'),
+    ('3.6', 'ἀπάντων', 'ἁπάντων'),
+    ('3.6', 'βλασφημίαι γεννῶνται,', 'βλασφημίαι γεννῶνται.'),
+    ('3.7', 'τὴν γῆν·', 'τὴν γῆν.'),
+    ('4.10', 'ἐφ’ οὕς τὸ', 'ἐφ’ οὓς τὸ'),
+    ('5.2', 'τὸ πονηρόν ὧν', 'τὸ πονηρόν· ὧν'),
+    ('6.2', 'ὅ δύνῃ', 'ὃ δύνῃ'),
+    ('6.3', 'ὅ δύνασαι', 'ὃ δύνασαι'),
+    ('6.3', 'λίαν πρόσεχε λατρεία', 'λίαν πρόσεχε· λατρεία'),
+    ('9.2', 'ἦς', 'ἧς'),
+    ('9.3', 'ἦς', 'ἧς'),
+    ('9.5', 'ἄγιον', 'ἅγιον'),
+    ('16.1', 'ὤραν', 'ὥραν'),
+    ('16.4', 'ἅ οὐδέποτε', 'ἃ οὐδέποτε'),
+]
+# Lake misprints where the digital text already has the correct form (kept, noted):
+PRINT_NOTES = "Lake prints 'θελήσης' without iota subscript in 1.2 and 'τὼν' with a grave accent in 11.3; the correct forms of the digital text are kept."
 
 
 def normalize_elision(t):
@@ -220,6 +251,9 @@ def greek():
         secs[ref] = secs[ref].replace(wrong, right)
     # the digital text uses ':' for the Greek raised dot (ano teleia); Lake prints '·'
     secs = {k: normalize_elision(v).replace(":", "·") for k, v in secs.items()}
+    for ref, wrong, right in PRINT_FIXES:
+        assert secs[ref].count(wrong) == 1, (ref, wrong)
+        secs[ref] = secs[ref].replace(wrong, right)
     out = {}
     for k, v in secs.items():
         c, s = (int(x) for x in k.split("."))
@@ -315,8 +349,9 @@ def main():
             "Lake's footnotes and scripture references are not shown. The digital text writes the Greek raised dot as a colon; it is shown as '·'.",
             "The digital text was read against the printed pages of Lake 1912 (pp. 308-332) and these errors of the digital text were corrected: "
             + "; ".join(f"{r} '{w}' to '{c}'" for r, w, c in GREEK_FIXES) + ". Lake's own misprints ('μια' in 1.1, 'τούτωι' in 5.2) are kept as printed. "
-            "Elided words, which the digital text encodes with stray accent characters (e.g. 'καθ̓', 'παῤ'), are written with an apostrophe as Lake prints them. "
-            "Accents and breathings were not checked mark by mark against the print.",
+            "Elided words, which the digital text encodes with stray accent characters (e.g. 'καθ̓', 'παῤ'), are written with an apostrophe as Lake prints them.",
+            "Accents, breathings and punctuation were then checked against the printed pages word by word (OCR comparison, every difference looked up on the page image) "
+            "and these further errors of the digital text were corrected: " + "; ".join(f"{r} '{w}' to '{c}'" for r, w, c in PRINT_FIXES) + ". " + PRINT_NOTES,
             "English: J. B. Lightfoot, The Apostolic Fathers (1891), as transcribed at earlychristianwritings.com. Phrases the transcription marks "
             "with braces (scriptural quotations and allusions) are shown in italics. The transcription divides the chapters into its own numbered lines, which do not match the Greek "
             "section numbers, so the English is given by chapter without those numbers.",
