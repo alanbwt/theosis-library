@@ -57,7 +57,25 @@ mid-stanza, the stanzas are shown as one numbered block (e.g. Völundarkviða 19
   Thorpe's Alvíssmál stanza 9 is not in R and is not shown.
 - Licence of the Old Norse: heimskringla.no states none; the old "public domain" claim is not
   verified (Guðni Jónsson died 1974). Recorded in `verification.original_text_license`.
-- Prose passages of the manuscript are not included (as before).
+- Prose of the manuscript (QC fix 2026-11-12, review wave 2): the diplomatic text now shows all of it in its place,
+  marked 'prose': the prose before and after Grímnismál, Skírnismál, Hárbarðsljóð, Lokasenna and Völundarkviða, the prose
+  links inside them, the red titles and the speaker notes (Freyıa q., þrymr q., Scırnır q., Ambǫt q., Byɢᴠır, Hann ſ.,
+  Vꜹlvnðꝛ q.): 27 passages (`PROSE_EN` in the script). Each passage goes with the stanza it leads into (the closing
+  prose with the last stanza). Thorpe's prose paragraphs stand at the same place in the English; he gives the speaker
+  notes as speaker names and leaves out the prose on Skírnir's ride (Skírnismál, before stanza 11). Two sections gain a
+  page: Grímnismál 1-4 starts with the prose on fol. 8v (page 16, line 31), and Skírnismál 11-28 with the prose at the
+  foot of fol. 11r (page 21, lines 31-33).
+- Line breaks (same fix): the diplomatic text is laid out in manuscript order line by line, so a stanza or prose passage
+  that starts a manuscript line now starts a new line (81 places where the first version joined it to the line before).
+  The last syllable of Vafþrúðnismál 39 ('⸆nom.', written after stanza 40) now stands where it is written.
+- Transcription corrections (`DIPL_FIXES`, checked at zoom on the 1891 page images): p. 3 line 11 ꝼ̣ı̣ (both letters
+  dotted), p. 11 line 18 ⸌rı⸍ (not ⸌n⸍), p. 11 line 26 bı̣ṭạ, p. 28 line 15 ıṭṿꜹ̣, p. 29 line 11 Ęgır (hooked E, not a
+  dot), p. 29 line 21 [ḥṛọp̣], p. 33 line 19 męttac (no dot below t). The title þrymſ at the end of p. 33 line 12 is
+  tagged as Þrymskviða prose. All 35 letters with a dot below in the transcription were checked on the page images;
+  one, p. 27 line 2 'mẹ̈tṭı', is left as transcribed and flagged: the print has ę with its hook and four dots under
+  the word that could not be assigned to letters with certainty, and no diaeresis.
+- Folio slips in notes corrected: W&J p. 35 is fol. 18r and p. 36 fol. 18v (Völundarkviða 4 and 16), p. 16 is fol. 8v
+  (Vafþrúðnismál 41 and 55).
 - Images are the original 3,200 x 4,900 px handrit.is files (larger than the 2,600 px spec).
 
 ## 2. NT manuscripts: diplomatic transcriptions
@@ -140,7 +158,7 @@ Edda rows (`scans.pages` and `description`):
 | verified-edda-voluspa | 1r-3r | p10-p14 |
 | verified-edda-havamal | 3r-7v | p14-p23 |
 | verified-edda-vafthrudnismal | 7v-8v | p23-p25 |
-| verified-edda-grimnismal | 9r-11r | p26-p30 |
+| verified-edda-grimnismal | 8v-11r | p25-p30 (8v carries the opening prose since 2026-11-12) |
 | verified-edda-skirnismal | 11r-12r | p30-p32 |
 | verified-edda-harbardsljod | 12r-13v | p32-p35 |
 | verified-edda-hymiskvida | 13v-15r | p35-p38 |

@@ -76,7 +76,16 @@ exist in `data/authors.json` (`herodotus`, `strabo`, `pliny-elder`, `pindar`, `d
   at fol. 133v line 21 and 5.7.9 ends at fol. 134r line 10 (lines counted on the 30-line pages, checked on full-resolution
   crops). 5.7.6 (the Idaean Dactyls) is included because 5.7.7 continues its sentence. English: Jones and Ormerod, Loeb vol. II
   (1926, public domain), transcribed from the 1926 printing (archive.org pausaniasgreece02pausuoft, pp. 417, 419) because
-  the Perseus English differs at 5.7.8; Greek: Spiro via Perseus. The manuscript agrees with Spiro (καὶ ἐς Δῆλον, δὲ γὰρ).
+  the Perseus English differs at 5.7.8; Greek: Spiro via Perseus, with his editorial signs kept (QC fix 2026-11-12: the
+  first import printed his deleted words as text and dropped the brackets of his supplements, giving "Ἀριστέας δὲ γὰρ ...
+  μνήμην γὰρ"). Spiro deletes πρὸς (5.7.6), καὶ (5.7.8) and γὰρ after Ἀριστέας (5.7.9), shown in [ ], and supplies δὲ, γὰρ
+  and ἂν (5.7.9), shown in ⟨ ⟩. The manuscript has the words he deletes (133v line 26 ‹πρ(ὸς) ἡρακλέα›, 134r line 5
+  ‹ἀφίκοντο καὶ ἐς δῆλ(ον)› with an abbreviation stroke, line 6 ‹ἀριστέας γ(ὰρ) ὁ προκοννήσιος μνήμην ἐποιήσατο›) and has
+  no δὲ after ἀριστέας and no γὰρ after μνήμην. An earlier note said the manuscript agrees with Spiro in reading καὶ ἐς
+  Δῆλον and δὲ γὰρ; that misread his brackets. 5.7.8 ends at the end of 134r line 5 (not line 6).
+- **Other hyperborea entries:** `_text` keeps the old behaviour (editorial signs flattened) for every other entry; the
+  bracket option is switched on only for Pausanias 5.7.6-9 in this fix. See docs/qc/fixes-wave2-b-greek-edda.md for the
+  entries whose Perseus sources also carry <del>/<add> markup.
 - **Pausanias 1.31.2**: the count of lines 1-20 on fol. 26v is by line detection; lines 21-30, which carry the
   passage, were checked by eye. The folio number 26v is taken from the neighbouring opening (27r/28r).
 - **Not included**: Pliny NH 6.34-35 and 6.55 (Hyperboreans placed in Asia; Leiden VLF 4 ends in book 5);

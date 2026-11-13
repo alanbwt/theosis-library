@@ -80,7 +80,9 @@ def _root(path):
     return _roots[path]
 
 
-def _text(el, keep_lines=False):
+def _text(el, keep_lines=False, brackets=False):
+    """Plain text of a TEI element. With brackets=True the editor's signs are kept as printed: <del> (words the editor
+    deletes) in [ ], <add> (words the editor supplies) in ⟨ ⟩ (QC fix 2026-11-12; used for Pausanias 5.7.6-9)."""
     out = []
 
     def walk(e):
@@ -93,12 +95,17 @@ def _text(el, keep_lines=False):
             out.append("\n")
         if tag in ("p", "l", "quote") and out:
             out.append("\n")
+        sign = {"del": "[]", "add": "⟨⟩"}.get(tag) if brackets else None
+        if sign:
+            out.append(sign[0])
         if e.text:
-            out.append(e.text)
+            out.append(e.text.strip() if sign else e.text)
         for c in e:
             walk(c)
         if tag in ("quote", "lg"):
             out.append("\n")
+        if sign:
+            out.append(sign[1])
         if e.tail:
             out.append(e.tail)
 
@@ -122,8 +129,8 @@ def cts_div(path, *ns, levels=("book", "chapter", "section")):
     return cur
 
 
-def cts_text(path, *ns, levels=("book", "chapter", "section")):
-    return _text(cts_div(path, *ns, levels=levels))
+def cts_text(path, *ns, levels=("book", "chapter", "section"), brackets=False):
+    return _text(cts_div(path, *ns, levels=levels), brackets=brackets)
 
 
 def cts_sections(path, book, chapter, levels=("book", "chapter")):
@@ -1304,7 +1311,8 @@ def pausanias_5_7():
     secs = []
     for n in ("6", "7", "8", "9"):
         where, keys, note = P["place"][n]
-        greek = re.sub(r"\s*\n\s*", " ", cts_text(g, "5", "7", n))   # Perseus breaks lines at its page markers
+        # Perseus breaks lines at its page markers; Spiro's deletions [ ] and supplements ⟨ ⟩ are kept (QC fix 2026-11-12)
+        greek = re.sub(r"\s*\n\s*", " ", cts_text(g, "5", "7", n, brackets=True))
         secs.append((f"5.7.{n}", f"Pausanias 5.7.{n}; {P['ms_short']}, {where}", esc_p(greek), esc_p(JONES_5_7[n]), keys, note))
     common = dict(PAUS_COMMON)
     common.update(
@@ -1314,8 +1322,12 @@ def pausanias_5_7():
                             "https://archive.org/details/pausaniasgreece02pausuoft"),
         translation_license="public domain in the US (published 1926)",
         translator="W. H. S. Jones and H. A. Ormerod (1926)",
-        notes=["Greek: Spiro's Teubner text via Perseus, not a transcription of the manuscript; the manuscript agrees with Spiro "
-               "against the Loeb Greek in reading καὶ ἐς Δῆλον (5.7.8) and δὲ γὰρ (5.7.9).",
+        notes=["Greek: Spiro's Teubner text via Perseus, not a transcription of the manuscript. Spiro's editorial signs are kept: "
+               "words he deletes are in square brackets (πρὸς in 5.7.6, καὶ in 5.7.8, γὰρ after Ἀριστέας in 5.7.9) and words he "
+               "supplies are in angle brackets (δὲ, γὰρ and ἂν in 5.7.9). Where this was checked, the manuscript has the words "
+               "he deletes and lacks two of his supplements: fol. 133v line 26 ends ‹πρ(ὸς) ἡρακλέα›, fol. 134r line 5 ends "
+               "‹ἀφίκοντο καὶ ἐς δῆλ(ον)›, and line 6 reads ‹ἀριστέας γ(ὰρ) ὁ προκοννήσιος μνήμην ἐποιήσατο›, with no δὲ after "
+               "ἀριστέας and no γὰρ after μνήμην.",
                "English: Jones and Ormerod's Loeb translation (1926), transcribed from the printed page; their footnote is omitted."],
     )
     return passage(
@@ -1672,13 +1684,16 @@ PROSE["paus5"] = {
               "5.7.7 begins in fol. 133v line 27, ‹τὸν δὲ ἡρακλέα παίζοντα›; line 29 ‹κλάδῳ στεφανῶσαι κοτίνου›; the page ends (line 30) "
               "‹ὑπεστρῶσθαι σφᾶς›. Fol. 134r (folio number 134 read) begins ‹καθεύδοντας· κομισθῆναι δὲ ἐκ τῆς ὑπερβορέων γῆς τὸν "
               "κότινον›, and the section ends in line 2 with ‹οἰκοῦσι τὸν βορέαν›. Read on the BnF image (image 141) and crops."),
-        "8": ("fol. 134r lines 2-6", ["134r"],
+        "8": ("fol. 134r lines 2-5", ["134r"],
               "5.7.8 begins at the end of fol. 134r line 2, ‹πρῶτος μὲν ἐν ὕμνῳ›; line 3 ‹ἐποίησεν ὠλὴν λύκιος›, line 4 ‹μελάνωπος "
-              "κυμαῖος ἐς ὦπιν καὶ ἑκαέργην›; the section ends in line 6, ‹καὶ ἐς δῆ|λον›. Read on the BnF image."),
+              "κυμαῖος ἐς ὦπιν καὶ ἑκαέργην›; the section ends at the end of line 5 with ‹ἀφίκοντο καὶ ἐς δῆλ›, the ending -ον "
+              "left out and marked by an abbreviation stroke. Read on the BnF image and a zoomed crop (QC 2026-11-12)."),
         "9": ("fol. 134r lines 6-10", ["134r"],
-              "5.7.9 begins in fol. 134r line 6, ‹ἀριστέας δὲ γὰρ ὁ προκοννήσιος›; line 8 begins ‹ἡρακλεῖ οὖν πρόσεστι τῷ ἰδαίῳ›; "
-              "the section ends in line 10, ‹πέντε ἦσαν ἀριθμόν›, followed in the same line by 5.7.10 ‹δία δὴ οἱ μὲν›. Two notes in "
-              "the right margin, beside lines 1-3, concern the founding of the Olympic games. Read on the BnF image."),
+              "5.7.9 begins at the start of fol. 134r line 6, ‹ἀριστέας γ(ὰρ) ὁ προκοννήσιος› (-ας written above the line, γὰρ "
+              "abbreviated), and the line goes on ‹μνήμην ἐποιήσατο ὑπερβορέων καὶ οὗτος›; line 8 begins ‹ἡρακλεῖ οὖν πρόσεστι "
+              "τῷ ἰδαίῳ›; the section ends in line 10, ‹πέντε ἦσαν ἀριθμόν›, followed in the same line by 5.7.10 ‹δία δὴ οἱ "
+              "μὲν›. Two notes in the right margin, beside lines 1-3, concern the founding of the Olympic games. Read on the BnF "
+              "image and a zoomed crop (QC 2026-11-12)."),
     },
 }
 

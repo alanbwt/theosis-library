@@ -21,3 +21,4 @@
 - avesta-gathas and vendidad: each chapter/fargard is one section listing all its pages (7-18); split into per-page sections by locating verses on each page (the Sanskrit or Pahlavi rubrics may allow it).
 - yijing: note the 掩/揜 equivalence at xici-2-05 §c122l and correct the 'facing page' wording at hexagram 57 §c95r; amenemope: crop each section's image to its page of the 4-page frame.
 - ignatius: Lightfoot's English not yet proofread against the printed pages (the Greek was).
+- hyperborea: Pindar Pythian 10.29 loses the editors' brackets in the Greek (same fix as Pausanias 5.7).

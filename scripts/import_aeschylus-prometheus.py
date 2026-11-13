@@ -49,6 +49,11 @@ the end title and the title and hypothesis of the Eumenides. English: Smyth 1922
 (smyth1922_pv_526-1093.txt; footnotes and apparatus left out), cut per page at
 CUTS_526.
 
+QC fixes (2026-11-12, review wave 2): fol. 147v opens with the end of the Choephori (not the Persians); Smyth's editorial
+signs are kept instead of flattened (SMYTH_LACUNA, SMYTH_CRUX, SMYTH_GAP, SMYTH_PRINT_FIX, read on the 1922 page images);
+the 14 lines Perseus numbers with a letter (128b ... 980a) are no longer dropped (greek_range keeps document order);
+line 1048 straddles fol. 158v/159r, so its section lists both pages (STRADDLE_526).
+
 Usage:
     python3 scripts/import_aeschylus-prometheus.py           # build
     python3 scripts/import_aeschylus-prometheus.py --force   # re-download scans
@@ -167,18 +172,74 @@ def get_scan(folio, sid, force):
     return path
 
 
+# Smyth's editorial signs (QC fix 2026-11-12). Perseus encodes them as TEI elements; they are printed as Smyth prints
+# them: <del> (words he deletes) in [ ], <add> (words he supplies) in < > (shown as ⟨ ⟩), <sic> (corrupt words) with his
+# daggers, <gap> (the lost line after 791) as his row of dots. Where Perseus has an empty <add/> Smyth prints the metre
+# of the missing syllables; those signs, the daggers and the dots were read on the page images of the 1922 printing
+# (archive.org aeschyluswithan00smytgoog, pp. 252, 254, 262 and 286).
+SMYTH_LACUNA = {"409": "–⏑⏑–", "541": "– –⏑–", "550": "– –"}
+SMYTH_CRUX = {"420": ("†", ""), "425": ("[†", ""), "430": ("", "†]")}   # 425-430 bracketed and daggered (Badham)
+SMYTH_GAP = ". . . . . . . ."
+# Perseus digitisation slips, corrected to the 1922 print: 428 has no semicolon after [αἰὲν] (p. 254).
+SMYTH_PRINT_FIX = {"428": ("[αἰὲν]; ὑπέροχον", "[αἰὲν] ὑπέροχον")}
+
+
+def _greek_text(l):
+    n = l.get("n")
+
+    def walk(e):
+        s = e.text or ""
+        for c in e:
+            tag = c.tag.replace(TEI, "")
+            inner = walk(c)
+            if tag == "del":
+                s += "[" + inner.strip() + "]" + (" " if inner.endswith(" ") else "")
+            elif tag == "add":
+                if inner.strip():
+                    s += "⟨" + inner.strip() + "⟩" + (" " if inner.endswith(" ") else "")
+                else:
+                    s += " " + SMYTH_LACUNA[n] + " "
+            elif tag == "sic":
+                o, cl = SMYTH_CRUX.get(n, ("", ""))
+                s += o + inner.strip() + cl
+            elif tag == "gap":
+                s += SMYTH_GAP
+            elif tag in ("note", "milestone"):
+                pass
+            else:
+                s += inner
+            s += c.tail or ""
+        return s
+
+    t = re.sub(r"\s+", " ", walk(l)).strip()
+    if n in SMYTH_PRINT_FIX:
+        a, b = SMYTH_PRINT_FIX[n]
+        assert a in t, (n, t)
+        t = t.replace(a, b)
+    return t
+
+
 def greek_lines():
-    """{line: (speaker, text)} from the Perseus TEI (speaker taken from the enclosing <sp>)."""
+    """[(n, speaker, text)] from the Perseus TEI in document order (speaker taken from the enclosing <sp>). Lines that
+    Perseus numbers with a letter (128b, 600a, 795a ...) are kept in their place; Smyth's editorial signs are kept."""
     root = ET.parse(cached("tlg0085.tlg003.perseus-grc2.xml", GREEK_URL)).getroot()
-    out = {}
+    out = []
     for sp in root.iter(f"{TEI}sp"):
         who = sp.find(f"{TEI}speaker")
         who = re.sub(r"\s+", " ", "".join(who.itertext())).strip() if who is not None else ""
         for l in sp.iter(f"{TEI}l"):
             n = l.get("n")
-            if n and n.isdigit():
-                out[int(n)] = (who, re.sub(r"\s+", " ", "".join(l.itertext())).strip())
+            if n:
+                out.append((n, who, _greek_text(l)))
     return out
+
+
+def greek_range(grc, a, b):
+    """The lines from line a up to (not including) the first numbered line above b, in document order."""
+    ints = [int(n) if n.isdigit() else None for n, _, _ in grc]
+    i = next(k for k, v in enumerate(ints) if v is not None and v >= a)
+    j = next((k for k, v in enumerate(ints) if v is not None and v > b), len(grc))
+    return grc[i:j]
 
 
 def esc(t):
@@ -189,8 +250,11 @@ def esc(t):
 # folio, IIIF id, first verse, last verse, words read on the first and last verse, page note
 PAGES_1_435 = [
     ("147v", "710898", 1, 11, "χθονὸς μὲν ἐς τηλουρὸν ἥκομεν πέδον", "στέργειν φιλανθρώπου δὲ παύεσθαι τρόπου",
-     "The upper part of the page holds the end of the Persians; then the title of Prometheus Bound, the hypothesis and the list of "
-     "characters; the play begins below them, and its first 11 lines end the page above a scholion."),
+     "The upper part of the page holds the end of the Choephori (from 1053-1054 οὐκ εἰσὶ δόξαι τῶνδε πημάτων ἐμοί· σαφῶς γὰρ αἵδε "
+     "μητρὸς ἔγκοτοι κύνες to the closing anapaests, τρίτος αὖ χειμών ..., with a gloss on γονίας in the left margin, and the "
+     "subscription naming Aeschylus' Choephori); then the title of "
+     "Prometheus Bound, the hypothesis and the list of characters; the play begins below them, and its first 11 lines end the page "
+     "above a scholion."),
     ("148r", "710899", 12, 57, "κράτος βία σφῷν μὲν ἐντολὴ διὸς", "περαίνεται δὴ κοὐ ματᾷ τοὔργον τόδε",
      "A scholion in the upper margin."),
     ("148v", "710900", 58, 103, "ἄρασσε μᾶλλον σφίγγε μηδαμῇ χάλα", "πῆμ' οὐδὲν ἥξει τὴν πεπρωμένην δὲ χρὴ", ""),
@@ -204,7 +268,7 @@ PAGES_1_435 = [
     ("151v", "710906", 318, 363, "ζήτει δὲ τῶνδε πημάτων ἀπαλλαγάς", "κομπασμάτων· φρένας γὰρ εἰς αὐτὰς τυπεὶς", ""),
     ("152r", "710907", 364, 407, "ἐφεψαλώθη κἀξεβροντήθη σθένος", "πρόπασα δ' ἤδη στονόεν λέλακε χώρα", ""),
     ("152v", "710908", 408, 435, "μεγαλοσχήμονά τ' ἀρχαι(οπρεπῆ)", "βύθος, κελαινὸς δ' Ἄϊδος ὑποβρέμει μυχὸς γᾶς (435, middle of the page)",
-     "The page runs on to 453; 436 (μή τοι χλιδῇ δοκεῖτε) begins the next entry. Lines 425-435 are bracketed by Smyth as doubtful."),
+     "The page runs on to 453; 436 (μή τοι χλιδῇ δοκεῖτε) begins the next entry. Smyth brackets and daggers lines 425-430 as spurious, after Badham ([† ... †])."),
 ]
 # English cut points: folio -> (opening words of the page's English, first line it renders, note)
 CUTS_1_435 = {
@@ -283,10 +347,7 @@ def build_1_435(grc, force):
     sections = []
     for (f, sid, a, b, fw, lw, extra), (_f, ea, ez, ehtml) in zip(PAGES_1_435, eng):
         out, prev = [], None
-        for n in range(a, b + 1):
-            if n not in grc:
-                continue
-            who, text = grc[n]
+        for n, who, text in greek_range(grc, a, b):
             line = f"<sup>{n}</sup>{esc(text)}"
             if who != prev:
                 line = f"<em>{esc(who)}</em><br>\n" + line
@@ -332,7 +393,8 @@ def build_1_435(grc, force):
         "source": "Florence, Laur. Plut. 32.9 (Medicean Aeschylus) fol. 147v-152v via Teca digitale BML + Smyth Greek (Perseus) + Smyth English (Loeb 1922, archive.org scan)",
         "description": desc, "introduction": intro,
         "translator_notes": [
-            "Greek: Herbert Weir Smyth, Aeschylus I (Loeb Classical Library, 1922), Perseus digital text; speaker names as in Perseus.",
+            "Greek: Herbert Weir Smyth, Aeschylus I (Loeb Classical Library, 1922), Perseus digital text; speaker names as in Perseus. "
+            "Smyth's editorial signs are kept as he prints them: words he deletes in [ ], words he supplies in ⟨ ⟩, daggers (†) for corrupt text, metrical signs (– ⏑) where he marks missing syllables and a row of dots for a lost line; lines that Perseus numbers with a letter (e.g. 600a) stand in their place.",
             "English: Herbert Weir Smyth, Aeschylus I (Loeb Classical Library, 1922), pp. 215-255, transcribed from the archive.org scan "
             "of the 1922 printing; footnotes and critical notes omitted; stage directions as printed (without closing brackets). "
             "Smyth brackets 425-430 with daggers as doubtful; the brackets are kept.",
@@ -387,10 +449,14 @@ PAGES_526 = [
     ("157r", "710917", 854, 903, "πάλιν πρὸς ἄργος οὐχ ἑκοῦσ' ἐλεύσεται", "ἔρως ἄφυκτον ὄμμα προσδράκοι με", ""),
     ("157v", "710918", 904, 951, "ἀπόλεμος ὅδε γ' ὁ πόλεμος ἄπορα πόριμος", "ὁδούς προμηθεῦ προσβάλῃς· ὁρᾷς δ' ὅτι", ""),
     ("158r", "710919", 952, 999, "ζεὺς τοῖς τοιούτοις οὐχὶ μαλθακίζεται", "τόλμησον ὦ μάταιε τόλμησόν ποτε", ""),
-    ("158v", "710920", 1000, 1047, "πρὸς τὰς παρούσας πημονὰς ὀρθῶς φρονεῖν", "αὐταῖς ῥίζαις πνεῦμα κραδαίνοι", ""),
-    ("159r", "710921", 1048, 1093, "κῦμα δὲ πόντου τραχεῖ ῥοθίῳ (with the gloss συγκαλύψειεν)", "ἐσορᾷς μ' ὡς ἔκδικα πάσχω",
-     "The anapaests are written two of Smyth's lines to a line in places. After 1093 come the end title and the title, hypothesis "
-     "and list of characters of the Eumenides, which begins on fol. 159v."),
+    ("158v", "710920", 1000, 1047, "πρὸς τὰς παρούσας πημονὰς ὀρθῶς φρονεῖν", "αὐταῖς ῥίζαις πνεῦμα κραδαίνοι",
+     "The last line of the page goes on after 1047 with the first words of 1048, κῦμα δὲ; the rest of 1048 is on fol. 159r, and "
+     "1048 is given with the next section, which lists both pages."),
+    ("159r", "710921", 1048, 1093, "πόντου τραχεῖ ῥοθίῳ συγχώσειεν (with the gloss συγκαλύψειεν), the rest of 1048, whose first words "
+     "κῦμα δὲ end the last line of fol. 158v", "ἐσορᾷς μ' ὡς ἔκδικα πάσχω",
+     "Line 1048 straddles the page break, so fol. 158v is listed too. The anapaests are written two of Smyth's lines to a line in "
+     "places. After 1093 come the end title and the title, hypothesis and list of characters of the Eumenides, which begins on "
+     "fol. 159v."),
 ]
 CUTS_526 = {
     "153v": (None, 526, "the English begins with the chorus' ode at 526, the same line as the Greek"),
@@ -415,6 +481,9 @@ CUTS_526 = {
              "Prometheus' long sentence (1043-1053) is cut at the semicolon where the clause for 1048 (and let the waves of the sea ...) begins, the same line as the Greek"),
 }
 SMYTH_TEXT_526 = SRC / "smyth1922_pv_526-1093.txt"
+# A verse that begins at the foot of the previous page (QC 2026-11-12, read on the images): 1048 begins with κῦμα δὲ at the
+# end of the last line of fol. 158v and goes on at the top of fol. 159r, so the section with 1048 lists both pages.
+STRADDLE_526 = {"159r": "158v"}
 
 
 def english_part(path, pages, cuts, last):
@@ -458,10 +527,7 @@ def build_526(grc, force):
     sections = []
     for (f, sid, a, b, fw, lw, extra), (_f, ea, ez, ehtml) in zip(PAGES_526, eng):
         out, prev = [], None
-        for n in range(a, b + 1):
-            if n not in grc:
-                continue
-            who, text = grc[n]
+        for n, who, text in greek_range(grc, a, b):
             line = f"<sup>{n}</sup>{esc(text)}"
             if who != prev:
                 line = f"<em>{esc(who)}</em><br>\n" + line
@@ -475,9 +541,11 @@ def build_526(grc, force):
                 + f" Viewer: {BML_VIEW}{sid}")
         sections.append({
             "section": f"{a}-{b}",
-            "original_ref": f"Aeschylus, Prometheus Bound {a}-{b}; Laur. Plut. 32.9 fol. {f}; English (Smyth) {ea}-{ez}",
+            "original_ref": (f"Aeschylus, Prometheus Bound {a}-{b}; Laur. Plut. 32.9 fol. "
+                             + (f"{STRADDLE_526[f]}-{f}" if f in STRADDLE_526 else f) + f"; English (Smyth) {ea}-{ez}"),
             "original_text": greek, "text": ehtml,
-            "scan_pages": [f"{KEY}/{files[f].name}"], "scan_note": note,
+            "scan_pages": ([f"{KEY}/{files[STRADDLE_526[f]].name}"] if f in STRADDLE_526 else []) + [f"{KEY}/{files[f].name}"],
+            "scan_note": note,
         })
     tid = PREFIX + "526-1093-io-hermes-and-the-end"
     title = "Aeschylus, Prometheus Bound 526-1093: Io, the secret of Zeus' fall, Hermes and the end"
@@ -506,7 +574,7 @@ def build_526(grc, force):
         "source": "Florence, Laur. Plut. 32.9 (Medicean Aeschylus) fol. 153v-159r via Teca digitale BML + Smyth Greek (Perseus) + Smyth English (Loeb 1922, archive.org scan)",
         "description": desc, "introduction": intro,
         "translator_notes": [
-            "Greek: Herbert Weir Smyth, Aeschylus I (Loeb Classical Library, 1922), Perseus digital text; speaker names as in Perseus. "
+            "Greek: Herbert Weir Smyth, Aeschylus I (Loeb Classical Library, 1922), Perseus digital text; speaker names as in Perseus. Smyth's editorial signs are kept as he prints them: words he deletes in [ ], words he supplies in ⟨ ⟩, daggers (†) for corrupt text, metrical signs (– ⏑) where he marks missing syllables and a row of dots for a lost line; lines that Perseus numbers with a letter (e.g. 600a) stand in their place. "
             "Smyth prints no lines 339, 528-529, 532-534, 544, 558-559 or 694 under those numbers (his line numbering follows the "
             "older editions); the Greek shows the lines as numbered.",
             "English: Herbert Weir Smyth, Aeschylus I (Loeb Classical Library, 1922), pp. 263-315, transcribed from the archive.org "
@@ -566,8 +634,7 @@ def main():
         pages = [p for p in PAGES if p[2] <= b and p[3] >= a]
         assert pages, (a, b)
         out, prev = [], None
-        for n in range(a, b + 1):
-            who, text = grc[n]
+        for n, who, text in greek_range(grc, a, b):
             line = f"<sup>{n}</sup>{esc(text)}"
             if who != prev:
                 line = f"<em>{esc(who)}</em><br>\n" + line

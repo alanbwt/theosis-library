@@ -55,6 +55,14 @@ Diplomatic text (QC 2026-11-12, upgrade in progress)
    section's stanzas in manuscript order, with the manuscript's line breaks
    (<br>) and page breaks (‖), and Gudni Jonsson's normalized text moves to
    edition_text. Done: pages 1-39, all eleven poems (QC 2026-11-12).
+7. Review wave 2 fixes (QC 2026-11-12): the diplomatic text is laid out in
+   manuscript order line by line (dipl_seq / dipl_html), so a stanza that
+   starts a manuscript line starts a new line; the manuscript's prose (marked
+   {<poem>prose 0} in the transcription) is shown in its place and marked
+   'prose', anchored to the stanza it leads into (prose_runs), with Thorpe's
+   prose paragraphs at the same place in the English (PROSE_EN); transcription
+   slips found on the 1891 page images are corrected in DIPL_FIXES; folio
+   slips in the notes (W&J p. 35 = fol. 18r, p. 36 = 18v, p. 16 = 8v) fixed.
 
 Run from the repo root:  python3 scripts/qc_edda_pages.py [--dry-run] [poem ...]
 Re-runnable: rebuilds the entries from the cached sources every time.
@@ -165,8 +173,8 @@ POEMS = {
         pages=[(14, 1, 14), (15, 15, 37), (16, 38, 55)], cont={},
         text_note={
             39: "The last syllable of stanza 39 (vanom) is written at the end of the next line, after stanza 40 and a reference sign (Wimmer and Jónsson 1891 page 16, line 5); the diplomatic text shows it where it stands.",
-            41: "On fol. 8r the answer to stanza 40 is written from 'Val þeir kjósa' on; the first lines of stanza 41 in the edition (Allir einherjar ...) are not written there (Wimmer and Jónsson 1891 page 16, line 6).",
-            55: "The last words of stanza 55 (vísastr vera) are written on fol. 8r after the opening words of the prose before Grímnismál and its title (Wimmer and Jónsson 1891 page 16, lines 30-31); the prose is not included here.",
+            41: "On fol. 8v the answer to stanza 40 is written from 'Val þeir kjósa' on; the first lines of stanza 41 in the edition (Allir einherjar ...) are not written there (Wimmer and Jónsson 1891 page 16, line 6).",
+            55: "The last words of stanza 55 (vísastr vera) are written on fol. 8v after the opening words of the prose before Grímnismál and its title (Wimmer and Jónsson 1891 page 16, lines 30-31); that prose belongs to Grímnismál and is given there.",
         },
     ),
     "grimnismal": dict(
@@ -206,8 +214,8 @@ POEMS = {
         pages=[(35, 1, 7), (36, 8, 22), (37, 23, 37), (38, 38, 41)],
         cont={7: "gengu inn þaðan", 22: "at it mik fyndið"},
         text_note={
-            4: "The lines in square brackets in Guðni Jónsson's stanza 4 are supplied by the editor; on fol. 17v the stanza runs 'Kom þar af veiði vegreygr skyti' straight on to 'slagfiþr oc egill' (Wimmer and Jónsson 1891 page 35, lines 26-27).",
-            16: "The bracketed first line of Guðni Jónsson's stanza 16 ([Úti stóð kunnig kván Níðaðar]) is not written here in Codex Regius: on fol. 18r the stanza begins 'hon ın vm gecc' (Wimmer and Jónsson 1891 page 36, line 15).",
+            4: "The lines in square brackets in Guðni Jónsson's stanza 4 are supplied by the editor; on fol. 18r the stanza runs 'Kom þar af veiði vegreygr skyti' straight on to 'slagfiþr oc egill' (Wimmer and Jónsson 1891 page 35, lines 26-27).",
+            16: "The bracketed first line of Guðni Jónsson's stanza 16 ([Úti stóð kunnig kván Níðaðar]) is not written here in Codex Regius: on fol. 18v the stanza begins 'hon ın vm gecc' (Wimmer and Jónsson 1891 page 36, line 15).",
             26: "Stanza 26 is incomplete in Codex Regius: after 'Þa nam bꜹðvılðꝛ bꜹgı at hroſa' the manuscript goes straight on to 'er brotıþ haꝼðı' (Wimmer and Jónsson 1891 page 37, line 7); the dashes and the bracketed line in Guðni Jónsson's text mark the gap and a supplied line.",
         },
     ),
@@ -217,6 +225,56 @@ POEMS = {
         cont={18: "hjalm huliðs"},
     ),
 }
+
+# The manuscript's prose (QC 2026-11-12). Each prose passage in the diplomatic text, keyed by the page and line where
+# it begins: (opening words of Thorpe's prose paragraph(s) that translate it, or None, and what the passage is). The
+# first version left all of it out without saying so. Thorpe gives speaker notes (Freyıa q. = Freyja said) as the
+# speaker's name before the stanza, so they need no paragraph of their own.
+PROSE_EN = {
+    "grimnismal": {
+        (16, 31): (["King Hraudung had two sons", "Odin and Frigg were sitting"],
+                   "the prose before the poem, with its title (ꝼra ſonom hrꜹðvngſ konvngſ)"),
+        (17, 27): (None, "the last words of that prose (... hann q., he said), written at the end of line 27 after the first words "
+                         "of stanza 1, with the end of the red title Grímnismál (translated at the end of Thorpe's paragraph before stanza 1)"),
+        (21, 5): (["King Geirröd was sitting"], "the prose after the poem"),
+    },
+    "skirnismal": {
+        (21, 9): (["Frey, son of Niord"], "the title (ꝼoꝛ ſcırnıſ) and the prose before the poem, ending with 'then Skaði said'"),
+        (21, 15): (None, "the speaker note Scırnır q. (Skírnir said), which Thorpe gives as the speaker name Skirnir"),
+        (21, 29): (None, "the note Sc. męltı vıþ heſtıɴ (Skírnir said to the horse), which Thorpe gives as 'Skirnir Speaks to the Horse'"),
+        (21, 31): (None, "the prose on Skírnir's ride to Gymir's house and the herdsman on the mound, which Thorpe does not translate"),
+        (22, 9): (None, "the speaker note Ambǫt q. (the maid said), which Thorpe gives as 'A serving-maid'"),
+        (23, 24): (["Skimir then rode home"], "the prose on Skírnir's return to Freyr"),
+    },
+    "harbardsljod": {
+        (23, 30): (["Thor journeying from the eastern parts"], "the prose before the poem, with its title (harbarz lıoð)"),
+        (24, 1): (None, "the speaker note Hann ſ. (he said), which Thorpe gives as the speaker name Harbard"),
+    },
+    "lokasenna": {
+        (29, 3): (["Oegir, who is also named Gymir", "Oegir had two servants"],
+                  "the prose before the poem, with its title (ꝼra ęgı oc goðvm) and the first half of the title Lokasenna"),
+        (29, 25): (["Loki then went into the hall"], "the prose on Loki entering the hall"),
+        (30, 1): (["Vidar then rising"], "the prose on Víðarr giving Loki drink"),
+        (31, 28): (None, "the speaker note Byɢᴠır, which Thorpe gives as the speaker name Byggvir"),
+        (32, 15): (["Then came Sif forth"], "the prose on Sif pouring mead for Loki"),
+        (32, 17): (["He took the horn"], "the prose on Loki taking the horn"),
+        (32, 23): (["Thor then came in"], "the prose on Thor's arrival"),
+        (33, 5): (["After this Loki"], "the prose after the poem, with its title (ꝼra loca)"),
+    },
+    "thrymskvida": {
+        (33, 12): (None, "the first half of the red title þrymſ qvıða, at the end of line 12"),
+        (33, 13): (None, "the second half of the title, qvıða, written at the end of line 13 after the first words of stanza 1"),
+        (33, 19): (None, "the speaker note Freyıa q. (Freyja said), which Thorpe gives as the speaker name Freyia"),
+        (33, 23): (None, "the speaker note þrymr q. (Þrymr said), which Thorpe gives as the speaker name Thrym"),
+    },
+    "volundarkvida": {
+        (35, 4): (["There was a king in Sweden named Nidud"], "the prose before the poem, with its titles (ꝼra volvndı)"),
+        (36, 16): (["King Nidud gave to his daughter"], "the prose on Níðuðr's gifts of the ring and the sword, ending with 'the queen said'"),
+        (36, 21): (["This was done; he was hamstrung"], "the prose on Völundr hamstrung and set on Sævarstaðr, ending with the speaker note Vꜹlvnðꝛ q."),
+        (37, 8): (None, "the speaker note Volvnðꝛ q. (Völundr said), which Thorpe gives as the speaker name Volund"),
+    },
+}
+
 
 # Old Norse stanza(s) -> Thorpe stanza(s), by Thorpe's printed number (T) or,
 # where the Gutenberg numbering has typos, by position in his list (P).
@@ -351,10 +409,38 @@ DIPL_FILE = SRC / "wj1891_diplomatic.json"
 _DIPL = None
 
 
+# Corrections to the transcription (QC 2026-11-12), applied when it is loaded: (page, line, old, new, why).
+DIPL_FIXES = [
+    (33, 19, "mętṭac", "męttac",
+     "W&J p. 33 line 19 prints a plain 'męttac' (no dot below the second t), read at zoom on archive.org leaf n147"),
+    (3, 11, "⸌v⸍ꝼ̣ıollo", "⸌v⸍ꝼ̣ı̣ollo",
+     "W&J p. 3 line 11 print a dot below both ꝼ and ı (ꝼı corrected to v above the line), read at zoom on leaf n87"),
+    (11, 18, "ṇ⸌n⸍ſat", "ṇ⸌rı⸍ſat",
+     "W&J p. 11 line 18 print rı above the line (nótt þú rísat), not n, read at zoom on leaf n103"),
+    (11, 26, "bıṭạ", "bı̣ṭạ",
+     "W&J p. 11 line 26 print dots below ı, t and a of the repeated bıta, read at zoom on leaf n103"),
+    (28, 15, "ıṭṿạ.", "ıṭṿꜹ̣.",
+     "W&J p. 28 line 15 print the av ligature ꜹ (ı tvꜹ, í tvau), dotted, not a, read at zoom on leaf n138"),
+    (29, 11, "Ẹgır", "Ęgır",
+     "W&J p. 29 line 11 print a hooked Ę (e caudata), not a dot below, read at zoom on leaf n139"),
+    (29, 21, "[ḥṛọp]", "[ḥṛọp̣]",
+     "W&J p. 29 line 21 print a dot below the p as well (all four letters of hrop), read at zoom on leaf n139"),
+    (33, 12, "*þry_m_ſ*", "{thrymskvidaprose 0}*þry_m_ſ*",
+     "the red title þrymſ at the end of line 12 begins the title of Þrymskviða (þrymſ qvıða, ended in line 13), not Lokasenna's prose"),
+]
+
+
 def dipl_data():
     global _DIPL
     if _DIPL is None:
         _DIPL = json.loads(DIPL_FILE.read_text(encoding="utf-8")) if DIPL_FILE.exists() else {"pages": {}}
+        for pg, ln, old, new, _why in DIPL_FIXES:
+            lines = _DIPL["pages"][str(pg)]["lines"]
+            if old in lines[ln - 1]:
+                assert lines[ln - 1].count(old) == 1, (pg, ln, old)
+                lines[ln - 1] = lines[ln - 1].replace(old, new)
+            else:
+                assert new in lines[ln - 1], (pg, ln, old)   # already corrected in the file
     return _DIPL
 
 
@@ -370,45 +456,127 @@ def _inline(s):
     return re.sub(r"\*([^*]+)\*", r"<strong>\1</strong>", s)
 
 
-def dipl_fragments(key):
-    """{stanza: [(page, line_no, html_text)]} for one poem; dict order = manuscript order."""
-    frags, cur = {}, None
+_MARG_ONLY = re.compile(r"^(?:⟨marg\.[^⟩]*⟩\s*)+$")
+
+
+def dipl_seq(key):
+    """The poem's text in manuscript order: [(page, line, kind, n, html)], kind 'st' (stanza n, Guðni Jónsson's number)
+    or 'pr' (the manuscript's prose: introductions, links, titles and speaker notes, marked {<poem>prose 0}). A chunk
+    that is only a marginal entry at the start of a line, followed on that line by a marker, goes with that marker
+    (it is the speaker mark of what follows)."""
+    seq, cur = [], None
     for p in sorted(int(x) for x in dipl_data()["pages"]):
         for ln, line in enumerate(dipl_data()["pages"][str(p)]["lines"], start=1):
             parts = re.split(r"\{(\w+) (\d+)\+?\}", line)
+            pending = None
             for i in range(0, len(parts), 3):
                 chunk = parts[i].strip()
-                if chunk and cur and cur[0] == key:
-                    frags.setdefault(cur[1], []).append((p, ln, _inline(chunk)))
+                if pending:
+                    chunk = (pending + " " + chunk).strip()
+                    pending = None
+                if chunk and i == 0 and i + 1 < len(parts) and _MARG_ONLY.match(chunk):
+                    pending = chunk
+                    chunk = ""
+                if chunk and cur and cur[0] in (key, key + "prose"):
+                    seq.append((p, ln, "st" if cur[0] == key else "pr", cur[1], _inline(chunk)))
                 if i + 1 < len(parts):
                     cur = (parts[i + 1], int(parts[i + 2]))
-    return frags
+    return seq
+
+
+def prose_runs(key):
+    """The poem's prose passages: runs of consecutive prose chunks (no verse of the poem between them). Each run is
+    anchored to the stanza it leads into (the next stanza in the manuscript) or, for the prose after the last stanza,
+    to that stanza ('after')."""
+    seq = dipl_seq(key)
+    runs = []
+    for i, (p, ln, kind, n, txt) in enumerate(seq):
+        if kind != "pr":
+            continue
+        if runs and runs[-1]["idx"][-1] == i - 1:
+            runs[-1]["idx"].append(i)
+            continue
+        nxt = next((x[3] for x in seq[i + 1:] if x[2] == "st"), None)
+        prv = next((x[3] for x in reversed(seq[:i]) if x[2] == "st"), None)
+        runs.append({"idx": [i], "anchor": nxt if nxt is not None else prv, "after": nxt is None})
+    for r in runs:
+        r["page"], r["line"] = seq[r["idx"][0]][0], seq[r["idx"][0]][1]
+        r["lines"] = sorted({(seq[k][0], seq[k][1]) for k in r["idx"]})
+        cfg = PROSE_EN.get(key, {}).get((r["page"], r["line"]))
+        assert cfg, (key, r["page"], r["line"])
+        r["en"], r["what"] = cfg
+    return runs
+
+
+def _section_items(key, g):
+    """Indices into dipl_seq(key) of the verse of the stanzas in g and of the prose anchored to them."""
+    seq = dipl_seq(key)
+    keep = {i for i, x in enumerate(seq) if x[2] == "st" and x[3] in g}
+    for r in prose_runs(key):
+        if r["anchor"] in g:
+            keep.update(r["idx"])
+    return seq, sorted(keep)
 
 
 def dipl_html(key, g):
-    """Diplomatic text of the stanzas in g, in manuscript order, or None."""
-    frags = dipl_fragments(key)
-    out = []
-    for n in [n for n in frags if n in g]:
-        s, prev = f"<sup>{n}</sup>", None
-        for (p, ln, txt) in frags[n]:
-            if prev is not None:
-                s += "<br>\u2016 " if p != prev else "<br>"
-            s += txt
-            prev = p
-        out.append(s)
-    return " ".join(out) if out else None
+    """Diplomatic text of the stanzas in g and of the prose that goes with them, in manuscript order, or None.
+    A new manuscript line starts with <br>, a new page with <br>‖ (QC 2026-11-12: also where a stanza or a prose
+    passage starts a line, which the first version joined with a space). Stanza numbers are given where a stanza
+    begins; the manuscript's prose is marked 'prose'; where verse resumes after a piece of prose inside a stanza, the
+    stanza number is repeated with 'cont.'."""
+    seq, items = _section_items(key, g)
+    out, prev, started = "", None, set()
+    for i in items:
+        p, ln, kind, n, txt = seq[i]
+        if prev is None:
+            sep = ""
+        elif p != prev[0]:
+            sep = "<br>\u2016 "
+        elif ln != prev[1]:
+            sep = "<br>"
+        else:
+            sep = " "
+        mark = ""
+        if kind == "st":
+            if n not in started:
+                mark = f"<sup>{n}</sup>"
+                started.add(n)
+            elif prev is not None and prev[2] == "pr":
+                mark = f"<sup>{n} cont.</sup>"
+        elif prev is None or prev[2] != "pr" or prev[3] != i - 1:
+            mark = "<sup>prose</sup>"
+        out += sep + mark + txt
+        prev = (p, ln, kind, i)
+    return out or None
 
 
 def dipl_lines(key, g):
-    """'page p, lines a-b' references for the stanzas in g."""
-    frags = dipl_fragments(key)
+    """'page p, lines a-b' references for the stanzas in g and their prose."""
+    seq, items = _section_items(key, g)
     by_page = {}
-    for n in g:
-        for (p, ln, _) in frags.get(n, []):
-            by_page.setdefault(p, []).append(ln)
+    for i in items:
+        by_page.setdefault(seq[i][0], []).append(seq[i][1])
     return "; ".join(f"page {p}, lines {min(v)}-{max(v)}" if min(v) != max(v) else f"page {p}, line {v[0]}"
                      for p, v in sorted(by_page.items()))
+
+
+def thorpe_prose(head, opening):
+    """One of Thorpe's unnumbered prose paragraphs in the poem headed `head`, found by its opening words."""
+    lines = (SRC / "pg14726.txt").read_text(encoding="utf-8").replace("\r", "").split("\n")
+    start = [i for i, l in enumerate(lines) if l.strip() == head][0]
+    paras = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n", "\n".join(lines[start + 1:start + 3000]))]
+    hits = [p for p in paras if p.startswith(opening)]
+    assert hits, (head, opening)
+    t = re.sub(r"\[\d+\]", "", hits[0])
+    return re.sub(r"_([^_]+)_", r"<em>\1</em>", t)
+
+
+def _fmt_lines(r):
+    by = {}
+    for p, ln in r["lines"]:
+        by.setdefault(p, []).append(ln)
+    return "; ".join(f"page {p}, line{'s' if len(v) > 1 else ''} {min(v)}{'-' + str(max(v)) if len(v) > 1 else ''}"
+                     for p, v in sorted(by.items()))
 
 
 # ---------------------------------------------------------------- build
@@ -496,6 +664,8 @@ def build(key):
             widened[tuple(b[0])] = True
         groups = [g for g in groups if g]
 
+    dipl = key in dipl_poems()
+    runs = prose_runs(key) if dipl else []
     sections, all_pages = [], []
     for g in groups:
         sv, ev = g[0], g[-1]
@@ -505,14 +675,30 @@ def build(key):
             for p in pages_of[n]:
                 if p not in ps:
                     ps.append(p)
+        g_runs = [r for r in runs if r["anchor"] in g]
+        for r in g_runs:
+            for p, _ln in r["lines"]:
+                if p not in ps:
+                    ps.append(p)
         ps.sort()
         orig = " ".join(f"<sup>{n}</sup>{norse[n]}" for n in g)
-        etxt = []
+        etxt, done = [], set()
+
+        def prose_en(when, stanzas):
+            for k, r in enumerate(g_runs):
+                if k not in done and r["anchor"] in stanzas and r["after"] == when:
+                    done.add(k)
+                    if r["en"]:
+                        etxt.append("<sup>prose</sup>" + " ".join(thorpe_prose(cfg["thorpe"], o) for o in r["en"]))
         for gl, tl in blocks:
-            if gl[0] in g and tl:
-                lab = f"{gl[0]}-{gl[-1]}" if len(gl) > 1 else str(gl[0])
-                etxt.append(f"<sup>{lab}</sup>" + " ".join(eng(r)["text"] for r in tl))
-        note = scan_note(key, cfg, g, ps, pages_of, norse)
+            if gl[0] in g:
+                prose_en(False, gl)
+                if tl:
+                    lab = f"{gl[0]}-{gl[-1]}" if len(gl) > 1 else str(gl[0])
+                    etxt.append(f"<sup>{lab}</sup>" + " ".join(eng(r)["text"] for r in tl))
+                prose_en(True, gl)
+        assert len(done) == len(g_runs), (key, ref)
+        note = scan_note(key, cfg, g, ps, pages_of, norse, g_runs)
         for bl in widened:
             if bl[0] in g:
                 note += (f" Stanzas {bl[0]}-{bl[-1]} are kept together in this section because Thorpe's English for them "
@@ -526,7 +712,7 @@ def build(key):
             "scan_pages": [image(p) for p in ps],
             "scan_note": note,
         }
-        if key in dipl_poems():
+        if dipl:
             dh = dipl_html(key, g)
             assert dh, (key, g)
             sec["original_text"] = dh
@@ -543,11 +729,16 @@ def build(key):
     return sections, all_pages, norse, th
 
 
-def scan_note(key, cfg, g, ps, pages_of, norse):
+def scan_note(key, cfg, g, ps, pages_of, norse, g_runs=()):
     parts = []
     for p in ps:
         here = [n for n in g if p in pages_of[n]]
         if not here:
+            pr = [r for r in g_runs if any(pp == p for pp, _ in r["lines"])]
+            if pr:
+                lns = [ln for r in pr for pp, ln in r["lines"] if pp == p]
+                parts.append(f"Fol. {folio(p)} (manuscript page {p}; handrit.is image {p + 9}; Wimmer and Jónsson 1891 page {p}, "
+                             f"caption '{WJ_CAPTION[p]}'): the prose of this section begins in line {min(lns)}.")
             continue
         starts = [n for n in here if pages_of[n][0] == p and n not in cfg.get("not_in_r", {})]
         ends = [n for n in here if pages_of[n][0] != p]
@@ -579,6 +770,13 @@ def scan_note(key, cfg, g, ps, pages_of, norse):
     for stz, txt in cfg.get("order_note", {}).items():
         if set(stz) & set(g):
             s += " " + txt
+    if g_runs:
+        s += (" The manuscript's prose in this section is shown in its place and marked 'prose': "
+              + "; ".join(f"{r['what']} (Wimmer and Jónsson 1891 {_fmt_lines(r)})" for r in g_runs) + ".")
+        tr = [r for r in g_runs if r["en"]]
+        if tr:
+            s += (" Thorpe's English for it is given at the same place (" + "; ".join("'" + r["en"][0] + " ...'" for r in tr)
+                  + ").")
     return s
 
 
@@ -627,7 +825,10 @@ def write(key, dry):
             "original_text_license": "public domain (published 1891; Wimmer died 1920, Finnur Jónsson died 1934)",
             "edition_text_source": f"Guðni Jónsson (ed.), Eddukvæði (Sæmundar-Edda), normalized text as transcribed on heimskringla.no, https://heimskringla.no/wiki/{cfg['hk']}",
             "edition_text_license": "heimskringla.no gives no licence on the page; not verified as public domain (the editor, Guðni Jónsson, died in 1974).",
-            "original_text_conventions": dipl_data().get("conventions", {}),
+            "original_text_conventions": dict(dipl_data().get("conventions", {}), **{
+                "markers": "{poem}prose 0 in the transcription marks the manuscript's prose (titles, prose passages and speaker "
+                           "notes); in the entries it is shown in its place and marked 'prose'",
+                "corrections": "; ".join(f"page {pg} line {ln}: {old} -> {new} ({why})" for pg, ln, old, new, why in DIPL_FIXES)}),
         })
     d["verification"] = v
     d["translation"] = sections
@@ -679,7 +880,13 @@ def write(key, dry):
             "scribe's small capitals). The manuscript writes the poem as continuous lines without stanza breaks; the stanza numbers "
             "(Guðni Jónsson's) are inserted where each stanza begins and do not appear in the manuscript. Letters with a dot below are "
             "marked for deletion in the manuscript; letters between ⸌ and ⸍ are written above the line, and ⟨marg. ...⟩ gives what "
-            "Wimmer and Jónsson print in the margin (corrections, and in Vafþrúðnismál the speaker marks o, v, q). The second text is Guðni "
+            "Wimmer and Jónsson print in the margin (corrections, and in Vafþrúðnismál the speaker marks o, v, q). "
+            + ("The manuscript's prose (the prose before and after the poem, the prose links between speeches, the red titles and "
+               "speaker notes such as 'Freyıa q.', Freyja said) is shown where it stands, marked 'prose'; where verse goes on "
+               "after such a piece inside a stanza, the stanza number is repeated with 'cont.'. Thorpe's English for the prose is "
+               "given at the same place where he translates it; he gives the speaker notes as the speaker's name before the "
+               "stanza. " if PROSE_EN.get(key) else "")
+            + "The second text is Guðni "
             "Jónsson's normalized edition (via heimskringla.no), a reading text in modern spelling; in places it adds words or lines from "
             "other manuscripts and follows modern editions where they rearrange stanzas. The English is Benjamin Thorpe's 1866 "
             "translation (public domain).</p>")
