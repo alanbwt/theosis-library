@@ -7,13 +7,13 @@
     "date_sort": -600,
     "author_name": "Principal Upanishads (c. 700-200 BCE; Penn manuscripts, 18th-19th c.)",
     "source_url": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item869.html",
-    "critical_edition": "GRETIL Sanskrit e-texts (Isa, Katha, Prasna, Mandukya, Aitareya, Svetasvatara, Chandogya); Nirnaya Sagar edition of 1925, transcribed (Kena, Mundaka)",
+    "critical_edition": "GRETIL Sanskrit e-texts (Isa, Katha, Prasna, Mandukya, Aitareya, Taittiriya, Svetasvatara, Chandogya); Nirnaya Sagar edition of 1925, transcribed (Kena, Mundaka)",
     "translator_name": "F. Max Müller (1879, 1884); R. E. Hume (1921) for the Mandukya",
     "original_lang_label": "Sanskrit (IAST)",
     "original_lang_code": "sa",
     "edition_label": "",
-    "search_terms": "upanishad upanisad svetasvatara rudra siva maya yoga isa isavasya kena talavakara katha kathopanishad naciketas prasna pippalada mundaka angiras saunaka satyam eva jayate two birds mandukya aitareya prajnanam brahma chandogya uddalaka svetaketu tat tvam asi om atman brahman vedanta",
-    "description": "Principal Upanishads in Sanskrit and English, each passage mapped to its page in Sanskrit manuscripts at the University of Pennsylvania: the Isa, the Kena, the Katha (six vallis), the Prasna (six questions), the Mundaka (three chapters) and the Mandukya from Ms. Coll. 390 Item 869, the Aitareya from Item 1216, the Svetasvatara from Item 1203, and the complete Chandogya in eight chapters from Item 945 (chapter 6, 'thou art that', from Item 1213, copied in 1836)."
+    "search_terms": "upanishad upanisad taittiriya bhrigu varuna anandamaya five sheaths svetasvatara rudra siva maya yoga isa isavasya kena talavakara katha kathopanishad naciketas prasna pippalada mundaka angiras saunaka satyam eva jayate two birds mandukya aitareya prajnanam brahma chandogya uddalaka svetaketu tat tvam asi om atman brahman vedanta",
+    "description": "Principal Upanishads in Sanskrit and English, each passage mapped to its page in Sanskrit manuscripts at the University of Pennsylvania: the Isa, the Kena, the Katha (six vallis), the Prasna (six questions), the Mundaka (three chapters) and the Mandukya from Ms. Coll. 390 Item 869, the Aitareya from Item 1216, the Taittiriya from Item 868, the Svetasvatara from Item 1203, and the complete Chandogya in eight chapters from Item 945 (chapter 6, 'thou art that', from Item 1213, copied in 1836)."
   },
   "texts": [
     {
@@ -800,9 +800,180 @@
       }
     },
     {
+      "id": "verified-upanishads-taittiriya-1",
+      "slug": "verified-upanishads-taittiriya-1",
+      "order": 20,
+      "title": "Taittiriya Upanishad, Siksha Valli (on pronunciation)",
+      "author_id": "upanishads",
+      "language": "Sanskrit",
+      "era": "Axial Age",
+      "tradition": "hindu",
+      "category": "sacred-text",
+      "date_approx": "c. 700-200 BCE (composition); 18th or 19th c. (Penn manuscript)",
+      "century": -5,
+      "source": "Penn Ms. Coll. 390 Item 868 (OPenn, public domain) + GRETIL Sanskrit + F. Max Müller (1884) English",
+      "description": "The first chapter of the Taittiriya Upanishad of the Black Yajurveda in Sanskrit and Max Müller's English, mapped section by section to a Sanskrit manuscript at the University of Pennsylvania.",
+      "themes": [
+        "upanishads",
+        "taittiriya",
+        "vedanta",
+        "sanskrit",
+        "manuscript",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "upanishads/penn868-f01r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 1r"
+          },
+          {
+            "file": "upanishads/penn868-f01v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 1v"
+          },
+          {
+            "file": "upanishads/penn868-f02r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 2r"
+          },
+          {
+            "file": "upanishads/penn868-f02v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 2v"
+          },
+          {
+            "file": "upanishads/penn868-f03r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 3r"
+          },
+          {
+            "file": "upanishads/penn868-f03v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 3v"
+          },
+          {
+            "file": "upanishads/penn868-f04r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 4r"
+          },
+          {
+            "file": "upanishads/penn868-f04v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 4v"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-upanishads-taittiriya-2",
+      "slug": "verified-upanishads-taittiriya-2",
+      "order": 21,
+      "title": "Taittiriya Upanishad, Brahmananda Valli (on bliss)",
+      "author_id": "upanishads",
+      "language": "Sanskrit",
+      "era": "Axial Age",
+      "tradition": "hindu",
+      "category": "sacred-text",
+      "date_approx": "c. 700-200 BCE (composition); 18th or 19th c. (Penn manuscript)",
+      "century": -5,
+      "source": "Penn Ms. Coll. 390 Item 868 (OPenn, public domain) + GRETIL Sanskrit + F. Max Müller (1884) English",
+      "description": "The second chapter of the Taittiriya Upanishad of the Black Yajurveda in Sanskrit and Max Müller's English, mapped section by section to a Sanskrit manuscript at the University of Pennsylvania.",
+      "themes": [
+        "upanishads",
+        "taittiriya",
+        "vedanta",
+        "sanskrit",
+        "manuscript",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "upanishads/penn868-f04v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 4v"
+          },
+          {
+            "file": "upanishads/penn868-f05r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 5r"
+          },
+          {
+            "file": "upanishads/penn868-f05v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 5v"
+          },
+          {
+            "file": "upanishads/penn868-f06r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 6r"
+          },
+          {
+            "file": "upanishads/penn868-f06v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 6v"
+          },
+          {
+            "file": "upanishads/penn868-f07r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 7r"
+          },
+          {
+            "file": "upanishads/penn868-f07v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 7v"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-upanishads-taittiriya-3",
+      "slug": "verified-upanishads-taittiriya-3",
+      "order": 22,
+      "title": "Taittiriya Upanishad, Bhrigu Valli",
+      "author_id": "upanishads",
+      "language": "Sanskrit",
+      "era": "Axial Age",
+      "tradition": "hindu",
+      "category": "sacred-text",
+      "date_approx": "c. 700-200 BCE (composition); 18th or 19th c. (Penn manuscript)",
+      "century": -5,
+      "source": "Penn Ms. Coll. 390 Item 868 (OPenn, public domain) + GRETIL Sanskrit + F. Max Müller (1884) English",
+      "description": "The third chapter of the Taittiriya Upanishad of the Black Yajurveda in Sanskrit and Max Müller's English, mapped section by section to a Sanskrit manuscript at the University of Pennsylvania.",
+      "themes": [
+        "upanishads",
+        "taittiriya",
+        "vedanta",
+        "sanskrit",
+        "manuscript",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "upanishads/penn868-f08r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 8r"
+          },
+          {
+            "file": "upanishads/penn868-f08v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 8v"
+          },
+          {
+            "file": "upanishads/penn868-f09r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 9r"
+          },
+          {
+            "file": "upanishads/penn868-f09v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 9v"
+          },
+          {
+            "file": "upanishads/penn868-f10r.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 10r"
+          },
+          {
+            "file": "upanishads/penn868-f10v.jpg",
+            "caption": "Penn Ms. Coll. 390 Item 868, fol. 10v"
+          }
+        ]
+      }
+    },
+    {
       "id": "verified-upanishads-svetasvatara",
       "slug": "verified-upanishads-svetasvatara",
-      "order": 20,
+      "order": 23,
       "title": "Svetasvatara Upanishad",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -895,7 +1066,7 @@
     {
       "id": "verified-upanishads-chandogya-1",
       "slug": "verified-upanishads-chandogya-1",
-      "order": 21,
+      "order": 24,
       "title": "Chandogya Upanishad, Prapathaka 1 (the udgitha and the syllable Om)",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -1012,7 +1183,7 @@
     {
       "id": "verified-upanishads-chandogya-2",
       "slug": "verified-upanishads-chandogya-2",
-      "order": 22,
+      "order": 25,
       "title": "Chandogya Upanishad, Prapathaka 2 (the Saman, fivefold and sevenfold)",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -1113,7 +1284,7 @@
     {
       "id": "verified-upanishads-chandogya-3",
       "slug": "verified-upanishads-chandogya-3",
-      "order": 23,
+      "order": 26,
       "title": "Chandogya Upanishad, Prapathaka 3 (the honey of the gods; Sandilya; Ghora Angirasa)",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -1218,7 +1389,7 @@
     {
       "id": "verified-upanishads-chandogya-4",
       "slug": "verified-upanishads-chandogya-4",
-      "order": 24,
+      "order": 27,
       "title": "Chandogya Upanishad, Prapathaka 4 (Raikva; Satyakama Jabala; Upakosala)",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -1319,7 +1490,7 @@
     {
       "id": "verified-upanishads-chandogya-5",
       "slug": "verified-upanishads-chandogya-5",
-      "order": 25,
+      "order": 28,
       "title": "Chandogya Upanishad, Prapathaka 5 (the breath; the five fires; Asvapati and the universal self)",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -1424,7 +1595,7 @@
     {
       "id": "verified-upanishads-chandogya-6",
       "slug": "verified-upanishads-chandogya-6",
-      "order": 26,
+      "order": 29,
       "title": "Chandogya Upanishad, Prapathaka 6 (Tat tvam asi)",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -1505,7 +1676,7 @@
     {
       "id": "verified-upanishads-chandogya-7",
       "slug": "verified-upanishads-chandogya-7",
-      "order": 27,
+      "order": 30,
       "title": "Chandogya Upanishad, Prapathaka 7 (Narada and Sanatkumara: the infinite (bhuman))",
       "author_id": "upanishads",
       "language": "Sanskrit",
@@ -1610,7 +1781,7 @@
     {
       "id": "verified-upanishads-chandogya-8",
       "slug": "verified-upanishads-chandogya-8",
-      "order": 28,
+      "order": 31,
       "title": "Chandogya Upanishad, Prapathaka 8 (the space in the heart; Indra and Virocana)",
       "author_id": "upanishads",
       "language": "Sanskrit",

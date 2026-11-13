@@ -20,12 +20,12 @@ translation of the same passage. These important texts do not yet meet that bar.
 - Sennacherib's prism: the face holding each column could not be identified on the open photographs.
 - Merneptah Stele: no open line-numbered transliteration reachable.
 - Black Obelisk main inscription (190 lines), Cyrus Cylinder lines 1-5 and 37-46: no source says which lines are on which face, or the lines are not in any open photograph.
-- Avesta: the Gathas and Yasht 19 (no openly usable manuscript images where the chapters could be located).
+- Avesta: Gathas Yasna 47-51 and 53 (the Columbia manuscript N22 breaks off at 46.19) and Yasht 19.
 
 ## India and China
 - Ashoka: the Shahbazgarhi, Mansehra, Jaugada and remaining Dhauli rock edicts, the other pillars and the minor rock edicts (all in Hultzsch 1925, not yet transcribed); the Kandahar Greek-Aramaic bilingual (no open English).
 - The Buddha's first sermon (Dhammacakkappavattana Sutta): no openly viewable manuscript found (the British Library EAP and Toronto Myanmar collections refuse automated access).
-- Kena, Mundaka, Taittiriya, Shvetashvatara and Brihadaranyaka Upanishads: no citable Sanskrit e-text (Kena, Mundaka) or no clean public-domain English text (the others).
+- Brihadaranyaka Upanishad: Muller's English (about 150 printed pages) still to be transcribed from the 1884 scans.
 - Book of Odes (the Airs of the States), Classic of Changes, Mencius, Zhuangzi, Art of War: not yet built (clean public-domain English and suitable witnesses still being assembled).
 - Shang oracle bones: Britton's 'Fifty Shang Inscriptions' (1940) appears unrenewed but is not online.
 - Dunhuang manuscripts: the Paris (Gallica) and IDP image services refuse automated access.

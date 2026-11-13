@@ -4,7 +4,7 @@ Importer: `scripts/import_upanishads.py` (re-runnable; `--tif-dir DIR` may be gi
 scans that already exist are not remade unless `--force`).
 Shelf: India. Era: Axial Age. Tradition: hindu. Language code: `sa`.
 
-## Contents (28 entries, 220 sections)
+## Contents (31 entries, 251 sections)
 
 | Order | Entry | Sections | Manuscript pages |
 |---|---|---|---|
@@ -15,12 +15,13 @@ Shelf: India. Era: Axial Age. Tradition: hindu. Language code: `sa`.
 | 15-17 | Mundaka Upanishad, mundakas 1-3 (64 verses) | 4+4+2 | Item 869 fol. 12v-15v |
 | 18 | Mandukya Upanishad (12 paragraphs) | 2 | Item 869 fol. 16r-16v |
 | 19 | Aitareya Upanishad (33 verses, Samkara's division) | 12 | Item 1216 fol. 1v-7r |
-| 20 | Svetasvatara Upanishad (113 verses, 6 adhyayas) | 20 | Item 1203 fol. 1v-9r |
-| 21-25 | Chandogya Upanishad, prapathakas 1-5 | 19+18+17+18+16 | Item 945 fol. 1v-47v |
-| 26 | Chandogya Upanishad, prapathaka 6 ("tat tvam asi") | 26 | Item 1213 fol. 1v-7v |
-| 27-28 | Chandogya Upanishad, prapathakas 7-8 | 15+11 | Item 945 fol. 56r-74v |
+| 20-22 | Taittiriya Upanishad, vallis 1-3 (Siksha, Brahmananda, Bhrigu; 31 anuvakas) | 12+9+10 | Item 868 fol. 1r-10v |
+| 23 | Svetasvatara Upanishad (113 verses, 6 adhyayas) | 20 | Item 1203 fol. 1v-9r |
+| 24-28 | Chandogya Upanishad, prapathakas 1-5 | 19+18+17+18+16 | Item 945 fol. 1v-47v |
+| 29 | Chandogya Upanishad, prapathaka 6 ("tat tvam asi") | 26 | Item 1213 fol. 1v-7v |
+| 30-31 | Chandogya Upanishad, prapathakas 7-8 | 15+11 | Item 945 fol. 56r-74v |
 
-The Isa, Kena, Katha, Prasna, Mundaka, Mandukya, Aitareya, Svetasvatara and Chandogya are complete, apart from the gaps
+The Isa, Kena, Katha, Prasna, Mundaka, Mandukya, Aitareya, Taittiriya, Svetasvatara and Chandogya are complete, apart from the gaps
 listed below. Reading order now follows the works (Item 869 order first), so the order numbers of the older entries moved.
 
 ## Sources
@@ -32,10 +33,13 @@ listed below. Reading order now follows the works (Item 869 order first), so the
   - Ms. Coll. 390 Item 945, Chandogyopanisad complete, 74 leaves, 11 x 17 cm, blue machine-made paper, undated.
   - Ms. Coll. 390 Item 1213, Chandogya prapathaka 6, 7 leaves, dated saka 1758 (1836 CE).
   - Ms. Coll. 390 Item 1203, Svetasvataropanisad, 9 leaves, 11 x 25 cm, 9 lines per side, undated (catalogued 18th/19th c.).
-  Files: `site/assets/scans/upanishads/penn{869,1216,945,1213,1203}-fNN[rv].jpg` (203 files, about 140 MB).
+  - Ms. Coll. 390 Item 868, Taittiriyopanisad, 10 leaves, 13 x 28 cm, 10-12 lines per side, red accents, undated (catalogued
+    18th/19th c.). Fol. 1r and 10v are single photographs; the importer keeps the whole photograph for them.
+  Files: `site/assets/scans/upanishads/penn{869,1216,945,1213,1203,868}-fNN[rv].jpg` (223 files).
 - **Sanskrit.** GRETIL TEI files (CC BY-NC-SA 4.0), cached in `data/sources/upanishads/gretil/`: Isa (Kanva, mula of the file with
   Samkara's commentary; Sansknet input checked against Limaye and Vadekar 1958), Katha (Vienna student team after Olivelle 1998),
-  Prasna, Aitareya and Chandogya (mula of the files with Samkara's commentary; Sansknet input), Mandukya (input by Jeff Samuels).
+  Prasna, Aitareya and Chandogya (mula of the files with Samkara's commentary; Sansknet input), Mandukya (input by Jeff Samuels),
+  Taittiriya (mula paragraphs of the file with Samkarabhasya, data entry Ivan Andrijanic after the Motilal Banarsidass 1964 text).
 - **English.** F. Max Müller, The Upanishads, SBE 1 (1879: Isa, Aitareya, Chandogya) and SBE 15 (1884: Katha, Prasna); R. E. Hume,
   The Thirteen Principal Upanishads (1921) for the Mandukya. All public domain. Isa, Katha, Prasna and Chandogya come from the
   proofread English Wikisource transcription (`english/ws_*.json`). The Aitareya (SBE 1 pp. 237-246) and the Mandukya (Hume
@@ -47,13 +51,18 @@ listed below. Reading order now follows the works (Item 869 order first), so the
   pp. 231-267) has no proofread transcription online; it was transcribed from the page images of archive.org
   `p2upanishads00mluoft` (leaves n288-n324) into `english/muller1884_svetasvatara.txt` and aligned word by word with the OCR of
   two copies (`p2upanishads00mluoft`, `upanishads02ml`); every remaining difference was OCR noise or a footnote marker.
+  The Taittiriya (SBE 15 pp. 45-69) was likewise transcribed from the page images of `p2upanishads00mluoft` (leaves n102-n126,
+  each page read in full on the image) into `english/muller1884_taittiriya.txt`, then aligned word by word with the hOCR of that
+  copy; all 96 remaining differences were checked: OCR noise in diacritics and italics, footnote markers, the vallī invocations
+  (kept apart) or Müller's sentence numbers.
 
 ## Mapping method
 
 None of the manuscripts numbers verses or paragraphs. Every page used was read on the image.
 - Items 869, 1213, 1216, 1203: every verse was located by its words; chapter ends by the scribe's colophons and khanda numbers.
   Line-by-line readings: `data/sources/upanishads/mapping_notes_869.txt`, `mapping_notes_1213.txt`, `mapping_notes_1216.txt`,
-  `mapping_notes_1203.txt`. The Kena and Mundaka pages of Item 869 (fol. 2v-3r, 12v-15v) were re-read on the new crops in
+  `mapping_notes_1203.txt`, `mapping_notes_868.txt`. In Item 868 the scribe ends every anuvaka with its number and a summary line
+  (first words and number of sentences), so each anuvaka was found by its words and its number; every page turn was read. The Kena and Mundaka pages of Item 869 (fol. 2v-3r, 12v-15v) were re-read on the new crops in
   Nov. 2026 and agree with the earlier notes. In Item 1203 the scribe's verse numbers run behind the edition in adhyayas 2, 5
   and 6, so they were not used; the first and last line of every page were checked on enlarged strips.
 - Item 945 (131 pages): the first and last words of every page were read on the image (`mapping_945.json`, transliterated) and
@@ -68,11 +77,14 @@ None of the manuscripts numbers verses or paragraphs. Every page used was read o
 
 ## Gaps and known issues
 
-- **Taittiriya and Brihadaranyaka not built.** Müller's SBE 15 English for both exists online only as uncorrected OCR (English
-  Wikisource has unproofread pages for the Taittiriya, djvu pp. 104-111, and only the first pages of the Brihadaranyaka), so it
-  has to be transcribed from the page images first, as was done here for the Svetasvatara (Taittiriya about 25 printed pages,
-  Brihadaranyaka about 150). The Sanskrit is on GRETIL (Taittiriya with Samkarabhasya, Kanva Brihadaranyaka) and cached in
-  `gretil/`. Candidate Penn manuscripts: Taittiriya 868 (10 leaves, 13 x 28 cm), 876, 923, 955, 1102; Brihadaranyaka 722, 847, 994-999, 1099, 1104, 1223, 1238. Not attempted in this round for lack of time.
+- **Brihadaranyaka not built.** Müller's SBE 15 English (about 150 printed pages) exists online only as uncorrected OCR and
+  has to be transcribed from the page images first, as was done for the Svetasvatara and Taittiriya; not attempted in this
+  round for lack of time. The Sanskrit (Kanva recension with Samkara's commentary) is cached in `gretil/`. Candidate Penn
+  manuscripts: 722, 847, 994-999, 1099, 1104, 1223, 1238 (not examined).
+- **Taittiriya:** each section is one anuvaka (31 sections). The invocation 'saha nau avatu' that the manuscript and Müller
+  give before vallis 2 and 3 is not in the GRETIL text and is not shown (Müller's English for it is kept in the
+  transcription file under '## invocation'). The manuscript's anuvaka summaries are not shown. In 3.10 the manuscript has
+  'ya evam veda' before 'ksema iti vaci', which the edition lacks. Müller's sentence counts '(1-5)' etc. are kept as printed.
 - **Svetasvatara:** the scribe of Item 1203 writes only the first and last words of 3.14, 3.15, 4.6 and 4.8 (verses also found
   elsewhere); the full verses are shown, and each scan note says so. The invocation 'oṃ brahmavādino vadanti' before 1.1 is not
   shown. Item 848, another Penn Svetasvatara, opens with Samkara's commentary ('idaṃ vivaraṇam ...') and was not used; Items 723
@@ -106,4 +118,4 @@ None of the manuscripts numbers verses or paragraphs. Every page used was read o
 
 ## Check
 
-`python3 scripts/check_collection.py upanishads` -> `upanishads: 28 entries, 220 sections, 0 hard failures, 0 warnings`
+`python3 scripts/check_collection.py upanishads` -> `upanishads: 31 entries, 251 sections, 0 hard failures, 0 warnings`

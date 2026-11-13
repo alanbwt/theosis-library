@@ -36,6 +36,13 @@ letter (deva2iast). Every word was compared with the archive.org OCR of the same
 on the page images. English: Müller SBE 1 (Kena) and SBE 15 (Mundaka) from Wikisource, compared word by word with the
 archive.org OCR of the printed books; three slips in the Mundaka were corrected on the page images (WS_FIXES).
 
+Taittiriya (added Nov. 2026): Penn Ms. Coll. 390 Item 868 (10 leaves, OPenn master TIFFs 3447_00NN.tif; fol. 1r and
+10v are single photographs). Every anuvaka was found on the page images by its words and by the scribe's anuvaka
+numbers and summary lines; readings in TAITTIRIYA_MAP and data/sources/upanishads/mapping_notes_868.txt. Sanskrit:
+GRETIL Taittiriya with Samkarabhasya (mula paragraphs only). English: Müller, SBE 15 (1884) pp. 45-69, transcribed
+from the page images of archive.org p2upanishads00mluoft (leaves n102-n126) into
+data/sources/upanishads/english/muller1884_taittiriya.txt and compared word by word with the OCR of that copy.
+
 Usage:
     python3 scripts/import_upanishads.py                 # build (downloads TIFFs only for missing scans)
     python3 scripts/import_upanishads.py --tif-dir DIR   # use already downloaded OPenn TIFFs (6128_00NN.tif)
@@ -99,6 +106,15 @@ ITEMS["1203"] = {"name": "Penn Ms. Coll. 390 Item 1203", "tif": "5429_{:04d}.tif
                  "url": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item1203.html",
                  "master": "https://openn.library.upenn.edu/Data/0002/mscoll390_item1203/data/master/5429_{:04d}.tif",
                  "notes": "data/sources/upanishads/mapping_notes_1203.txt", "width": 2400}
+ITEMS["868"] = {"name": "Penn Ms. Coll. 390 Item 868", "tif": "3447_{:04d}.tif", "single": {0, 10}, "narrow": set(),
+                "url": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item868.html",
+                "master": "https://openn.library.upenn.edu/Data/0002/mscoll390_item868/data/master/3447_{:04d}.tif",
+                "notes": "data/sources/upanishads/mapping_notes_868.txt", "width": 2400}
+NEEDED_868 = ["f01r", "f01v", "f02r", "f02v", "f03r", "f03v", "f04r", "f04v", "f05r", "f05v", "f06r", "f06v", "f07r",
+              "f07v", "f08r", "f08v", "f09r", "f09v", "f10r", "f10v"]
+MS_DESC_868 = ("University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Item 868 "
+               "(Taittiriyopanisad), 10 paper leaves, 13 x 28 cm, 10-12 lines per side, Devanagari with red accent "
+               "marks and double red margin lines, foliated 1-10; undated (catalogued 18th/19th c.)")
 NEEDED_1203 = ["f01v", "f02r", "f02v", "f03r", "f03v", "f04r", "f04v", "f05r", "f05v", "f06r", "f06v", "f07r", "f07v",
                "f08r", "f08v", "f09r"]
 MS_DESC_1203 = ("University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Item 1203 "
@@ -180,7 +196,7 @@ def split_spread(tif_path, n_leaves, narrow, width=2400, band=(0.47, 0.53)):
 def make_scans(tif_dirs, force):
     SCAN_DIR.mkdir(parents=True, exist_ok=True)
     for item, needed in (("869", NEEDED), ("1213", NEEDED_1213), ("945", needed_945()), ("1216", NEEDED_1216),
-                         ("1203", NEEDED_1203)):
+                         ("1203", NEEDED_1203), ("868", NEEDED_868)):
         cfg = ITEMS[item]
         spreads = {}
         for fol in needed:
@@ -203,8 +219,9 @@ def make_scans(tif_dirs, force):
                                   cfg.get("band", (0.47, 0.53)))
             for pos, fol in items:
                 out = SCAN_DIR / f"penn{item}-{fol}.jpg"
-                leaves[pos].save(out, quality=85)
-                print(f"  {out.relative_to(ROOT)} {leaves[pos].size}")
+                leaf = leaves[min(pos, len(leaves) - 1)]   # a single-leaf photograph (e.g. Item 868 fol. 1r)
+                leaf.save(out, quality=85)
+                print(f"  {out.relative_to(ROOT)} {leaf.size}")
             if tmp:
                 tmp.cleanup()
 
@@ -735,6 +752,43 @@ def eng_svetasvatara():
     return out
 
 
+def load_taittiriya():
+    """Taittiriya Upanisad: the mula paragraphs (<p xml:id="TaittU_v.a.p">) of GRETIL's file with Samkara's commentary
+    (data entry Ivan Andrijanic, after Ten Principal Upanisads with Samkarabhasya, Motilal Banarsidass 1964). The
+    edition's anuvaka colophons in 1.1-1.2 and the stray reference numbers in 2.5.1 and 3.3.1 are left out."""
+    s = gretil("sa_taittirIyopaniSad-zaMkarabhASya")
+    s = s[s.find("<body"):]
+    out = {}
+    for ref, body in re.findall(r'<p xml:id="TaittU_(\d+\.\d+\.\d+)">(.*?)</p>', s, re.S):
+        t = clean(re.sub(r"<[^>]+>", "", body))
+        t = re.sub(r"\s*iti (?:śikṣādhyāye prathamo|dvitīyo) 'nuvā\w+ //\s*$", "", t)
+        t = re.sub(r"\s*TaittU_[\d,.]+\s*//\s*$", "", t)
+        t = re.sub(r"\s*\d+\s*//\s*$", "", t)
+        v, a, p = (int(x) for x in ref.split("."))
+        out.setdefault((v, a), []).append((p, t.strip()))
+    assert len(out) == 31 and sum(len(x) for x in out.values()) == 51, (len(out), sum(len(x) for x in out.values()))
+    return out
+
+
+def eng_taittiriya():
+    """Müller, SBE 15 (1884), pp. 45-69, transcribed from the page images (english/muller1884_taittiriya.txt):
+    {(valli, anuvaka): [printed paragraphs]}."""
+    out, cur = {}, None
+    for ln in (SRC / "english" / "muller1884_taittiriya.txt").read_text(encoding="utf-8").splitlines():
+        if ln.startswith("# ") or not ln.strip():
+            continue
+        if ln.startswith("## "):
+            key = ln[3:].strip()
+            cur = None if key == "invocation" else tuple(int(x) for x in key.split("."))
+            if cur:
+                out[cur] = []
+            continue
+        if cur:
+            out[cur].append(ln.strip())
+    assert len(out) == 31, len(out)
+    return out
+
+
 def load_ns1925(name):
     out = {}
     for ln in (SRC / "ns1925" / f"{name}.txt").read_text(encoding="utf-8").splitlines():
@@ -1072,6 +1126,88 @@ SVETASVATARA_MAP = [
 
 
 # --------------------------------------------------------------------------------------------
+# Taittiriya on Item 868 (valli, anuvaka, pages, note); readings in mapping_notes_868.txt. The scribe ends each
+# anuvaka with its number and a short summary line (anukramani: first words and count of sentences).
+TAITTIRIYA_MAP = [
+    (1, 1, ["f01r"], "fol. 1r, first line: ‹śrīgaṇeśāya namaḥ || taittirīya upaniṣat prāraṃbhaḥ || hariḥ oṃ śaṃ no mitraḥ "
+                     "śaṃ varuṇaḥ›; the anuvāka ends in line 4 ‹avatu vaktāram || oṃ śāntiḥ śāntiḥ śāntiḥ›."),
+    (1, 2, ["f01r"], "fol. 1r lines 4-5: ‹śīkṣāṃ vyākhyāsyāmaḥ || varṇaḥ svaraḥ || mātrā balam || sāma saṃtānaḥ || "
+                     "ityuktaḥ śīkṣādhyāyaḥ›, followed by the summary ‹śīkṣāṃ pañca ||2||›."),
+    (1, 3, ["f01r", "f01v"], "begins fol. 1r line 5 ‹saha nau yaśaḥ || saha nau brahmavarcasam›; fol. 1r ends ‹āpaḥ "
+                             "saṃdhiḥ || vaidyutaḥ saṃdhānam ity adhijyautiṣam›; fol. 1v begins ‹athādhividyam || ācāryaḥ "
+                             "pūrvarūpam›; the anuvāka ends on fol. 1v ‹brahmavarcasenānnādyena suvargyeṇa lokena›."),
+    (1, 4, ["f01v", "f02r"], "begins fol. 1v ‹yaś chandasām ṛṣabho viśvarūpaḥ›; fol. 1v ends ‹ā mā yantu brahmacāriṇaḥ "
+                             "svāhā || vi mā yantu brahma-›; fol. 2r begins ‹-cāriṇaḥ svāhā || pra mā yantu›; the anuvāka "
+                             "ends on fol. 2r ‹prativeśo 'si pra mā bhāhi pra mā padyasva›, followed by its summary."),
+    (1, 5, ["f02r", "f02v"], "begins fol. 2r ‹bhūr bhuvaḥ suvar iti vā etās tisro vyāhṛtayaḥ›; fol. 2r ends ‹bhūr iti vā "
+                             "ṛcaḥ || bhuva iti sāmāni || su-›; fol. 2v begins ‹-var iti yajūṃṣi ||3|| maha iti brahma›; "
+                             "the anuvāka ends on fol. 2v ‹sarve 'smai devā balim āvahanti ||4||›."),
+    (1, 6, ["f02v"], "fol. 2v from ‹sa ya eṣo 'ntarhṛdaya ākāśaḥ› to the last line ‹iti prācīnayogyopāssva ||2||›; a "
+                     "marginal note below the last line reads ‹sendrayoniḥ› (a word of 1.6.1). The summary line ‹vāyāv "
+                     "amṛtam ... ekaṃ ca ||6||› runs on to the head of fol. 3r."),
+    (1, 7, ["f03r"], "fol. 3r from ‹pṛthivy antarikṣaṃ dyaur diśo 'vāntaradiśāḥ› to ‹pāṅktenaiva pāṅktaṃ spṛṇotīti ||1||›, "
+                     "followed by ‹sarvam ekaṃ ca ||7||›."),
+    (1, 8, ["f03r"], "fol. 3r from ‹om iti brahma || om itīdaṃ sarvam› to ‹brahmaivopāpnoti ||1||›, followed by ‹oṃ daśa ||8||›."),
+    (1, 9, ["f03r", "f03v"], "begins in the last lines of fol. 3r ‹ṛtaṃ ca svādhyāyapravacane ca›; fol. 3r ends "
+                             "‹agnihotraṃ ca›; fol. 3v begins ‹svādhyāyapravacane ca || atithayaś ca›; the anuvāka ends on "
+                             "fol. 3v ‹tad dhi tapas tad dhi tapaḥ ||1||›, followed by ‹... ṣaṭ ca ||9||›."),
+    (1, 10, ["f03v"], "fol. 3v from ‹ahaṃ vṛkṣasya rerivā› to ‹iti triśaṅkor vedānuvacanam ||1||›, followed by ‹ahaṃ ṣaṭ ||10||›."),
+    (1, 11, ["f03v", "f04r"], "begins fol. 3v ‹vedam anūcyācāryo 'ntevāsinam anuśāsti || satyaṃ vada || dharmaṃ cara›; "
+                              "fol. 3v ends ‹mātṛdevo bhava || pitṛdevo bhava || ācāryadevo bhava›; fol. 4r begins ‹atithidevo "
+                              "bhava› (the omitted ‹no itarāṇi› is written above the first line); the anuvāka ends on fol. 4r "
+                              "‹evam u caitad upāsyam ||4||›, followed by its summary ending ‹||11||›."),
+    (1, 12, ["f04r", "f04v"], "begins in the last lines of fol. 4r ‹śaṃ no mitraḥ śaṃ varuṇaḥ›; fol. 4r ends ‹śaṃ no "
+                              "viṣṇur uru-›; fol. 4v begins ‹-kramaḥ || namo brahmaṇe || namas te vāyo›; the anuvāka ends on "
+                              "fol. 4v ‹āvīd vaktāram || oṃ śāntiḥ śāntiḥ śāntiḥ ||1||›, followed by the summaries of the vallī."),
+    (2, 1, ["f04v", "f05r"], "on fol. 4v, after the invocation ‹hariḥ om || saha nāv avatu ... oṃ śāntiḥ śāntiḥ śāntiḥ›, "
+                             "the vallī begins ‹om brahmavid āpnoti param || tad eṣābhyuktā›; fol. 4v ends ‹so 'śnute sarvān "
+                             "kāmān saha || brahma-›; fol. 5r begins ‹-ṇā vipaściteti || tasmād vā etasmād ātmana ākāśaḥ "
+                             "saṃbhūtaḥ›; the anuvāka ends on fol. 5r ‹idaṃ pucchaṃ pratiṣṭhā || tad apy eṣa śloko bhavati ||1||›."),
+    (2, 2, ["f05r", "f05v"], "begins fol. 5r ‹annād vai prajāḥ prajāyante›; fol. 5r ends ‹sa vā eṣa puruṣavidha eva || "
+                             "tasya puruṣavidhatām || a-›; fol. 5v begins ‹-nvayaṃ puruṣavidhaḥ || tasya prāṇa eva śiraḥ›; "
+                             "the anuvāka ends on fol. 5v ‹pṛthivī pucchaṃ pratiṣṭhā || tad apy eṣa śloko bhavati ||2||›."),
+    (2, 3, ["f05v"], "fol. 5v from ‹prāṇaṃ devā anu prāṇanti› to ‹atharvāṅgirasaḥ pucchaṃ pratiṣṭhā || tad apy eṣa śloko "
+                     "bhavati ||3||›."),
+    (2, 4, ["f05v", "f06r"], "begins fol. 5v ‹yato vāco nivartante || aprāpya manasā saha›; fol. 5v ends ‹anyo 'ntara ātmā "
+                             "vijñānamayaḥ›; fol. 6r begins ‹tenaiṣa pūrṇaḥ›; the anuvāka ends on fol. 6r ‹mahaḥ pucchaṃ "
+                             "pratiṣṭhā || tad apy eṣa śloko bhavati ||4||›."),
+    (2, 5, ["f06r"], "fol. 6r from ‹vijñānaṃ yajñaṃ tanute› to ‹brahma pucchaṃ pratiṣṭhā || tad apy eṣa śloko bhavati ||5||›."),
+    (2, 6, ["f06r", "f06v"], "begins in the last lines of fol. 6r ‹asann eva sa bhavati›; fol. 6r ends ‹athāto 'nupraśnāḥ›; "
+                             "fol. 6v begins ‹utāvidvān amuṃ lokaṃ pretya›; the anuvāka ends on fol. 6v ‹tat satyam ity "
+                             "ācakṣate || tad apy eṣa śloko bhavati ||6||›."),
+    (2, 7, ["f06v", "f07r"], "begins fol. 6v ‹asad vā idam agra āsīt›; fol. 6v ends ‹atha tasya bhayaṃ bhavati›; the "
+                             "anuvāka ends in the first line of fol. 7r ‹tat tv eva bhayaṃ viduṣo 'manvānasya || tad apy eṣa "
+                             "śloko bhavati ||7||›."),
+    (2, 8, ["f07r", "f07v"], "begins in the first line of fol. 7r ‹bhīṣāsmād vātaḥ pavate›; fol. 7r ends ‹sa ekaḥ prajā-›; "
+                             "fol. 7v begins ‹-pater ānandaḥ || śrotriyasya cākāmahatasya›; the anuvāka ends on fol. 7v "
+                             "‹etam ānandamayam ātmānam upasaṃkrāmati || tad apy eṣa śloko bhavati ||8||›."),
+    (2, 9, ["f07v"], "fol. 7v from ‹yato vāco nivartante› to ‹ya evaṃ veda || ity upaniṣat ||9||›, followed by the "
+                     "invocation ‹saha nāv avatu ...› and the summary of the vallī."),
+    (3, 1, ["f08r"], "fol. 8r: after ‹śrīgurubhyo namaḥ hariḥ om› and the invocation ‹saha nāv avatu ... oṃ śāntiḥ śāntiḥ "
+                     "śāntiḥ›, the vallī begins ‹hariḥ om || bhṛgur vai vāruṇiḥ || varuṇaṃ pitaram upasasāra›; the anuvāka "
+                     "ends ‹sa tapo 'tapyata || sa tapas taptvā ||1||›."),
+    (3, 2, ["f08r"], "fol. 8r from ‹annaṃ brahmeti vyajānāt› to the end of the page ‹sa tapas taptvā›, numbered 2 in the "
+                     "right margin."),
+    (3, 3, ["f08v"], "fol. 8v, first line ‹prāṇo brahmeti vyajānāt›, to ‹sa tapas taptvā ||3||›."),
+    (3, 4, ["f08v"], "fol. 8v from ‹mano brahmeti vyajānāt› to ‹sa tapas taptvā ||4||›."),
+    (3, 5, ["f08v", "f09r"], "begins fol. 8v ‹vijñānaṃ brahmeti vyajānāt›; fol. 8v ends ‹tapo bra-›; the anuvāka ends in the "
+                             "first line of fol. 9r ‹-hmeti || sa tapo 'tapyata || sa tapas taptvā ||5||›."),
+    (3, 6, ["f09r"], "fol. 9r from ‹ānando brahmeti vyajānāt› to ‹mahān kīrtyā ||6||›."),
+    (3, 7, ["f09r"], "fol. 9r from ‹annaṃ na nindyāt› to ‹mahān kīrtyā ||7||›."),
+    (3, 8, ["f09r", "f09v"], "begins fol. 9r ‹annaṃ na paricakṣīta›; fol. 9r ends ‹sa ya etad annam anne pra-›; the anuvāka "
+                             "ends on fol. 9v ‹mahān kīrtyā ||8||›."),
+    (3, 9, ["f09v"], "fol. 9v from ‹annaṃ bahu kurvīta› to ‹mahān kīrtyā ||9||›."),
+    (3, 10, ["f09v", "f10r", "f10v"], "begins fol. 9v ‹na kaṃcana vasatau pratyācakṣīta›; fol. 9v ends ‹iti mānuṣīḥ samājñāḥ "
+                                      "|| atha daivīḥ›; fol. 10r runs from ‹tṛptir iti vṛṣṭau› to ‹aham annam annam adantam "
+                                      "ā3dmi || ahaṃ vi-›; fol. 10v begins ‹-śvaṃ bhuvanam abhyabhavām || suvarṇa jyotīḥ || ya "
+                                      "evaṃ veda || ity upaniṣat ||10||›, followed by the invocation, the summary of the vallī "
+                                      "and a verse naming the ten Upanishads (‹īśā kena kaṭha praśna ...›)."),
+]
+TAITTIRIYA_VALLI = {1: ("Siksha Valli (on pronunciation)", "Śikṣā Vallī"),
+                    2: ("Brahmananda Valli (on bliss)", "Brahmānanda Vallī"),
+                    3: ("Bhrigu Valli", "Bhṛgu Vallī")}
+
+
 def sup_join(pairs):
     return "<br>".join(f"<sup>{n}</sup>{t}" for n, t in pairs)
 
@@ -1109,7 +1245,7 @@ def entry_json(tid, title, description, intro, notes, sections, sa_src, sa_lic, 
             "scan_source": f"University of Pennsylvania Libraries, OPenn: {cfg['url']}",
             "scan_license": SCAN_LICENSE.replace("Item 869", f"Item {item}"),
             "scan_manuscript": {"869": MS_DESC, "1213": MS_DESC_1213, "945": MS_DESC_945, "1216": MS_DESC_1216,
-                                "1203": MS_DESC_1203}[item],
+                                "1203": MS_DESC_1203, "868": MS_DESC_868}[item],
             "scan_mapping": "Each section was located by reading the manuscript page images (the manuscript has no verse "
                             "numbers; verses were identified by their words, chapter ends by the scribe's colophons and "
                             "numbers). Line-level readings are recorded in each scan_note and in "
@@ -1471,6 +1607,84 @@ def main():
         "public domain (1884)", "F. Max Müller (1884)", m1203, item="1203")))
     rows.append((tid, "Svetasvatara Upanishad", 0, "svetasvatara", "Svetasvatara Upanishad"))
 
+    # ---------------- Taittiriya (Item 868) ----------------
+    sa, en = load_taittiriya(), eng_taittiriya()
+    m868 = ["https://openn.library.upenn.edu/Data/0002/html/mscoll390_item868.html",
+            "https://openn.library.upenn.edu/Data/0002/mscoll390_item868/data/mscoll390_item868_TEI.xml"]
+    for valli in (1, 2, 3):
+        secs = []
+        for v, a, pages, note in TAITTIRIYA_MAP:
+            if v != valli:
+                continue
+            paras = sa[(v, a)]
+            pnums = {p for p, _ in paras}
+            sa_html = sup_join(paras)
+            en_lines = []
+            for ln in en[(v, a)]:
+                m = re.match(r"^(\d+)\.\s+(.*)$", ln)
+                if m and int(m.group(1)) in pnums:
+                    en_lines.append(f"<sup>{m.group(1)}</sup>{m.group(2)}")
+                else:
+                    en_lines.append(ln)
+            extra = ""
+            if (v, a) in ((2, 1), (3, 1)):
+                extra = (" The invocation on this page (‹saha nāv avatu›) is not in the Sanskrit text used and its English is "
+                         "not shown.")
+            if (v, a) == (3, 10):
+                extra = (" The manuscript has ‹ya evaṃ veda› before ‹kṣema iti vāci›, which the Sanskrit text used does not "
+                         "print.")
+            secs.append(build_section(f"{v}.{a}", f"Taittirīya Upaniṣad {v}.{a} ({TAITTIRIYA_VALLI[v][1]}, anuvāka {a})",
+                                      sa_html, "<br>".join(en_lines), pages, note, extra, item="868"))
+        tid = PREFIX + f"taittiriya-{valli}"
+        title = f"Taittiriya Upanishad, {TAITTIRIYA_VALLI[valli][0]}"
+        intro_valli = {
+            1: "<p>The first vallī (chapter) is a manual for the Vedic student: it opens with prayers for the teacher and "
+               "pupil, explains the 'great combinations' (mahāsaṃhitā) of the worlds, lights, knowledge, offspring and "
+               "body, teaches the sacred interjections bhūḥ, bhuvaḥ, suvaḥ and mahaḥ and the syllable Om, and ends with "
+               "the teacher's charge to the departing pupil ('Say what is true! Do thy duty! ... Let thy mother be to thee "
+               "like unto a god!').</p>",
+            2: "<p>The second vallī, on bliss (ānanda), describes the Self in five sheaths, one inside the other: the self "
+               "made of food, of breath, of mind, of understanding and of bliss. It contains the account of creation from "
+               "the Self (ether, air, fire, water, earth) and a scale of bliss rising by hundreds from the human to the "
+               "bliss of Brahman.</p>",
+            3: "<p>The third vallī tells how Bhṛgu, son of Varuṇa, learned by penance (tapas) that Brahman is food, then "
+               "breath, mind, understanding, and at last bliss, and closes with rules about food and the song of the one "
+               "who has reached the Self ('I am food, I am food, I am food!').</p>",
+        }[valli]
+        entries.append((tid, entry_json(
+            tid, title,
+            f"The {['first', 'second', 'third'][valli - 1]} chapter of the Taittiriya Upanishad of the Black Yajurveda in "
+            "Sanskrit and Max Müller's English, mapped section by section to a Sanskrit manuscript at the University of "
+            "Pennsylvania.",
+            "<p>The Taittiriya Upanishad belongs to the Taittiriya school of the Black Yajurveda, where it forms "
+            "chapters 7-9 of the Taittiriya Aranyaka. It has three chapters (vallīs), each divided into lessons "
+            "(anuvākas).</p>" + intro_valli +
+            "<p>The page images come from University of Pennsylvania Libraries, Ms. Coll. 390 Item 868, a paper manuscript "
+            "of ten leaves (13 x 28 cm) in Devanagari, 10 to 12 lines to a side, with red accent marks and double red "
+            "margin lines, undated (catalogued 18th or 19th century). The scribe closes each anuvāka with its number and a "
+            "short summary line naming its first words and its number of sentences, so every anuvāka could be found on the "
+            "pages; each section below is one anuvāka, shown with the page or pages that carry it.</p>",
+            ["Sanskrit: GRETIL, Taittirīya-Upaniṣad with Śaṃkarabhāṣya (data entry Ivan Andrijanić, after Ten Principal "
+             "Upaniṣads with Śaṅkarabhāṣya, Motilal Banarsidass 1964), the text of the Upanishad only, paragraph numbers "
+             "vallī.anuvāka.paragraph. The edition's closing words for anuvākas 1 and 2 of the first vallī ('iti ... "
+             "'nuvākaḥ') are left out. The Sanskrit shown is the edition text, not a transcription of the manuscript; "
+             "the manuscript's summary lines and invocations are not shown.",
+             "English: F. Max Müller, 'Taittirîyaka-upanishad', The Upanishads part II, Sacred Books of the East 15 (1884), "
+             "pp. 45-69. No proofread transcription exists online, so the text was transcribed for this collection from the "
+             "page images of the archive.org copy p2upanishads00mluoft and checked word by word against the OCR of that "
+             "copy; every difference was looked up on the page images "
+             "(data/sources/upanishads/english/muller1884_taittiriya.txt). Footnotes are not reproduced. Müller's "
+             "parenthesized numbers such as '(1-5)' count the short sentences of the anuvāka and are kept as printed.",
+             ] + (["Müller prints an invocation ('Harih, Om! May it (the Brahman) protect us both ...') before the first "
+                   "anuvāka of this vallī and does not count it as an anuvāka. The Sanskrit text used does not include it, so "
+                   "it is not shown; the manuscript has it before the vallī."] if valli in (2, 3) else []),
+            secs,
+            GRETIL + "sa_taittirIyopaniSad-zaMkarabhASya.xml", gretil_lic,
+            "F. Max Müller, The Upanishads II, SBE 15 (Oxford, 1884), pp. 45-69, transcribed from the page images: "
+            "https://archive.org/details/p2upanishads00mluoft/page/n102",
+            "public domain (1884)", "F. Max Müller (1884)", m868, item="868")))
+        rows.append((tid, title, valli, "taittiriya", f"Taittiriya Upanishad {valli}"))
+
     # ---------------- Katha ----------------
     sa, en = load_katha(), eng_katha()
     vnames = {1: ("I", 1), 2: ("I", 2), 3: ("I", 3), 4: ("II", 1), 5: ("II", 2), 6: ("II", 3)}
@@ -1763,17 +1977,17 @@ def main():
             "group": "India", "date_sort": -600,
             "author_name": "Principal Upanishads (c. 700-200 BCE; Penn manuscripts, 18th-19th c.)",
             "source_url": OPENN_ITEM,
-            "critical_edition": "GRETIL Sanskrit e-texts (Isa, Katha, Prasna, Mandukya, Aitareya, Svetasvatara, Chandogya); Nirnaya "
+            "critical_edition": "GRETIL Sanskrit e-texts (Isa, Katha, Prasna, Mandukya, Aitareya, Taittiriya, Svetasvatara, Chandogya); Nirnaya "
                                 "Sagar edition of 1925, transcribed (Kena, Mundaka)",
             "translator_name": "F. Max Müller (1879, 1884); R. E. Hume (1921) for the Mandukya",
             "original_lang_label": "Sanskrit (IAST)",
             "original_lang_code": "sa",
             "edition_label": "",
-            "search_terms": "upanishad upanisad svetasvatara rudra siva maya yoga isa isavasya kena talavakara katha kathopanishad naciketas prasna pippalada mundaka angiras saunaka satyam eva jayate two birds mandukya aitareya prajnanam brahma chandogya uddalaka svetaketu tat tvam asi om atman brahman vedanta",
+            "search_terms": "upanishad upanisad taittiriya bhrigu varuna anandamaya five sheaths svetasvatara rudra siva maya yoga isa isavasya kena talavakara katha kathopanishad naciketas prasna pippalada mundaka angiras saunaka satyam eva jayate two birds mandukya aitareya prajnanam brahma chandogya uddalaka svetaketu tat tvam asi om atman brahman vedanta",
             "description": "Principal Upanishads in Sanskrit and English, each passage mapped to its page in Sanskrit "
                            "manuscripts at the University of Pennsylvania: the Isa, the Kena, the Katha (six vallis), the "
                            "Prasna (six questions), the Mundaka (three chapters) and the Mandukya from Ms. Coll. 390 Item "
-                           "869, the Aitareya from Item 1216, the Svetasvatara from Item 1203, and the complete Chandogya "
+                           "869, the Aitareya from Item 1216, the Taittiriya from Item 868, the Svetasvatara from Item 1203, and the complete Chandogya "
                            "in eight chapters from Item 945 (chapter 6, 'thou art that', from Item 1213, copied in 1836).",
         },
         "texts": texts,
@@ -1788,12 +2002,13 @@ def main():
 
     # mapping log
     log = {"manuscripts": {"869": MS_DESC, "1213": MS_DESC_1213, "945": MS_DESC_945, "1216": MS_DESC_1216,
-                           "1203": MS_DESC_1203},
-           "images": [ITEMS[k]["url"] for k in ("869", "1213", "945", "1216", "1203")],
+                           "1203": MS_DESC_1203, "868": MS_DESC_868},
+           "images": [ITEMS[k]["url"] for k in ("869", "1213", "945", "1216", "1203", "868")],
            "notes_869": (SRC / "mapping_notes_869.txt").read_text(encoding="utf-8").splitlines(),
            "notes_1213": (SRC / "mapping_notes_1213.txt").read_text(encoding="utf-8").splitlines(),
            "notes_1216": (SRC / "mapping_notes_1216.txt").read_text(encoding="utf-8").splitlines(),
            "notes_1203": (SRC / "mapping_notes_1203.txt").read_text(encoding="utf-8").splitlines(),
+           "notes_868": (SRC / "mapping_notes_868.txt").read_text(encoding="utf-8").splitlines(),
            "pages_945": "see data/sources/upanishads/mapping_945.json (first and last words of every page, read on "
                         "the images, and the resulting page spans)",
            "sections": {tid: [{"section": s["section"], "scan_pages": s["scan_pages"], "scan_note": s["scan_note"]}

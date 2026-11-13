@@ -122,6 +122,7 @@ PLATES = {
     "rummindei": (339, "Rummindei pillar-inscription / Nigali Sagar pillar-inscription", "facing p. 164"),
     "calcutta-bairat": (351, "Calcutta-Bairat rock-inscription", "facing p. 173"),
     "rupnath": (342, "Rupnath rock-inscription", "facing p. 166"),
+    "allahabad-minor": (331, "Allahabad-Kosam pillar; minor edicts", "page 159"),
 }
 
 # Photographs of the stones (Wikimedia Commons), used where the lines can be read on the photograph.
@@ -336,6 +337,28 @@ SITES = [
     },
 ]
 
+SITES.append({
+    "slug": "allahabad-kosam-minor",
+    "proof": "allahabad-kosam-minor.txt",
+    "title": "Ashoka's Queen's Edict and Kausambi Edict on the Allahabad-Kosam pillar",
+    "place": "Allahabad-Kosam pillar, Allahabad Fort, Prayagraj (Uttar Pradesh), probably brought from Kausambi",
+    "object": "pillar",
+    "script": "Brahmi",
+    "ref_names": {"Queen": "Queen's Edict", "Kausambi": "Kausambi Edict (schism edict)"},
+    "date_approx": "c. 260-232 BCE (undated; reign of Ashoka)",
+    "manuscript": "Ashoka pillar in the Allahabad Fort, Prayagraj (Uttar Pradesh), probably brought from Kausambi (Kosam): the "
+                  "Queen's Edict (5 lines) and the Kausambi Edict (4 lines) in Brahmi script, cut below the six Pillar Edicts; "
+                  "impressions reproduced in Hultzsch 1925",
+    "desc": "Two short edicts of Ashoka on the Allahabad-Kosam pillar: the Queen's Edict, the only one that names a queen of "
+            "Ashoka, and the Kausambi Edict against monks and nuns who split the Samgha: Hultzsch's transliteration and 1925 "
+            "English, each with the inked impression of the stone.",
+    "themes": ["minor-pillar-edicts", "queen", "sangha", "schism", "allahabad", "kausambi"],
+    "sections": {
+        "Queen": (("allahabad-minor", 560, 600, 2300, 1580), "the upper figure of the plate (headed Queen's Edict), with Hultzsch's line numbers 2 and 4 in both margins: five lines of Brahmi, the fourth broken off at the right where the impression shows a damaged patch (Hultzsch's dots). The Nagari letters scratched between and around the Brahmi lines are later additions on the pillar, not part of the edict"),
+        "Kausambi": (("allahabad-minor", 380, 1880, 2480, 2860), "the lower figure of the plate (headed Kausambi Edict), with Hultzsch's line numbers 2 and 4 in both margins: four lines of Brahmi, heavily overwritten by later Nagari inscriptions; the Brahmi of line 1 is the clearest, at the top. Hultzsch's text marks the beginnings of lines 2 and 3 as lost"),
+    },
+})
+
 SECTION_REF_NAMES = {
     "XIII-east": "Rock Edict XIII (east face)", "XIII-south": "Rock Edict XIII (south face)",
     "elephant": "Label under the elephant (north face)",
@@ -532,13 +555,25 @@ def intro_for(site, eds):
             "takes as the number of nights the king had spent on tour.</p>"
             "<p>The six lines are long and the impression is printed in two halves, one above the other. Hultzsch reads all six "
             "lines; a few letters are damaged.</p>")
+    elif slug == "allahabad-kosam-minor":
+        body = (
+            "<p>The Allahabad-Kosam pillar stands in the fort of Allahabad (Prayagraj); it was probably brought there from "
+            "Kausambi (Kosam), about 30 miles (48 km) upstream on the Yamuna, and also carries the long inscription of the "
+            "Gupta king Samudragupta and an inscription of the Mughal emperor Jahangir. Below Ashoka's six Pillar Edicts it has two "
+            "short orders of his. The Queen's Edict tells the <em>Mahāmātras</em> to register the gifts of the second queen, "
+            "Kāluvākī, mother of Tīvala, in her own name; it is the only edict that names a wife and a son of Ashoka. The "
+            "Kausambi Edict, addressed to the <em>Mahāmātras</em> of Kausambi, orders that a monk or nun who splits the "
+            "Buddhist <em>Saṁgha</em> is to be dressed in white (the dress of lay people) and made to live outside the "
+            "monastery; the same order is found on the Sanchi and Sarnath pillars. Much of the Kausambi Edict is lost, and "
+            "both edicts are overwritten by later Nagari inscriptions. This entry gives these two edicts; the six Pillar "
+            "Edicts of this pillar are not yet included.</p>")
     else:
         body = ""
     obj = site.get("object", "rock")
     common = (
         f"<p><strong>Sources.</strong> Original text and English: {html.escape(HULTZSCH)}, transcribed from the page images of "
         f"the archive.org scan (public domain). Images: Hultzsch's collotype plates of inked impressions (estampages) of the "
-        f"{html.escape(short_place(site))} {obj}, taken on the stone for the Archaeological Survey of India. An impression is a contact copy pressed on paper from the "
+        f"{html.escape(short_place(site) if short_place(site).lower().endswith(obj) else short_place(site) + ' ' + obj)}, taken on the stone for the Archaeological Survey of India. An impression is a contact copy pressed on paper from the "
         "inscribed surface itself, not a drawing; each section's image is the part of the plate that carries that text, "
         "with the plate's own numerals and line numbers in the margins.</p>"
         "<p><strong>Reading the text.</strong> Line numbers are Hultzsch's lines on the stone. Letters in square brackets are "
@@ -602,7 +637,8 @@ def build():
             save_crop(fetch_leaf(leaf), (x0, y0, x1, y1), ROOT / "site" / "assets" / "scans" / out_rel,
                       rotate=site.get("rotate", {}).get(name, 0))
             pages.append(out_rel)
-            notes.append(f"Inked impression (estampage) of the {place} {obj}, not a photograph of the stone: "
+            place_obj = place if place.lower().endswith(obj) else f"{place} {obj}"   # avoid 'pillar pillar'
+            notes.append(f"Inked impression (estampage) of the {place_obj}, not a photograph of the stone: "
                          f"{plate_desc(pk)}, cropped to {what}.")
             for p_ in pages:
                 if p_ not in local:
