@@ -52,7 +52,12 @@ exist in `data/authors.json` (`herodotus`, `strabo`, `pliny-elder`, `pindar`, `d
 
 ## Gaps and notes
 
-- **Pindar, Pythian 10** (still open after the 2026-11-12 round, not attempted for lack of time): only lines 25-44 (the whole Hyperborean description) are included. In Vat. gr. 1312 (B), the
+- **Pindar, Pythian 10, second attempt (2026-11-12):** Laur. Plut. 32.52 (D) was searched for the rest of the ode: its Pindar part
+  has the verse in a small block inside dense scholia (10-20 rows a page); Pythian 4 is near fol. 60r and an ode for an Aeginetan
+  (Pythian 8) at fol. 91r, and from fol. 98r a different text in another layout follows (the manuscript adds Theocritus and
+  Lycophron). Pythian 10 was not located before the budget for this round ran out, so 1-24 and 45-72 are still not included.
+  Vat. gr. 1312 (B) remains too dark on 164r and 166v-167r; Ambros. C 222 inf. (A) is not downloadable.
+- **Pindar, Pythian 10**: only lines 25-44 (the whole Hyperborean description) are included. In Vat. gr. 1312 (B), the
   oldest manuscript of the Pythians, the other pages of the ode are too dark in the published images to place line
   by line (164r and 166v-167r could not be read even with contrast enhancement); a later round could map the whole
   ode in Laur. Plut. 32.52 (D), which is legible.

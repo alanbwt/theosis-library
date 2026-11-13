@@ -1,4 +1,4 @@
-# aeschylus-prometheus: Aeschylus, Prometheus Bound 1-525
+# aeschylus-prometheus: Aeschylus, Prometheus Bound (complete, 1-1093)
 
 Importer: `scripts/import_aeschylus-prometheus.py` (re-runnable; sources cached in `data/sources/aeschylus-prometheus/`, scans in `site/assets/scans/aeschylus-prometheus/`).
 Shelf: Greece. Era Classical, tradition greek, category literature. Author id `aeschylus` (already in `data/authors.json`; no author row added).
@@ -8,6 +8,7 @@ Shelf: Greece. Era Classical, tradition greek, category literature. Author id `a
 | order | entry | sections | manuscript pages |
 |---|---|---|---|
 | 1 | `verified-aeschylus-prometheus-1-435-prometheus-chained` (added 2026-11-12) | 11, one per manuscript page (1-11, 12-57, 58-103, 104-143, 144-183, 184-225, 226-271, 272-317, 318-363, 364-407, 408-435) | Florence, Laur. Plut. 32.9 fol. 147v-152v |
+| 3 | `verified-aeschylus-prometheus-526-1093-io-hermes-and-the-end` (added 2026-11-12) | 12, one per manuscript page (526-561, 562-610, 611-658, 659-708, 709-756, 757-804, 805-853, 854-903, 904-951, 952-999, 1000-1047, 1048-1093) | Florence, Laur. Plut. 32.9 fol. 153v-159r |
 | 2 | `verified-aeschylus-prometheus-436-525-the-gifts-of-prometheus` | 9 (436-446, 447-458, 459-468, 469-471, 472-475, 476-483, 484-499, 500-506, 507-525) | Florence, Laur. Plut. 32.9 fol. 152v, 153r, 153v |
 
 ## Sources
@@ -38,9 +39,18 @@ First and last verse of each page read on IIIF crops: fol. 152v runs 408-453 (43
 
 ## Notes and gaps
 
-- Partial: lines 1-525 are built (fol. 147v-153v). Lines 526-1093 (fol. 153v to about 159v; Io, the second half of the play)
-  are not yet built: not reached in the 2026-11-12 round. The same method extends it (page edges read on contrast-enhanced
-  Teca crops; Smyth 1922 English from the 1922 scan, pp. 263-315, merged with the 1930 OCR). Already read: fol. 153v ends with
-  561 (τίς γῆ; τί γένος; τίνα φῶ λεύσσειν).
+- Complete: lines 1-1093 in three entries (fol. 147v-159r).
+
+## Lines 526-1093 (added 2026-11-12)
+
+- Mapping as for 1-435: fol. 153v (526-561, the lower part of the page), 154r 562-610, 154v 611-658, 155r 659-708, 155v 709-756,
+  156r 757-804, 156v 805-853, 157r 854-903, 157v 904-951, 158r 952-999, 158v 1000-1047, 159r 1048-1093. The play ends on fol.
+  159r with 1093 (ἐσορᾷς μ' ὡς ἔκδικα πάσχω), then the end title and the title and hypothesis of the Eumenides (which begins
+  on 159v). Bottom lines were read on fixed lower-page crops after the automatic line finder stopped short on faint pages; one
+  first reading (157r) was corrected this way: 156v ends with 853 and 157r begins with 854.
+- English: Smyth 1922 pp. 263-315, same two-OCR method; footnotes (e.g. on Io in vase-paintings, Hybristes, Bosporus,
+  Ploutos, Epaphus, Heracles, the attribution of 968-969) and apparatus removed; dropped short lines ("distress.") and
+  misread labels (Io as "To"/"lo") restored from the page images. `smyth1922_pv_526-1093.txt`. Cuts in `CUTS_526`; the cut for
+  fol. 159r falls at a semicolon inside Prometheus' long sentence 1043-1053, where the clause for 1048 begins.
 - The Greek is Smyth's edited text, not M's; Smyth's apparatus (in the 1922 printing, not reproduced here) records where M differs.
 - Smyth's English has no line numbers, so English and Greek are matched by speech and sense unit, not line by line.

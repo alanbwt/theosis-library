@@ -32,7 +32,7 @@ translation of the same passage. These important texts do not yet meet that bar.
 
 ## Greece and Rome
 - Orphic gold tablets other than Petelia: no open photographs, or no public-domain edition (tablets found after 1930).
-- Prometheus Bound lines 526-1093 (in progress); Pindar, Pythian 10 outside lines 25-44 (pages too dark).
+- Pindar, Pythian 10 outside lines 25-44 (the readable witnesses are too dark or bury the verse in scholia; the Ambrosian codex has no downloadable images).
 
 ## Dead Sea Scrolls and Second Temple
 - War Scroll, Thanksgiving Hymns, Genesis Apocryphon, Temple Scroll, Copper Scroll: no public-domain or open English translation.

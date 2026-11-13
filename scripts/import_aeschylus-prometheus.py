@@ -43,6 +43,12 @@ Lines 1-435 (added 2026-11-12), a second entry, one section per manuscript page:
            line numbers; it is cut at each page break of the manuscript at the speech start or sentence end nearest
            the break (CUTS_1_435), and each section states its exact English line range.
 
+Lines 526-1093 (added 2026-11-12), a third entry, same method: page edges of fol. 153v (526-561) to 159r read on
+contrast-enhanced crops (PAGES_526); the play ends on fol. 159r, line 1093 (ἐσορᾷς μ' ὡς ἔκδικα πάσχω), followed by
+the end title and the title and hypothesis of the Eumenides. English: Smyth 1922 pp. 263-315 made the same way
+(smyth1922_pv_526-1093.txt; footnotes and apparatus left out), cut per page at
+CUTS_526.
+
 Usage:
     python3 scripts/import_aeschylus-prometheus.py           # build
     python3 scripts/import_aeschylus-prometheus.py --force   # re-download scans
@@ -367,6 +373,181 @@ def build_1_435(grc, force):
     return row
 
 
+# ---------------------------------------------------------------------------------------------- lines 526-1093
+PAGES_526 = [
+    ("153v", "710910", 526, 561, "μηδάμ' ὁ πάντα νέμων (526, in the middle of the page, after 525)", "τίς γῆ· τί γένος· τίνα φῶ λεύσσειν",
+     "The page runs 502-561; 502-525 are in the entry 436-525. The first stasimon (526-560) and Io's first line (561) follow."),
+    ("154r", "710911", 562, 610, "τόνδε χαλινοῖς ἐν πετρίνοισι(ν) χειμαζόμενον", "οὐκ ἐμπλέκων αἰνίγματ' ἀλλ' ἁπλῷ λόγῳ",
+     "Io's lyrics are written two or more of Smyth's lines to a line (562-563 as one line, with the gloss τοῖς ὀρείοις over πετρίνοισι)."),
+    ("154v", "710912", 611, 658, "ὥσπερ δίκαιον πρὸς φίλους οἴγειν στόμα", "ὁ δ' ἔς τε πυθὼ κἀπὶ δωδώνης πυκνοὺς", ""),
+    ("155r", "710913", 659, 708, "θεοπρόπους ἴαλλεν ὡς μάθοι τί χρὴ", "στρέψασα σαυτὴν στεῖχ' ἀνηρότους γύας", ""),
+    ("155v", "710914", 709, 756, "σκύθας δ' ἀφίξῃ νομάδας οἳ πλεκτὰς στέγας", "μόχθων πρὶν ἂν ζεὺς ἐκπέσῃ τυραννίδος", ""),
+    ("156r", "710915", 757, 804, "ἦ γάρ ποτ' ἔστιν ἐκπεσεῖν ἀρχῆς δία", "γρῦπας φύλαξαι τόν τε μουνῶπα στρατὸν", ""),
+    ("156v", "710916", 805, 853, "ἀριμασπὸν ἱπποβάμον' οἳ χρυσόρρυτον", "πέμπτη δ' ἀπ' αὐτοῦ γέννα πεντηκοντάπαις", ""),
+    ("157r", "710917", 854, 903, "πάλιν πρὸς ἄργος οὐχ ἑκοῦσ' ἐλεύσεται", "ἔρως ἄφυκτον ὄμμα προσδράκοι με", ""),
+    ("157v", "710918", 904, 951, "ἀπόλεμος ὅδε γ' ὁ πόλεμος ἄπορα πόριμος", "ὁδούς προμηθεῦ προσβάλῃς· ὁρᾷς δ' ὅτι", ""),
+    ("158r", "710919", 952, 999, "ζεὺς τοῖς τοιούτοις οὐχὶ μαλθακίζεται", "τόλμησον ὦ μάταιε τόλμησόν ποτε", ""),
+    ("158v", "710920", 1000, 1047, "πρὸς τὰς παρούσας πημονὰς ὀρθῶς φρονεῖν", "αὐταῖς ῥίζαις πνεῦμα κραδαίνοι", ""),
+    ("159r", "710921", 1048, 1093, "κῦμα δὲ πόντου τραχεῖ ῥοθίῳ (with the gloss συγκαλύψειεν)", "ἐσορᾷς μ' ὡς ἔκδικα πάσχω",
+     "The anapaests are written two of Smyth's lines to a line in places. After 1093 come the end title and the title, hypothesis "
+     "and list of characters of the Eumenides, which begins on fol. 159v."),
+]
+CUTS_526 = {
+    "153v": (None, 526, "the English begins with the chorus' ode at 526, the same line as the Greek"),
+    "154r": ("[Enter Io", 561, "Io's first line, 561 (What land is this?), is the last line of the page before; her speech is given whole with this page"),
+    "154v": ("Behold, I whom thou seest am Prometheus", 612,
+             "Prometheus' sentence for 609-611 (I will tell thee plainly ... to friends.) ends one line after the page break and is given whole with the page before; the English here begins with 612"),
+    "155r": ("And he sent many a messenger to Pytho", 658,
+             "Io's sentence for 658-660 (And he sent many a messenger ... favour with the gods.) begins one line before the page break and is given with this page"),
+    "155v": ("First, from this spot, turn thyself", 707,
+             "Prometheus' sentence for 707-711 (First, from this spot ... far-darting bows.) begins two lines before the page break and is given with this page"),
+    "156r": ("§Io\nWhat! Shall Zeus one day", 757, "cut where Io's line 757 begins, the same line as the Greek"),
+    "156v": ("Approach them not. Then thou shalt come", 807,
+             "the sentence for 803-806 (Beware the sharp-beaked hounds ... flows with gold.) runs two lines on each side of the page break and is given whole with the page before; the English here begins with 807"),
+    "157r": ("Fifth in descent from him, fifty maidens", 853,
+             "the sentence that begins at 853 (Fifth in descent from him ...) begins one line before the page break and is given with this page"),
+    "157v": ("That were indeed a war against which", 904, "cut at the sentence that begins with 904, the same line as the Greek"),
+    "158r": ("§Prometheus\nBravely spoken, in truth", 953,
+             "Hermes' sentence for 947-952 (The Father bids thee tell ... dealing such as thine.) ends one line after the page break and is given whole with the page before; the English here begins with 953"),
+    "158v": ("§Prometheus\nIn vain thou troublest me", 1001,
+             "Hermes' sentence for 999-1000 (Bend thy will, perverse fool ... present sufferings.) runs one line on each side of the page break and is given whole with the page before; the English here begins with 1001"),
+    "159r": ("and let the waves of the sea mingle", 1048,
+             "Prometheus' long sentence (1043-1053) is cut at the semicolon where the clause for 1048 (and let the waves of the sea ...) begins, the same line as the Greek"),
+}
+SMYTH_TEXT_526 = SRC / "smyth1922_pv_526-1093.txt"
+
+
+def english_part(path, pages, cuts, last):
+    """Smyth's English from path cut at cuts: [(folio, first line, last line, html)]."""
+    text = path.read_text(encoding="utf-8").strip()
+    folios = [p[0] for p in pages]
+    pos = [0]
+    for f in folios[1:]:
+        phrase = cuts[f][0]
+        assert text.count(phrase) == 1, phrase
+        pos.append(text.index(phrase))
+    assert pos == sorted(pos)
+    pos.append(len(text))
+    out = []
+    for i, f in enumerate(folios):
+        chunk = text[pos[i]:pos[i + 1]].strip()
+        start = cuts[f][1]
+        end = (cuts[folios[i + 1]][1] - 1) if i + 1 < len(folios) else last
+        paras, first = [], True
+        for block in chunk.split("\n\n"):
+            lines = [ln.strip() for ln in block.split("\n") if ln.strip()]
+            label = lines.pop(0)[1:] if lines and lines[0].startswith("§") else None
+            joined = []
+            for ln in lines:
+                if joined and joined[-1].startswith("[") and "]" not in joined[-1] and ln[0].isupper() and len(joined[-1]) < 60:
+                    joined[-1] += " " + ln
+                else:
+                    joined.append(ln)
+            for k, ln in enumerate(joined):
+                num = f"<sup>{start}</sup>" if first else ""
+                first = False
+                lab = f"<em>{esc(label)}</em><br>\n" if (label and k == 0) else ""
+                paras.append(f"<p>{lab}{num}{esc(ln)}</p>")
+        out.append((f, start, end, "\n".join(paras)))
+    return out
+
+
+def build_526(grc, force):
+    files = {p[0]: get_scan(p[0], p[1], force) for p in PAGES_526}
+    eng = english_part(SMYTH_TEXT_526, PAGES_526, CUTS_526, 1093)
+    sections = []
+    for (f, sid, a, b, fw, lw, extra), (_f, ea, ez, ehtml) in zip(PAGES_526, eng):
+        out, prev = [], None
+        for n in range(a, b + 1):
+            if n not in grc:
+                continue
+            who, text = grc[n]
+            line = f"<sup>{n}</sup>{esc(text)}"
+            if who != prev:
+                line = f"<em>{esc(who)}</em><br>\n" + line
+                prev = who
+            out.append(line)
+        greek = "<p>" + "<br>\n".join(out) + "</p>"
+        note = (f"Laur. Plut. 32.9 fol. {f}: Prometheus Bound {a}-{b}, from ‹{fw}› ({a}) to ‹{lw}› ({b}); read on contrast-enhanced "
+                f"crops of the page image and checked against the neighbouring pages." + (f" {extra}" if extra else "")
+                + f" English here: {ea}-{ez}; {CUTS_526[f][2]}."
+                + " The Greek shown is Smyth's edited text; the manuscript's spelling, accents and some readings differ."
+                + f" Viewer: {BML_VIEW}{sid}")
+        sections.append({
+            "section": f"{a}-{b}",
+            "original_ref": f"Aeschylus, Prometheus Bound {a}-{b}; Laur. Plut. 32.9 fol. {f}; English (Smyth) {ea}-{ez}",
+            "original_text": greek, "text": ehtml,
+            "scan_pages": [f"{KEY}/{files[f].name}"], "scan_note": note,
+        })
+    tid = PREFIX + "526-1093-io-hermes-and-the-end"
+    title = "Aeschylus, Prometheus Bound 526-1093: Io, the secret of Zeus' fall, Hermes and the end"
+    desc = ("The second half of Prometheus Bound: the chorus' ode, the wandering Io and her story, Prometheus' prophecy of her "
+            "journeys and of Heracles his deliverer, the secret marriage that will overthrow Zeus, Hermes' threats, and Prometheus "
+            "swallowed by the storm. Page by page on the 10th-century Medicean manuscript, Laur. Plut. 32.9, fol. 153v-159r.")
+    intro = (
+        "<p>The chorus sings that it will never set itself against Zeus and grieves for Prometheus (526-560). Io, daughter of "
+        "Inachus, turned into a heifer and driven over the earth by a gad-fly through Hera's anger, comes to the rock (561-608). She "
+        "tells how dreams urged her to yield to Zeus, how oracles made her father drive her out, and how Argus watched her (640-686). "
+        "Prometheus foretells her wanderings across Europe and Asia to Egypt, where Zeus will restore her and she will bear Epaphus; "
+        "from her line will come the fifty daughters of Danaus and, thirteen generations on, the archer who will free him (700-876). "
+        "He declares that Zeus will be overthrown by a marriage he plans, and that only Prometheus can tell him how to escape it "
+        "(907-940). Hermes comes from Zeus to demand the secret; Prometheus refuses, and the play ends as the rock is struck by "
+        "thunder and he sinks into the earth (944-1093).</p>\n\n"
+        "<p>The pages are from Florence, Biblioteca Medicea Laurenziana, Plut. 32.9, the Medicean manuscript of the 10th century "
+        "(Aeschylus siglum M), with scholia in the margins. Each section is one page, from the lower part of fol. 153v to fol. "
+        "159r, where the play ends and the Eumenides begins; the first and last verse of every page were read on the images. The "
+        "Greek is Smyth's edition (1922), not a transcription of the manuscript. The English is Smyth's Loeb translation of the same "
+        "year, cut at the speech start or sentence end nearest each page break; each section gives its exact English line range. "
+        "With the two preceding entries the whole play is given.</p>"
+    )
+    entry = {
+        "id": tid, "slug": tid, "title": title,
+        "language": "Greek (Smyth) / English (H. W. Smyth, 1922)",
+        "source": "Florence, Laur. Plut. 32.9 (Medicean Aeschylus) fol. 153v-159r via Teca digitale BML + Smyth Greek (Perseus) + Smyth English (Loeb 1922, archive.org scan)",
+        "description": desc, "introduction": intro,
+        "translator_notes": [
+            "Greek: Herbert Weir Smyth, Aeschylus I (Loeb Classical Library, 1922), Perseus digital text; speaker names as in Perseus. "
+            "Smyth prints no lines 339, 528-529, 532-534, 544, 558-559 or 694 under those numbers (his line numbering follows the "
+            "older editions); the Greek shows the lines as numbered.",
+            "English: Herbert Weir Smyth, Aeschylus I (Loeb Classical Library, 1922), pp. 263-315, transcribed from the archive.org "
+            "scan of the 1922 printing; footnotes and critical notes omitted; stage directions as printed (without closing brackets). "
+            "In Io's route (after 791) Smyth marks a gap with dots, kept as printed.",
+        ],
+        "translation": sections,
+        "verification": {
+            "scan_source": f"Biblioteca Medicea Laurenziana, Teca digitale (CONTENTdm), Plut. 32.9, IIIF manifest {MANIFEST} (fol. 153v-159r)",
+            "scan_license": BML_LICENSE,
+            "scan_manuscript": ("Florence, Biblioteca Medicea Laurenziana, Plut. 32.9 (Aeschylus siglum M; Medicean manuscript), parchment, "
+                                "library dating 901-1000; Prometheus Bound fol. 147v-159r, followed by the Eumenides"),
+            "scan_mapping": ("Own visual check: first and last verse of every page from fol. 154r to 159r (and 526 on fol. 153v) read on "
+                             "contrast-enhanced crops of the IIIF images and identified in Smyth's Greek, each page's last verse checked "
+                             "against the next page's first (words recorded in each scan_note)"),
+            "scan_mapping_urls": [MANIFEST, "https://tecabml.contentdm.oclc.org/digital/collection/plutei/id/711140"] + [BML_VIEW + p[1] for p in PAGES_526],
+            "scan_local_paths": [f"{KEY}/{files[p[0]].name}" for p in PAGES_526],
+            "original_text_source": f"Herbert Weir Smyth, Aeschylus I (Loeb Classical Library; London: Heinemann / New York: Putnam, 1922), Perseus canonical-greekLit tlg0085.tlg003.perseus-grc2 ({GREEK_URL})",
+            "original_text_license": "edition public domain; Perseus digital text CC BY-SA 4.0",
+            "translation_source": (f"Herbert Weir Smyth, Aeschylus I (Loeb Classical Library; London: Heinemann / New York: Putnam, 1922), "
+                                   f"pp. 263-315; scan at {SMYTH_ITEM} (1922 printing), checked against the 1930 reprint "
+                                   "https://archive.org/details/aeschylusvolumei0001herb; transcription data/sources/aeschylus-prometheus/smyth1922_pv_526-1093.txt"),
+            "translation_license": "public domain in the US (published 1922)",
+            "translator": "H. W. Smyth (1922)",
+            "verified_date": TODAY,
+        },
+    }
+    (PUB_DIR / f"{tid}.json").write_text(json.dumps(entry, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"wrote {tid} ({len(sections)} sections)")
+    return {
+        "id": tid, "slug": tid, "order": 3, "title": title, "author_id": "aeschylus",
+        "language": "Greek", "era": "Classical", "tradition": "greek", "category": "literature",
+        "date_approx": "5th century BCE (composition); manuscript 10th century", "century": -5,
+        "source": entry["source"], "description": desc,
+        "themes": ["aeschylus", "prometheus", "prometheus-bound", "io", "hermes", "zeus", "heracles", "prophecy", "fate",
+                   "tragedy", "greek", "verified"],
+        "is_first_translation": False, "status": "published",
+        "scans": {"pages": [{"file": f"{KEY}/{files[p[0]].name}", "caption": f"Laur. Plut. 32.9 fol. {p[0]}"} for p in PAGES_526]},
+    }
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true")
@@ -431,7 +612,7 @@ def main():
         "in one column of verse with ancient commentary (scholia) in the margins. Each section below is one speech or one part of a speech; "
         "the page or pages listed for it were identified by reading the first and last verse of each page on the images. "
         "The Greek is Smyth's edition (1922), not a transcription of the manuscript. The English is Smyth's Loeb translation of the same year. "
-        "Lines 1-435 are the preceding entry; lines 526-1093 are not yet included.</p>"
+        "Lines 1-435 are the preceding entry and lines 526-1093 the following one.</p>"
     )
     entry = {
         "id": tid, "slug": tid, "title": title,
@@ -487,10 +668,10 @@ def main():
             "original_lang_label": "Greek · Smyth",
             "original_lang_code": "grc",
             "edition_label": "",
-            "search_terms": "aeschylus prometheus bound hephaestus oceanus titans atlas typhon arts of mankind fire numbers letters writing stars medicine divination metals necessity fates medicean laurentianus",
-            "description": "Prometheus Bound, lines 1-525 (the opening, the chorus and Oceanus, and Prometheus' speech on the arts he gave to mankind), page by page on the 10th-century Medicean manuscript of Aeschylus.",
+            "search_terms": "aeschylus prometheus bound io hermes epaphus heracles hephaestus oceanus titans atlas typhon arts of mankind fire numbers letters writing stars medicine divination metals necessity fates medicean laurentianus",
+            "description": "Aeschylus' Prometheus Bound complete (lines 1-1093) in three parts, page by page on the 10th-century Medicean manuscript of Aeschylus, with Smyth's Greek and his 1922 English.",
         },
-        "texts": [build_1_435(grc, args.force), row],
+        "texts": [build_1_435(grc, args.force), row, build_526(grc, args.force)],
     }
     COLL.write_text(json.dumps(coll, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"wrote {tid} ({len(sections)} sections)")
