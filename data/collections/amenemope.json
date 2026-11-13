@@ -1,0 +1,66 @@
+{
+  "collection": {
+    "key": "amenemope",
+    "prefix": "verified-amenemope-",
+    "label": "Instruction of Amenemope",
+    "group": "Egypt",
+    "date_sort": -650,
+    "author_name": "Amenemope son of Kanakht (papyrus BM EA 10474)",
+    "source_url": "https://www.britishmuseum.org/collection/object/Y_EA10474-2",
+    "critical_edition": "Thesaurus Linguae Aegyptiae, ed. Peter Dils (2018 data, AED-TEI)",
+    "translator_name": "E. A. Wallis Budge (1924)",
+    "original_lang_label": "Egyptian · TLA transliteration",
+    "original_lang_code": "egy",
+    "edition_label": "",
+    "search_terms": "amenemope amenemopet amenophis instruction teaching wisdom proverbs british museum 10474 kanakht hot-headed man glutton",
+    "description": "The Instruction of Amenemope, the Egyptian wisdom book with close parallels in Proverbs: pages 11-14 (chapters 9-11) of the British Museum papyrus, on the photograph of the papyrus, with the TLA transliteration and Budge's 1924 English."
+  },
+  "texts": [
+    {
+      "id": "verified-amenemope-pages-11-14",
+      "slug": "verified-amenemope-pages-11-14",
+      "order": 1,
+      "title": "Instruction of Amenemope: pages 11-14 (chapters 9-11)",
+      "author_id": "amenemope-son-of-kanakht",
+      "language": "Egyptian",
+      "era": "Ancient Near East",
+      "tradition": "egyptian",
+      "category": "literature",
+      "date_approx": "copy c. 650 BCE (papyrus BM EA 10474); composed in the late New Kingdom",
+      "century": -7,
+      "source": "Papyrus British Museum EA 10474, frame 4 (British Museum photograph via Wikimedia Commons) + TLA transliteration (AED-TEI, CC BY-SA 4.0) + E. A. W. Budge, The Teaching of Amen-em-apt (1924)",
+      "description": "Pages 11-14 of the British Museum papyrus of the Instruction of Amenemope, chapters 9-11, on a photograph of the papyrus, with the TLA transliteration and Budge's 1924 line-by-line English.",
+      "themes": [
+        "amenemope",
+        "wisdom",
+        "instruction",
+        "proverbs",
+        "egypt",
+        "papyrus",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "amenemope/bm-ea10474-frame4-pages-11-14.jpg",
+            "caption": "BM EA 10474, frame 4: pages 14, 13, 12, 11 (left to right)"
+          }
+        ]
+      }
+    }
+  ],
+  "authors": [
+    {
+      "id": "amenemope-son-of-kanakht",
+      "name": "Amenemope son of Kanakht",
+      "dates": "late New Kingdom (named author of the Instruction)",
+      "century": -12,
+      "era": "Ancient Near East",
+      "tradition": "egyptian",
+      "language": "Egyptian",
+      "bio": "Egyptian scribe and official of Akhmim (Panopolis), named as the author of the Instruction of Amenemope."
+    }
+  ]
+}

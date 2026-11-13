@@ -41,6 +41,9 @@ BOOKS = [  # key, display name, aliases used in ids/titles
     ("1john", "1 John", ["1john"]), ("2john", "2 John", ["2john"]), ("3john", "3 John", ["3john"]),
     ("jude", "Jude", ["jude"]), ("rev", "Revelation", ["rev", "revelation"]),
     ("isa", "Isaiah", ["isa", "isaiah"]),
+    ("gen", "Genesis", ["gen", "genesis"]), ("exod", "Exodus", ["exod", "exodus"]), ("lev", "Leviticus", ["lev", "leviticus"]),
+    ("num", "Numbers", ["num", "numbers"]), ("deut", "Deuteronomy", ["deut", "deuteronomy"]), ("josh", "Joshua", ["josh", "joshua"]),
+    ("judg", "Judges", ["judg", "judges"]), ("ruth", "Ruth", ["ruth"]),
 ]
 ALIAS = {a: k for k, _, al in BOOKS for a in al}
 NAME = {k: n for k, n, _ in BOOKS}
@@ -51,7 +54,8 @@ WITNESS_PREFIXES = [
     ("verified-p75-", "P75", 200), ("verified-p72-", "P72", 300), ("verified-1qisaa-", "Great Isaiah Scroll", -125),
     ("verified-vaticanus-", "Codex Vaticanus", 325), ("verified-sinaiticus-", "Codex Sinaiticus", 350),
     ("verified-bezae-", "Codex Bezae", 400), ("verified-washingtonianus-", "Codex Washingtonianus", 410),
-    ("verified-alexandrinus-", "Codex Alexandrinus", 420), ("verified-leningrad-", "Leningrad Codex", 1008),
+    ("verified-alexandrinus-", "Codex Alexandrinus", 420), ("verified-lxx-alexandrinus-", "Codex Alexandrinus (Septuagint)", 420),
+    ("verified-leningrad-", "Leningrad Codex", 1008),
 ]
 SUP = re.compile(r"<sup>\s*([0-9]+(?::[0-9]+)?)\s*</sup>")
 
@@ -81,7 +85,7 @@ def split_verses(h, chapter):
 
 def book_chapter_of(tid, title):
     """(book key, first chapter) for an entry, or None."""
-    m = re.match(r"verified-[a-z0-9]+-([a-z0-9]+)-(\d+)$", tid)
+    m = re.match(r"verified-.+-([a-z0-9]+)-(\d+)$", tid)
     if m and m.group(1) in ALIAS:
         return ALIAS[m.group(1)], int(m.group(2))
     m = re.search(r"\b(\d?\s?[A-Z][a-z]+)\s(\d+):\d+", title or "")
@@ -108,6 +112,8 @@ def main():
             bc = book_chapter_of(tid, d.get("title", ""))
             if not bc:
                 continue
+            if prefix == "verified-lxx-alexandrinus-" and "Numbering:" in d.get("introduction", ""):
+                continue  # verse numbers differ from the Hebrew; a verse-number table would mislead
             book, ch0 = bc
             lang[wname] = "hbo" if prefix in ("verified-leningrad-", "verified-1qisaa-") else "grc"
             ch_o = ch_e = ch0
@@ -122,7 +128,8 @@ def main():
                     data[(book, c)][wname][v] = (t, s.get("scan_pages") or [], s.get("section"), tid)
                     entries[(book, c)][wname].add(tid)
                 for c, v, t in ev:
-                    kjv[(book, c)].setdefault(v, t)  # every Bible witness here uses the KJV
+                    if prefix != "verified-lxx-alexandrinus-":  # Brenton, not the KJV
+                        kjv[(book, c)].setdefault(v, t)
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.html"):
         old.unlink()

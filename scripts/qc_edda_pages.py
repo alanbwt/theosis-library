@@ -44,6 +44,20 @@ A stanza that runs onto the next page lists both pages. Where one Thorpe
 paragraph covers parts of stanzas on two pages, the section is widened so the
 English and Old Norse stay together, and both pages are listed.
 
+Diplomatic text (QC 2026-11-12, upgrade in progress)
+---------------------------------------------------
+6. Wimmer and Jonsson's diplomatic text of each manuscript page, transcribed by
+   hand from the archive.org page images and proofread line by line
+   (data/sources/qc-legacy/edda/wj1891_diplomatic.json; conventions listed in
+   that file). Editorial markers {poem n} in the transcription mark where
+   stanza n of Gudni Jonsson's numbering begins. For a poem whose pages are all
+   transcribed (DIPL_POEMS), original_text is the diplomatic text of the
+   section's stanzas in manuscript order, with the manuscript's line breaks
+   (<br>) and page breaks (‖), and Gudni Jonsson's normalized text moves to
+   edition_text. Done so far: pages 1-16 (Voluspa, Havamal, Vafthrudnismal). The
+   other poems keep the normalized text as original_text until their pages are
+   transcribed.
+
 Run from the repo root:  python3 scripts/qc_edda_pages.py [--dry-run] [poem ...]
 Re-runnable: rebuilds the entries from the cached sources every time.
 """
@@ -130,8 +144,11 @@ POEMS = {
         title="Völuspá", hk="V%C3%B6lusp%C3%A1", thorpe="VÖLUSPÂ. THE VALA'S PROPHECY.",
         pages=[(1, 1, 16), (2, 17, 30), (3, 31, 46), (4, 47, 64), (5, 65, 66)],
         cont={16: "meðan öld lifir", 30: "Nú eru talðar", 46: "hátt blæss Heimdallr", 64: "dróttir byggja"},
-        text_note={15: "In stanza 15 the edition's names Dóri, Óri, Dúfr, Andvari are not in Codex Regius; on fol. 1r the list runs Draupnir, Dolgþrasir, Hár, Haugspori, Hlévangr, Glói, Skirvir, Virvir, Skafiðr, Ái (Wimmer and Jónsson 1891 page 1)."},
+        text_note={15: "In stanza 15 the edition's names Dóri, Óri, Dúfr, Andvari are not in Codex Regius; on fol. 1r the list runs Draupnir, Dolgþrasir, Hár, Haugspori, Hlévangr, Glói, Skirvir, Virvir, Skafiðr, Ái (Wimmer and Jónsson 1891 page 1).",
+                   32: "The last word of stanza 31, mistilteinn, is divided in the manuscript: 'mıſtılt' ends line 3 of fol. 2r and 'eıɴ' is written at the end of line 4, after a reference sign, inside stanza 32; the diplomatic text shows it where it stands.",
+                   66: "On fol. 3r the last words of Völuspá (naı nv mvn hon ſeycqvaz) are written at the end of line 4, after the opening words of Hávamál and its title; the diplomatic text gives them after the rest of stanza 66."},
         not_in_r={65: "Stanza 65 (Þá kemr inn ríki) is not in Codex Regius: on fol. 3r stanza 64 is followed directly by stanza 66. Guðni Jónsson's text takes it from Hauksbók (AM 544 4to); fol. 3r is linked because that is where the stanza would stand.",
+                  34: "Stanza 34 (Þá kná Váli vígbönd snúa) is not in Codex Regius: on fol. 2r stanza 33, ending 'v. e. e. e. h.', is followed directly by stanza 35 (Hapt sa hon liggja), Wimmer and Jónsson 1891 page 3, line 8. Guðni Jónsson's text takes it from Hauksbók.",
                   54: "Stanza 54 (the Garmr refrain) is not written at this point in Codex Regius: on fol. 2v stanza 53 is followed directly by stanza 55. Guðni Jónsson repeats the refrain here after Hauksbók."},
         order_note={tuple(range(47, 65)): "On fol. 2v the manuscript order is 47, refrain (abbreviated 'Geyr nú g.'), 50, 51, 48, 52, 53, 55, 56, 57, refrain ('Geyr n.'), 59-64; the edition moves stanza 48 and writes the refrain out in full as stanzas 49 and 58."},
     ),
@@ -142,10 +159,17 @@ POEMS = {
         cont={15: "glaðr ok reifr", 31: "glissir", 50: "er stendr þorpi á", 69: "sumr er af sonum sæll",
               88: "trúi engi maðr", 104: "nú em ek aftr of kominn", 123: "góðs laun of geta",
               142: "stinna stafi", 161: "gaman"},
+        order_note={(62, 63): "On fol. 4v stanza 63 (Fregna ok segja) is written before stanza 62 (Snapir ok gnapir), Wimmer and Jónsson 1891 page 8, lines 22-23; the edition reverses the two (Thorpe keeps the manuscript order)."},
+        text_note={164: "The last words of Hávamál (heilir þeirs hlýddu) are written on fol. 7v after the opening words of Vafþrúðnismál and its title, Wimmer and Jónsson 1891 page 14, line 9; the diplomatic text gives them at the end of stanza 164."},
     ),
     "vafthrudnismal": dict(
         title="Vafþrúðnismál", hk="Vaf%C3%BEr%C3%BA%C3%B0nism%C3%A1l", thorpe="THE LAY OF VAFTHRUDNIR.",
         pages=[(14, 1, 14), (15, 15, 37), (16, 38, 55)], cont={},
+        text_note={
+            39: "The last syllable of stanza 39 (vanom) is written at the end of the next line, after stanza 40 and a reference sign (Wimmer and Jónsson 1891 page 16, line 5); the diplomatic text shows it where it stands.",
+            41: "On fol. 8r the answer to stanza 40 is written from 'Val þeir kjósa' on; the first lines of stanza 41 in the edition (Allir einherjar ...) are not written there (Wimmer and Jónsson 1891 page 16, line 6).",
+            55: "The last words of stanza 55 (vísastr vera) are written on fol. 8r after the opening words of the prose before Grímnismál and its title (Wimmer and Jónsson 1891 page 16, lines 30-31); the prose is not included here.",
+        },
     ),
     "grimnismal": dict(
         title="Grímnismál", hk="Gr%C3%ADmnism%C3%A1l", thorpe="THE LAY OF GRIMNIR.",
@@ -319,6 +343,71 @@ def thorpe(head):
     return out
 
 
+# ---------------------------------------------------------------- diplomatic text
+DIPL_FILE = SRC / "wj1891_diplomatic.json"
+_DIPL = None
+
+
+def dipl_data():
+    global _DIPL
+    if _DIPL is None:
+        _DIPL = json.loads(DIPL_FILE.read_text(encoding="utf-8")) if DIPL_FILE.exists() else {"pages": {}}
+    return _DIPL
+
+
+def dipl_poems():
+    """Poems whose manuscript pages are all transcribed."""
+    have = {int(p) for p in dipl_data()["pages"]}
+    return {k for k, c in POEMS.items() if all(p in have for p, _, _ in c["pages"])}
+
+
+def _inline(s):
+    s = htmlmod.escape(s, quote=False)
+    s = re.sub(r"_([^_]+)_", r"<em>\1</em>", s)
+    return re.sub(r"\*([^*]+)\*", r"<strong>\1</strong>", s)
+
+
+def dipl_fragments(key):
+    """{stanza: [(page, line_no, html_text)]} for one poem; dict order = manuscript order."""
+    frags, cur = {}, None
+    for p in sorted(int(x) for x in dipl_data()["pages"]):
+        for ln, line in enumerate(dipl_data()["pages"][str(p)]["lines"], start=1):
+            parts = re.split(r"\{(\w+) (\d+)\+?\}", line)
+            for i in range(0, len(parts), 3):
+                chunk = parts[i].strip()
+                if chunk and cur and cur[0] == key:
+                    frags.setdefault(cur[1], []).append((p, ln, _inline(chunk)))
+                if i + 1 < len(parts):
+                    cur = (parts[i + 1], int(parts[i + 2]))
+    return frags
+
+
+def dipl_html(key, g):
+    """Diplomatic text of the stanzas in g, in manuscript order, or None."""
+    frags = dipl_fragments(key)
+    out = []
+    for n in [n for n in frags if n in g]:
+        s, prev = f"<sup>{n}</sup>", None
+        for (p, ln, txt) in frags[n]:
+            if prev is not None:
+                s += "<br>\u2016 " if p != prev else "<br>"
+            s += txt
+            prev = p
+        out.append(s)
+    return " ".join(out) if out else None
+
+
+def dipl_lines(key, g):
+    """'page p, lines a-b' references for the stanzas in g."""
+    frags = dipl_fragments(key)
+    by_page = {}
+    for n in g:
+        for (p, ln, _) in frags.get(n, []):
+            by_page.setdefault(p, []).append(ln)
+    return "; ".join(f"page {p}, lines {min(v)}-{max(v)}" if min(v) != max(v) else f"page {p}, line {v[0]}"
+                     for p, v in sorted(by_page.items()))
+
+
 # ---------------------------------------------------------------- build
 def build(key):
     cfg = POEMS[key]
@@ -426,14 +515,24 @@ def build(key):
                 note += (f" Stanzas {bl[0]}-{bl[-1]} are kept together in this section because Thorpe's English for them "
                          f"runs across the stanza breaks, so this section lists both pages.")
         fol = f"fol. {folio(ps[0])}" + (f"-{folio(ps[-1])}" if len(ps) > 1 else "")
-        sections.append({
+        sec = {
             "section": ref,
             "original_ref": f"{title} st. {ref} (GKS 2365 4to, {fol})",
             "original_text": orig,
             "text": " ".join(etxt),
             "scan_pages": [image(p) for p in ps],
             "scan_note": note,
-        })
+        }
+        if key in dipl_poems():
+            dh = dipl_html(key, g)
+            assert dh, (key, g)
+            sec["original_text"] = dh
+            sec["edition_text"] = orig
+            sec["original_ref"] += f"; Wimmer and Jónsson 1891 {dipl_lines(key, g)}"
+            sec["scan_note"] += (" Diplomatic text: Wimmer and Jónsson 1891, " + dipl_lines(key, g) + ", transcribed from their page "
+                                 "images and proofread line by line; they print each manuscript page line for line beside its "
+                                 "phototype, so the line breaks shown are the manuscript's.")
+        sections.append(sec)
         for p in ps:
             if p not in all_pages:
                 all_pages.append(p)
@@ -514,12 +613,32 @@ def write(key, dry):
         "verified_date": TODAY,
     })
     v.pop("scan_folios_note", None)
+    dipl = key in dipl_poems()
+    if dipl:
+        leaves = [dipl_data()["pages"][str(p)]["leaf"] for p in pages]
+        v.update({
+            "original_text_source": ("Ludv. F. A. Wimmer and Finnur Jónsson, Håndskriftet Nr. 2365 4to gl. kgl. samling (Codex regius af "
+                                     "den ældre Edda) i fototypisk og diplomatisk gengivelse (København 1891), diplomatic text, pages "
+                                     f"{pages[0]}-{pages[-1]}, transcribed by hand from the page images of {WJ_URL} (leaves "
+                                     f"{', '.join(leaves)}) and proofread line by line (data/sources/qc-legacy/edda/wj1891_diplomatic.json)"),
+            "original_text_license": "public domain (published 1891; Wimmer died 1920, Finnur Jónsson died 1934)",
+            "edition_text_source": f"Guðni Jónsson (ed.), Eddukvæði (Sæmundar-Edda), normalized text as transcribed on heimskringla.no, https://heimskringla.no/wiki/{cfg['hk']}",
+            "edition_text_license": "heimskringla.no gives no licence on the page; not verified as public domain (the editor, Guðni Jónsson, died in 1974).",
+            "original_text_conventions": dipl_data().get("conventions", {}),
+        })
     d["verification"] = v
     d["translation"] = sections
     d["source"] = "Codex Regius (GKS 2365 4to) page images via handrit.is + Guðni Jónsson's Old Norse via heimskringla.no + Thorpe (1866) English"
     d["description"] = (f"{title}, from the Poetic Edda in Codex Regius (GKS 2365 4to, c. 1270), {fol}. Each section links the "
                         f"manuscript page that carries its stanzas. Old Norse from Guðni Jónsson's edition (heimskringla.no); "
                         f"English by Benjamin Thorpe (1866, public domain).")
+    if dipl:
+        d["language"] = "Old Norse (diplomatic and normalized) / English"
+        d["source"] = ("Codex Regius (GKS 2365 4to) page images via handrit.is + Wimmer and Jónsson's 1891 diplomatic text + "
+                       "Guðni Jónsson's normalized Old Norse via heimskringla.no + Thorpe (1866) English")
+        d["description"] = (f"{title}, from the Poetic Edda in Codex Regius (GKS 2365 4to, c. 1270), {fol}. Each section links the "
+                            f"manuscript page that carries its stanzas, with the letter-by-letter text of the manuscript (Wimmer and "
+                            f"Jónsson 1891), Guðni Jónsson's normalized text and Benjamin Thorpe's English (1866).")
     notes = []
     if key in CONC_NOTES:
         notes.append(CONC_NOTES[key])
@@ -547,6 +666,20 @@ def write(key, dry):
         f"follows modern editions where they rearrange stanzas. The English is Benjamin Thorpe's 1866 translation (public domain). The "
         f"prose passages of the manuscript are not included.</p>" + extra
     )
+    if dipl:
+        d["introduction"] = d["introduction"].replace(
+            d["introduction"][d["introduction"].index("<p><strong>Texts:</strong>"):d["introduction"].index("</p>", d["introduction"].index("<p><strong>Texts:</strong>")) + 4],
+            "<p><strong>Texts:</strong> the first Old Norse text is the manuscript's own text, letter by letter, from the diplomatic "
+            "transcription of Wimmer and Finnur Jónsson (1891), which prints each page line for line: line breaks are the manuscript's, "
+            "‖ marks a new page, letters in italics are supplied where the scribe abbreviated, and special letters are kept (ſ long s, "
+            "ꝛ round r, ꝼ insular f, ı dotless i, ꜹ the av ligature, ǫ and ę with hooks, ᛘ the rune for maðr, small capitals for the "
+            "scribe's small capitals). The manuscript writes the poem as continuous lines without stanza breaks; the stanza numbers "
+            "(Guðni Jónsson's) are inserted where each stanza begins and do not appear in the manuscript. Letters with a dot below are "
+            "marked for deletion in the manuscript; letters between ⸌ and ⸍ are written above the line, and ⟨marg. ...⟩ gives what "
+            "Wimmer and Jónsson print in the margin (corrections, and in Vafþrúðnismál the speaker marks o, v, q). The second text is Guðni "
+            "Jónsson's normalized edition (via heimskringla.no), a reading text in modern spelling; in places it adds words or lines from "
+            "other manuscripts and follows modern editions where they rearrange stanzas. The English is Benjamin Thorpe's 1866 "
+            "translation (public domain).</p>")
     if dry:
         print(key, len(sections), "sections, pages", [folio(p) for p in pages])
         return

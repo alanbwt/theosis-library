@@ -1,0 +1,69 @@
+{
+  "collection": {
+    "key": "shipwrecked-sailor",
+    "prefix": "verified-shipwrecked-sailor-",
+    "label": "Tale of the Shipwrecked Sailor",
+    "group": "Egypt",
+    "date_sort": -1900,
+    "author_name": "Papyrus Hermitage 1115 (12th Dynasty, c. 1990-1800 BCE)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pap_1115_24_36.jpg",
+    "critical_edition": "Thesaurus Linguae Aegyptiae, ed. P. Dils and H. Felber (2018 data, AED-TEI)",
+    "translator_name": "W. M. Flinders Petrie (1899)",
+    "original_lang_label": "Egyptian · TLA transliteration",
+    "original_lang_code": "egy",
+    "edition_label": "Hieroglyphic transcription (TLA, Unicode)",
+    "search_terms": "shipwrecked sailor hermitage 1115 serpent island punt middle kingdom tale golenischeff",
+    "description": "The Tale of the Shipwrecked Sailor, papyrus Hermitage 1115: lines 24-50 (the voyage and the wreck) on two photographs of the papyrus, with the TLA transliteration and hieroglyphs and Petrie's English."
+  },
+  "texts": [
+    {
+      "id": "verified-shipwrecked-sailor-lines-24-50",
+      "slug": "verified-shipwrecked-sailor-lines-24-50",
+      "order": 1,
+      "title": "Tale of the Shipwrecked Sailor: lines 24-50 (the shipwreck)",
+      "author_id": "phermitage-1115",
+      "language": "Egyptian",
+      "era": "Ancient Near East",
+      "tradition": "egyptian",
+      "category": "literature",
+      "date_approx": "c. 1990-1800 BCE (12th Dynasty)",
+      "century": -19,
+      "source": "Papyrus Hermitage 1115 (photographs on Wikimedia Commons, CC BY-SA 4.0) + TLA transliteration and hieroglyphs (AED-TEI, CC BY-SA 4.0) + W. M. F. Petrie, Egyptian Tales I (1895/1899)",
+      "description": "The voyage and shipwreck from the Tale of the Shipwrecked Sailor, lines 24-50 of papyrus Hermitage 1115, on photographs of the papyrus with the TLA text and Petrie's English.",
+      "themes": [
+        "shipwrecked-sailor",
+        "middle-kingdom",
+        "tale",
+        "egypt",
+        "papyrus",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shipwrecked-sailor/phermitage-1115-lines-24-36.jpg",
+            "caption": "pHermitage 1115, lines 24-36"
+          },
+          {
+            "file": "shipwrecked-sailor/phermitage-1115-lines-37-50.jpg",
+            "caption": "pHermitage 1115, lines 37-50"
+          }
+        ]
+      }
+    }
+  ],
+  "authors": [
+    {
+      "id": "phermitage-1115",
+      "name": "Papyrus Hermitage 1115",
+      "dates": "12th Dynasty (c. 1990-1800 BCE)",
+      "century": -19,
+      "era": "Ancient Near East",
+      "tradition": "egyptian",
+      "language": "Egyptian",
+      "bio": "Middle Kingdom hieratic papyrus in the State Hermitage Museum, the only copy of the Tale of the Shipwrecked Sailor."
+    }
+  ]
+}

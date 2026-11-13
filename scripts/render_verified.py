@@ -298,6 +298,10 @@ def main():
                     original_lang_label = f"Greek · {nm} transcription (IGNTP)"
                     critical_edition = f"{nm} transcription, IGNTP (CC BY 4.0); Tischendorf 8th edition for comparison"
                 break
+        if tid.startswith("verified-edda-") and "Wimmer" in pub.get("verification", {}).get("original_text_source", ""):
+            original_lang_label = "Old Norse · Codex Regius diplomatic text (Wimmer & Jónsson 1891)"
+            critical_edition = "Diplomatic text of Codex Regius, Wimmer and Finnur Jónsson 1891; normalized text (Guðni Jónsson) for comparison"
+            edition_label = "Normalized text (Guðni Jónsson)"
         translator_name = pub.get("verification", {}).get("translator") or translator_name
         html = template.render(
             title=pub.get("title", meta.get("title", tid)),
