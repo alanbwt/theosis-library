@@ -1,0 +1,73 @@
+{
+  "collection": {
+    "key": "gospel-of-mary",
+    "prefix": "verified-gospel-of-mary-",
+    "label": "Gospel of Mary (Berlin Codex)",
+    "group": "Early Christian",
+    "date_sort": 160,
+    "author_name": "Gospel of Mary (Berlin Codex, 4th-5th c.)",
+    "source_url": "https://berlpap.smb.museum/17878/",
+    "critical_edition": "Coptic transcription from Marcion (Milan Konvicka; printed edition not named)",
+    "translator_name": "Mark M. Mattison (public domain)",
+    "original_lang_label": "Coptic · Marcion transcription",
+    "original_lang_code": "cop",
+    "edition_label": "",
+    "search_terms": "gospel of mary magdalene berlin codex papyrus berolinensis 8502 akhmim coptic levi peter andrew",
+    "description": "The Gospel of Mary, a 2nd-century Christian dialogue in which Mary Magdalene recounts a vision, in the Coptic of the Berlin Codex (4th-5th century): its last three pages (17-19), each linked to the museum's photograph."
+  },
+  "texts": [
+    {
+      "id": "verified-gospel-of-mary-pages-17-19",
+      "slug": "verified-gospel-of-mary-pages-17-19",
+      "order": 1,
+      "title": "Gospel of Mary, pages 17-19 (Berlin Codex, Papyrus Berolinensis 8502)",
+      "author_id": "gospel-of-mary",
+      "language": "Coptic",
+      "era": "Apostolic",
+      "tradition": "gnostic",
+      "category": "sacred-text",
+      "date_approx": "composed 2nd c. AD (Greek); Coptic copy 4th-5th c. (Berlin Codex)",
+      "century": 2,
+      "source": "Berlin Codex page photographs (Staatliche Museen zu Berlin, CC BY-SA 4.0, via Wikimedia Commons) + Coptic transcription from Marcion (Milan Konvicka) + English by Mark M. Mattison (public domain)",
+      "description": "The end of the Gospel of Mary (Berlin Codex pages 17-19): Mary's vision, the disciples' dispute and Levi's defence of Mary, in Coptic line by line with the page photographs and a public domain English translation.",
+      "themes": [
+        "gospel-of-mary",
+        "mary-magdalene",
+        "berlin-codex",
+        "coptic",
+        "gnostic",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "gospel-of-mary/bg8502-p17.jpg",
+            "caption": "Berlin Codex (P. 8502), page 17"
+          },
+          {
+            "file": "gospel-of-mary/bg8502-p18.jpg",
+            "caption": "Berlin Codex (P. 8502), page 18"
+          },
+          {
+            "file": "gospel-of-mary/bg8502-p19.jpg",
+            "caption": "Berlin Codex (P. 8502), page 19"
+          }
+        ]
+      }
+    }
+  ],
+  "authors": [
+    {
+      "id": "gospel-of-mary",
+      "name": "Gospel of Mary",
+      "dates": "2nd c. AD (composition)",
+      "century": 2,
+      "era": "Apostolic",
+      "tradition": "gnostic",
+      "language": "Coptic",
+      "bio": "Anonymous 2nd-century Christian dialogue centred on Mary Magdalene; extant in Coptic (Berlin Codex) and two Greek fragments."
+    }
+  ]
+}
