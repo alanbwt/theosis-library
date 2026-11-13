@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-import_shijing.py - Book of Odes (Shijing): Airs of the States Books 1-4 and the Major Odes (Daya) on the founding of Zhou,
+import_shijing.py - Book of Odes (Shijing): Airs of the States (all 160 odes) and the Major Odes (Daya) on the founding of Zhou,
 on a Keicho-era print.
 
 Eight odes of the Daya that tell the rise of the Zhou house (Mao 235 文王, 236 大明, 237 緜, 240 思齊, 241 皇矣,
@@ -21,8 +21,8 @@ Chain of evidence:
               Wikisource transcription (Page:Sacred Books of the East - Volume 3.djvu/411-433); footnotes and the
               editors' reconstructions (text supplied from another edition) are left out. Public domain.
 
-Airs of the States (國風), Books 1-4 (周南, 召南, 邶風, 鄘風; Mao 1-54), one entry per ode, orders 1-54:
-  1. SCAN     the same print, vol. [1] (info:ndljp/pid/2544551), canvases 17L-40R; page boxes in
+Airs of the States (國風), all 15 books (Mao 1-160), one entry per ode, orders 1-160:
+  1. SCAN     the same print, vol. [1] (info:ndljp/pid/2544551), canvases 17L-86L; page boxes in
               data/sources/shijing/ndl-vol1/page-crops.json (fold from the scanner's centre strip).
   2. MAPPING  every stanza opens a column; the column openings were read on the images
               (data/sources/shijing/ndl-vol1/column-heads.tsv) and are matched to the stanzas one by one (asserted).
@@ -296,7 +296,7 @@ SRC1 = SRC + "ndl-vol1/"
 EN1871 = SRC + "legge1871/guofeng-en.txt"
 IA_1871 = "https://archive.org/details/chineseclassics41legg_0"
 GF_BOOKS = {1: ("周南", "Zhou nan", "the South of Zhou"), 2: ("召南", "Shao nan", "the South of Shao"),
-            3: ("邶風", "Bei feng", "the Airs of Bei"), 4: ("鄘風", "Yong feng", "the Airs of Yong")}
+            3: ("邶風", "Bei feng", "the Airs of Bei"), 4: ("鄘風", "Yong feng", "the Airs of Yong"), 5: ("衛風", "Wei feng", "the Airs of Wei"), 6: ("王風", "Wang feng", "the Airs of the Royal Domain"), 7: ("鄭風", "Zheng feng", "the Airs of Zheng"), 8: ("齊風", "Qi feng", "the Airs of Qi"), 9: ("魏風", "Wei feng", "the Airs of Wei (the northern state)"), 10: ("唐風", "Tang feng", "the Airs of Tang"), 11: ("秦風", "Qin feng", "the Airs of Qin"), 12: ("陳風", "Chen feng", "the Airs of Chen"), 13: ("檜風", "Kuai feng", "the Airs of Kuai"), 14: ("曹風", "Cao feng", "the Airs of Cao"), 15: ("豳風", "Bin feng", "the Airs of Bin")}
 # Mao number -> pinyin of the title
 GF_PINYIN = {
     1: "Guan ju", 2: "Ge tan", 3: "Juan er", 4: "Jiu mu", 5: "Zhong si", 6: "Tao yao", 7: "Tu ju", 8: "Fu yi",
@@ -308,8 +308,23 @@ GF_PINYIN = {
     41: "Bei feng", 42: "Jing nü", 43: "Xin tai", 44: "Er zi cheng zhou",
     45: "Bo zhou", 46: "Qiang you ci", 47: "Junzi xie lao", 48: "Sang zhong", 49: "Chun zhi ben ben", 50: "Ding zhi fang zhong",
     51: "Di dong", 52: "Xiang shu", 53: "Gan mao", 54: "Zai chi",
+    55: "Qi yu", 56: "Kao pan", 57: "Shuo ren", 58: "Meng", 59: "Zhu gan", 60: "Wan lan", 61: "He guang", 62: "Bo xi", 63: "You hu", 64: "Mu gua",
+    65: "Shu li", 66: "Junzi yu yi", 67: "Junzi yang yang", 68: "Yang zhi shui", 69: "Zhong gu you tui", 70: "Tu yuan", 71: "Ge lei", 72: "Cai ge", 73: "Da ju", 74: "Qiu zhong you ma",
+    75: "Zi yi", 76: "Qiang zhongzi", 77: "Shu yu tian", 78: "Da shu yu tian", 79: "Qing ren", 80: "Gao qiu", 81: "Zun da lu", 82: "Nü yue ji ming", 83: "You nü tong ju", 84: "Shan you fu su", 85: "Tuo xi", 86: "Jiao tong", 87: "Qian chang", 88: "Feng", 89: "Dong men zhi shan", 90: "Feng yu", 91: "Zi jin", 92: "Yang zhi shui", 93: "Chu qi dong men", 94: "Ye you man cao", 95: "Zhen wei",
+    96: "Ji ming", 97: "Xuan", 98: "Zhu", 99: "Dong fang zhi ri", 100: "Dong fang wei ming", 101: "Nan shan", 102: "Fu tian", 103: "Lu ling", 104: "Bi gou", 105: "Zai qu", 106: "Yi jie",
+    107: "Ge ju", 108: "Fen ju ru", 109: "Yuan you tao", 110: "Zhi hu", 111: "Shi mu zhi jian", 112: "Fa tan", 113: "Shuo shu",
+    114: "Xi shuai", 115: "Shan you shu", 116: "Yang zhi shui", 117: "Jiao liao", 118: "Chou mou", 119: "Di du", 120: "Gao qiu", 121: "Bao yu", 122: "Wu yi", 123: "You di zhi du", 124: "Ge sheng", 125: "Cai ling",
+    126: "Ju lin", 127: "Si tie", 128: "Xiao rong", 129: "Jian jia", 130: "Zhong nan", 131: "Huang niao", 132: "Chen feng", 133: "Wu yi", 134: "Wei yang", 135: "Quan yu",
+    136: "Wan qiu", 137: "Dong men zhi fen", 138: "Heng men", 139: "Dong men zhi chi", 140: "Dong men zhi yang", 141: "Mu men", 142: "Fang you que chao", 143: "Yue chu", 144: "Zhu lin", 145: "Ze bei",
+    146: "Gao qiu", 147: "Su guan", 148: "Xi you chang chu", 149: "Fei feng",
+    150: "Fu you", 151: "Hou ren", 152: "Shi jiu", 153: "Xia quan",
+    154: "Qi yue", 155: "Chi xiao", 156: "Dong shan", 157: "Po fu", 158: "Fa ke", 159: "Jiu yu", 160: "Lang ba",
 }
 EQUIV += [set(s) for s in ["穠襛", "汙污"]]
+# Wikisource readings replaced by the received reading that the print shows (checked on the image)
+GF_READINGS = {
+    "大叔于田": [("大叔于田，", "叔于田，", 3)],     # print 51R col 4, 51L cols 3, 6: 叔于田乘 (the received Mao text has no 大)
+}
 GF_REVS = json.load(open(SRC + "wikisource-zh/revisions.json", encoding="utf-8"))
 
 
@@ -341,13 +356,16 @@ def gf_chinese(key):
     else:
         out, on = [], False
         for l in t.split("\n"):
-            if not on and l.startswith(":") and "，" in l and not l.lstrip(":").startswith("《"):
+            if not on and l.startswith(":") and any(c in l for c in "，、？。") and not l.lstrip(":").startswith("《"):
                 on = True
             if on:
                 if l.lstrip(":").startswith("《") or l.startswith("=") or l.startswith("*"):
                     break
                 out.append(l)
         b = "\n".join(out)
+        if not b.strip():          # a page that sets the stanzas in a table, phrases separated by full-width spaces (鳲鳩)
+            ls = [l.strip() for l in t.split("\n") if "　" in l and CJK.match(l.strip()[:1] or " ")]
+            b = "\n".join(":" + l for l in ls)
         if not b.strip():          # pages without ':' lines: plain paragraphs, one stanza each
             ls = [l for l in t.split("\n") if "，" in l and not l.startswith(("=", "*", "{", "|", "[")) and "毛詩序" not in l
                   and "《" not in l]
@@ -359,6 +377,9 @@ def gf_chinese(key):
     b = re.sub(r"\{\{另\|([^|{}]*)\|[^{}]*\}\}", r"\1", b)
     b = re.sub(r"<[^>]+>", "", b)
     b = re.sub(r"【[^】]*】", "", b)            # editors' rhyme notes (【韻：…】), not part of the text
+    for x, y, cnt in GF_READINGS.get(key, []):
+        assert b.count(x) == cnt, (key, x)
+        b = b.replace(x, y)
     assert "{{" not in b and "[[" not in b, key
     blocks = []
     for blk in re.split(r"\n\s*\n", b.strip()):
@@ -525,7 +546,7 @@ def build_guofeng(order0):
                 "on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.")
         intro = (
             f"<p>{key} ({py}, Mao {mao}) is ode {o['roman']} of {bz} <em>{bpy}</em> (\"{ben}\"), the "
-            + {1: "first", 2: "second", 3: "third", 4: "fourth"}[o["book"]] + " book of the Airs of the States (國風 <em>Guofeng</em>), the 160 "
+            + {1: "first", 2: "second", 3: "third", 4: "fourth", 5: "fifth", 6: "sixth", 7: "seventh", 8: "eighth", 9: "ninth", 10: "tenth", 11: "eleventh", 12: "twelfth", 13: "thirteenth", 14: "fourteenth", 15: "fifteenth"}[o["book"]] + " book of the Airs of the States (國風 <em>Guofeng</em>), the 160 "
             "songs of the regional states that open the Book of Odes (詩經 <em>Shijing</em>). The Airs are generally dated to "
             "the Western and early Eastern Zhou (about the 10th to 7th century BCE). It has "
             f"{len(units)} stanzas"
@@ -759,7 +780,7 @@ def build():
             "edition_label": "",
             "search_terms": "shijing shi jing book of odes book of songs classic of poetry guofeng airs of the states zhou nan "
                             "shao nan bei feng yong feng guan ju daya major odes zhou king wen hou ji legge",
-            "description": "The first four books of the Airs of the States (Zhou nan, Shao nan, Bei feng and Yong feng, 54 odes) and eight Major Odes "
+            "description": "The 160 Airs of the States (Guofeng) and eight Major Odes "
                            "that tell the rise of the Zhou house, page by page on a Japanese movable-type print of the Keicho era, "
                            "with the Mao text and James Legge's English (1871 for the Airs, 1879 for the Major Odes).",
         },
