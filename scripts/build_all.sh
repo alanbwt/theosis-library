@@ -7,12 +7,15 @@ python3 scripts/sync_legacy_rows.py
 python3 scripts/build_reading_order.py
 python3 scripts/build_compare.py
 python3 scripts/render_verified.py
+python3 scripts/build_atlas.py        # covers, map, atlas + timeline pages, site/data/atlas.json
+python3 scripts/build_og.py           # share image
 python3 scripts/build_index.py        # library shelves + collection pages
 python3 scripts/build_home.py
 [ -f data/paths.json ] && python3 scripts/build_paths.py
 python3 scripts/build_search.py
 python3 scripts/build_quotes.py
 python3 scripts/build_sitemap.py
+python3 scripts/apply_chrome.py       # one header and footer on every page
 python3 scripts/check_collection.py --all
 python3 scripts/validate_strict.py
 python3 scripts/audit_sections.py

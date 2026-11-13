@@ -19,6 +19,8 @@ def build():
     urls = [
         (f"{BASE_URL}/", today, "1.0"),
         (f"{BASE_URL}/library/", today, "0.9"),
+        (f"{BASE_URL}/atlas/", today, "0.9"),
+        (f"{BASE_URL}/timeline/", today, "0.9"),
         (f"{BASE_URL}/paths/", today, "0.8"),
         (f"{BASE_URL}/quotes/", today, "0.7"),
         (f"{BASE_URL}/sources/", today, "0.7"),

@@ -172,6 +172,27 @@ matched. Keep HTML minimal (`<p>`, `<br>`, `<sup>`, `<em>`, `<span class="lacuna
 
 `order` sets prev/next reading order inside the collection (1..N, the work's natural order).
 
+## Atlas entry — `data/atlas.json` (integrator)
+
+Every released collection needs a block under `"collections"` in `data/atlas.json`, or `scripts/build_atlas.py`
+stops the build. It drives the map, the timeline, the covers and the library facets:
+
+```json
+"<key>": {"region": "egypt", "place": "saqqara", "note": "Carved on the walls of the pyramid of Unas at Saqqara",
+          "composed": [-2350, -2350], "copy": [-2350, -2350], "medium": "stone",
+          "cover": "pyramid-texts-unas/ante-east-gable.jpg", "fit": "cover", "focus": [0.5, 0.5]}
+```
+
+- `place` is a key in `"places"` (add it with lat/lon if new). The pin marks where the text was written or
+  found, or the land it records; `note` says which, in one plain line a reader can check.
+- `region` is geographic (see `"regions"`), not the library shelf.
+- `composed` and `copy` are [from, to] years (BCE negative) for placement only; readers see the collection's
+  own `dates` text. `copy` is the date of the document photographed in the library, not the oldest copy known.
+- `medium` is one of `"media"`: clay, stone, metal, papyrus, silk, scroll, codex, folio, print.
+- `cover`, `fit` (`cover` crops, `contain` letterboxes tablets on black) and `focus` choose the cover image;
+  default is the first scan of the first entry. Check new covers on a contact sheet before release.
+- Per-entry pins (like Ashoka's edict sites) go under `"sites"`.
+
 ## Fixes live in the importer
 
 Never patch a published JSON by hand or with a one-off script that the importer does not call: the next

@@ -1,0 +1,2256 @@
+{
+ "_doc": "Curated metadata for the Atlas and Timeline. One block per collection key. place = a key in places. composed/copy = [from, to] years (BCE negative) used only to position the collection; the dates shown to readers come from the collection's own 'dates' text. note = one line saying why the pin sits where it does. medium = key in media. cover = scan path under site/assets/scans (default: first scan of the first entry); fit = cover|contain; focus = [x, y] fractions for cover crops.",
+ "regions": [
+  {
+   "key": "mesopotamia",
+   "label": "Mesopotamia",
+   "sub": "Sumer · Akkad · Babylon · Assyria",
+   "lat": 38.3,
+   "lon": 46.6,
+   "color": "#d58a4c",
+   "desc": "The land between the Tigris and the Euphrates, where writing began: Sumerian and Akkadian literature, law, kings and floods, on clay.",
+   "short": "Mesopotamia"
+  },
+  {
+   "key": "egypt",
+   "label": "Egypt",
+   "sub": "The Nile valley",
+   "lat": 24.2,
+   "lon": 27.2,
+   "color": "#5f93dc",
+   "desc": "Pyramid walls, papyri and stelae, and the Greek and Coptic books that Egypt's dry sands preserved: the oldest gospel papyri and the Nag Hammadi codices.",
+   "short": "Egypt"
+  },
+  {
+   "key": "levant",
+   "label": "Canaan & Israel",
+   "sub": "Israel · Judah · Moab · Phoenicia · Syria · Sinai",
+   "lat": 31.9,
+   "lon": 38.6,
+   "color": "#c4b85a",
+   "desc": "Inscriptions of the biblical kingdoms, the Dead Sea Scrolls, the Hebrew Bible, Codex Sinaiticus and the first churches of Syria.",
+   "short": "Israel"
+  },
+  {
+   "key": "persia",
+   "label": "Persia",
+   "sub": "The Iranian plateau",
+   "lat": 30.6,
+   "lon": 56.8,
+   "color": "#4fb6a8",
+   "desc": "The hymns of Zarathustra, the Zoroastrian law book, and Cyrus the Great's proclamation at Babylon.",
+   "short": "Persia"
+  },
+  {
+   "key": "india",
+   "label": "India",
+   "sub": "Indus · Ganges",
+   "lat": 21.8,
+   "lon": 78.4,
+   "color": "#e79d3c",
+   "desc": "The Vedas, the Upanishads, the Bhagavad Gita, the Buddha's verses, and Ashoka's edicts carved on rocks and pillars across the subcontinent.",
+   "short": "India"
+  },
+  {
+   "key": "china",
+   "label": "China",
+   "sub": "Yellow River · Yangtze",
+   "lat": 31.2,
+   "lon": 107.0,
+   "color": "#d9583f",
+   "desc": "The Book of Odes, the Classic of Changes, the Analects of Confucius, and the Daodejing on silk from a Han tomb.",
+   "short": "China"
+  },
+  {
+   "key": "greece",
+   "label": "Greece & Ionia",
+   "sub": "Aegean · Asia Minor · Magna Graecia",
+   "lat": 45.2,
+   "lon": 25.2,
+   "color": "#93b6dc",
+   "desc": "Homer, Hesiod, Herodotus, Plato and Aristotle, the Orphic gold tablets, and the ancient witnesses to Atlantis and Hyperborea.",
+   "short": "Greece"
+  },
+  {
+   "key": "rome",
+   "label": "Rome & the West",
+   "sub": "Italy · Gaul",
+   "lat": 47.2,
+   "lon": 9.0,
+   "color": "#b86fa6",
+   "desc": "Cicero, Virgil and Ovid, the Roman historians on Christ, 1 Clement from the church of Rome, and the Bible codices kept in the West.",
+   "short": "Rome"
+  },
+  {
+   "key": "arabia",
+   "label": "Arabia",
+   "sub": "The Hijaz",
+   "lat": 20.6,
+   "lon": 45.6,
+   "color": "#68b87d",
+   "desc": "One of the oldest manuscripts of the Quran, in early Hijazi script.",
+   "short": "Arabia"
+  },
+  {
+   "key": "north",
+   "label": "The North",
+   "sub": "Iceland",
+   "lat": 61.6,
+   "lon": -12.5,
+   "color": "#a9b8c8",
+   "desc": "The mythological poems of the Poetic Edda, from the making of the world to Ragnarok, in the Codex Regius.",
+   "short": "North"
+  }
+ ],
+ "places": {
+  "uruk": {
+   "name": "Uruk",
+   "lat": 31.322,
+   "lon": 45.636
+  },
+  "nippur": {
+   "name": "Nippur",
+   "lat": 32.127,
+   "lon": 45.233
+  },
+  "ur": {
+   "name": "Ur",
+   "lat": 30.962,
+   "lon": 46.103
+  },
+  "shuruppak": {
+   "name": "Shuruppak",
+   "lat": 31.776,
+   "lon": 45.511
+  },
+  "larsa": {
+   "name": "Larsa",
+   "lat": 31.285,
+   "lon": 45.853
+  },
+  "sippar": {
+   "name": "Sippar",
+   "lat": 33.059,
+   "lon": 44.252
+  },
+  "babylon": {
+   "name": "Babylon",
+   "lat": 32.536,
+   "lon": 44.421
+  },
+  "nineveh": {
+   "name": "Nineveh",
+   "lat": 36.359,
+   "lon": 43.153
+  },
+  "nimrud": {
+   "name": "Nimrud (Kalhu)",
+   "lat": 36.098,
+   "lon": 43.329
+  },
+  "saqqara": {
+   "name": "Saqqara",
+   "lat": 29.871,
+   "lon": 31.216
+  },
+  "memphis": {
+   "name": "Memphis",
+   "lat": 29.845,
+   "lon": 31.251
+  },
+  "lisht": {
+   "name": "Itjtawy (el-Lisht)",
+   "lat": 29.57,
+   "lon": 31.225
+  },
+  "giza": {
+   "name": "Giza",
+   "lat": 29.979,
+   "lon": 31.134
+  },
+  "thebes": {
+   "name": "Thebes",
+   "lat": 25.719,
+   "lon": 32.655
+  },
+  "sebennytos": {
+   "name": "Sebennytos",
+   "lat": 30.966,
+   "lon": 31.25
+  },
+  "rosetta": {
+   "name": "Rosetta (Rashid)",
+   "lat": 31.404,
+   "lon": 30.417
+  },
+  "alexandria": {
+   "name": "Alexandria",
+   "lat": 31.2,
+   "lon": 29.918
+  },
+  "nag-hammadi": {
+   "name": "Nag Hammadi",
+   "lat": 26.05,
+   "lon": 32.242
+  },
+  "dishna": {
+   "name": "Dishna",
+   "lat": 26.123,
+   "lon": 32.473
+  },
+  "akhmim": {
+   "name": "Akhmim",
+   "lat": 26.562,
+   "lon": 31.746
+  },
+  "fayum": {
+   "name": "The Fayum",
+   "lat": 29.309,
+   "lon": 30.842
+  },
+  "jerusalem": {
+   "name": "Jerusalem",
+   "lat": 31.778,
+   "lon": 35.235
+  },
+  "gezer": {
+   "name": "Gezer",
+   "lat": 31.859,
+   "lon": 34.92
+  },
+  "dhiban": {
+   "name": "Dhiban (Moab)",
+   "lat": 31.501,
+   "lon": 35.778
+  },
+  "tel-dan": {
+   "name": "Tel Dan",
+   "lat": 33.249,
+   "lon": 35.652
+  },
+  "qumran": {
+   "name": "Qumran",
+   "lat": 31.741,
+   "lon": 35.459
+  },
+  "byblos": {
+   "name": "Byblos",
+   "lat": 34.119,
+   "lon": 35.646
+  },
+  "antioch": {
+   "name": "Antioch (Syria)",
+   "lat": 36.202,
+   "lon": 36.16
+  },
+  "sinai": {
+   "name": "St Catherine's, Sinai",
+   "lat": 28.556,
+   "lon": 33.976
+  },
+  "east-iran": {
+   "name": "Eastern Iran",
+   "lat": 34.35,
+   "lon": 62.2
+  },
+  "punjab": {
+   "name": "The Punjab",
+   "lat": 31.1,
+   "lon": 74.1
+  },
+  "kurukshetra": {
+   "name": "Kurukshetra",
+   "lat": 29.969,
+   "lon": 76.878
+  },
+  "kashi": {
+   "name": "Kashi (Varanasi)",
+   "lat": 25.318,
+   "lon": 83.006
+  },
+  "rajgir": {
+   "name": "Rajagriha (Rajgir)",
+   "lat": 25.028,
+   "lon": 85.421
+  },
+  "pataliputra": {
+   "name": "Pataliputra (Patna)",
+   "lat": 25.611,
+   "lon": 85.144
+  },
+  "luoyang": {
+   "name": "Luoyang",
+   "lat": 34.619,
+   "lon": 112.454
+  },
+  "zhouyuan": {
+   "name": "Zhouyuan",
+   "lat": 34.47,
+   "lon": 107.85
+  },
+  "qufu": {
+   "name": "Qufu (Lu)",
+   "lat": 35.597,
+   "lon": 116.991
+  },
+  "mawangdui": {
+   "name": "Mawangdui (Changsha)",
+   "lat": 28.201,
+   "lon": 113.024
+  },
+  "chios": {
+   "name": "Chios",
+   "lat": 38.371,
+   "lon": 26.136
+  },
+  "ascra": {
+   "name": "Ascra (Boeotia)",
+   "lat": 38.33,
+   "lon": 23.09
+  },
+  "athens": {
+   "name": "Athens",
+   "lat": 37.972,
+   "lon": 23.726
+  },
+  "delos": {
+   "name": "Delos",
+   "lat": 37.396,
+   "lon": 25.268
+  },
+  "halicarnassus": {
+   "name": "Halicarnassus",
+   "lat": 37.038,
+   "lon": 27.424
+  },
+  "petelia": {
+   "name": "Petelia",
+   "lat": 39.25,
+   "lon": 16.95
+  },
+  "smyrna": {
+   "name": "Smyrna",
+   "lat": 38.419,
+   "lon": 27.129
+  },
+  "rome": {
+   "name": "Rome",
+   "lat": 41.893,
+   "lon": 12.483
+  },
+  "lyon": {
+   "name": "Lyon",
+   "lat": 45.764,
+   "lon": 4.836
+  },
+  "mecca": {
+   "name": "Mecca",
+   "lat": 21.423,
+   "lon": 39.826
+  },
+  "iceland": {
+   "name": "Iceland",
+   "lat": 64.6,
+   "lon": -19.5
+  }
+ },
+ "media": [
+  {
+   "key": "clay",
+   "label": "Clay",
+   "plural": "Clay tablets, prisms and cylinders",
+   "desc": "Pressed with a reed while wet, then dried or baked: the medium of Sumer, Babylon and Assyria."
+  },
+  {
+   "key": "stone",
+   "label": "Stone",
+   "plural": "Stelae, walls, rocks and pillars",
+   "desc": "Carved to last: royal stelae, pyramid walls, rock faces and pillars."
+  },
+  {
+   "key": "metal",
+   "label": "Gold & silver",
+   "plural": "Gold and silver amulets",
+   "desc": "Thin sheets of precious metal, rolled or folded and buried with the dead."
+  },
+  {
+   "key": "papyrus",
+   "label": "Papyrus",
+   "plural": "Papyrus rolls and codices",
+   "desc": "Sheets made from the papyrus reed of the Nile, preserved by Egypt's dry sand."
+  },
+  {
+   "key": "silk",
+   "label": "Silk",
+   "plural": "Silk manuscripts",
+   "desc": "Texts brushed on silk and sealed in a Han dynasty tomb."
+  },
+  {
+   "key": "scroll",
+   "label": "Parchment scrolls",
+   "plural": "Parchment scrolls",
+   "desc": "Prepared animal skin sewn into scrolls and hidden in the caves of Qumran."
+  },
+  {
+   "key": "codex",
+   "label": "Manuscript books",
+   "plural": "Manuscript books on parchment and paper",
+   "desc": "Hand-copied books: the great Bible codices, the medieval manuscripts that carried Greek and Latin literature, and later manuscripts in Hebrew, Syriac, Ge'ez, Arabic, Classical Chinese and Old Norse."
+  },
+  {
+   "key": "folio",
+   "label": "Palm-leaf & paper folios",
+   "plural": "Palm-leaf and paper folios",
+   "desc": "Loose oblong leaves strung or stacked together, the form of the Indian and Sri Lankan manuscript."
+  },
+  {
+   "key": "print",
+   "label": "Early prints",
+   "plural": "Woodblock and movable-type prints",
+   "desc": "The Chinese classics in early East Asian printed editions."
+  }
+ ],
+ "mythic": [
+  {
+   "key": "atlantis",
+   "label": "Atlantis",
+   "lat": 33.5,
+   "lon": -21.0,
+   "desc": "Where Plato places it: an island in the ocean in front of the Pillars of Heracles (Timaeus 24e). Plato's own account and the ancient writers who answered him are in the library.",
+   "links": [
+    [
+     "Plato, Timaeus",
+     "/collections/plato-timaeus"
+    ],
+    [
+     "Plato, Critias",
+     "/collections/plato-critias"
+    ],
+    [
+     "The ancient testimonia",
+     "/collections/atlantis"
+    ],
+    [
+     "Reading path: Atlantis",
+     "/paths/atlantis"
+    ]
+   ]
+  },
+  {
+   "key": "hyperborea",
+   "label": "Hyperborea",
+   "lat": 63.0,
+   "lon": 52.0,
+   "desc": "The people beyond the North Wind. Pindar says no one can find the road there by ship or on foot; Herodotus traces their offerings to Delos; the ancient writers disagree on where they lived.",
+   "links": [
+    [
+     "The ancient testimonia",
+     "/collections/hyperborea"
+    ],
+    [
+     "Reading path: Hyperborea",
+     "/paths/hyperborea"
+    ]
+   ]
+  }
+ ],
+ "eras": [
+  {
+   "from": -3300,
+   "to": -2000,
+   "label": "Early Bronze Age"
+  },
+  {
+   "from": -2000,
+   "to": -1550,
+   "label": "Middle Bronze Age"
+  },
+  {
+   "from": -1550,
+   "to": -1200,
+   "label": "Late Bronze Age"
+  },
+  {
+   "from": -1200,
+   "to": -550,
+   "label": "Iron Age"
+  },
+  {
+   "from": -550,
+   "to": -323,
+   "label": "Classical Age"
+  },
+  {
+   "from": -323,
+   "to": -31,
+   "label": "Hellenistic Age"
+  },
+  {
+   "from": -31,
+   "to": 300,
+   "label": "Roman Empire"
+  },
+  {
+   "from": 300,
+   "to": 700,
+   "label": "Late Antiquity"
+  },
+  {
+   "from": 700,
+   "to": 1500,
+   "label": "Middle Ages"
+  },
+  {
+   "from": 1500,
+   "to": 1900,
+   "label": "Early Modern"
+  }
+ ],
+ "events": [
+  {
+   "year": -3200,
+   "label": "Writing appears at Uruk"
+  },
+  {
+   "year": -2560,
+   "label": "Great Pyramid of Giza"
+  },
+  {
+   "year": -1754,
+   "label": "Hammurabi's laws"
+  },
+  {
+   "year": -1334,
+   "label": "Tutankhamun becomes king"
+  },
+  {
+   "year": -776,
+   "label": "First Olympiad"
+  },
+  {
+   "year": -587,
+   "label": "Babylon destroys Jerusalem"
+  },
+  {
+   "year": -539,
+   "label": "Cyrus takes Babylon"
+  },
+  {
+   "year": -399,
+   "label": "Death of Socrates"
+  },
+  {
+   "year": -323,
+   "label": "Death of Alexander"
+  },
+  {
+   "year": -221,
+   "label": "Qin unifies China"
+  },
+  {
+   "year": -44,
+   "label": "Death of Julius Caesar"
+  },
+  {
+   "year": 70,
+   "label": "Romans destroy the Temple"
+  },
+  {
+   "year": 313,
+   "label": "Edict of Milan"
+  },
+  {
+   "year": 476,
+   "label": "Last western emperor deposed"
+  },
+  {
+   "year": 622,
+   "label": "The Hijra"
+  },
+  {
+   "year": 800,
+   "label": "Charlemagne crowned"
+  },
+  {
+   "year": 1066,
+   "label": "Battle of Hastings"
+  },
+  {
+   "year": 1453,
+   "label": "Fall of Constantinople"
+  },
+  {
+   "year": 1492,
+   "label": "Columbus reaches America"
+  },
+  {
+   "year": 1776,
+   "label": "American independence"
+  }
+ ],
+ "collections": {
+  "proto-cuneiform": {
+   "region": "mesopotamia",
+   "place": "uruk",
+   "note": "Account tablets from Uruk and Jemdet Nasr, the first writing",
+   "composed": [
+    -3200,
+    -3000
+   ],
+   "copy": [
+    -3200,
+    -3000
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "instructions-of-shuruppak": {
+   "region": "mesopotamia",
+   "place": "shuruppak",
+   "note": "Named for Shuruppak, the sage who gives the instructions, and the name of his city",
+   "composed": [
+    -2600,
+    -2500
+   ],
+   "copy": [
+    -1900,
+    -1700
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "kesh-temple-hymn": {
+   "region": "mesopotamia",
+   "place": "nippur",
+   "note": "Old Babylonian school copies, mostly from Nippur",
+   "composed": [
+    -2600,
+    -2500
+   ],
+   "copy": [
+    -1900,
+    -1700
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "exaltation-of-inana": {
+   "region": "mesopotamia",
+   "place": "ur",
+   "note": "Composed by Enheduanna, high priestess at Ur",
+   "composed": [
+    -2300,
+    -2250
+   ],
+   "copy": [
+    -1900,
+    -1700
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "lament-for-ur": {
+   "region": "mesopotamia",
+   "place": "ur",
+   "note": "The city whose fall it mourns",
+   "composed": [
+    -2004,
+    -1950
+   ],
+   "copy": [
+    -1900,
+    -1700
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "sumerian-gilgamesh-huwawa": {
+   "region": "mesopotamia",
+   "place": "nippur",
+   "note": "Old Babylonian school copies, mostly from Nippur",
+   "composed": [
+    -1900,
+    -1700
+   ],
+   "copy": [
+    -1900,
+    -1700
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "inanas-descent": {
+   "region": "mesopotamia",
+   "place": "nippur",
+   "note": "Old Babylonian school copies, mostly from Nippur",
+   "composed": [
+    -1900,
+    -1700
+   ],
+   "copy": [
+    -1900,
+    -1700
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "sumerian-king-list": {
+   "region": "mesopotamia",
+   "place": "larsa",
+   "note": "The Weld-Blundell Prism, said to come from Larsa",
+   "composed": [
+    -1820,
+    -1780
+   ],
+   "copy": [
+    -1820,
+    -1780
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "code-of-hammurabi": {
+   "region": "mesopotamia",
+   "place": "babylon",
+   "note": "Hammurabi of Babylon's laws; the stele was found at Susa in 1901",
+   "composed": [
+    -1754,
+    -1754
+   ],
+   "copy": [
+    -1754,
+    -1754
+   ],
+   "medium": "stone",
+   "focus": [
+    0.35,
+    0.5
+   ]
+  },
+  "enki-and-ninhursag": {
+   "region": "mesopotamia",
+   "place": "nippur",
+   "note": "Its main tablet comes from Nippur",
+   "composed": [
+    -1800,
+    -1600
+   ],
+   "copy": [
+    -1800,
+    -1600
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "eridu-genesis": {
+   "region": "mesopotamia",
+   "place": "nippur",
+   "note": "Its only tablet comes from Nippur",
+   "composed": [
+    -1800,
+    -1600
+   ],
+   "copy": [
+    -1800,
+    -1600
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "atrahasis": {
+   "region": "mesopotamia",
+   "place": "sippar",
+   "note": "Copied by the scribe Ipiq-Aya at Sippar",
+   "composed": [
+    -1800,
+    -1700
+   ],
+   "copy": [
+    -1640,
+    -1630
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "cuthaean-legend": {
+   "region": "mesopotamia",
+   "place": "nineveh",
+   "note": "Tablets mostly from the royal libraries of Nineveh",
+   "composed": [
+    -2000,
+    -1700
+   ],
+   "copy": [
+    -700,
+    -612
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "etana": {
+   "region": "mesopotamia",
+   "place": "nineveh",
+   "note": "Tablets mostly from the royal libraries of Nineveh",
+   "composed": [
+    -2000,
+    -1700
+   ],
+   "copy": [
+    -700,
+    -612
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "anzu": {
+   "region": "mesopotamia",
+   "place": "nineveh",
+   "note": "Tablets mostly from the royal libraries of Nineveh",
+   "composed": [
+    -2000,
+    -1700
+   ],
+   "copy": [
+    -700,
+    -612
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "adapa": {
+   "region": "mesopotamia",
+   "place": "nineveh",
+   "note": "Tablets from Nineveh and from Amarna in Egypt",
+   "composed": [
+    -1600,
+    -1400
+   ],
+   "copy": [
+    -1350,
+    -612
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "gilgamesh": {
+   "region": "mesopotamia",
+   "place": "nineveh",
+   "note": "The tablets of Ashurbanipal's library at Nineveh",
+   "composed": [
+    -1200,
+    -1000
+   ],
+   "copy": [
+    -700,
+    -612
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "descent-of-ishtar": {
+   "region": "mesopotamia",
+   "place": "nineveh",
+   "note": "Tablets from Nineveh and Ashur",
+   "composed": [
+    -1400,
+    -1100
+   ],
+   "copy": [
+    -800,
+    -612
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "great-hymn-to-shamash": {
+   "region": "mesopotamia",
+   "place": "nineveh",
+   "note": "Tablets mostly from the royal libraries of Nineveh",
+   "composed": [
+    -1200,
+    -1000
+   ],
+   "copy": [
+    -700,
+    -100
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "counsels-of-wisdom": {
+   "region": "mesopotamia",
+   "place": "nineveh",
+   "note": "Tablets mostly from the royal libraries of Nineveh",
+   "composed": [
+    -1200,
+    -1000
+   ],
+   "copy": [
+    -700,
+    -100
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "ludlul": {
+   "region": "mesopotamia",
+   "place": "babylon",
+   "note": "The lament of Shubshi-meshre-Shakkan, a Babylonian noble",
+   "composed": [
+    -1300,
+    -1100
+   ],
+   "copy": [
+    -750,
+    -100
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "enuma-elish": {
+   "region": "mesopotamia",
+   "place": "babylon",
+   "note": "Babylon's poem of Marduk",
+   "composed": [
+    -1200,
+    -1100
+   ],
+   "copy": [
+    -900,
+    -150
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "theodicy": {
+   "region": "mesopotamia",
+   "place": "babylon",
+   "note": "Composed by Saggil-kinam-ubbib, whose name runs down the poem as an acrostic",
+   "composed": [
+    -1050,
+    -950
+   ],
+   "copy": [
+    -700,
+    -150
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "erra-and-ishum": {
+   "region": "mesopotamia",
+   "place": "babylon",
+   "note": "Composed by Kabti-ilani-Marduk, who names himself at its end",
+   "composed": [
+    -800,
+    -700
+   ],
+   "copy": [
+    -800,
+    -612
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "black-obelisk": {
+   "region": "mesopotamia",
+   "place": "nimrud",
+   "note": "Set up at Nimrud (Kalhu) by Shalmaneser III",
+   "composed": [
+    -827,
+    -825
+   ],
+   "copy": [
+    -827,
+    -825
+   ],
+   "medium": "stone",
+   "cover": "black-obelisk/black-obelisk-side-a-registers.jpg",
+   "fit": "contain"
+  },
+  "berossus": {
+   "region": "mesopotamia",
+   "place": "babylon",
+   "note": "Berossus was a priest of Bel at Babylon",
+   "composed": [
+    -290,
+    -278
+   ],
+   "copy": [
+    1000,
+    1100
+   ],
+   "medium": "codex",
+   "cover": "berossus/laur-plut-69-22-f010r.jpg"
+  },
+  "cyrus-cylinder": {
+   "region": "persia",
+   "place": "babylon",
+   "note": "Cyrus' proclamation for Babylon, found there in 1879",
+   "composed": [
+    -539,
+    -530
+   ],
+   "copy": [
+    -539,
+    -530
+   ],
+   "medium": "clay",
+   "fit": "contain"
+  },
+  "avesta-gathas": {
+   "region": "persia",
+   "place": "east-iran",
+   "note": "Zarathustra's homeland is debated; the Gathas' language points to eastern Iran",
+   "composed": [
+    -1500,
+    -1000
+   ],
+   "copy": [
+    1700,
+    1896
+   ],
+   "medium": "codex"
+  },
+  "vendidad": {
+   "region": "persia",
+   "place": "east-iran",
+   "note": "Its list of lands centres on eastern Iran; this manuscript was copied at Surat, India, in 1762",
+   "composed": [
+    -800,
+    -300
+   ],
+   "copy": [
+    1762,
+    1762
+   ],
+   "medium": "codex"
+  },
+  "pyramid-texts-unas": {
+   "region": "egypt",
+   "place": "saqqara",
+   "note": "Carved on the walls of the pyramid of Unas at Saqqara",
+   "composed": [
+    -2350,
+    -2350
+   ],
+   "copy": [
+    -2350,
+    -2350
+   ],
+   "medium": "stone",
+   "cover": "pyramid-texts-unas/ante-east-gable.jpg"
+  },
+  "shipwrecked-sailor": {
+   "region": "egypt",
+   "place": "lisht",
+   "note": "The royal Residence its ship sails home to; the papyrus's findspot is unknown",
+   "composed": [
+    -1990,
+    -1800
+   ],
+   "copy": [
+    -1990,
+    -1800
+   ],
+   "medium": "papyrus"
+  },
+  "papyrus-prisse": {
+   "region": "egypt",
+   "place": "thebes",
+   "note": "Found at Thebes and bought there by Prisse d'Avennes in 1847",
+   "composed": [
+    -2000,
+    -1900
+   ],
+   "copy": [
+    -1900,
+    -1800
+   ],
+   "medium": "papyrus"
+  },
+  "papyrus-westcar": {
+   "region": "egypt",
+   "place": "memphis",
+   "note": "Tales told at the court of Khufu; the papyrus's findspot is unknown",
+   "composed": [
+    -1850,
+    -1750
+   ],
+   "copy": [
+    -1650,
+    -1550
+   ],
+   "medium": "papyrus"
+  },
+  "amenemope": {
+   "region": "egypt",
+   "place": "thebes",
+   "note": "The British Museum papyrus is said to come from Thebes",
+   "composed": [
+    -1200,
+    -1100
+   ],
+   "copy": [
+    -700,
+    -600
+   ],
+   "medium": "papyrus"
+  },
+  "book-of-the-dead": {
+   "region": "egypt",
+   "place": "thebes",
+   "note": "The papyrus of Iuefankh, from Thebes",
+   "composed": [
+    -1550,
+    -1450
+   ],
+   "copy": [
+    -332,
+    -30
+   ],
+   "medium": "papyrus"
+  },
+  "herodotus-egypt": {
+   "region": "egypt",
+   "place": "memphis",
+   "note": "The kings of Egypt as the priests of Memphis told them to Herodotus",
+   "composed": [
+    -440,
+    -425
+   ],
+   "copy": [
+    900,
+    1000
+   ],
+   "medium": "codex"
+  },
+  "manetho": {
+   "region": "egypt",
+   "place": "sebennytos",
+   "note": "Manetho was a priest of Sebennytos in the Delta",
+   "composed": [
+    -285,
+    -275
+   ],
+   "copy": [
+    1000,
+    1100
+   ],
+   "medium": "codex"
+  },
+  "rosetta-stone": {
+   "region": "egypt",
+   "place": "rosetta",
+   "note": "Decreed by the priests at Memphis; found at Rosetta in 1799",
+   "composed": [
+    -196,
+    -196
+   ],
+   "copy": [
+    -196,
+    -196
+   ],
+   "medium": "stone",
+   "fit": "contain"
+  },
+  "diodorus-egypt": {
+   "region": "egypt",
+   "place": "memphis",
+   "note": "Diodorus visited Egypt about 59 BCE and recorded the priests' traditions",
+   "composed": [
+    -60,
+    -30
+   ],
+   "copy": [
+    925,
+    975
+   ],
+   "medium": "codex"
+  },
+  "corpus-hermeticum": {
+   "region": "egypt",
+   "place": "alexandria",
+   "note": "Greek writings of Roman Egypt, under the name of Hermes Trismegistus",
+   "composed": [
+    100,
+    300
+   ],
+   "copy": [
+    1300,
+    1400
+   ],
+   "medium": "codex"
+  },
+  "philo": {
+   "region": "egypt",
+   "place": "alexandria",
+   "note": "Philo was a Jewish philosopher of Alexandria",
+   "composed": [
+    20,
+    50
+   ],
+   "copy": [
+    1300,
+    1500
+   ],
+   "medium": "codex"
+  },
+  "lxx-alexandrinus": {
+   "region": "egypt",
+   "place": "alexandria",
+   "note": "Translated into Greek at Alexandria; Codex Alexandrinus was brought from Alexandria by Cyril Lucaris, who sent it to England in 1627",
+   "composed": [
+    -280,
+    -100
+   ],
+   "copy": [
+    400,
+    440
+   ],
+   "medium": "codex"
+  },
+  "alexandrinus": {
+   "region": "egypt",
+   "place": "alexandria",
+   "note": "Brought from Alexandria by Cyril Lucaris, who sent it to England in 1627",
+   "composed": [
+    50,
+    110
+   ],
+   "copy": [
+    400,
+    440
+   ],
+   "medium": "codex"
+  },
+  "gospel-of-thomas": {
+   "region": "egypt",
+   "place": "nag-hammadi",
+   "note": "Found buried in a jar near Nag Hammadi in 1945",
+   "composed": [
+    60,
+    140
+   ],
+   "copy": [
+    300,
+    400
+   ],
+   "medium": "papyrus"
+  },
+  "gospel-of-truth": {
+   "region": "egypt",
+   "place": "nag-hammadi",
+   "note": "Found buried in a jar near Nag Hammadi in 1945",
+   "composed": [
+    140,
+    180
+   ],
+   "copy": [
+    300,
+    400
+   ],
+   "medium": "papyrus"
+  },
+  "gospel-of-philip": {
+   "region": "egypt",
+   "place": "nag-hammadi",
+   "note": "Found buried in a jar near Nag Hammadi in 1945",
+   "composed": [
+    180,
+    300
+   ],
+   "copy": [
+    300,
+    400
+   ],
+   "medium": "papyrus"
+  },
+  "gospel-of-mary": {
+   "region": "egypt",
+   "place": "akhmim",
+   "note": "The Berlin Codex, said to come from Akhmim",
+   "composed": [
+    120,
+    180
+   ],
+   "copy": [
+    350,
+    500
+   ],
+   "medium": "papyrus"
+  },
+  "akhmim-codex": {
+   "region": "egypt",
+   "place": "akhmim",
+   "note": "Found in a monk's grave at Akhmim in 1886-87",
+   "composed": [
+    100,
+    180
+   ],
+   "copy": [
+    500,
+    900
+   ],
+   "medium": "codex"
+  },
+  "p52": {
+   "region": "egypt",
+   "place": "fayum",
+   "note": "Bought in Egypt in 1920; the findspot is unknown",
+   "composed": [
+    90,
+    100
+   ],
+   "copy": [
+    125,
+    175
+   ],
+   "medium": "papyrus"
+  },
+  "p46": {
+   "region": "egypt",
+   "place": "fayum",
+   "note": "Bought in Egypt in the 1930s; thought to come from the Fayum region",
+   "composed": [
+    50,
+    60
+   ],
+   "copy": [
+    200,
+    225
+   ],
+   "medium": "papyrus"
+  },
+  "p66": {
+   "region": "egypt",
+   "place": "dishna",
+   "note": "One of the Bodmer papyri, said to have been found near Dishna",
+   "composed": [
+    90,
+    100
+   ],
+   "copy": [
+    200,
+    225
+   ],
+   "medium": "papyrus"
+  },
+  "p75": {
+   "region": "egypt",
+   "place": "dishna",
+   "note": "One of the Bodmer papyri, said to have been found near Dishna",
+   "composed": [
+    80,
+    100
+   ],
+   "copy": [
+    175,
+    225
+   ],
+   "medium": "papyrus",
+   "focus": [
+    0.6,
+    0.8
+   ]
+  },
+  "p72": {
+   "region": "egypt",
+   "place": "dishna",
+   "note": "One of the Bodmer papyri, said to have been found near Dishna",
+   "composed": [
+    60,
+    120
+   ],
+   "copy": [
+    200,
+    399
+   ],
+   "medium": "papyrus",
+   "focus": [
+    0.5,
+    0.78
+   ]
+  },
+  "washingtonianus": {
+   "region": "egypt",
+   "place": "giza",
+   "note": "Bought from a dealer at Giza by Charles Freer in 1906",
+   "composed": [
+    50,
+    110
+   ],
+   "copy": [
+    375,
+    450
+   ],
+   "medium": "codex"
+  },
+  "gezer-calendar": {
+   "region": "levant",
+   "place": "gezer",
+   "note": "Found at Gezer in 1908",
+   "composed": [
+    -950,
+    -900
+   ],
+   "copy": [
+    -950,
+    -900
+   ],
+   "medium": "stone",
+   "fit": "contain"
+  },
+  "mesha-stele": {
+   "region": "levant",
+   "place": "dhiban",
+   "note": "Set up by Mesha at Dhibon, his capital; found there in 1868",
+   "composed": [
+    -840,
+    -840
+   ],
+   "copy": [
+    -840,
+    -840
+   ],
+   "medium": "stone",
+   "fit": "contain"
+  },
+  "tel-dan-stele": {
+   "region": "levant",
+   "place": "tel-dan",
+   "note": "Found at Tel Dan in 1993-94",
+   "composed": [
+    -850,
+    -800
+   ],
+   "copy": [
+    -850,
+    -800
+   ],
+   "medium": "stone",
+   "fit": "contain"
+  },
+  "siloam-inscription": {
+   "region": "levant",
+   "place": "jerusalem",
+   "note": "Cut in the rock of Hezekiah's tunnel under the City of David",
+   "composed": [
+    -705,
+    -700
+   ],
+   "copy": [
+    -705,
+    -700
+   ],
+   "medium": "stone",
+   "fit": "contain"
+  },
+  "ketef-hinnom": {
+   "region": "levant",
+   "place": "jerusalem",
+   "note": "Found in a burial cave at Ketef Hinnom, Jerusalem, in 1979",
+   "composed": [
+    -650,
+    -580
+   ],
+   "copy": [
+    -650,
+    -580
+   ],
+   "medium": "metal",
+   "fit": "contain"
+  },
+  "leningrad": {
+   "region": "levant",
+   "place": "jerusalem",
+   "note": "The Hebrew Bible, written in Israel and Judah over many centuries; this codex was copied in Cairo in 1008",
+   "composed": [
+    -1000,
+    -165
+   ],
+   "copy": [
+    1008,
+    1008
+   ],
+   "medium": "codex"
+  },
+  "1qisaa": {
+   "region": "levant",
+   "place": "qumran",
+   "note": "Found in Qumran Cave 1 in 1947",
+   "composed": [
+    -740,
+    -500
+   ],
+   "copy": [
+    -150,
+    -100
+   ],
+   "medium": "scroll"
+  },
+  "qumran-1qs": {
+   "region": "levant",
+   "place": "qumran",
+   "note": "Found in Qumran Cave 1 in 1947",
+   "composed": [
+    -200,
+    -100
+   ],
+   "copy": [
+    -100,
+    -75
+   ],
+   "medium": "scroll"
+  },
+  "qumran-1qphab": {
+   "region": "levant",
+   "place": "qumran",
+   "note": "Found in Qumran Cave 1 in 1947",
+   "composed": [
+    -100,
+    -1
+   ],
+   "copy": [
+    -50,
+    -1
+   ],
+   "medium": "scroll"
+  },
+  "enoch-ethiopic": {
+   "region": "levant",
+   "place": "jerusalem",
+   "note": "Composed in Judaea; preserved complete only in Ge'ez, by the Ethiopian church",
+   "composed": [
+    -300,
+    1
+   ],
+   "copy": [
+    1700,
+    1800
+   ],
+   "medium": "codex"
+  },
+  "josephus": {
+   "region": "levant",
+   "place": "jerusalem",
+   "note": "Josephus of Jerusalem, writing in Rome about Judaea",
+   "composed": [
+    93,
+    94
+   ],
+   "copy": [
+    900,
+    1400
+   ],
+   "medium": "codex",
+   "cover": "josephus/vatgr148-f214v.jpg",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  "sanchuniathon": {
+   "region": "levant",
+   "place": "byblos",
+   "note": "Philo of Byblos' Greek version of the Phoenician Sanchuniathon",
+   "composed": [
+    70,
+    160
+   ],
+   "copy": [
+    914,
+    914
+   ],
+   "medium": "codex"
+  },
+  "sinaiticus": {
+   "region": "levant",
+   "place": "sinai",
+   "note": "Kept for centuries at St Catherine's Monastery, Sinai",
+   "composed": [
+    50,
+    110
+   ],
+   "copy": [
+    330,
+    360
+   ],
+   "medium": "codex"
+  },
+  "ignatius": {
+   "region": "levant",
+   "place": "antioch",
+   "note": "Ignatius was bishop of Antioch",
+   "composed": [
+    105,
+    115
+   ],
+   "copy": [
+    1000,
+    1100
+   ],
+   "medium": "codex"
+  },
+  "didache": {
+   "region": "levant",
+   "place": "antioch",
+   "note": "Probably written in Syria",
+   "composed": [
+    70,
+    130
+   ],
+   "copy": [
+    1056,
+    1056
+   ],
+   "medium": "codex"
+  },
+  "odes-of-solomon": {
+   "region": "levant",
+   "place": "antioch",
+   "note": "Probably written in Syria; preserved in Syriac",
+   "composed": [
+    80,
+    130
+   ],
+   "copy": [
+    1400,
+    1600
+   ],
+   "medium": "codex"
+  },
+  "rigveda": {
+   "region": "india",
+   "place": "punjab",
+   "note": "Its rivers place the hymns in the Punjab, the land of seven rivers",
+   "composed": [
+    -1500,
+    -1000
+   ],
+   "copy": [
+    1700,
+    1850
+   ],
+   "medium": "folio"
+  },
+  "bhagavad-gita": {
+   "region": "india",
+   "place": "kurukshetra",
+   "note": "Spoken on the battlefield of Kurukshetra",
+   "composed": [
+    -400,
+    100
+   ],
+   "copy": [
+    1794,
+    1794
+   ],
+   "medium": "folio"
+  },
+  "upanishads": {
+   "region": "india",
+   "place": "kashi",
+   "note": "Composed in the kingdoms of the Ganges plain",
+   "composed": [
+    -700,
+    -200
+   ],
+   "copy": [
+    1700,
+    1850
+   ],
+   "medium": "folio"
+  },
+  "dhammapada": {
+   "region": "india",
+   "place": "rajgir",
+   "note": "The Buddha's sayings, from the Ganges plain; this palm-leaf copy is Sinhalese",
+   "composed": [
+    -400,
+    -200
+   ],
+   "copy": [
+    1700,
+    1850
+   ],
+   "medium": "folio"
+  },
+  "ashoka-edicts": {
+   "region": "india",
+   "place": "pataliputra",
+   "note": "Ashoka ruled from Pataliputra; his edicts were carved across the empire",
+   "composed": [
+    -260,
+    -242
+   ],
+   "copy": [
+    -260,
+    -242
+   ],
+   "medium": "stone"
+  },
+  "shijing": {
+   "region": "china",
+   "place": "luoyang",
+   "note": "The Airs come from the states of the Yellow River plain",
+   "composed": [
+    -1000,
+    -600
+   ],
+   "copy": [
+    1596,
+    1615
+   ],
+   "medium": "print"
+  },
+  "yijing": {
+   "region": "china",
+   "place": "zhouyuan",
+   "note": "The divination text of the Western Zhou court",
+   "composed": [
+    -1000,
+    -750
+   ],
+   "copy": [
+    1596,
+    1596
+   ],
+   "medium": "print"
+  },
+  "analects": {
+   "region": "china",
+   "place": "qufu",
+   "note": "Confucius taught in the state of Lu",
+   "composed": [
+    -479,
+    -350
+   ],
+   "copy": [
+    1290,
+    1310
+   ],
+   "medium": "codex"
+  },
+  "daodejing": {
+   "region": "china",
+   "place": "mawangdui",
+   "note": "The silk manuscripts were found in Tomb 3 at Mawangdui in 1973",
+   "composed": [
+    -400,
+    -300
+   ],
+   "copy": [
+    -200,
+    -168
+   ],
+   "medium": "silk"
+  },
+  "venetus": {
+   "region": "greece",
+   "place": "chios",
+   "note": "Smyrna and Chios both claimed Homer; the poems took shape in Ionia",
+   "composed": [
+    -760,
+    -710
+   ],
+   "copy": [
+    900,
+    1000
+   ],
+   "medium": "codex"
+  },
+  "odyssey": {
+   "region": "greece",
+   "place": "chios",
+   "note": "Smyrna and Chios both claimed Homer; the poems took shape in Ionia",
+   "composed": [
+    -725,
+    -675
+   ],
+   "copy": [
+    900,
+    1000
+   ],
+   "medium": "codex"
+  },
+  "homeric-hymns": {
+   "region": "greece",
+   "place": "chios",
+   "note": "The singer of the Hymn to Apollo calls himself a blind man of Chios",
+   "composed": [
+    -700,
+    -500
+   ],
+   "copy": [
+    1400,
+    1500
+   ],
+   "medium": "codex"
+  },
+  "hesiod-theogony": {
+   "region": "greece",
+   "place": "ascra",
+   "note": "Hesiod farmed at Ascra under Mount Helicon",
+   "composed": [
+    -720,
+    -680
+   ],
+   "copy": [
+    1280,
+    1300
+   ],
+   "medium": "codex"
+  },
+  "hesiod-works-and-days": {
+   "region": "greece",
+   "place": "ascra",
+   "note": "Hesiod farmed at Ascra under Mount Helicon",
+   "composed": [
+    -720,
+    -680
+   ],
+   "copy": [
+    1280,
+    1300
+   ],
+   "medium": "codex"
+  },
+  "hesiod-shield": {
+   "region": "greece",
+   "place": "ascra",
+   "note": "Handed down under Hesiod's name",
+   "composed": [
+    -600,
+    -500
+   ],
+   "copy": [
+    1280,
+    1300
+   ],
+   "medium": "codex"
+  },
+  "aeschylus-prometheus": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Staged in Athens",
+   "composed": [
+    -480,
+    -430
+   ],
+   "copy": [
+    950,
+    1000
+   ],
+   "medium": "codex"
+  },
+  "herodotus": {
+   "region": "greece",
+   "place": "halicarnassus",
+   "note": "Herodotus of Halicarnassus",
+   "composed": [
+    -440,
+    -425
+   ],
+   "copy": [
+    900,
+    1000
+   ],
+   "medium": "codex"
+  },
+  "hyperborea": {
+   "region": "greece",
+   "place": "delos",
+   "note": "Herodotus, Callimachus and Pausanias tell of the Hyperboreans' offerings to Delos",
+   "composed": [
+    -500,
+    175
+   ],
+   "copy": [
+    950,
+    1450
+   ],
+   "medium": "codex"
+  },
+  "plato-dialogues": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Plato taught at the Academy in Athens",
+   "composed": [
+    -385,
+    -350
+   ],
+   "copy": [
+    895,
+    895
+   ],
+   "medium": "codex"
+  },
+  "plato-republic": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Plato taught at the Academy in Athens",
+   "composed": [
+    -380,
+    -370
+   ],
+   "copy": [
+    1100,
+    1200
+   ],
+   "medium": "codex"
+  },
+  "plato-timaeus": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Plato taught at the Academy in Athens",
+   "composed": [
+    -365,
+    -355
+   ],
+   "copy": [
+    850,
+    875
+   ],
+   "medium": "codex"
+  },
+  "plato-critias": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Plato taught at the Academy in Athens",
+   "composed": [
+    -365,
+    -355
+   ],
+   "copy": [
+    850,
+    875
+   ],
+   "medium": "codex"
+  },
+  "plato-laws-3": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Plato's last work, written in Athens",
+   "composed": [
+    -355,
+    -347
+   ],
+   "copy": [
+    850,
+    875
+   ],
+   "medium": "codex"
+  },
+  "atlantis": {
+   "region": "greece",
+   "place": "athens",
+   "note": "The story begins with Plato in Athens",
+   "composed": [
+    -430,
+    250
+   ],
+   "copy": [
+    900,
+    1000
+   ],
+   "medium": "codex"
+  },
+  "aristotle-metaphysics": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Aristotle taught at the Lyceum in Athens",
+   "composed": [
+    -345,
+    -330
+   ],
+   "copy": [
+    900,
+    1000
+   ],
+   "medium": "codex"
+  },
+  "aristotle-ethics": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Aristotle taught at the Lyceum in Athens",
+   "composed": [
+    -335,
+    -325
+   ],
+   "copy": [
+    900,
+    1000
+   ],
+   "medium": "codex"
+  },
+  "orphic-gold-tablets": {
+   "region": "greece",
+   "place": "petelia",
+   "note": "Found near Petelia, a Greek city of southern Italy",
+   "composed": [
+    -400,
+    -300
+   ],
+   "copy": [
+    -400,
+    -300
+   ],
+   "medium": "metal",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "polycarp": {
+   "region": "greece",
+   "place": "smyrna",
+   "note": "Polycarp was bishop of Smyrna",
+   "composed": [
+    110,
+    156
+   ],
+   "copy": [
+    1100,
+    1200
+   ],
+   "medium": "codex"
+  },
+  "cicero-dream-of-scipio": {
+   "region": "rome",
+   "place": "rome",
+   "note": "Cicero, statesman of Rome",
+   "composed": [
+    -54,
+    -51
+   ],
+   "copy": [
+    975,
+    1000
+   ],
+   "medium": "codex"
+  },
+  "virgil": {
+   "region": "rome",
+   "place": "rome",
+   "note": "Written by Virgil, poet of Augustan Rome",
+   "composed": [
+    -42,
+    -19
+   ],
+   "copy": [
+    400,
+    500
+   ],
+   "medium": "codex"
+  },
+  "ovid-metamorphoses-1": {
+   "region": "rome",
+   "place": "rome",
+   "note": "Written by Ovid at Rome before his exile",
+   "composed": [
+    2,
+    8
+   ],
+   "copy": [
+    1000,
+    1100
+   ],
+   "medium": "codex"
+  },
+  "roman-witnesses": {
+   "region": "rome",
+   "place": "rome",
+   "note": "Tacitus and Suetonius wrote at Rome",
+   "composed": [
+    115,
+    122
+   ],
+   "copy": [
+    1000,
+    1100
+   ],
+   "medium": "codex"
+  },
+  "clement": {
+   "region": "rome",
+   "place": "rome",
+   "note": "1 Clement is the letter of the church of Rome to Corinth",
+   "composed": [
+    90,
+    140
+   ],
+   "copy": [
+    400,
+    440
+   ],
+   "medium": "codex"
+  },
+  "vaticanus": {
+   "region": "rome",
+   "place": "rome",
+   "note": "In the Vatican Library since at least 1475; probably copied in Egypt or Caesarea",
+   "composed": [
+    50,
+    110
+   ],
+   "copy": [
+    300,
+    350
+   ],
+   "medium": "codex",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  "bezae": {
+   "region": "rome",
+   "place": "lyon",
+   "note": "Kept at Lyon until 1562; Theodore Beza gave it to Cambridge in 1581",
+   "composed": [
+    50,
+    110
+   ],
+   "copy": [
+    380,
+    420
+   ],
+   "medium": "codex"
+  },
+  "parisino-petropolitanus": {
+   "region": "arabia",
+   "place": "mecca",
+   "note": "The Quran; this copy, in Hijazi script, is one of the oldest",
+   "composed": [
+    610,
+    632
+   ],
+   "copy": [
+    670,
+    700
+   ],
+   "medium": "codex"
+  },
+  "edda": {
+   "region": "north",
+   "place": "iceland",
+   "note": "The Codex Regius was written in Iceland about 1270",
+   "composed": [
+    900,
+    1100
+   ],
+   "copy": [
+    1260,
+    1280
+   ],
+   "medium": "codex"
+  }
+ },
+ "sites": {
+  "ashoka-edicts": [
+   [
+    "verified-ashoka-edicts-girnar",
+    "Girnar",
+    21.528,
+    70.495
+   ],
+   [
+    "verified-ashoka-edicts-kalsi",
+    "Kalsi",
+    30.534,
+    77.849
+   ],
+   [
+    "verified-ashoka-edicts-shahbazgarhi",
+    "Shahbazgarhi",
+    34.243,
+    72.168
+   ],
+   [
+    "verified-ashoka-edicts-mansehra",
+    "Mansehra",
+    34.338,
+    73.198
+   ],
+   [
+    "verified-ashoka-edicts-dhauli",
+    "Dhauli",
+    20.192,
+    85.843
+   ],
+   [
+    "verified-ashoka-edicts-jaugada",
+    "Jaugada",
+    19.535,
+    84.818
+   ],
+   [
+    "verified-ashoka-edicts-delhi-topra",
+    "Delhi-Topra pillar",
+    28.636,
+    77.245
+   ],
+   [
+    "verified-ashoka-edicts-delhi-mirath",
+    "Delhi-Mirath pillar",
+    28.675,
+    77.214
+   ],
+   [
+    "verified-ashoka-edicts-lauriya-araraj",
+    "Lauriya-Araraj",
+    26.553,
+    84.663
+   ],
+   [
+    "verified-ashoka-edicts-lauriya-nandangarh",
+    "Lauriya-Nandangarh",
+    27.1,
+    84.408
+   ],
+   [
+    "verified-ashoka-edicts-rampurva",
+    "Rampurva",
+    27.27,
+    84.497
+   ],
+   [
+    "verified-ashoka-edicts-allahabad-kosam-minor",
+    "Allahabad-Kosam pillar",
+    25.432,
+    81.876
+   ],
+   [
+    "verified-ashoka-edicts-rummindei",
+    "Rummindei (Lumbini)",
+    27.469,
+    83.276
+   ],
+   [
+    "verified-ashoka-edicts-nigali-sagar",
+    "Nigali Sagar",
+    27.593,
+    83.169
+   ],
+   [
+    "verified-ashoka-edicts-calcutta-bairat",
+    "Bairat",
+    27.448,
+    76.183
+   ],
+   [
+    "verified-ashoka-edicts-rupnath",
+    "Rupnath",
+    23.65,
+    80.07
+   ],
+   [
+    "verified-ashoka-edicts-sahasram",
+    "Sahasram",
+    24.951,
+    84.031
+   ]
+  ]
+ }
+}

@@ -3229,3 +3229,93 @@ section > h2:first-child {
 .compare-link-banner a { color: #6b1d2a; }
 
 .parallel-original[lang="syc"] { font-family: 'Noto Sans Syriac', 'Estrangelo Edessa', serif; direction: rtl; text-align: right; font-size: 1.15rem; line-height: 2; }
+
+/* ============================================
+   Site chrome (scripts/site_chrome.py): header and footer on every page
+   ============================================ */
+.tl-header {
+  background: linear-gradient(180deg, #120f0b 0%, #0d0b08 100%);
+  border-bottom: 1px solid rgba(214, 168, 90, 0.26);
+  margin-bottom: 2.5rem;
+  position: relative;
+  z-index: 20;
+}
+.tl-header-in {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.tl-brand, .tl-brand:hover { display: flex; align-items: center; gap: 0.6rem; border: 0; text-decoration: none; flex-shrink: 0; }
+.tl-mark { width: 26px; height: 26px; color: #d6a85a; flex-shrink: 0; }
+.tl-brand-name {
+  font-family: 'IM Fell English SC', 'Palatino Linotype', Palatino, Georgia, serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.13em;
+  color: #efe0bd;
+  white-space: nowrap;
+}
+.tl-nav { display: flex; gap: 1.3rem; justify-content: flex-end; flex-wrap: wrap; }
+.tl-nav a {
+  font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+  font-size: 0.74rem;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: #bfae8c;
+  border: 0;
+  padding: 0.35rem 0;
+  position: relative;
+  white-space: nowrap;
+}
+.tl-nav a:hover { color: #f3dca6; border: 0; }
+.tl-nav a[aria-current="page"] { color: #f3dca6; }
+.tl-nav a[aria-current="page"]::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -2px; height: 1px;
+  background: linear-gradient(90deg, transparent, #d6a85a, transparent);
+}
+@media (max-width: 860px) {
+  .tl-header-in { flex-direction: column; align-items: stretch; gap: 0.35rem; padding: 0.7rem 1rem 0.2rem; }
+  .tl-nav {
+    flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; gap: 1.15rem; padding-bottom: 0.35rem;
+    scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent);
+  }
+  .tl-nav::-webkit-scrollbar { display: none; }
+}
+
+.tl-footer {
+  background: #0b0907;
+  border-top: 1px solid rgba(214, 168, 90, 0.22);
+  color: #a99a7c;
+  margin-top: 4rem;
+  font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
+}
+.tl-footer-in {
+  max-width: 1320px; margin: 0 auto; padding: 3rem 1.5rem 2rem;
+  display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2.5rem;
+}
+.tl-footer-brand .tl-mark { width: 34px; height: 34px; margin-bottom: 0.6rem; }
+.tl-footer-name { font-family: 'IM Fell English SC', 'Palatino Linotype', Palatino, serif; color: #efe0bd; letter-spacing: 0.13em; font-size: 1.15rem; margin: 0 0 0.4rem; }
+.tl-footer-rule { font-size: 0.88rem; line-height: 1.6; max-width: 34ch; margin: 0; color: #9b8d72; }
+.tl-footer-h { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: #d6a85a; margin: 0 0 0.7rem; }
+.tl-footer-nav { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.9rem; }
+.tl-footer-nav a { color: #c9b994; border: 0; }
+.tl-footer-nav a:hover { color: #f3dca6; border: 0; }
+.tl-footer-base {
+  max-width: 1320px; margin: 0 auto; padding: 1.2rem 1.5rem 2rem; border-top: 1px solid rgba(214, 168, 90, 0.12);
+  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; font-size: 0.8rem; color: #7d705a;
+}
+.tl-footer-base img { width: 44px; height: auto; opacity: 0.5; }
+.tl-footer-base p { margin: 0; }
+.tl-footer-base .ng-credit { margin-left: auto; }
+.tl-footer-base .ng-credit a { color: #a99a7c; border: 0; }
+@media (max-width: 760px) {
+  .tl-footer-in { grid-template-columns: 1fr 1fr; gap: 1.8rem; padding: 2.4rem 1rem 1.6rem; }
+  .tl-footer-brand { grid-column: 1 / -1; }
+  .tl-footer-base { padding: 1rem 1rem 1.6rem; }
+  .tl-footer-base .ng-credit { margin-left: 0; width: 100%; }
+}
+@media print { .tl-header, .tl-footer { display: none !important; } }
+body:has(.tradition-hero) .tl-header { margin-bottom: 0; }
