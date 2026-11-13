@@ -31,6 +31,7 @@ translation of the same passage. These important texts do not yet meet that bar.
 - Dunhuang manuscripts: the Paris (Gallica) and IDP image services refuse automated access.
 
 ## Greece and Rome
+- Herodotus, books 5-9: books 1-4 are complete on Laur. Plut. 70.3; mapping from fol. 198r onward is paused.
 - Orphic gold tablets other than Petelia: no open photographs, or no public-domain edition (tablets found after 1930).
 - Pindar, Pythian 10 outside lines 25-44 (the readable witnesses are too dark or bury the verse in scholia; the Ambrosian codex has no downloadable images).
 
