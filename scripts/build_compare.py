@@ -119,7 +119,7 @@ def main():
                 if ev:
                     ch_e = ev[-1][0]
                 for c, v, t in ov:
-                    data[(book, c)][wname][v] = (t, s.get("scan_pages") or [], s.get("section"))
+                    data[(book, c)][wname][v] = (t, s.get("scan_pages") or [], s.get("section"), tid)
                     entries[(book, c)][wname].add(tid)
                 for c, v, t in ev:
                     kjv[(book, c)].setdefault(v, t)  # every Bible witness here uses the KJV
@@ -146,8 +146,7 @@ def main():
             for w in ws:
                 vv = wit[w]
                 if v in vv:
-                    t, scans, sec = vv[v]
-                    tid = sorted(entries[(book, ch)][w])[0]
+                    t, scans, sec, tid = vv[v]
                     anchor = "#s" + str(sec).replace(".", "-").replace(" ", "-")
                     cls = ' class="cmp-absent"' if t.startswith("[not in") else ""
                     cells.append(f'<td lang="{lang[w]}"{cls}>{e(t)} <a class="cmp-see" href="/library/{tid}{anchor}" title="See this on the manuscript page">page</a></td>')
