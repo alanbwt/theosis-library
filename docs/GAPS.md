@@ -31,9 +31,8 @@ translation of the same passage. These important texts do not yet meet that bar.
 - Dunhuang manuscripts: the Paris (Gallica) and IDP image services refuse automated access.
 
 ## Greece and Rome
-- Plutarch, Solon 26 and 31-32 (Solon's Atlantis poem); Pausanias 5.7.7-9: manuscripts not yet located on an accessible image service.
 - Orphic gold tablets other than Petelia: no open photographs, or no public-domain edition (tablets found after 1930).
-- Prometheus Bound beyond lines 436-525; Odyssey 24.104-548 (the 10th-century manuscript ends at 24.103); Pindar, Pythian 10 outside lines 25-44 (pages too dark).
+- Prometheus Bound lines 526-1093 (in progress); Pindar, Pythian 10 outside lines 25-44 (pages too dark).
 
 ## Dead Sea Scrolls and Second Temple
 - War Scroll, Thanksgiving Hymns, Genesis Apocryphon, Temple Scroll, Copper Scroll: no public-domain or open English translation.

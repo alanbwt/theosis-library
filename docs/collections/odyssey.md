@@ -1,6 +1,6 @@
 # Homer, Odyssey, Florence manuscript (`odyssey`)
 
-All 24 books built: 24 entries, 482 sections (one per manuscript page). Books 1-23 are complete. Book 24 is given for lines 1-103 only, because the manuscript ends there (see Gaps).
+All 24 books built: 25 entries, 495 sections (one per manuscript page). Books 1-23 are complete on Laur. Plut. 32.24. Book 24 is given for lines 1-103 on that manuscript, which ends there, and for lines 104-548 in a second entry on Laur. Plut. 32.4 (15th century), so the whole poem is covered.
 Importer: `scripts/import_odyssey.py`; page map: `data/sources/odyssey/page_map.json` (`complete_books` 1-23; `partial_books` 24, ending at 24.103). Scans: `site/assets/scans/odyssey/` (465 pages, about 280 MB).
 
 ## Contents
@@ -31,6 +31,7 @@ Importer: `scripts/import_odyssey.py`; page map: `data/sources/odyssey/page_map.
 | Book 22, The slaying of the suitors | 1-501 | 214r to 224r | 21 |
 | Book 23, Penelope and Odysseus | 1-372 | 224r to 231v | 16 |
 | Book 24, The suitors in Hades (lines 1-103) | 1-103 | 231v to 233v | 5 |
+| Book 24, lines 104-548 (second manuscript, Laur. Plut. 32.4) | 104-548 | 439v to 445v | 13 |
 
 ## Sources
 
@@ -59,9 +60,24 @@ Where the scribe omits an edition line, the line stays in the page's range (the 
 - fol. 6v ends with 1.258 and fol. 7r begins with 1.259 (the earlier map gave 6v 233-256 and 7r 257-284). Rechecked on the images: 1.257-258 are the last two lines of 6v; the faint letters on the curled top edge of 7r are not a line of the column.
 - No other changes to books 1-2; as before, fol. 1v is a later replacement page repeating 1.1-19.
 
+## Book 24.104-548 on Laur. Plut. 32.4 (added 2026-11-12)
+
+- Entry `verified-odyssey-book-24-104-548` (order 25), built by `build_24b()` in `scripts/import_odyssey.py`.
+- Manuscript: Florence, BML, Plut. 32.4 (parchment, 15th century, 476 fols.; Iliad, Odyssey, Batrachomyomachia, Hymns),
+  Teca Digitale IIIF manifest `https://cdm21059.contentdm.oclc.org/iiif/2/plutei:1417798/manifest.json`, CC BY-NC-SA.
+  One column of 36 lines a page. Chosen because it is legible and complete at the end of book 24; the older candidates
+  checked were not usable for this: Vat. gr. 915 (DigiVatLib) is a small dense cursive with two columns and heavy staining,
+  and Laur. Plut. 91 sup. 2 (13th century) is a small cursive in two columns whose last leaf (fol. 216r) is damaged.
+- Mapping: first and last line of each page (fol. 439v-445v) read on the images and matched to Murray's Greek; lines
+  counted by line detection on the text column (36 on every page, 31 on 445v). 24.104 is line 20 of fol. 439v (which begins
+  with 24.85; 24.85-103 are in the Florence entry). 24.533 is not written on fol. 445v (24.532 is followed by 24.534),
+  read on a full-resolution crop. Scans: `site/assets/scans/odyssey/laur-32-4-f*.jpg` (13 files, 1800 px).
+- English: Murray 1919 (Perseus eng3), cut at the sentence end or the start of the speech nearest each page break; the
+  first section's English begins at 24.102 (the sentence that contains 24.104). Exact ranges in each section.
+
 ## Gaps and open questions
 
-- The codex ends with fol. 233v at 24.103. Lines 24.104-548 are not in this manuscript and are not published. Covering them needs another witness (another Odyssey manuscript with published images); not done here.
+- Laur. Plut. 32.24 ends with fol. 233v at 24.103; lines 24.104-548 are given from Laur. Plut. 32.4 (above).
 - 103v: the curled top edge shows part of one more line of writing above 10.561 that cannot be read.
 - 62r: the line standing in place of 6.313-315 begins ὣς ἄρα φωνήσασ(α); the rest was not identified.
 - 65v, 66v, 82r: the faded marginal additions are read as 7.161, 7.213 and 9.30 from their position and first letters only.

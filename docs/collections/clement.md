@@ -38,9 +38,21 @@ Both works are complete. 33 images (22 Alexandrinus plates, 10 Hierosolymitanus 
 
 - Greek digital text: corrupted tokens with non-Greek characters corrected from Lake's print
   (1 Clem 4.11 ʼΛαρὼν -> Ἀαρὼν, 32.4 ʽ??ʼ -> ὁ); elision encodings (δἰ, παῤ, καθ̓) written with an
-  apostrophe; colon shown as ·. The rest of the Greek was NOT proofread against the print; the
-  Didache check found about one letter or accent error per printed page in the same First1KGreek
-  series, so similar errors are likely here.
+  apostrophe; colon shown as ·.
+- Full proofreading against the print (2026-11-12): all 75 Greek pages of Lake (archive.org
+  `theapostolicfath00unknuoft` leaves 20-132 and 140-174, leaf = page + 12) were OCR'd twice with
+  Tesseract (grc) and aligned word by word with the digital text; every disagreement (about 600) was
+  looked up on the page image, and forms that cannot be right were searched for across the whole text
+  (smooth breathing on relative pronouns, ὦν/ἦς/οὖ/οἶς, unaccented words, a grave inside a word,
+  Λ for Α). 108 corrections are in `PRINT_FIXES` (listed in the translator notes), for example
+  4.10 and 17.5 Λἰγύπτιον/Λἴγυπτον -> Αἰ-, 15.5 χείηλ -> χείλη, 37.1 προστώγμασιν -> προστάγμασιν,
+  44.2 μπταξὺ -> μεταξὺ, 44.3 συνενδοκησάσης -> συνευδοκησάσης, 46.3 ἀθῷον -> ἀθῴου, 33.1 πᾶς ἔργον
+  -> πᾶν ἔργον, 2 Clem 7.1 καταπλέουσα -> καταπλέουσιν, 2 Clem 2.3 δ -> ὃ, about 25 relative pronouns
+  with the wrong breathing (ὦν -> ὧν, οὖ -> οὗ, ἦς -> ἧς), and 30 punctuation marks (a period where Lake
+  prints a comma, and the reverse). That is about 1.4 errors per printed page.
+- Kept as printed (worn type in Lake, accent missing): 1 Clem 23.1 διανοιᾳ, 35.5 ἐστηριγμενη,
+  36.6 ἀντιτασσομενοι, 42.2 Χριστος, 44.2 δεδωκασιν, 48.1 Ἐξαρωμεν, 50.1 μεγα, ἀγαπητοι, 51.1 δια,
+  61.1 δεσποτα; 2 Clem 7.1 ἀδελφοι. At 2 Clem 12.1 Lake prints ὧραν; ὥραν is given.
 - English: Lightfoot's italics kept as <em>. One alternative rendering the transcription gives in
   braces (1 Clem 4:5) is moved to the translator notes. Lightfoot's verse numbers differ from Lake's
   in 1 Clem 5, 8, 15, 18, 44, 50.

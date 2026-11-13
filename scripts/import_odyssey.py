@@ -24,6 +24,13 @@ Chain of evidence
               except at the page breaks in ENGLISH_CUTS, where it is cut at Murray's sentence ends
               (QC fix 2026-11-12) and the scan_note gives the exact English line range.
 
+Book 24.104-548 (added 2026-11-12): Laur. Plut. 32.24 ends at 24.103, so the rest of book 24 is a second
+entry (verified-odyssey-book-24-104-548) on Florence, BML, Plut. 32.4 (parchment, 15th century; Iliad,
+Odyssey, Batrachomyomachia, Hymns), manifest https://cdm21059.contentdm.oclc.org/iiif/2/plutei:1417798/manifest.json.
+Each page there has 36 lines; the first and last line of fol. 439v-445v were read on the images and the lines
+counted (B24B_PAGES); 24.533 is not on fol. 445v. The English (Murray 1919, Perseus) is cut at the sentence end,
+or the start of the speech, nearest each page break (B24B_CUTS); every section states its exact English range.
+
 Usage:  python3 scripts/import_odyssey.py [--force]   (--force re-downloads scans)
 """
 import argparse
@@ -380,6 +387,7 @@ def build(force=False):
             "scans": {"pages": [{"file": x, "caption": f"{MS}, fol. {x.split('-f')[-1][:-4]}"} for x in pub["verification"]["scan_local_paths"]]},
         })
         print(f"wrote {tid}: {len(sections)} sections")
+    rows.append(build_24b(force))
     coll = {
         "collection": {
             "key": KEY, "prefix": f"verified-{KEY}-", "label": "Homer, Odyssey (Florence manuscript)",
@@ -391,12 +399,175 @@ def build(force=False):
             "original_lang_label": "Ancient Greek · Murray",
             "original_lang_code": "grc", "edition_label": "",
             "search_terms": "homer odyssey odysseus telemachus penelope athena ithaca epic",
-            "description": "Homer's Odyssey page by page on the oldest Odyssey manuscript with published images, Florence, Laur. Plut. 32.24 (10th century), with Murray's Greek and English. The codex ends at book 24, line 103; the rest of book 24 is not in it.",
+            "description": "Homer's Odyssey page by page on the oldest Odyssey manuscript with published images, Florence, Laur. Plut. 32.24 (10th century), with Murray's Greek and English. That codex ends at book 24, line 103; the rest of book 24 (lines 104-548) is given from a second Florence manuscript, Laur. Plut. 32.4 (15th century).",
         },
         "texts": rows,
     }
     COLL.write_text(json.dumps(coll, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"wrote {COLL.relative_to(ROOT)} ({len(rows)} entries)")
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Book 24.104-548 on Laur. Plut. 32.4 (Laur. Plut. 32.24 ends at 24.103)
+B24B_MS = "Laur. Plut. 32.4"
+B24B_MS_LONG = ("Florence, Biblioteca Medicea Laurenziana, Plut. 32.4 (parchment, 15th century, 476 folios; Iliad, Odyssey, "
+                "Batrachomyomachia and Homeric Hymns)")
+B24B_MANIFEST = "https://cdm21059.contentdm.oclc.org/iiif/2/plutei:1417798/manifest.json"
+B24B_RECORD = "https://tecabml.contentdm.oclc.org/digital/collection/plutei/id/1417798"
+# folio -> (IIIF service id, first line, last line, first words read, last words read, page note)
+B24B_PAGES = [
+    ("439v", 1417715, 104, 120, "ξεῖνος γάρ οἱ ἔην ἰθάκῃ ἔνι οἰκία ναίων", "τὸν δ' αὖτε ψυχὴ προσεφώνεεν ἀμφιμέδοντος",
+     "The page has 36 lines, 24.85-120: it begins ‹μήτηρ δ' αἰτήσασα θεοὺς περικαλλέ' ἄεθλα› (24.85); 24.104 is its 20th line. "
+     "Lines 24.85-103 are given in the preceding entry from Laur. Plut. 32.24 and are not repeated here."),
+    ("440r", 1417716, 121, 156, "ἀτρεΐδη κύδιστε ἄναξ ἀνδρῶν ἀγάμεμνον", "τὸν δὲ συβώτης ἦγε κακὰ χροῒ εἵματ' ἔχοντα", ""),
+    ("440v", 1417717, 157, 192, "πτωχῷ λευγαλέῳ ἐναλίγκιον ἠδὲ γέροντι", "ὄλβιε λαέρταο παῖ πολυμήχαν' ὀδυσσεῦ", ""),
+    ("441r", 1417718, 193, 228, "ἦ ἄρα σὺν μεγάλῃ ἀρετῇ ἐκτήσω ἄκοιτιν", "ῥαπτὸν ἀεικέλιον· περὶ δὲ κνήμῃσι βοείας", ""),
+    ("441v", 1417719, 229, 264, "κνημῖδας ῥαπτὰς δέδετο γραπτῦς ἀλεείνων", "ἦ ἤδη τέθνηκε καὶ εἰν ἀΐδαο δόμοισιν", ""),
+    ("442r", 1417720, 265, 300, "ἐκ γάρ τοι ἐρέω· σὺ δὲ σύνθεο καί μευ ἄκουσον", "ἀντιθέους θ' ἑτάρους· ἦ ἔμπορος εἰλήλουθας", ""),
+    ("442v", 1417721, 301, 336, "νηὸς ἐπ' ἀλλοτρίης· οἱ δ' ἐκβήσαντες ἔβησαν", "εἰ δ' ἄγε τοι καὶ δένδρε' ἐϋκτιμένην κατ' ἀλωὴν", ""),
+    ("443r", 1417722, 337, 372, "εἴπω ἅ μοί ποτ' ἔδωκας· ἐγὼ δ' ᾔτεόν σε ἕκαστα", "καί μιν φωνήσας ἔπεα πτερόεντα προσηύδα", ""),
+    ("443v", 1417723, 373, 408, "ὦ πάτερ ἦ μάλα τίς σε θεῶν αἰειγενετάων", "ὣς φάθ' ὁ δ' αὖτις ἄρ' ἕζετ' ἐϋξέστου ἐπὶ δίφρου", ""),
+    ("444r", 1417724, 409, 444, "ὣς δ' αὔτως παῖδες δολίου κλυτὸν ἀμφ' ὀδυσῆα", "ἀθανάτων ἀέκητι θεῶν τάδ' ἐμήσατο ἔργα", ""),
+    ("444v", 1417725, 445, 480, "αὐτὸς ἐγὼν εἶδον θεὸν ἄμβροτον ὅς ῥ' ὀδυσῆϊ", "ὡς ἦ τοι κείνους ὀδυσεὺς ἀποτίσεται ἐλθών;", ""),
+    ("445r", 1417726, 481, 516, "ἔρξον ὅπως ἐθέλεις· ἐρέω δέ τοι ὡς ἐπέοικεν", "τὸν δὲ παρισταμένη προσέφη γλαυκῶπις ἀθήνη", ""),
+    ("445v", 1417727, 517, 548, "ὦ ἀρκεισιάδη πάντων πολὺ φίλταθ' ἑταίρων", "μέντορι εἰδομένη ἠμὲν δέμας ἠδὲ καὶ αὐδήν",
+     "The Odyssey ends here, 31 lines down the page, with a red sign after the last word; 24.533 (ὣς φάτ' Ἀθηναίη, τοὺς δὲ χλωρὸν "
+     "δέος εἷλεν) is not on the page: ‹ὥς κεν ἀναιμωτί γε διακρινθῆτε τάχιστα› (24.532) is followed directly by ‹τῶν δ' ἄρα "
+     "δεισάντων ἐκ χειρῶν ἔπτατο τεύχεα› (24.534). It stays in the Greek and English shown, which are Murray's full text. "
+     "Fol. 446r begins the next work under an illuminated border."),
+]
+# English cuts: (folio, opening words of the page's English, first line rendered, note on the cut)
+B24B_CUTS = [
+    ("439v", "And the spirit of Agamemnon, son of Atreus, recognized", 102,
+     "the English begins with Murray's sentence for 24.102-104 (And the spirit of Agamemnon ... dwelling in Ithaca.), whose last "
+     "line, 24.104, is the first line given here; 24.102-103 are also rendered in the preceding entry."),
+    ("440r", "“Most glorious son of Atreus, king of men", 121, "cut where Amphimedon's speech begins (24.121), the same line as the Greek"),
+    ("440v", "Now the swineherd brought his master", 156,
+     "Murray's sentence for 24.156-158 (Now the swineherd brought his master ... about his body;) begins one line before the page "
+     "break and is given with this page"),
+    ("441r", "“Happy son of Laertes", 192,
+     "Agamemnon's speech begins in 24.192, the last line of the page before; it is given whole with this page"),
+    ("441v", "Now when the much-enduring, goodly Odysseus saw him", 232,
+     "Murray's sentence for 24.226-231 (But he found his father ... nursed his sorrow.) runs three lines on each side of the page break "
+     "and is given whole with the page before; the English here begins with 24.232"),
+    ("442r", "For I will tell thee, and do thou give heed", 265, "cut at the sentence that begins with 24.265, the same line as the Greek"),
+    ("442v", "Or didst thou come as a passenger", 300,
+     "Laertes' question in 24.300-301 (Or didst thou come as a passenger ... set thee on shore?) begins in the middle of 24.300, the "
+     "last line of the page before, and is given with this page; the first half of 24.300 (with thy godlike comrades?) ends the "
+     "English of the page before"),
+    ("443r", "And come, I will tell thee also the trees", 336,
+     "Murray's sentence for 24.336-338 (And come, I will tell thee also the trees ... this and that.) begins one line before the page "
+     "break and is given with this page"),
+    ("443v", "“Father, surely some one of the gods", 373, "cut where Odysseus' speech begins (24.373), the same line as the Greek"),
+    ("444r", "And even in like manner the sons of Dolius", 409, "cut at the sentence that begins with 24.409, the same line as the Greek"),
+    ("444v", "Nay, I myself saw an immortal god", 445, "cut at the sentence that begins with 24.445, the same line as the Greek"),
+    ("445r", "Do as thou wilt", 481, "cut at the sentence that begins with 24.481, the same line as the Greek"),
+    ("445v", "“Son of Arceisius", 517, "cut where Athena's speech begins (24.517), the same line as the Greek"),
+]
+
+
+def b24b_scan(folio, sid, force=False):
+    path = SCAN_DIR / f"laur-32-4-f{folio}.jpg"
+    if not path.exists() or force:
+        img = Image.open(io.BytesIO(fetch(f"https://cdm21059.contentdm.oclc.org/iiif/2/plutei:{sid}/full/1800,/0/default.jpg"))).convert("RGB")
+        img.save(path, quality=85)
+    return f"{KEY}/{path.name}"
+
+
+def build_24b(force=False):
+    G = greek_book(24)
+    E = english_book(24)
+    # Murray's English of book 24 as one string with block marks
+    flat = "".join(f"\x00{a}\x01{t} " for a, t in E)
+    pos = []
+    for f, phrase, start, _n in B24B_CUTS:
+        assert flat.count(phrase) == 1, phrase
+        pos.append(flat.index(phrase))
+    assert pos == sorted(pos)
+    pos.append(len(flat))
+    sections, english_ranges = [], []
+    for i, (f, sid, a, b, fw, lw, pnote) in enumerate(B24B_PAGES):
+        cf, phrase, estart, cnote = B24B_CUTS[i]
+        assert cf == f
+        chunk = flat[pos[i]:pos[i + 1]]
+        eend = (B24B_CUTS[i + 1][2] - 1) if i + 1 < len(B24B_CUTS) else 548
+        if f == "442r":
+            eend = 300          # Murray's sentence ends in the middle of 24.300 (... with thy godlike comrades?)
+        body = re.sub(r"\x00(\d+)\x01", lambda m: f"<sup>{m.group(1)}</sup>", esc(chunk))
+        body = re.sub(r"\s+", " ", body).strip()
+        etxt = f"<p><sup>{estart}</sup>{body}</p>"
+        etxt = re.sub(r"\s*<sup>(\d+)</sup>\s*</p>$", "</p>", etxt)
+        english_ranges.append((estart, eend))
+        ks = [k for k in range(a, b + 1)]
+        gtxt = "<br>".join(f"<sup>{k}</sup>{esc(G[k])}" for k in ks)
+        scan = b24b_scan(f, sid, force)
+        prev_f = B24B_PAGES[i - 1][0] if i else None
+        nxt = B24B_PAGES[i + 1] if i + 1 < len(B24B_PAGES) else None
+        cont = (f" Fol. {prev_f} ends with 24.{B24B_PAGES[i - 1][3]}." if prev_f else "") + \
+               (f" Fol. {nxt[0]} begins with 24.{nxt[2]}." if nxt else "")
+        rng = f"24.{a}-{b}"
+        note = (f"{B24B_MS}, fol. {f}: Odyssey {rng}, begins ‹{fw}›, ends ‹{lw}›. Checked on the image: first and last lines "
+                f"read and matched to the Greek, and the {31 if f == '445v' else 36} lines of the page counted.{cont}"
+                + (f" {pnote}" if pnote else "")
+                + f" English here: 24.{estart}-{eend}" + (" (to the middle of the line)" if f == "442r" else "") + f"; {cnote}"
+                + ("." if not cnote.endswith(".") else ""))
+        sections.append({"section": f"fol. {f}", "original_ref": f"Odyssey {rng}; {B24B_MS}, fol. {f}; English (Murray) 24.{estart}-{eend}",
+                         "original_text": gtxt, "text": etxt, "scan_pages": [scan], "scan_note": note})
+    tid = f"verified-{KEY}-book-24-104-548"
+    title = "Homer, Odyssey, Book 24, lines 104-548: Laertes and the peace (second manuscript)"
+    intro = (
+        "<p>The <em>Odyssey</em>, composed around 700 BCE and attributed to Homer, tells of Odysseus' ten-year journey home from Troy "
+        "and his return to Ithaca. <strong>Book 24</strong> (548 lines): the spirits of the suitors go down to Hades, where Amphimedon "
+        "tells Agamemnon how they died; Odysseus finds his father Laertes in his orchard and makes himself known; the suitors' kin take "
+        "up arms, and Athena stops the fighting and makes peace.</p>"
+        "<p>The 10th-century manuscript used for the rest of this collection, Laur. Plut. 32.24, breaks off at 24.103. This entry gives "
+        "lines 104-548 from a second manuscript in the same library: "
+        + esc(B24B_MS_LONG) + ", a fine Florentine copy of the 15th century written in one column of 36 lines. The Odyssey ends on "
+        "fol. 445v. Each section below is one page, with its first and last line as read on the photograph; the first section begins "
+        "at 24.104, the 20th line of fol. 439v.</p>"
+        "<p>The Greek is A. T. Murray's Loeb text (1919) via Perseus, not a transcription of this manuscript. The English is Murray's "
+        "prose translation (1919), cut at the end of the sentence, or the start of the speech, nearest each page break; each section's "
+        "note gives its exact English line range. 24.533 is not written in this manuscript (see the note on fol. 445v).</p>")
+    pub = {
+        "id": tid, "slug": tid, "title": title, "language": "Ancient Greek / English",
+        "source": f"{B24B_MS} (BML Teca Digitale IIIF) + Murray Greek (Loeb 1919, Perseus) + Murray English (Loeb 1919, Perseus)",
+        "description": ("The end of Homer's Odyssey (Book 24, lines 104-548: Amphimedon in Hades, Odysseus and Laertes, the peace), page "
+                        "by page on the 15th-century Florence manuscript Laur. Plut. 32.4, with Greek and English."),
+        "introduction": intro,
+        "translator_notes": [
+            "Greek: A. T. Murray, Homer: The Odyssey (Loeb Classical Library, 1919), via Perseus.",
+            "English: A. T. Murray's translation in the same edition; his footnotes are omitted.",
+        ],
+        "translation": sections,
+        "verification": {
+            "scan_source": f"Biblioteca Medicea Laurenziana, Teca Digitale (IIIF): {B24B_RECORD} ; manifest {B24B_MANIFEST}",
+            "scan_license": "CC BY-NC-SA, as stated in the Teca Digitale record (Plut. 32.4, part II, Odyssea); images © Biblioteca Medicea Laurenziana, Florence",
+            "scan_manuscript": B24B_MS_LONG,
+            "scan_mapping": ("First and last line of every page read on the page image and matched to the Greek; the 36 lines of each page "
+                             "counted (line detection, confirmed by eye on fol. 445v, which has 31 lines because 24.533 is not written). "
+                             "Details in each section's scan_note."),
+            "scan_mapping_urls": [B24B_RECORD, B24B_MANIFEST],
+            "scan_local_paths": [s["scan_pages"][0] for s in sections],
+            "original_text_source": f"A. T. Murray, Homer: The Odyssey (Loeb, 1919), Perseus canonical-greekLit tlg0012.tlg002.perseus-grc2 ({GITHUB}tlg0012.tlg002.perseus-grc2.xml)",
+            "original_text_license": "edition public domain; Perseus digital text CC BY-SA 4.0",
+            "translation_source": f"A. T. Murray, Homer: The Odyssey (Loeb, 1919), Perseus tlg0012.tlg002.perseus-eng3 ({GITHUB}tlg0012.tlg002.perseus-eng3.xml)",
+            "translation_license": "public domain in the US (published 1919); Perseus digital text CC BY-SA 4.0",
+            "translator": "A. T. Murray (1919)",
+            "english_division": "At the sentence end or speech start nearest each page break; exact range per section.",
+            "verified_date": TODAY,
+        },
+    }
+    (PUB / f"{tid}.json").write_text(json.dumps(pub, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"wrote {tid}: {len(sections)} sections; English {english_ranges}")
+    return {
+        "id": tid, "slug": tid, "order": 25, "title": title, "author_id": "homer",
+        "language": "Ancient Greek", "era": "Classical", "tradition": "greek", "category": "literature",
+        "date_approx": "c. 700 BCE (composition); manuscript 15th c.", "century": -8,
+        "source": pub["source"], "description": pub["description"],
+        "themes": ["homer", "odyssey", "odysseus", "laertes", "epic", "greek", "manuscript", "verified"],
+        "is_first_translation": False, "status": "published",
+        "scans": {"pages": [{"file": x, "caption": f"{B24B_MS}, fol. {x.split('-f')[-1][:-4]}"} for x in pub["verification"]["scan_local_paths"]]},
+    }
 
 
 if __name__ == "__main__":

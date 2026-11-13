@@ -5,7 +5,17 @@ Importer: `scripts/import_akhmim-codex.py` (re-runnable; `--force` re-cuts the p
 
 ## Contents
 
-1 entry, `verified-akhmim-codex-gospel-of-peter`: the whole surviving Gospel of Peter (Akhmim codex pages 2-10) in
+3 entries, 79 sections, 62 page images (codex pages 1-19 and 21-66; page 20 carries no text).
+
+| Entry | Sections | Codex pages |
+|---|---|---|
+| `verified-akhmim-codex-gospel-of-peter` | 14 (Robinson's chapters 1-14) | 2-10 |
+| `verified-akhmim-codex-apocalypse-of-peter` | 34 (M. R. James's verses 1-34) | 19, 18, 17, 16, 15, 14, 13 (reading order) |
+| `verified-akhmim-codex-enoch-1-32` | 31 (chapters 1-3, 5-32; the manuscript has no chapter 4) | 21-66 |
+
+### Gospel of Peter
+
+The whole surviving Gospel of Peter (Akhmim codex pages 2-10) in
 14 sections, one per chapter of J. Armitage Robinson's division. Each section shows Lods's lines for that chapter
 (numbered page.line, part-lines where a chapter begins or ends mid-line) and points at the page(s) carrying them.
 
@@ -42,15 +52,49 @@ each plate page, plus the first line of each page read on the plate (recorded pe
 located in Lods's lines by their Greek words (table `CHAPTERS` in the importer) and checked against the beginning
 and end of each of Robinson's English chapters.
 
+## Apocalypse of Peter (added 2026-11-12)
+
+- **Images**: Lods plates VII-X (IA images 0032-0035), pages 19/20, 17/18, 15/16, 13/14; page numbers read under each plate page.
+  The text runs backwards through the page numbers (19, 18, 17, 16, 15, 14, 13); pages 19 and 14 have a cross above line 1.
+- **Greek**: Lods's diplomatic transcription, pp. 224-228 (IA images 0011-0015), transcribed line by line into
+  `data/sources/akhmim-codex/lods1893_apocalypse_of_peter.txt` from the page images, with a Tesseract OCR as a helper
+  (every OCR difference traced to an OCR error). Lacuna dots were counted on the full-resolution images by
+  connected-component counting and by eye (e.g. 19.17 and 19.18: 13 dots; 15.8: 15; 16.7-16.8 as printed).
+  Lods's spellings are kept (19.4 πινωντας, 17.11 τοπως, 17.14 σχολαζον, 16.9 ελευσεθαι).
+- **English**: M. R. James, The Apocryphal New Testament (1924), "The Akhmim Fragment" 1-34, earlychristianwritings.com
+  transcription (`ecw/apocalypsepeter-mrjames.html`); James's comment on Job at v. 30 is moved to the notes.
+  Public domain in the US (published 1924).
+- **Mapping**: each verse opening was located in Lods's lines by its Greek words (table `APOC_VERSES`); page and line
+  numbers are Lods's; the first line of each page was compared on the plate (`APOC_PAGE_CHECK`).
+
+## Greek 1 Enoch 1-32 (added 2026-11-12)
+
+- **Images**: Lods plates of pages 21-66 (IA images 0036-0058), cut and turned upright like the others; all 46 page numbers
+  read under the plate pages.
+- **Greek**: Swete, The Old Testament in Greek III (1905), First1KGreek `tlg1463.tlg001.1st1K-grc1` (CC BY-SA 4.0).
+  Proofread against Swete's printed pages (archive.org `theoldtestamenti03swetuoft`, leaves 813-832): two OCR passes aligned
+  with the digital text, and every word neither OCR confirmed (about 390) looked up on the page image. 137 digitisation
+  errors corrected (`ENOCH_FIXES`), e.g. 1.5 ἄκουσιν -> ᾄσουσιν, 2.2/2.3/3.1 ἕτε/δετε -> ἴδετε, 6.7 names (Χωχαριήλ,
+  Ταμιήλ, Θωνιήλ, Τουριήλ), 9.1 Γότε παρζακύψαντες -> Τότε παρ[α]κύψαντες, 18.16 μυρίαον -> μυρίων, and the
+  missing words of 20.4 (ὁ εἷς ... φωστήρων). The Greek is Swete's edited text of the Akhmim manuscript, not a diplomatic
+  transcription. Swete's apparatus and his parallel Syncellus texts are left out.
+- **English**: R. H. Charles, The Book of Enoch (1917), from `data/sources/enoch-ethiopic/charles_1917_chapters.json`
+  (prepared by the enoch-ethiopic importer); for chapters where Charles prints a separate translation of the Akhmim Greek
+  beside the Ethiopic, that one is used. Charles translates the Ethiopic, so the English does not always match the Greek.
+- **Mapping**: one section per chapter. The first words of every page were read on the plates (`ENOCH_PAGES`, with
+  whether the page opens mid-verse) and checked against Lods's list of page, line, chapter and verse (1893, pp. 230-232;
+  e.g. 23,8-9 = 1.1; 33,13 = 8.1; 51,13-16 = 15.1; 57,3-4 = 19.1; 65,26-66,1 = 31.3). A chapter lists every page from
+  the one where it begins to the one where it ends.
+- **Doublet**: pages 21-23 (to line 7) carry a second copy of 19.3-21.9 that the scribe wrote before beginning the book
+  at 23, line 8 (Lods's list: 21,5 = 20.3; 21,19 = 21.1; 22,2 = 21.3; 23,7 = 21.9). Those pages are linked from
+  chapters 19-21 with a note; the Greek shown is the main copy (pages 57-59), not the doublet's wording.
+
 ## Gaps and open questions
 
-- **Apocalypse of Peter** (codex pages 19-14, Lods pp. 224-227) not built yet. Its transcription is full of lacunae
-  marked by runs of dots whose exact number must be counted on the print; this was started (page 19) but not
-  finished. Plates VII-X of the same item carry the pages. English: M. R. James (1924, public domain in the US) or
-  A. Rutherfurd (ANF IX, 1896).
-- **Greek 1 Enoch 1-32** (codex pages 21-66) not built. The only open digital Greek text found is Swete's 1905 text
-  in First1KGreek (CC BY-SA), which has many OCR errors (for example πρδγμα, μυνος, δετε) and would need full
-  proofreading against Swete's printed pages; Lods 1893 prints only corrections to Bouriant's text, plus a useful
-  page/line/chapter/verse list. The 1 Enoch text itself is complete in `enoch-ethiopic`.
-- At 7.7 Lods prints the bracketed restoration as `[αν οι]` (editions read αυτοι); it is kept as printed.
-- Dates proposed for the codex vary from the 6th to the 9th century; the introduction says so.
+- The doublet's own wording (19.3-21.9 on pages 21-23) is not given as a separate text; Swete prints it in his lower
+  register and it could be added as `edition_text` later.
+- Enoch chapter 4 and the first words of 5.1 are not in the manuscript (the copyist skipped from 3.1 to 5.1).
+- The top lines of several Enoch pages (21-26, 30, 37) are damaged on the photographs; their page spans rest on the
+  first legible line and on Lods's list.
+- At 7.7 of the Gospel of Peter Lods prints the bracketed restoration as `[αν οι]` (editions read αυτοι); kept as printed.
+- Dates proposed for the codex vary from the 6th to the 9th century; the introductions say so.

@@ -45,7 +45,16 @@ Each chapter section lists every page that carries part of it.
   `theapostolicfath00unknuoft`). Eleven digitization errors were corrected (listed in
   `GREEK_FIXES` and in the entry's translator notes), e.g. 1.5 λαμβάνονται -> λαμβάνοντι,
   14.2 ὁ??ʼ -> οὗ, 12.2 ἡ -> ἢ. Lake's own misprints (μια 1.1, τούτωι 5.2) are kept.
-  Accents and breathings were not proofread mark by mark (e.g. 2.7 ὦν, 9.2 ἦς follow the digital text).
+- Accent-by-accent proofreading (2026-11-12): the 13 Greek pages of Lake (archive.org leaves 320-344,
+  leaf = page + 12) were OCR'd twice with Tesseract (grc; plain and 2x upscaled) and aligned word by
+  word with the digital text. Every disagreement in letters, accents, breathings and punctuation was
+  looked up on the page image at 4-5x zoom, with breathing shapes calibrated on words whose breathing is
+  certain (Lake's font shows rough + circumflex as a hooked mark, smooth + circumflex as a symmetric one,
+  rough + grave as one compact mark). 17 further corrections (`PRINT_FIXES`): 2.5, 3.4, 3.5, 3.6, 3.7,
+  5.2, 6.3 punctuation; 2.7 ὦν -> ὧν; 3.6 ἀπάντων -> ἁπάντων; 4.10 οὕς -> οὓς; 6.2 and 6.3 ὅ -> ὃ;
+  9.2 and 9.3 ἦς -> ἧς; 9.5 ἄγιον -> ἅγιον; 16.1 ὤραν -> ὥραν; 16.4 ἅ -> ἃ.
+- Lake's own misprints where the digital text already has the right form are kept as in the digital
+  text and noted: 1.2 θελήσης (no iota subscript in print), 11.3 τὼν (grave in print).
 - Elision encodings of the digital text (καθ̓, παῤ, δἰ) are written with an apostrophe; the
   colon used for the Greek raised dot is shown as ·.
 - English: the ECW transcription numbers its own short lines (1:1-1:23 etc.), which do not match the

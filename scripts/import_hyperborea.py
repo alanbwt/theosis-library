@@ -1276,6 +1276,66 @@ def pausanias_1_31_2():
         images=P["images"], sections=secs, ms=P["ms"], date_approx=f"c. 160-175 AD (composition); {P['ms_date']}", **PAUS_COMMON)
 
 
+# Jones and Ormerod's English for 5.7.6-9 (Loeb vol. II, 1926), transcribed from the 1926 printing (archive.org
+# pausaniasgreece02pausuoft, title page MCMXXVI, pp. 417 and 419) and checked against the page images. The Perseus
+# English differs here ("When Melanopus ... Hecaerge declaring"), so the print is used. The footnote is omitted.
+JONES_5_7 = {
+    "6": ("These things then are as I have described them. As for the Olympic games, the most learned antiquaries of Elis say "
+          "that Cronus was the first king of heaven, and that in his honour a temple was built in Olympia by the men of that age, "
+          "who were named the Golden Race. When Zeus was born, Rhea entrusted the guardianship of her son to the Dactyls of Ida, "
+          "who are the same as those called Curetes. They came from Cretan Ida\u2014Heracles, Paeonaeus, Epimedes, Iasius and Idas."),
+    "7": ("Heracles, being the eldest, matched his brothers, as a game, in a running-race, and crowned the winner with a branch "
+          "of wild olive, of which they had such a copious supply that they slept on heaps of its leaves while still green. It is "
+          "said to have been introduced into Greece by Heracles from the land of the Hyperboreans, men living beyond the home of "
+          "the North Wind."),
+    "8": ("Olen the Lycian, in his hymn to Achaeia, was the first to say that from these Hyperboreans Achaeia came to Delos. "
+          "Then Melanopus of Cyme composed an ode to Opis and Hecaërge, declaring that these, even before Achaeia, came to Delos "
+          "from the Hyperboreans."),
+    "9": ("And Aristeas of Proconnesus\u2014for he too made mention of the Hyperboreans\u2014may perhaps have learnt even more "
+          "about them from the Issedones, to whom he says in his poem that he came. Heracles of Ida, therefore, has the reputation "
+          "of being the first to have held, on the occasion I mentioned, the games, and to have called them Olympic. So he "
+          "established the custom of holding them every fifth year, because he and his brothers were five in number."),
+}
+
+
+def pausanias_5_7():
+    P = PROSE["paus5"]
+    g = perseus("tlg0525.tlg001.perseus-grc2")
+    secs = []
+    for n in ("6", "7", "8", "9"):
+        where, keys, note = P["place"][n]
+        greek = re.sub(r"\s*\n\s*", " ", cts_text(g, "5", "7", n))   # Perseus breaks lines at its page markers
+        secs.append((f"5.7.{n}", f"Pausanias 5.7.{n}; {P['ms_short']}, {where}", esc_p(greek), esc_p(JONES_5_7[n]), keys, note))
+    common = dict(PAUS_COMMON)
+    common.update(
+        language="Greek (Spiro 1903) / English (W. H. S. Jones and H. A. Ormerod 1926)",
+        translation_source=("W. H. S. Jones and H. A. Ormerod, Pausanias, Description of Greece, vol. II: Books III-V (Loeb, London: "
+                            "Heinemann, New York: Putnam, 1926), pp. 417-419, transcribed from the scan of the 1926 printing at "
+                            "https://archive.org/details/pausaniasgreece02pausuoft"),
+        translation_license="public domain in the US (published 1926)",
+        translator="W. H. S. Jones and H. A. Ormerod (1926)",
+        notes=["Greek: Spiro's Teubner text via Perseus, not a transcription of the manuscript; the manuscript agrees with Spiro "
+               "against the Loeb Greek in reading καὶ ἐς Δῆλον (5.7.8) and δὲ γὰρ (5.7.9).",
+               "English: Jones and Ormerod's Loeb translation (1926), transcribed from the printed page; their footnote is omitted."],
+    )
+    return passage(
+        slug="pausanias-5-7-6-9", title="Pausanias, Description of Greece 5.7.6-9: the Idaean Heracles brings the wild olive from the Hyperboreans to Olympia",
+        themes=["hyperborea", "hyperboreans", "pausanias", "olympia", "olympic-games", "heracles", "olive", "delos", "greek"],
+        description=("Pausanias on the first games at Olympia: Heracles of Ida crowned the winner of a foot race with wild olive, which "
+                     "he had brought from the land of the Hyperboreans; Olen, Melanopus and Aristeas on the Hyperboreans (5.7.6-9), on "
+                     + P["ms_short"] + "."),
+        source=f"{P['ms_short']} fol. 133v-134r via {P['library']} + Spiro's Greek (Perseus) + Jones and Ormerod's English (Loeb 1926)",
+        intro=["<p>In book 5, on Elis and Olympia, Pausanias gives the Elean account of how the Olympic games began. Cronus was the first "
+               "king of heaven, and the men of the golden race built him a temple at Olympia. When Zeus was born, Rhea gave him into the "
+               "keeping of the Dactyls of Ida, also called Curetes, five brothers from Crete led by Heracles (not the son of Alcmena) "
+               "(5.7.6). Heracles set his brothers to race and crowned the winner with wild olive, which he had brought to Greece from "
+               "the land of the Hyperboreans (5.7.7). Pausanias then cites the poets who wrote of the Hyperboreans: Olen the Lycian, "
+               "Melanopus of Cyme, and Aristeas of Proconnesus (5.7.8-9). The Idaean Heracles is said to have named the games Olympic and "
+               "to have held them every fifth year because the brothers were five (5.7.9). Pindar's Olympian 3, also in this collection, "
+               "tells how Heracles the son of Alcmena brought the olive from the Hyperboreans.</p>", P["ms_intro"]],
+        images=P["images"], sections=secs, ms=P["ms"], date_approx=f"c. 160-175 AD (composition); {P['ms_date']}", **common)
+
+
 def aelian_vh_3_18():
     """For the atlantis collection."""
     P = PROSE["aelian"]
@@ -1596,6 +1656,32 @@ PROSE["paus1"] = {
     },
 }
 
+PROSE["paus5"] = {
+    "ms_short": "Paris gr. 1410", "library": "Gallica (BnF)", "ms_date": "1491 (Paris gr. 1410)",
+    "ms_intro": GR1410_INTRO + " 5.7.6-9 run from fol. 133v line 21 to fol. 134r line 10 (image 141 of the BnF set, one opening).</p>",
+    "images": {"133v": {"file": "bnf-gr1410-f133v.jpg", "service": GR1410 + "141", "region": "pct:0,0,50,100", "caption": "Paris gr. 1410 fol. 133v"},
+               "134r": {"file": "bnf-gr1410-f134r.jpg", "service": GR1410 + "141", "region": "pct:50,0,50,100", "caption": "Paris gr. 1410 fol. 134r"}},
+    "ms": GR1410_MS,
+    "place": {
+        "6": ("fol. 133v lines 21-27", ["133v"],
+              "5.7.6 begins in fol. 133v line 21, after 5.7.5 ‹πρὸς λιμένι ὀνομαζομένῳ πανόρμῳ›: ‹ταῦτα μὲν δὴ ἔχει τρόπον τὸν εἰρη|μένον›; "
+              "line 22 reads ‹ἐς δὲ τὸν ἀγῶνα τὸν ὀλυμπικὸν λέγουσιν ἠλείων›, line 25 ‹τοῖς ἰδαίοις δακτύλοις›; the section ends in line 27 "
+              "with ‹καὶ ἰάσιόν τε καὶ ἴδαν›. Lines counted on the 30-line page; read on the BnF image (image 141, left page) and "
+              "full-resolution crops."),
+        "7": ("fol. 133v lines 27-30 and fol. 134r lines 1-2", ["133v", "134r"],
+              "5.7.7 begins in fol. 133v line 27, ‹τὸν δὲ ἡρακλέα παίζοντα›; line 29 ‹κλάδῳ στεφανῶσαι κοτίνου›; the page ends (line 30) "
+              "‹ὑπεστρῶσθαι σφᾶς›. Fol. 134r (folio number 134 read) begins ‹καθεύδοντας· κομισθῆναι δὲ ἐκ τῆς ὑπερβορέων γῆς τὸν "
+              "κότινον›, and the section ends in line 2 with ‹οἰκοῦσι τὸν βορέαν›. Read on the BnF image (image 141) and crops."),
+        "8": ("fol. 134r lines 2-6", ["134r"],
+              "5.7.8 begins at the end of fol. 134r line 2, ‹πρῶτος μὲν ἐν ὕμνῳ›; line 3 ‹ἐποίησεν ὠλὴν λύκιος›, line 4 ‹μελάνωπος "
+              "κυμαῖος ἐς ὦπιν καὶ ἑκαέργην›; the section ends in line 6, ‹καὶ ἐς δῆ|λον›. Read on the BnF image."),
+        "9": ("fol. 134r lines 6-10", ["134r"],
+              "5.7.9 begins in fol. 134r line 6, ‹ἀριστέας δὲ γὰρ ὁ προκοννήσιος›; line 8 begins ‹ἡρακλεῖ οὖν πρόσεστι τῷ ἰδαίῳ›; "
+              "the section ends in line 10, ‹πέντε ἦσαν ἀριθμόν›, followed in the same line by 5.7.10 ‹δία δὴ οἱ μὲν›. Two notes in "
+              "the right margin, beside lines 1-3, concern the founding of the Olympic games. Read on the BnF image."),
+    },
+}
+
 SUPPL352 = "https://openapi.bnf.fr/iiif/image/v3/ark:/12148/btv1b11000151s/f"
 PROSE["aelian"] = {
     "ms_short": "Paris suppl. gr. 352", "library": "Gallica (BnF)", "ms_date": "13th century (Paris suppl. gr. 352)",
@@ -1623,7 +1709,7 @@ PROSE["aelian"] = {
 
 PASSAGE_BUILDERS = [hymn7_passage, pindar_p10, pindar_o3, herodotus_4_13_16, herodotus_4_32_36, callimachus_passage,
                     apollonius_passage, diodorus_2_47, strabo_1_3_22, strabo_7_3_1, strabo_11_6_2, strabo_15_1_57, mela_3_36_37,
-                    pliny_4_88_91, pausanias_1_31_2, pausanias_10_5]
+                    pliny_4_88_91, pausanias_1_31_2, pausanias_5_7, pausanias_10_5]
 
 COLLECTION = {
     "key": "hyperborea",
@@ -1638,7 +1724,7 @@ COLLECTION = {
     "original_lang_label": "Greek / Latin",
     "original_lang_code": "grc",
     "edition_label": "",
-    "search_terms": "hyperborea hyperboreans apollo delos abaris aristeas arimaspians boreas north wind rhipaean",
+    "search_terms": "hyperborea hyperboreans apollo delos abaris aristeas arimaspians boreas north wind rhipaean olympia olive heracles",
     "description": ("What the ancient writers said about the Hyperboreans, the people 'beyond the North Wind' "
                     "beloved of Apollo, each passage shown on the medieval manuscript page that carries it."),
     "_authors": [

@@ -27,6 +27,22 @@ Chain of evidence
      removed. Smyth's English has no line numbers; each section starts where the speech or
      sense unit starts in both languages.
 
+Lines 1-435 (added 2026-11-12), a second entry, one section per manuscript page:
+  MAPPING  The play's opening (1-11) stands below the hypothesis on fol. 147v; the first and last verse of every
+           page from fol. 148r to 152r were read on contrast-enhanced crops of the IIIF images and identified in
+           Smyth's Greek (PAGES_1_435, words read quoted in each scan_note); each page's last verse was checked
+           against the first verse of the next page. Fol. 152v (408-453) is the page already read for 436-525.
+  ENGLISH  Smyth 1922, pp. 215-255, transcribed from the archive.org scan of the 1922 printing
+           (aeschyluswithan00smytgoog, title page MCMXXII), OCR merged word by word with the OCR of the 1930
+           reprint (aeschylusvolumei0001herb) to catch OCR errors; where the two differ in wording the 1922 text is
+           kept (the 1930 reprint revises a few phrases, e.g. 51 "I have realized it by this sight here" became
+           "I know it"); disagreements in wording and the remaining odd tokens (footnote residue, stray marks, dashes,
+           dropped short lines) were checked on the 1922 page images. Footnotes and
+           the critical apparatus are left out. Stage directions are kept as printed (Smyth prints them without a
+           closing bracket). Text: data/sources/aeschylus-prometheus/smyth1922_pv_1-435.txt. Smyth's English has no
+           line numbers; it is cut at each page break of the manuscript at the speech start or sentence end nearest
+           the break (CUTS_1_435), and each section states its exact English line range.
+
 Usage:
     python3 scripts/import_aeschylus-prometheus.py           # build
     python3 scripts/import_aeschylus-prometheus.py --force   # re-download scans
@@ -163,6 +179,194 @@ def esc(t):
     return H.escape(t, quote=False)
 
 
+# ----------------------------------------------------------------------------------------------- lines 1-435
+# folio, IIIF id, first verse, last verse, words read on the first and last verse, page note
+PAGES_1_435 = [
+    ("147v", "710898", 1, 11, "χθονὸς μὲν ἐς τηλουρὸν ἥκομεν πέδον", "στέργειν φιλανθρώπου δὲ παύεσθαι τρόπου",
+     "The upper part of the page holds the end of the Persians; then the title of Prometheus Bound, the hypothesis and the list of "
+     "characters; the play begins below them, and its first 11 lines end the page above a scholion."),
+    ("148r", "710899", 12, 57, "κράτος βία σφῷν μὲν ἐντολὴ διὸς", "περαίνεται δὴ κοὐ ματᾷ τοὔργον τόδε",
+     "A scholion in the upper margin."),
+    ("148v", "710900", 58, 103, "ἄρασσε μᾶλλον σφίγγε μηδαμῇ χάλα", "πῆμ' οὐδὲν ἥξει τὴν πεπρωμένην δὲ χρὴ", ""),
+    ("149r", "710901", 104, 143, "αἶσαν φέρειν ὡς ῥᾷστα γιγνώσκονθ' ὅτι", "φρουρὰν ἄζηλον ὀχήσω",
+     "The anapaests of 136-143 are written in short lines; the last line of the page is the end of 143."),
+    ("149v", "710902", 144, 183, "λεύσσω προμηθεῦ φοβερὰ", "ἐμὰς δὲ φρένας ἐρέθισε διάτορος φόβος",
+     "The lyric lines (144-183) are divided differently from Smyth's line numbers in places; first and last words identify the range."),
+    ("150r", "710903", 184, 225, "δέδια γὰρ ἀμφὶ σαῖς τύχαις", "κακαῖσι ποιναῖς ταῖσδέ μ' ἐξημείψατο", ""),
+    ("150v", "710904", 226, 271, "ἔνεστι γάρ πως τοῦτο τῇ τυραννίδι", "κατισχνανεῖσθαι πρὸς πέτραις πεδαρσίοις", ""),
+    ("151r", "710905", 272, 317, "τυχόντ' ἐρήμου τοῦδ' ἀγείτονος πάγου", "ἀλλ' ὦ ταλαίπωρ' ἃς ἔχεις ὀργὰς ἄφες", ""),
+    ("151v", "710906", 318, 363, "ζήτει δὲ τῶνδε πημάτων ἀπαλλαγάς", "κομπασμάτων· φρένας γὰρ εἰς αὐτὰς τυπεὶς", ""),
+    ("152r", "710907", 364, 407, "ἐφεψαλώθη κἀξεβροντήθη σθένος", "πρόπασα δ' ἤδη στονόεν λέλακε χώρα", ""),
+    ("152v", "710908", 408, 435, "μεγαλοσχήμονά τ' ἀρχαι(οπρεπῆ)", "βύθος, κελαινὸς δ' Ἄϊδος ὑποβρέμει μυχὸς γᾶς (435, middle of the page)",
+     "The page runs on to 453; 436 (μή τοι χλιδῇ δοκεῖτε) begins the next entry. Lines 425-435 are bracketed by Smyth as doubtful."),
+]
+# English cut points: folio -> (opening words of the page's English, first line it renders, note)
+CUTS_1_435 = {
+    "147v": (None, 1, "the English begins with Smyth's opening stage direction"),
+    "148r": ("§Hephaestus\nPower and Force", 12, "cut where Hephaestus' speech begins (12), the same line as the Greek"),
+    "148v": ("§Power\nStrike harder", 58, "cut where Power's line 58 begins, the same line as the Greek"),
+    "149r": ("My allotted doom I needs must bear", 103,
+             "Smyth's sentence for 103-105 (My allotted doom ... brooketh no resistance.) begins one line before the page break and is given with this page"),
+    "149v": ("§Chorus\nI behold, Prometheus", 144, "cut where the chorus begins (144), the same line as the Greek"),
+    "150r": ("But my soul is agitated by piercing fear", 183,
+             "the chorus' sentence for 183-188 (But my soul is agitated ... against entreaty.) begins one line before the page break and is given with this page"),
+    "150v": ("However, touching your question", 228,
+             "Smyth's sentence for 223-227 (Such profit did the tyrant ... no faith in friends.) ends two lines after the page break and is given whole with the page before; the English here begins with 228"),
+    "151r": ("And now, I pray ye, bewail no more", 273,
+             "Smyth's sentence for 270-272 (Not indeed did I think ... drear crag.) ends one line after the page break and is given whole with the page before; the English here begins with 273"),
+    "151v": ("Perchance this advice may seem", 319,
+             "Oceanus' sentence for 317-318 (But, oh wretched sufferer ... from these miseries.) runs one line on each side of the page break and is given whole with the page before; the English here begins with 319"),
+    "152r": ("And now, a helpless and a sprawling bulk", 365,
+             "Smyth's sentence for 360-364 (But upon him came the unsleeping bolt ... the lightning bolt.) ends one line after the page break and is given whole with the page before; the English here begins with 365"),
+    "152v": (". . . lament the greatness", 408,
+             "cut after 407 (Now the whole earth crieth aloud in lamentation;), the same line as the Greek; Smyth prints the dots"),
+}
+SMYTH_TEXT = SRC / "smyth1922_pv_1-435.txt"
+
+
+def english_1_435():
+    """[(folio, first line, last line, html)] from Smyth's text cut at CUTS_1_435."""
+    text = SMYTH_TEXT.read_text(encoding="utf-8").strip()
+    folios = [p[0] for p in PAGES_1_435]
+    pos = [0]
+    for f in folios[1:]:
+        phrase = CUTS_1_435[f][0]
+        assert text.count(phrase) == 1, phrase
+        pos.append(text.index(phrase))
+    assert pos == sorted(pos)
+    pos.append(len(text))
+    out = []
+    for i, f in enumerate(folios):
+        chunk = text[pos[i]:pos[i + 1]].strip()
+        start = CUTS_1_435[f][1]
+        end = (CUTS_1_435[folios[i + 1]][1] - 1) if i + 1 < len(folios) else 435
+        paras, first = [], True
+        for block in chunk.split("\n\n"):
+            lines = block.split("\n")
+            label = None
+            if lines[0].startswith("§"):
+                label = lines.pop(0)[1:]
+            body = []
+            for ln in lines:
+                if not ln.strip():
+                    continue
+                if ln.startswith("[") and "]" not in ln and len(body) == 0 and False:
+                    pass
+                body.append(ln.strip())
+            # stage direction lines that the OCR split (first block) are joined
+            joined = []
+            for ln in body:
+                if joined and joined[-1].startswith("[") and "]" not in joined[-1] and ln[0].isupper() and len(joined[-1]) < 60:
+                    joined[-1] += " " + ln
+                else:
+                    joined.append(ln)
+            for k, ln in enumerate(joined):
+                num = f"<sup>{start}</sup>" if first else ""
+                first = False
+                lab = f"<em>{esc(label)}</em><br>\n" if (label and k == 0) else ""
+                paras.append(f"<p>{lab}{num}{esc(ln)}</p>")
+            if label and not joined:
+                paras.append(f"<p><em>{esc(label)}</em></p>")
+        out.append((f, start, end, "\n".join(paras)))
+    return out
+
+
+def build_1_435(grc, force):
+    files = {p[0]: get_scan(p[0], p[1], force) for p in PAGES_1_435}
+    eng = english_1_435()
+    sections = []
+    for (f, sid, a, b, fw, lw, extra), (_f, ea, ez, ehtml) in zip(PAGES_1_435, eng):
+        out, prev = [], None
+        for n in range(a, b + 1):
+            if n not in grc:
+                continue
+            who, text = grc[n]
+            line = f"<sup>{n}</sup>{esc(text)}"
+            if who != prev:
+                line = f"<em>{esc(who)}</em><br>\n" + line
+                prev = who
+            out.append(line)
+        greek = "<p>" + "<br>\n".join(out) + "</p>"
+        note = (f"Laur. Plut. 32.9 fol. {f}: Prometheus Bound {a}-{b}, from ‹{fw}› on its first verse line ({a}) to ‹{lw}› on its "
+                f"last ({b}); read on contrast-enhanced crops of the page image" + ("" if f == "147v" else ", and checked against the first verse of the next page")
+                + "." + (f" {extra}" if extra else "") + f" English here: {ea}-{ez}; {CUTS_1_435[f][2]}."
+                + " The Greek shown is Smyth's edited text; the manuscript's spelling, accents and some readings differ."
+                + f" Viewer: {BML_VIEW}{sid}")
+        sections.append({
+            "section": f"{a}-{b}",
+            "original_ref": f"Aeschylus, Prometheus Bound {a}-{b}; Laur. Plut. 32.9 fol. {f}; English (Smyth) {ea}-{ez}",
+            "original_text": greek, "text": ehtml,
+            "scan_pages": [f"{KEY}/{files[f].name}"], "scan_note": note,
+        })
+    tid = PREFIX + "1-435-prometheus-chained"
+    title = "Aeschylus, Prometheus Bound 1-435: Prometheus chained; the daughters of Ocean and Oceanus"
+    desc = ("The opening of Prometheus Bound: Power, Force and Hephaestus chain Prometheus to a crag at the edge of the world, he "
+            "laments alone, the daughters of Ocean come to him, he tells how he helped Zeus to power and saved mankind, and Oceanus "
+            "offers to plead for him. Page by page on the 10th-century Medicean manuscript, Laur. Plut. 32.9, fol. 147v-152v.")
+    intro = (
+        "<p><em>Prometheus Bound</em>, handed down under the name of Aeschylus (died 456 BCE), opens at the edge of the world in "
+        "Scythia. Power and Force bring the Titan Prometheus, and Hephaestus, against his will, nails him to the rock for stealing fire "
+        "and giving it to mortals (1-87). Left alone, Prometheus calls on sky, winds, rivers, sea, Earth and Sun to witness what a god "
+        "suffers from the gods (88-127). The daughters of Oceanus arrive on a winged car (128-192); Prometheus tells them how, when the "
+        "gods fell to strife, he took the side of Zeus and by his counsel Cronus and the Titans were cast into Tartarus, and how he "
+        "saved mankind when Zeus planned to destroy it and make a new race, giving them blind hopes and fire (193-283). Oceanus comes "
+        "to advise submission and offers to plead with Zeus; Prometheus sends him away, recalling the punishments of Atlas and "
+        "Typhon (284-396). The chorus laments, and all the peoples of the earth with it (397-435). The next entry continues with "
+        "Prometheus' speech on the arts he gave to mankind (436-525).</p>\n\n"
+        "<p>The pages shown are from Florence, Biblioteca Medicea Laurenziana, Plut. 32.9, the Medicean manuscript of the 10th "
+        "century (Aeschylus siglum M). The play begins on fol. 147v below its title and hypothesis; each section below is one page "
+        "of the manuscript, from fol. 147v to the first part of fol. 152v, with ancient commentary (scholia) in the margins. The "
+        "first and last verse of every page were read on the images. The Greek is Smyth's edition (1922), not a transcription of "
+        "the manuscript. The English is Smyth's Loeb translation of the same year, which has no line numbers; it is cut at the "
+        "speech start or sentence end nearest each page break, and each section gives its exact English line range.</p>"
+    )
+    entry = {
+        "id": tid, "slug": tid, "title": title,
+        "language": "Greek (Smyth) / English (H. W. Smyth, 1922)",
+        "source": "Florence, Laur. Plut. 32.9 (Medicean Aeschylus) fol. 147v-152v via Teca digitale BML + Smyth Greek (Perseus) + Smyth English (Loeb 1922, archive.org scan)",
+        "description": desc, "introduction": intro,
+        "translator_notes": [
+            "Greek: Herbert Weir Smyth, Aeschylus I (Loeb Classical Library, 1922), Perseus digital text; speaker names as in Perseus.",
+            "English: Herbert Weir Smyth, Aeschylus I (Loeb Classical Library, 1922), pp. 215-255, transcribed from the archive.org scan "
+            "of the 1922 printing; footnotes and critical notes omitted; stage directions as printed (without closing brackets). "
+            "Smyth brackets 425-430 with daggers as doubtful; the brackets are kept.",
+        ],
+        "translation": sections,
+        "verification": {
+            "scan_source": f"Biblioteca Medicea Laurenziana, Teca digitale (CONTENTdm), Plut. 32.9, IIIF manifest {MANIFEST} (fol. 147v-152v)",
+            "scan_license": BML_LICENSE,
+            "scan_manuscript": ("Florence, Biblioteca Medicea Laurenziana, Plut. 32.9 (Aeschylus siglum M; Medicean manuscript), parchment, "
+                                "library dating 901-1000; Prometheus Bound begins on fol. 147v"),
+            "scan_mapping": ("Own visual check: first and last verse of every page from fol. 147v to 152r read on contrast-enhanced crops of "
+                             "the IIIF images and identified in Smyth's Greek, each page's last verse checked against the next page's first "
+                             "(words recorded in each scan_note); fol. 152v as read for the entry 436-525"),
+            "scan_mapping_urls": [MANIFEST, "https://tecabml.contentdm.oclc.org/digital/collection/plutei/id/711140"] + [BML_VIEW + p[1] for p in PAGES_1_435],
+            "scan_local_paths": [f"{KEY}/{files[p[0]].name}" for p in PAGES_1_435],
+            "original_text_source": f"Herbert Weir Smyth, Aeschylus I (Loeb Classical Library; London: Heinemann / New York: Putnam, 1922), Perseus canonical-greekLit tlg0085.tlg003.perseus-grc2 ({GREEK_URL})",
+            "original_text_license": "edition public domain; Perseus digital text CC BY-SA 4.0",
+            "translation_source": (f"Herbert Weir Smyth, Aeschylus I (Loeb Classical Library; London: Heinemann / New York: Putnam, 1922), "
+                                   f"pp. 215-255; scan at {SMYTH_ITEM} (1922 printing), checked against the 1930 reprint "
+                                   "https://archive.org/details/aeschylusvolumei0001herb; transcription data/sources/aeschylus-prometheus/smyth1922_pv_1-435.txt"),
+            "translation_license": "public domain in the US (published 1922)",
+            "translator": "H. W. Smyth (1922)",
+            "verified_date": TODAY,
+        },
+    }
+    (PUB_DIR / f"{tid}.json").write_text(json.dumps(entry, indent=2, ensure_ascii=False), encoding="utf-8")
+    row = {
+        "id": tid, "slug": tid, "order": 1, "title": title, "author_id": "aeschylus",
+        "language": "Greek", "era": "Classical", "tradition": "greek", "category": "literature",
+        "date_approx": "5th century BCE (composition); manuscript 10th century", "century": -5,
+        "source": entry["source"], "description": desc,
+        "themes": ["aeschylus", "prometheus", "prometheus-bound", "fire", "zeus", "titans", "oceanus", "atlas", "typhon",
+                   "tragedy", "greek", "verified"],
+        "is_first_translation": False, "status": "published",
+        "scans": {"pages": [{"file": f"{KEY}/{files[p[0]].name}", "caption": f"Laur. Plut. 32.9 fol. {p[0]}"} for p in PAGES_1_435]},
+    }
+    print(f"wrote {tid} ({len(sections)} sections)")
+    return row
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", action="store_true")
@@ -227,7 +431,7 @@ def main():
         "in one column of verse with ancient commentary (scholia) in the margins. Each section below is one speech or one part of a speech; "
         "the page or pages listed for it were identified by reading the first and last verse of each page on the images. "
         "The Greek is Smyth's edition (1922), not a transcription of the manuscript. The English is Smyth's Loeb translation of the same year. "
-        "The rest of the play is not included in this entry.</p>"
+        "Lines 1-435 are the preceding entry; lines 526-1093 are not yet included.</p>"
     )
     entry = {
         "id": tid, "slug": tid, "title": title,
@@ -261,7 +465,7 @@ def main():
     PUB_DIR.mkdir(parents=True, exist_ok=True)
     (PUB_DIR / f"{tid}.json").write_text(json.dumps(entry, indent=2, ensure_ascii=False), encoding="utf-8")
     row = {
-        "id": tid, "slug": tid, "order": 1, "title": title, "author_id": "aeschylus",
+        "id": tid, "slug": tid, "order": 2, "title": title, "author_id": "aeschylus",
         "language": "Greek", "era": "Classical", "tradition": "greek", "category": "literature",
         "date_approx": "5th century BCE (composition); manuscript 10th century",
         "century": -5, "source": entry["source"], "description": desc,
@@ -283,10 +487,10 @@ def main():
             "original_lang_label": "Greek · Smyth",
             "original_lang_code": "grc",
             "edition_label": "",
-            "search_terms": "aeschylus prometheus bound arts of mankind fire numbers letters writing stars medicine divination metals necessity fates medicean laurentianus",
-            "description": "Prometheus' speech on the arts he gave to mankind, from Prometheus Bound, on the 10th-century Medicean manuscript of Aeschylus.",
+            "search_terms": "aeschylus prometheus bound hephaestus oceanus titans atlas typhon arts of mankind fire numbers letters writing stars medicine divination metals necessity fates medicean laurentianus",
+            "description": "Prometheus Bound, lines 1-525 (the opening, the chorus and Oceanus, and Prometheus' speech on the arts he gave to mankind), page by page on the 10th-century Medicean manuscript of Aeschylus.",
         },
-        "texts": [row],
+        "texts": [build_1_435(grc, args.force), row],
     }
     COLL.write_text(json.dumps(coll, indent=2, ensure_ascii=False), encoding="utf-8")
     print(f"wrote {tid} ({len(sections)} sections)")

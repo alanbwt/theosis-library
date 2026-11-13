@@ -26,7 +26,8 @@ exist in `data/authors.json` (`herodotus`, `strabo`, `pliny-elder`, `pindar`, `d
 | 13 | `pomponius-mela-3-36-37`: Pomponius Mela, Chorographia 3.36-37: the Hyperboreans under the pole | Vatican City, BAV, Vat. lat. 4929 (fol. 179v, 180r) | C. Frick | Arthur Golding (1585) | 2 |
 | 14 | `pliny-natural-history-4-88-91`: Pliny the Elder, Natural History 4.88-91: the Rhipaean mountains and the Hyperboreans | Leiden, Universiteitsbibliotheek, VLF 4 (Voss. Lat. F. 4) (fol. 27r, 27v) | C. Mayhoff | John Bostock and H. T. Riley (1855) | 4 |
 | 15 | `pausanias-1-31-2`: Pausanias, Description of Greece 1.31.2: the route of the Hyperborean first-fruits to Delos | Paris, BnF, grec 1410 (Pausanias siglum Pa) (fol. 26v) | F. Spiro | W. H. S. Jones (1918-1935) | 1 |
-| 16 | `pausanias-10-5-7-10`: Pausanias, Description of Greece 10.5.7-10: the Delphic oracle founded by men from the Hyperboreans | Paris, BnF, grec 1410 (Pausanias siglum Pa) (fol. 275r, 275v) | F. Spiro | W. H. S. Jones (1918-1935) | 4 |
+| 16 | `pausanias-5-7-6-9`: Pausanias, Description of Greece 5.7.6-9: the Idaean Heracles brings the wild olive from the Hyperboreans to Olympia | Paris, BnF, grec 1410 (Pausanias siglum Pa) (fol. 133v, 134r) | F. Spiro | W. H. S. Jones and H. A. Ormerod (1926) | 4 |
+| 17 | `pausanias-10-5-7-10`: Pausanias, Description of Greece 10.5.7-10: the Delphic oracle founded by men from the Hyperboreans | Paris, BnF, grec 1410 (Pausanias siglum Pa) (fol. 275r, 275v) | F. Spiro | W. H. S. Jones (1918-1935) | 4 |
 
 ## Method
 
@@ -51,7 +52,7 @@ exist in `data/authors.json` (`herodotus`, `strabo`, `pliny-elder`, `pindar`, `d
 
 ## Gaps and notes
 
-- **Pindar, Pythian 10**: only lines 25-44 (the whole Hyperborean description) are included. In Vat. gr. 1312 (B), the
+- **Pindar, Pythian 10** (still open after the 2026-11-12 round, not attempted for lack of time): only lines 25-44 (the whole Hyperborean description) are included. In Vat. gr. 1312 (B), the
   oldest manuscript of the Pythians, the other pages of the ode are too dark in the published images to place line
   by line (164r and 166v-167r could not be read even with contrast enhancement); a later round could map the whole
   ode in Laur. Plut. 32.52 (D), which is legible.
@@ -65,8 +66,12 @@ exist in `data/authors.json` (`herodotus`, `strabo`, `pliny-elder`, `pindar`, `d
   rule 6). Perseus prints "«" for an apostrophe in a few words; restored.
 - **Mair's Callimachus** comes from the theoi.com transcription, corrected in five places against the 1921 print
   (archive.org scan; list in the importer, `MAIR_FIXES`).
-- **Pausanias 5.7.7-9** (the wild olive brought from the Hyperboreans to Olympia) was not placed on the manuscript in
-  time and is not included.
+- **Pausanias 5.7.6-9** (added 2026-11-12): on Paris gr. 1410 image 141 (fol. 133v-134r, folio number 134 read on the
+  recto), found by reading the top lines of successive openings (book 5 starts near image 135, fol. 127v-128r). 5.7.6 begins
+  at fol. 133v line 21 and 5.7.9 ends at fol. 134r line 10 (lines counted on the 30-line pages, checked on full-resolution
+  crops). 5.7.6 (the Idaean Dactyls) is included because 5.7.7 continues its sentence. English: Jones and Ormerod, Loeb vol. II
+  (1926, public domain), transcribed from the 1926 printing (archive.org pausaniasgreece02pausuoft, pp. 417, 419) because
+  the Perseus English differs at 5.7.8; Greek: Spiro via Perseus. The manuscript agrees with Spiro (καὶ ἐς Δῆλον, δὲ γὰρ).
 - **Pausanias 1.31.2**: the count of lines 1-20 on fol. 26v is by line detection; lines 21-30, which carry the
   passage, were checked by eye. The folio number 26v is taken from the neighbouring opening (27r/28r).
 - **Not included**: Pliny NH 6.34-35 and 6.55 (Hyperboreans placed in Asia; Leiden VLF 4 ends in book 5);

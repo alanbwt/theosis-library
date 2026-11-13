@@ -40,6 +40,9 @@ sentence that runs across the page break goes whole to one page, and the
 scan_note says which (QC fix 2026-11-12).
 Murray's footnotes are left out; speeches, which Perseus marks as quotations,
 are shown in quotation marks.
+Book 1 is the exception: the Perseus Book 1 is a later revision of Murray, so
+Book 1 uses a transcription of the printed 1924 text (reprint of 1928), cut at
+the sentence end nearest each page break (see MURRAY1924_BOOK1 below).
 
 Images: site/assets/scans/venetus-a/venetus-a-<image id>.jpg, the HMT IIIF
 images at 1024 px width (as made by scripts/import_homer.py); missing pages
@@ -234,74 +237,88 @@ def load_murray():
 # Book 1 English: the Perseus "Murray" Book 1 is not the 1924 text. It is a
 # later modernised revision ("The wrath sing, goddess, of Peleus' son ...",
 # "you" throughout), whereas the 1924 Loeb reads "The wrath do thou sing, O
-# goddess, of Peleus' son, Achilles, that baneful wrath ..." (archive.org
-# iliadmurray01homeuoft, printed p. 3). Books 2-24 in Perseus match the 1924
-# printing. Until the 1924 Book 1 is transcribed, Book 1 keeps Samuel Butler's
-# prose (1898, Project Gutenberg #2199, public domain), now cut at each page
-# break of Venetus A where Butler's English for the page's first line begins,
-# found by reading Butler against the Greek. Butler gives no line numbers, so
+# goddess, of Peleus' son, Achilles, that baneful wrath ...". Books 2-24 in
+# Perseus match the 1924 printing. Book 1 is therefore transcribed from the
+# printed page (2026-11-12): MURRAY1924_BOOK1 holds the English of Book 1 as
+# printed in the reprint of 1928 ("First Printed 1924, Reprinted 1928"),
+# archive.org iliadmurray01homeuoft, pp. 3-49, the earliest printing found
+# online (no scan of the 1924 first printing was found). Made from two OCR
+# texts (that scan and the 1954 reprint, archive.org iliad0001home_l4b0),
+# merged word by word, then read page by page against the page images of both
+# scans; footnotes and footnote numbers are left out. The 1954 reprint changes
+# two readings (1.213 "thrice as many" for "thrice and four times as many",
+# 1.382 "shaft" for "dart"); the 1928 readings are kept. Paragraphs as printed.
+# The English is cut at each page break of Venetus A at the end of the
+# sentence (or the start of the speech) nearest the break, found by reading
+# Murray against the Greek. Murray's printed English has no line numbers, so
 # only the first line of each section is marked.
-# (start line of the page, words where Butler's English for it begins, occurrence, English start line)
-BUTLER_BOOK1_CUTS = [
-    (26, "“Old man,” said he, “let me not find you", 0, 26),
-    (51, "but presently he aimed his shafts", 0, 51),
-    (76, "I will therefore do so;", 0, 76),
-    (101, "With these words he sat down, and Agamemnon rose", 0, 101),
-    (126, "we cannot disallow the awards", 0, 126),
-    (151, "either on foray or in open fighting?", 0, 151),
-    (176, "There is no king here so hateful to me", 0, 176),
-    (201, "“Why are you here,” said he,", 0, 201),
-    (226, "you never dare to go out with the host", 0, 226),
-    (251, "Two generations of men born and bred in Pylos", 0, 250),
-    (277, "and you, Achilles, strive not further", 0, 277),
-    (302, "Try, that others may see;", 0, 302),
-    (327, "whereon they went their way sorrowfully", 0, 327),
-    (352, "“Mother,” he cried, “you bore me", 0, 352),
-    (377, "were for respecting the priest", 1, 377),
-    (402, "by calling to Olympus the hundred-handed", 0, 402),
-    (427, "and will beseech him; nor do I doubt", 0, 427),
-    (452, "and holy Cilla, and rulest Tenedos with thy might. Even", 0, 452),
-    (477, "and when the child of morning, rosy-fingered Dawn,", 0, 477),
-    (502, "and besought him, saying:—", 0, 502),
-    (527, "or fail to do what I say", 0, 527),
-    (552, "“Dread son of Saturn,” answered Juno", 0, 551),
-    (577, "Let me then advise my mother", 0, 577),
-    (602, "Thus through the livelong day to the going down of the sun", 0, 601),
+# (start line of the page, words where Murray's English for the section begins, occurrence, English start line)
+MURRAY1924_BOOK1 = OUT / "murray1924" / "iliad1_murray1924.txt"
+MURRAY1924_BOOK1_CUTS = [
+    (26, "“Let me not find thee", 0, 26),
+    (51, "The mules he assailed first", 0, 50),
+    (76, "Therefore will I speak", 0, 76),
+    (101, "When he had thus spoken he sate him down, and among them uprose the warrior", 0, 101),
+    (126, "Nay, do thou give her up", 0, 127),
+    (151, "I came not hither", 0, 152),
+    (176, "Most hateful to me art thou", 0, 176),
+    (201, "Then he spake to her with winged words", 0, 201),
+    (226, "“Thou heavy with wine", 0, 225),
+    (251, "Two generations of mortal men", 0, 250),
+    (277, "Neither do thou, mighty though thou art", 0, 275),
+    (302, "Nay, come, make trial", 0, 302),
+    (327, "Unwilling went the two", 0, 327),
+    (352, "“My mother, seeing thou didst bear me", 0, 352),
+    (377, "Then all the rest of the Achaeans shouted assent", 1, 376),
+    (402, "But thou camest, goddess", 0, 401),
+    (427, "So saying, she went her way", 0, 428),
+    (452, "Even as aforetime", 0, 453),
+    (477, "But when the sun set", 0, 475),
+    (502, "“Father Zeus, if ever", 0, 503),
+    (527, "The son of Cronos spake", 0, 528),
+    (552, "“Most dread son of Cronos", 0, 552),
+    (577, "And I give counsel to my mother", 0, 577),
+    (602, "Thus the whole day long till set of sun", 0, 601),
 ]
-BUTLER_NOTES = {
-    250: "Butler renders lines 250-252 in one sentence (“Two generations of men born and bred in Pylos had passed away under his rule”), so the English here begins with line 250",
-    551: "Butler joins line 551 (“answered Juno”) to the first words of 552, so the English here begins with line 551",
-    601: "Butler's sentence for lines 601-602 (“Thus through the livelong day to the going down of the sun they feasted”) begins with line 601",
+# why a section's English starts away from its first Greek line (key: English start line)
+MURRAY1924_NOTES = {
+    50: "Murray's sentence for lines 50-52 (“The mules he assailed first ... burn thick.”) begins one line before the page break, so the English here begins with line 50",
+    127: "Murray's sentence for lines 124-126 (“Naught do we know ... back from the folk.”) ends with line 126, the first line of this page, and is given with the page before; the English here begins with line 127",
+    152: "Achilles' opening sentence, lines 149-151 (“Ah me ... fight amain with warriors?”), ends with line 151, the first line of this page, and is given with the page before; the English here begins with line 152",
+    225: "Achilles' speech begins in line 225 (“Thou heavy with wine”), the last line of the page before, so the English here begins with line 225",
+    250: "Murray's sentence for lines 250-252 (“Two generations of mortal men ... king among the third.”) begins one line before the page break, so the English here begins with line 250",
+    275: "Nestor's sentence for lines 275-279 (“Neither do thou ... Zeus giveth glory.”) begins two lines before the page break, so the English here begins with line 275",
+    376: "Murray's sentence for lines 376-379 (“Then all the rest of the Achaeans ... a stern command.”) begins one line before the page break, so the English here begins with line 376",
+    401: "Murray's sentence for lines 401-404 (“But thou camest, goddess ... mightier than his father.”) begins one line before the page break, so the English here begins with line 401",
+    428: "Thetis' sentence for lines 421-427 ends with line 427 (“and methinks I shall win him.”), the first line of this page, and is given with the page before; the English here begins with line 428",
+    453: "the sentence for lines 451-452 (“Hear me ... over Tenedos.”) ends with line 452, the first line of this page, and is given with the page before; the English here begins with line 453",
+    475: "Murray's sentence for lines 475-478 (“But when the sun set ... camp of the Achaeans.”) begins two lines before the page break, so the English here begins with line 475",
+    503: "the sentence that leads into Thetis' prayer (lines 500-502) ends with line 502, the first line of this page, and is given with the page before; the English here begins with her speech, line 503",
+    528: "Zeus' sentence for lines 524-527 (“Nay, come ... whereto I bow my head.”) ends with line 527, the first line of this page, and is given with the page before; the English here begins with line 528",
+    601: "Murray's sentence for lines 601-604 (“Thus the whole day long ... with sweet voices.”) begins one line before the page break, so the English here begins with line 601",
 }
-PG_BUTLER = SRC / "pg2199.txt"
 
 
-def butler_book1():
-    """paragraphs of Butler's Book I (without his argument line) as one string with \n\n between paragraphs."""
-    fetch("https://www.gutenberg.org/cache/epub/2199/pg2199.txt", PG_BUTLER)
-    t = PG_BUTLER.read_text(encoding="utf-8")
-    a = t.index("BOOK I.\n\n\n")
-    b = t.index("BOOK II.", a)
-    paras = [re.sub(r"\s+", " ", x).strip() for x in t[a:b].split("\n\n") if x.strip()]
-    paras = paras[2:]  # drop the heading and Butler's summary of the book
-    return "\n\n".join(paras)
+def murray1924_book1():
+    """Murray's Book 1 (1924 text) as one string with \n\n between paragraphs."""
+    return MURRAY1924_BOOK1.read_text(encoding="utf-8").strip()
 
 
-def butler_segments():
-    text = butler_book1()
+def murray1924_segments():
+    text = murray1924_book1()
     cuts = [0]
-    for line, words, occ, eline in BUTLER_BOOK1_CUTS:
+    for line, words, occ, eline in MURRAY1924_BOOK1_CUTS:
         pos = -1
         for _ in range(occ + 1):
             pos = text.find(words, pos + 1)
         if pos < 0:
-            raise SystemExit(f"Butler anchor not found: {words}")
+            raise SystemExit(f"Murray 1924 anchor not found: {words}")
         cuts.append(pos)
     if cuts != sorted(cuts):
-        raise SystemExit("Butler anchors out of order")
+        raise SystemExit("Murray 1924 anchors out of order")
     cuts.append(len(text))
     segs = []
-    starts = [1] + [c[3] for c in BUTLER_BOOK1_CUTS]
+    starts = [1] + [c[3] for c in MURRAY1924_BOOK1_CUTS]
     for i in range(len(cuts) - 1):
         chunk = text[cuts[i]:cuts[i + 1]].strip()
         paras = [x.strip() for x in chunk.split("\n\n") if x.strip()]
@@ -551,11 +568,11 @@ def build(dry=False):
         path = PUB / f"verified-venetus-iliad-{book}.json"
         d = json.loads(path.read_text(encoding="utf-8"))
         secs, absent, dropped = build_book(book, dip, dse, codex, page, how, ma, murray)
-        butler = None
+        m1924 = None
         if book == 1:
-            butler, _ = butler_segments()
-            if len(butler) != len(secs):
-                raise SystemExit("Book 1: Butler segments do not match pages")
+            m1924, _ = murray1924_segments()
+            if len(m1924) != len(secs):
+                raise SystemExit("Book 1: Murray 1924 segments do not match pages")
         out = []
         for si, s in enumerate(secs):
             f, ms, ed = s["folio"], s["ms"], s["ed"]
@@ -565,8 +582,8 @@ def build(dry=False):
             edition = "<br>".join(f"<sup>{n}</sup>{ma[book][n]}" for n in ed)
             a, z = ed[0], ed[-1]
             ea, ez = s["e_range"]
-            if butler:
-                ea, ez, eng_html = butler[si]
+            if m1924:
+                ea, ez, eng_html = m1924[si]
             else:
                 eng_html = render_english(s["eng_atoms"])
             nums = [n for l in ms for n in line_numbers(l)]
@@ -599,10 +616,10 @@ def build(dry=False):
                 off.append(f"begins at line {ea}")
             if ez != z:
                 off.append(f"ends at line {ez}")
-            if butler:
-                notes.append(f"English (Butler): lines {book}.{ea}-{ez}; cut where Butler's English for the first line of "
-                             f"the page begins, found by reading his English against the Greek"
-                             + (f" ({BUTLER_NOTES[ea]})." if ea in BUTLER_NOTES else "."))
+            if m1924:
+                notes.append(f"English (Murray 1924): lines {book}.{ea}-{ez}; cut at the end of the sentence (or the start of "
+                             f"the speech) nearest the page break, found by reading Murray's English against the Greek"
+                             + (f" ({MURRAY1924_NOTES[ea]})." if ea in MURRAY1924_NOTES else "."))
             elif s["cut_notes"]:
                 notes.append(f"English (Murray): lines {book}.{ea}-{ez}. " + " ".join(s["cut_notes"])
                              + (" At the page's other break the English follows Murray's five-line marks (a block that "
@@ -617,7 +634,7 @@ def build(dry=False):
                 notes.append(f"Checked on the image: {ck}")
             out.append({
                 "section": f"{book}.{a}-{z}",
-                "original_ref": f"Iliad {book}.{a}-{z}; Venetus A {folio_label(f)}; English ({'Butler' if butler else 'Murray'}) {book}.{ea}-{ez}",
+                "original_ref": f"Iliad {book}.{a}-{z}; Venetus A {folio_label(f)}; English (Murray) {book}.{ea}-{ez}",
                 "original_text": greek,
                 "edition_text": edition,
                 "text": eng_html,
@@ -645,13 +662,13 @@ def build(dry=False):
                  f"points, and a passage that runs across a page break goes with the page that holds most of its lines. "
                  f"The English of a section can therefore begin or end a few lines away from the Greek; each section gives "
                  f"its exact English line range.</p>")
-        if butler:
+        if m1924:
             intro = intro.replace(intro[intro.index("<p><strong>English:</strong>"):], "")
-            intro += ("<p><strong>English:</strong> Samuel Butler's prose translation (1898). The Perseus text labelled "
-                      "as A. T. Murray's 1924 Loeb translation, used for Books 2-24, has a later revised translation in "
-                      "Book 1 instead of the 1924 text, so it is not used here. Butler's English is cut at each page "
-                      "break where his rendering of the page's first line begins; each section gives its English line "
-                      "range. Butler gives no line numbers, so only the first line of each section is numbered.</p>")
+            intro += ("<p><strong>English:</strong> A. T. Murray's translation (Loeb Classical Library, 1924), transcribed "
+                      "for this book from the printed page (the reprint of 1928), because the Perseus text used for Books "
+                      "2-24 has a later revised translation in Book 1. Murray's printed English has no line numbers; it is "
+                      "cut at each page break of the manuscript at the end of the sentence, or the start of the speech, "
+                      "nearest the break, and each section gives its exact English line range.</p>")
         if absent:
             one = len(absent) == 1
             intro += (f"<p><strong>Not in Venetus A:</strong> {'line' if one else 'lines'} {book}.{ranges(absent)} of the "
@@ -670,12 +687,13 @@ def build(dry=False):
               "edition text: D. B. Monro and T. W. Allen, Homeri Opera (Oxford, 1908-1920), via Perseus.",
               "English: A. T. Murray, Homer: The Iliad (Loeb Classical Library, 1924-1925), via Perseus; his footnotes "
               "are omitted, and speeches, marked as quotations in the Perseus text, are shown in quotation marks."]
-        if butler:
-            tn[1] = ("English: Samuel Butler, The Iliad of Homer rendered into English prose (London: Longmans, Green, "
-                     "1898), Project Gutenberg #2199; his summary line at the head of the book is omitted. A. T. Murray's "
-                     "1924 Loeb translation is used for Books 2-24; for Book 1 the Perseus text has a later revision of "
-                     "Murray, not the 1924 text (which begins “The wrath do thou sing, O goddess”).")
-        if dropped and not butler:
+        if m1924:
+            tn[1] = ("English: A. T. Murray, Homer: The Iliad (Loeb Classical Library, 1924), Book 1 transcribed from the "
+                     "1928 reprint (archive.org iliadmurray01homeuoft, pp. 3-49) and read against the page images; his "
+                     "footnotes are omitted. For Book 1 the Perseus text has a later revision of Murray, not the 1924 text "
+                     "(which begins “The wrath do thou sing, O goddess”). The 1954 reprint reads “thrice as many” (1.213) and "
+                     "“shaft” (1.382) where the 1928 printing, followed here, has “thrice and four times as many” and “dart”.")
+        if dropped and not m1924:
             tn.append(f"The Perseus text of Murray has an out-of-order line mark in this book ({', '.join(map(str, dropped))}); "
                       f"it is not used to divide the English.")
         d["translator_notes"] = tn
@@ -718,17 +736,21 @@ def build(dry=False):
                                  "break goes with the page holding most of its lines; exact range per section."),
             "verified_date": TODAY,
         })
-        if butler:
+        if m1924:
+            d["source"] = d["source"].replace("A. T. Murray, Loeb (1924, Perseus)",
+                                              "A. T. Murray, Loeb (1924; Book 1 transcribed from the 1928 reprint)")
             v.update({
-                "translation_source": "Samuel Butler, The Iliad of Homer rendered into English prose, London: Longmans, Green, 1898; Project Gutenberg #2199, https://www.gutenberg.org/ebooks/2199",
-                "translation_license": "public domain (published 1898)",
-                "translator": "Samuel Butler (1898)",
-                "english_division": ("Cut at each page break where Butler's English for the page's first line begins, "
-                                     "found by reading Butler against the Greek; exact range per section."),
+                "translation_source": ("A. T. Murray, Homer: The Iliad, with an English Translation, vol. 1, Loeb Classical "
+                                       "Library, London: William Heinemann; New York: G. P. Putnam's Sons, 1924; Book 1 "
+                                       "transcribed from the reprint of 1928 (“First Printed 1924, Reprinted 1928”), "
+                                       "https://archive.org/details/iliadmurray01homeuoft, pp. 3-49, checked against the page "
+                                       "images and the 1954 reprint (https://archive.org/details/iliad0001home_l4b0); "
+                                       "transcription data/sources/qc-sinaiticus-venetus/murray1924/iliad1_murray1924.txt"),
+                "translation_license": "public domain in the US (published 1924, more than 95 years ago)",
+                "translator": "A. T. Murray (1924)",
+                "english_division": ("Cut at each page break at the end of the sentence (or the start of the speech) nearest "
+                                     "the break, found by reading Murray against the Greek; exact range per section."),
             })
-            d["language"] = "Ancient Greek (Venetus A) / English (Samuel Butler)"
-            d["source"] = d["source"].replace("A. T. Murray, Loeb (1924, Perseus)", "Samuel Butler (1898, Project Gutenberg #2199)")
-            d["description"] = d["description"].replace("A. T. Murray's 1924 English", "Samuel Butler's 1898 English")
         rows.append({"id": d["id"], "language": "Ancient Greek", "source": d["source"], "description": d["description"],
                      "scans_pages": [{"file": p, "caption": f"Venetus A, fol. {s['original_ref'].split('fol. ')[1].split(';')[0]}"}
                                      for s in out for p in s["scan_pages"]]})
@@ -793,10 +815,10 @@ def check():
         marks = sorted({a[1] for a in murray[book][0] if a[0] == "m"}
                        | {v[2] for (bk, _f), v in ENGLISH_CUTS.items() if bk == book})   # + sentence-cut marks
         if book == 1:
-            _, full = butler_segments()
+            _, full = murray1924_segments()
             joined = " ".join(re.sub(r"<[^>]+>", " ", re.sub(r"<sup>\d+</sup>", "", s["text"])) for s in d["translation"])
             if re.sub(r"\s+", " ", joined).strip() != re.sub(r"\s+", " ", full).strip():
-                probs.append({"id": d["id"], "section": None, "type": "butler_text_not_complete_once"})
+                probs.append({"id": d["id"], "section": None, "type": "murray1924_text_not_complete_once"})
         elif seen_eng != marks:
             probs.append({"id": d["id"], "section": None, "type": "murray_marks_not_complete_once"})
         ms_lines = [l for l in dip if l.split(".")[0] == str(book) and not l.endswith(".title") and dip[l]]

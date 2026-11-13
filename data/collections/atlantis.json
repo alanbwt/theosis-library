@@ -12,7 +12,7 @@
     "original_lang_label": "Greek / Latin",
     "original_lang_code": "grc",
     "edition_label": "",
-    "search_terms": "atlantis atlantes atlantians atlas plato solon posidonius strabo pliny diodorus meropis theopompus",
+    "search_terms": "atlantis atlantes atlantians atlas plato solon posidonius strabo pliny diodorus meropis theopompus plutarch sais critias",
     "description": "Ancient passages on Atlantis and the peoples of Atlas outside Plato's own dialogues, each shown on the medieval manuscript page that carries it. Plato's Timaeus and Critias are separate collections."
   },
   "texts": [
@@ -231,9 +231,53 @@
       }
     },
     {
+      "id": "verified-atlantis-plutarch-solon-26-31-32",
+      "slug": "verified-atlantis-plutarch-solon-26-31-32",
+      "order": 5,
+      "title": "Plutarch, Solon 26 and 31-32: Solon in Egypt and his unfinished poem on Atlantis",
+      "author_id": "plutarch",
+      "language": "Greek",
+      "era": "Imperial",
+      "tradition": "greek",
+      "category": "historical-witness",
+      "date_approx": "c. 100-120 AD (composition); 1296 (Paris gr. 1671)",
+      "century": 2,
+      "source": "Paris, BnF, grec 1671 (Plutarch A, 1296) fol. 13v, 14v, 15r via Gallica (BnF IIIF) + Perrin's Greek (Perseus) + Perrin's English (Loeb 1914)",
+      "description": "Plutarch on Solon's studies with the priests of Heliopolis and Saïs, where he heard the story of Atlantis, his unfinished poem on it, and Plato's unfinished Critias (Solon 26, 31-32), on the manuscript Paris gr. 1671 (1296), fol. 13v-15r.",
+      "themes": [
+        "atlantis",
+        "plato",
+        "solon",
+        "plutarch",
+        "egypt",
+        "sais",
+        "critias",
+        "greek",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "atlantis/bnf-gr1671-f13v.jpg",
+            "caption": "Paris gr. 1671 vol. I fol. 13v"
+          },
+          {
+            "file": "atlantis/bnf-gr1671-f14v.jpg",
+            "caption": "Paris gr. 1671 vol. I fol. 14v"
+          },
+          {
+            "file": "atlantis/bnf-gr1671-f15r.jpg",
+            "caption": "Paris gr. 1671 vol. I fol. 15r"
+          }
+        ]
+      }
+    },
+    {
       "id": "verified-atlantis-aelian-varia-historia-3-18",
       "slug": "verified-atlantis-aelian-varia-historia-3-18",
-      "order": 5,
+      "order": 6,
       "title": "Aelian, Varia Historia 3.18: Theopompus' tale of Midas and Silenus, the continent beyond Ocean and Meropis",
       "author_id": "aelian",
       "language": "Greek",

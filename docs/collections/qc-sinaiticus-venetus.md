@@ -97,7 +97,16 @@ it links exactly that page.
   (`original_ref`, `scan_note`); 634 sections start and end within 3 lines of the Greek, 4 within 5.
   **Book 1:** the Perseus "Murray" Book 1 is a later modernised revision, not the 1924 text (1924:
   "The wrath do thou sing, O goddess"; checked on archive.org `iliadmurray01homeuoft`, p. 3), so it was
-  not used. Book 1 keeps Butler (1898), now cut at each page break by reading Butler against the Greek.
+  not used. Book 1 now has Murray's 1924 text (2026-11-12, replacing Butler): transcribed from the reprint of
+  1928 ("First Printed 1924, Reprinted 1928", archive.org `iliadmurray01homeuoft`, pp. 3-49; no scan of the 1924
+  first printing was found online), made from that scan's OCR merged word by word with the OCR of the 1954 reprint
+  (`iliad0001home_l4b0`), then read page by page against the page images of both scans; footnotes and their
+  numbers left out, paragraphs as printed. The 1954 reprint changes two readings (1.213 "thrice as many", 1.382
+  "shaft"); the 1928 readings ("thrice and four times as many", "dart") are kept. Text:
+  `data/sources/qc-sinaiticus-venetus/murray1924/iliad1_murray1924.txt`. Murray's printed English has no line
+  numbers, so it is cut at each of the 24 page breaks at the sentence end (or speech start) nearest the break
+  (`MURRAY1924_BOOK1_CUTS` in `scripts/qc2_venetus.py`); 10 sections start on the Greek's first line, 14 start
+  1-2 lines away, each stated in the scan_note (`MURRAY1924_NOTES`).
 - 10 images added from HMT IIIF at 1024 px like the others (154r, 163v, 190v, 205v, 211v, 223r, 238v,
   251r, 257r, 259v); all 630 images in `venetus-a/` are used.
 - Verified on the images: first and last line of one page per book (18r, 33r, 46v, 56v, 71r, 85v,
@@ -108,7 +117,7 @@ it links exactly that page.
 
 ## Open items
 
-- Transcribe Murray's 1924 Book 1 (archive.org `iliadmurray01homeuoft`, leaves 29-75) to replace Butler.
+- DONE 2026-11-12: Murray's 1924 Book 1 transcribed and in place of Butler (see above).
 - Hermas 28-31 (fol. 347r-v, Q93_7r/7v) have Greek in the XML but no entries.
 - `scripts/render_verified.py` (venetus branch) labels the Greek "Munro & Allen" (sic; the editor is D. B. Monro, and
   `scripts/collections_lib.py` line 103 has the same misspelling) and the edition text
