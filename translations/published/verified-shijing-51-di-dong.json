@@ -1,0 +1,55 @@
+{
+  "id": "verified-shijing-51-di-dong",
+  "slug": "verified-shijing-51-di-dong",
+  "title": "Book of Odes, Mao 51: Di dong 蝃蝀 (Keicho-era print)",
+  "language": "Classical Chinese / English",
+  "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+  "description": "The ode 蝃蝀 (Di dong) from the Airs of the States, Book 4 (鄘風 Yong feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+  "introduction": "<p>蝃蝀 (Di dong, Mao 51) is ode VII of 鄘風 <em>Yong feng</em> (\"the Airs of Yong\"), the fourth book of the Airs of the States (國風 <em>Guofeng</em>), the 160 songs of the regional states that open the Book of Odes (詩經 <em>Shijing</em>). The Airs are generally dated to the Western and early Eastern Zhou (about the 10th to 7th century BCE). It has 3 stanzas.</p><p>The photographs are of a copy of the Book of Odes in the National Diet Library, Tokyo (call no. WA7-183), printed with movable type in Japan in the Keicho era (1596-1615): main text only, seven columns of seventeen characters to the page, with Japanese reading marks added by hand. Each stanza begins a new column, and a line giving the count of stanzas and lines follows each ode. In this copy the ode runs from canvas 38, right-hand page to canvas 38, left-hand page of the first volume. Each section gathers the stanzas that begin on one page and links to that page and to any page the last stanza runs onto; the page boundaries were found by reading the first characters of every column on the photographs.</p><p>The Chinese is the Mao text from Wikisource. The English is James Legge's prose translation in The Chinese Classics, volume IV, part I (1871), Part I, Book 4, ode VII (Te tung), page 83-84; his notes are not reproduced. Words in square brackets are Legge's own additions.</p>",
+  "translator_notes": [
+    "English: James Legge, The She King, The Chinese Classics vol. IV part I (1871), Part I, Lessons from the States, Book 4, ode VII (Te tung). Stanzas are numbered as in Legge and the Mao text.",
+    "Transcribed for this library from the page images: lines read alike by two OCR programs were kept, and every other line was read on the image (data/sources/shijing/legge1871/). Legge's notes are left out."
+  ],
+  "translation": [
+    {
+      "section": "c38r",
+      "original_ref": "Shijing, Mao 51 蝃蝀, stanza 1-2; NDL WA7-183 vol. [1] canvas 38, right-hand page",
+      "original_text": "<p><sup>1</sup>蝃蝀在東，莫之敢指，女子有行，遠父母兄弟。</p><p><sup>2</sup>朝隮于西，崇朝其雨，女子有行，遠兄弟父母。</p>",
+      "text": "<p><sup>1</sup>There is a rainbow in the east,<br>And no one dares to point to it.<br>When a girl goes away [from her home],<br>She separates from her parents and brothers.</p><p><sup>2</sup>In the morning [a rainbow] rises in the west,<br>And [only] during the morning is there rain.<br>When a girl goes away [from her home],<br>She separates from her brothers and parents.</p>",
+      "scan_pages": [
+        "shijing/ndl-wa7-183-1-038r.jpg"
+      ],
+      "scan_note": "National Diet Library WA7-183, vol. [1], IIIF canvas 38, right-hand page: 7 columns of up to 17 characters, main text only, with Japanese reading marks. Checked on the image: stanza 1 opens column 6 ‹蝃蝀在東›; stanza 2 opens column 7 ‹朝隮于西›. Other columns on this page: column 5 is the count line of 定之方中 (stanzas and lines). The Chinese shown is the Wikisource Mao text, not a transcription of this print; Legge's English translates the same text."
+    },
+    {
+      "section": "c38l",
+      "original_ref": "Shijing, Mao 51 蝃蝀, stanza 3; NDL WA7-183 vol. [1] canvas 38, left-hand page",
+      "original_text": "<p><sup>3</sup>乃如之人也，懷昏姻也，大無信也，不知命也。</p>",
+      "text": "<p><sup>3</sup>This person<br>Has her heart only on being married.<br>Greatly is she untrue to herself,<br>And does not recognize [the law of] her lot.</p>",
+      "scan_pages": [
+        "shijing/ndl-wa7-183-1-038l.jpg"
+      ],
+      "scan_note": "National Diet Library WA7-183, vol. [1], IIIF canvas 38, left-hand page: 7 columns of up to 17 characters, main text only, with Japanese reading marks. Checked on the image: stanza 3 opens column 1 ‹乃如之人›. Other columns on this page: column 2 is the count line of 蝃蝀 (stanzas and lines); column 6 is the count line of 相鼠 (stanzas and lines). The Chinese shown is the Wikisource Mao text, not a transcription of this print; Legge's English translates the same text."
+    }
+  ],
+  "verification": {
+    "scan_source": "National Diet Library Digital Collections, 詩經 2卷 [慶長年間] 活字印, vol. [1], https://dl.ndl.go.jp/pid/2544551; IIIF manifest https://dl.ndl.go.jp/api/iiif/2544551/manifest.json",
+    "scan_license": "Public domain (NDL access restriction PDM, public domain mark); each page is cut from its two-page opening",
+    "scan_manuscript": "National Diet Library, call no. WA7-183, 詩經 2 vols, movable-type print, Keicho era (1596-1615), main text only; vol. [1] = 國風 and 小雅",
+    "scan_mapping": "The opening characters of every column on the pages used were read on the images (data/sources/shijing/ndl-vol1/column-heads.tsv) and matched one by one to the stanzas, each of which opens a column; a section starts on the page where its first stanza begins and lists every page its text runs across.",
+    "scan_mapping_urls": [
+      "https://dl.ndl.go.jp/pid/2544551",
+      "https://dl.ndl.go.jp/api/iiif/2544551/manifest.json"
+    ],
+    "scan_local_paths": [
+      "shijing/ndl-wa7-183-1-038r.jpg",
+      "shijing/ndl-wa7-183-1-038l.jpg"
+    ],
+    "original_text_source": "Wikisource (zh) 詩經/蝃蝀 https://zh.wikisource.org/wiki/%E8%A9%A9%E7%B6%93/%E8%9D%83%E8%9D%80 (revision 8738234)",
+    "original_text_license": "Ancient text public domain; Wikisource transcription CC BY-SA 4.0",
+    "translation_source": "James Legge, The Chinese Classics, vol. IV part I: The She King (Hongkong and London, 1871), pp. 83-84; page images https://archive.org/details/chineseclassics41legg_0; transcription data/sources/shijing/legge1871/guofeng-en.txt",
+    "translation_license": "Public domain (published 1871; Legge died 1897)",
+    "translator": "James Legge (1871)",
+    "verified_date": "2026-11-12"
+  }
+}

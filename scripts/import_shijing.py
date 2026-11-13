@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """
-import_shijing.py - Book of Odes (Shijing): the Major Odes (Daya) on the founding of Zhou, on a Keicho-era print.
+import_shijing.py - Book of Odes (Shijing): Airs of the States Books 1-4 and the Major Odes (Daya) on the founding of Zhou,
+on a Keicho-era print.
 
 Eight odes of the Daya that tell the rise of the Zhou house (Mao 235 文王, 236 大明, 237 緜, 240 思齊, 241 皇矣,
 243 下武, 244 文王有聲, 245 生民). One entry per ode; each section is the stanzas that begin on one page of the
@@ -8,7 +9,7 @@ print, and lists every page its text runs across.
 
 Chain of evidence:
   1. SCAN     National Diet Library, 詩經 2卷, [慶長年間] 活字印 (movable-type print of the Keicho era, 1596-1615),
-              call no. WA7-183, vol. [2] (info:ndljp/pid/2544552), main text only, 8 columns of 17 characters a page,
+              call no. WA7-183, vol. [2] (info:ndljp/pid/2544552), main text only, 7 columns of 17 characters a page,
               with Japanese reading marks. IIIF https://dl.ndl.go.jp/api/iiif/2544552/manifest.json. Each page is cut
               from its two-page opening with an IIIF region request (boxes in data/sources/shijing/page-crops.json).
               Access restriction: PDM (public domain mark).
@@ -19,6 +20,16 @@ Chain of evidence:
   4. ENGLISH  James Legge, The Shih King, Sacred Books of the East vol. 3 (Oxford, 1879), from the validated
               Wikisource transcription (Page:Sacred Books of the East - Volume 3.djvu/411-433); footnotes and the
               editors' reconstructions (text supplied from another edition) are left out. Public domain.
+
+Airs of the States (國風), Books 1-4 (周南, 召南, 邶風, 鄘風; Mao 1-54), one entry per ode, orders 1-54:
+  1. SCAN     the same print, vol. [1] (info:ndljp/pid/2544551), canvases 17L-40R; page boxes in
+              data/sources/shijing/ndl-vol1/page-crops.json (fold from the scanner's centre strip).
+  2. MAPPING  every stanza opens a column; the column openings were read on the images
+              (data/sources/shijing/ndl-vol1/column-heads.tsv) and are matched to the stanzas one by one (asserted).
+  3. TEXT     Wikisource (zh) 詩經/<ode>, Mao text; {{另|main|variant}} gives the main reading.
+  4. ENGLISH  James Legge, The She King, Chinese Classics IV.1 (1871), transcribed from the page images of archive.org
+              chineseclassics41legg_0 (two OCRs compared, every other line read on the image):
+              data/sources/shijing/legge1871/guofeng-en.txt, provenance per line in guofeng-en-provenance.tsv.
 
 Usage:
     python3 scripts/import_shijing.py
@@ -277,9 +288,319 @@ def ensure_scans(pages):
         time.sleep(1)
 
 
+# ---------------------------------------------------------------- Airs of the States (國風), vol. [1]
+
+NDL1_ITEM = "https://dl.ndl.go.jp/pid/2544551"
+NDL1_MANIFEST = "https://dl.ndl.go.jp/api/iiif/2544551/manifest.json"
+SRC1 = SRC + "ndl-vol1/"
+EN1871 = SRC + "legge1871/guofeng-en.txt"
+IA_1871 = "https://archive.org/details/chineseclassics41legg_0"
+GF_BOOKS = {1: ("周南", "Zhou nan", "the South of Zhou"), 2: ("召南", "Shao nan", "the South of Shao"),
+            3: ("邶風", "Bei feng", "the Airs of Bei"), 4: ("鄘風", "Yong feng", "the Airs of Yong")}
+# Mao number -> pinyin of the title
+GF_PINYIN = {
+    1: "Guan ju", 2: "Ge tan", 3: "Juan er", 4: "Jiu mu", 5: "Zhong si", 6: "Tao yao", 7: "Tu ju", 8: "Fu yi",
+    9: "Han guang", 10: "Ru fen", 11: "Lin zhi zhi", 12: "Que chao", 13: "Cai fan", 14: "Cao chong", 15: "Cai pin",
+    16: "Gan tang", 17: "Xing lu", 18: "Gao yang", 19: "Yin qi lei", 20: "Biao you mei", 21: "Xiao xing",
+    22: "Jiang you si", 23: "Ye you si jun", 24: "He bi nong yi", 25: "Zou yu",
+    26: "Bo zhou", 27: "Lü yi", 28: "Yan yan", 29: "Ri yue", 30: "Zhong feng", 31: "Ji gu", 32: "Kai feng", 33: "Xiong zhi",
+    34: "Pao you ku ye", 35: "Gu feng", 36: "Shi wei", 37: "Mao qiu", 38: "Jian xi", 39: "Quan shui", 40: "Bei men",
+    41: "Bei feng", 42: "Jing nü", 43: "Xin tai", 44: "Er zi cheng zhou",
+    45: "Bo zhou", 46: "Qiang you ci", 47: "Junzi xie lao", 48: "Sang zhong", 49: "Chun zhi ben ben", 50: "Ding zhi fang zhong",
+    51: "Di dong", 52: "Xiang shu", 53: "Gan mao", 54: "Zai chi",
+}
+EQUIV += [set(s) for s in ["穠襛", "汙污"]]
+GF_REVS = json.load(open(SRC + "wikisource-zh/revisions.json", encoding="utf-8"))
+
+
+def gf_english():
+    """Legge 1871 (data/sources/shijing/legge1871/guofeng-en.txt): [{mao, book, roman, title, key, pages, stanzas}]."""
+    odes, book = [], None
+    for line in open(EN1871, encoding="utf-8"):
+        line = line.rstrip("\n")
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("== BOOK"):
+            book = int(line.split("|")[0].split()[-1])
+        elif line.startswith("=== "):
+            mao, roman, title, key, pages = [x.strip() for x in line[4:].split("|")]
+            odes.append({"mao": int(mao), "book": book, "roman": roman, "title": title, "key": key, "pages": pages, "stanzas": []})
+        else:
+            m = re.match(r"^(\d+)\. (.*)$", line)
+            assert m and int(m.group(1)) == len(odes[-1]["stanzas"]) + 1, line[:30]
+            odes[-1]["stanzas"].append(m.group(2).split("<br>"))
+    return odes
+
+
+def gf_chinese(key):
+    """Stanzas of a Guofeng ode from Wikisource (Mao text); {{另|main|variant}} gives the main reading."""
+    t = open(SRC + f"wikisource-zh/{key}.wiki", encoding="utf-8").read()
+    m = re.search(r"<poem>(.*?)</poem>", t, re.S)
+    if m:
+        b = m.group(1)
+    else:
+        out, on = [], False
+        for l in t.split("\n"):
+            if not on and l.startswith(":") and "，" in l and not l.lstrip(":").startswith("《"):
+                on = True
+            if on:
+                if l.lstrip(":").startswith("《") or l.startswith("=") or l.startswith("*"):
+                    break
+                out.append(l)
+        b = "\n".join(out)
+        if not b.strip():          # pages without ':' lines: plain paragraphs, one stanza each
+            ls = [l for l in t.split("\n") if "，" in l and not l.startswith(("=", "*", "{", "|", "[")) and "毛詩序" not in l
+                  and "《" not in l]
+            b = "\n".join(":" + l for l in ls)
+    b = re.sub(r"-\{zh-hans:[^;]*;\s*zh-hant:([^}]*)\}-", r"\1", b)
+    b = re.sub(r"-\{([^{}]*)\}-", r"\1", b)
+    b = re.sub(r"<ref[^>]*/>", "", b)
+    b = re.sub(r"<ref[^>]*>.*?</ref>", "", b, flags=re.S)
+    b = re.sub(r"\{\{另\|([^|{}]*)\|[^{}]*\}\}", r"\1", b)
+    b = re.sub(r"<[^>]+>", "", b)
+    b = re.sub(r"【[^】]*】", "", b)            # editors' rhyme notes (【韻：…】), not part of the text
+    assert "{{" not in b and "[[" not in b, key
+    blocks = []
+    for blk in re.split(r"\n\s*\n", b.strip()):
+        ls = [re.sub(r"^[:\s]+", "", l).strip() for l in blk.splitlines()]
+        ls = [l for l in ls if CJK.search(l or "")]
+        if ls:
+            blocks.append(ls)
+    if len(blocks) > 1 and any(len(x) > 1 for x in blocks):
+        return blocks
+    return [[l] for x in blocks for l in x]
+
+
+def gf_layout():
+    pages = []
+    for line in open(SRC1 + "column-heads.tsv", encoding="utf-8"):
+        if line.startswith("#") or not line.strip():
+            continue
+        canvas, side, heads = line.rstrip("\n").split("\t")[:3]
+        cols = []
+        for i, h in enumerate(heads.split(), 1):
+            kind = {"T:": "title", "E:": "tail", "X:": "other"}.get(h[:2], "blank" if h == "-" else "text")
+            cols.append(((int(canvas), side), i, kind, h[2:] if kind in ("title", "tail", "other") else h))
+        pages.append(((int(canvas), side), cols))
+    return pages
+
+
+def gf_scan_file(page):
+    return f"{KEY}/ndl-wa7-183-1-{page[0]:03d}{page[1].lower()}.jpg"
+
+
+def gf_ensure_scans(pages):
+    boxes = json.load(open(SRC1 + "page-crops.json", encoding="utf-8"))
+    svc = {}
+    for line in open(SRC1 + "iiif-canvases.tsv", encoding="utf-8"):
+        n, _, url = line.rstrip("\n").split("\t")[:3]
+        svc[int(n)] = url
+    SCAN_DIR.mkdir(parents=True, exist_ok=True)
+    for page in pages:
+        dst = ROOT_P / "site" / "assets" / "scans" / gf_scan_file(page)
+        if dst.exists() and dst.stat().st_size > 10_000:
+            continue
+        x1, y1, x2, y2 = boxes[f"{page[0]}{page[1]}"]["box"]
+        url = f"{svc[page[0]]}/{x1},{y1},{x2 - x1},{y2 - y1}/,2400/0/default.jpg"
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        dst.write_bytes(urllib.request.urlopen(req, timeout=180).read())
+        time.sleep(1)
+
+
+def build_guofeng(order0):
+    """One entry per ode of the Airs of the States that is in guofeng-en.txt. Each stanza of the print opens a column;
+    the columns are matched one by one to the stanzas (asserted) and a stanza belongs to the page where it begins."""
+    en = gf_english()
+    cols = [c for _, cs in gf_layout() for c in cs]
+    layout = dict(gf_layout())
+    page_order = [p for p, _ in gf_layout()]
+    ci = 0
+    rows, all_pages, report, variants = [], [], [], {}
+    for order, o in enumerate(en, order0):
+        key, mao = o["key"], o["mao"]
+        name = re.sub(r"[_ ]?\(.*\)$", "", key)          # Wikisource page 柏舟_(邶風) -> 柏舟
+        zh = gf_chinese(key)
+        # Legge's stanzas: the Wikisource stanzas, or (where Legge, with Zhu Xi, divides the ode differently) the verses
+        # regrouped by his line counts. The print divides the odes as Legge does: every stanza opens a column (asserted).
+        if len(zh) == len(o["stanzas"]):
+            zl = zh
+        else:
+            verses = re.findall(r"[^，。？！；：]+[，。？！；：」』]*", "".join("".join(z) for z in zh))
+            assert len(verses) == sum(len(e) for e in o["stanzas"]), (key, len(verses))
+            zl, k = [], 0
+            for est in o["stanzas"]:
+                zl.append(["".join(verses[k:k + len(est)])])
+                k += len(est)
+        units = []
+        for n, (zst, est) in enumerate(zip(zl, o["stanzas"]), 1):
+            chars = cjk("".join(zst))
+            ucols = []
+            for j in range(0, len(chars), 17):
+                while cols[ci][2] != "text":
+                    ci += 1
+                page, i, kind, h = cols[ci]
+                seg = chars[j:j + len(h) + 1]
+                assert lcs_score(h, seg) >= len(h) - 0.5, (key, n, page, i, h, "".join(seg))
+                if any(not eq(a, b) for a, b in zip(h, chars[j:j + len(h)])):
+                    report.append(f"{page_label(page)}, column {i} reads ‹{h}› where the Wikisource text has ‹{''.join(chars[j:j + len(h)])}›")
+                    variants[(page, i)] = f"column {i} reads ‹{h}› where the Wikisource text has ‹{''.join(chars[j:j + len(h)])}›"
+                ucols.append(cols[ci])
+                ci += 1
+            units.append({"n": n, "zh": zst, "en": est, "cols": ucols, "p0": ucols[0][0], "p1": ucols[-1][0], "opens": True})
+        o["regrouped"] = len(zh) != len(o["stanzas"])
+        o["mao_stanzas"] = len(zh)
+        while cols[ci][2] != "tail":
+            assert cols[ci][2] != "text", (key, cols[ci])
+            ci += 1
+        tail = cols[ci]
+        assert tail[3].startswith(name[:2]), (key, tail)
+        ci += 1
+        groups = {}
+        for u in units:
+            groups.setdefault(u["p0"], []).append(u)
+        opages = []
+        for u in units:
+            for c in u["cols"]:
+                if c[0] not in opages:
+                    opages.append(c[0])
+        if tail[0] not in opages:
+            opages.append(tail[0])
+        sections, files_all = [], []
+        for pg in [p for p in page_order if p in groups]:
+            us = groups[pg]
+            last = max((u["p1"] for u in us), key=page_order.index)
+            span = page_order[page_order.index(pg):page_order.index(last) + 1]
+            files = [gf_scan_file(p) for p in span]
+            for f in files:
+                if f not in files_all:
+                    files_all.append(f)
+            lay = layout[pg]
+            note = [f"National Diet Library WA7-183, vol. [1], IIIF {page_label(pg)}: {sum(1 for c in lay if c[2] != 'blank')} "
+                    "columns of up to 17 characters, main text only, with Japanese reading marks."]
+            note.append("Checked on the image: " + "; ".join(
+                (f"stanza {u['n']} opens column {u['cols'][0][1]} ‹{u['cols'][0][3]}›" if u["opens"] else
+                 f"stanza {u['n']} begins within column {u['cols'][0][1]}, which opens ‹{u['cols'][0][3]}›") for u in us) + ".")
+            heads = [c for c in lay if c[2] in ("title", "tail")]
+            if heads:
+                def head_desc(c):
+                    if c[2] == "title":
+                        return f"column {c[1]} is the heading {c[3]}"
+                    if "之國" in c[3]:
+                        return f"column {c[1]} begins the count of odes, stanzas and lines of the book ‹{c[3]}›"
+                    if c[3] in ("句", "九句"):
+                        return f"column {c[1]} ‹{c[3]}› ends the preceding count line"
+                    return f"column {c[1]} is the count line of {c[3]} (stanzas and lines)"
+                note.append("Other columns on this page: " + "; ".join(head_desc(c) for c in heads) + ".")
+            for u in us:
+                if u["p1"] != pg:
+                    nxt = [c for c in u["cols"] if c[0] == u["p1"]][0]
+                    note.append(f"Stanza {u['n']} runs on to {page_label(u['p1'])} (first column ‹{nxt[3]}›).")
+            var = [variants[(c[0], c[1])] for u in us for c in u["cols"] if (c[0], c[1]) in variants]
+            if var:
+                note.append("Column openings that differ from the received text: " + "; ".join(var) + ".")
+            note.append("The Chinese shown is the Wikisource Mao text, not a transcription of this print; Legge's English "
+                        "translates the same text.")
+            zh_html = "".join(f"<p><sup>{u['n']}</sup>" + "<br>".join(html.escape(l, quote=False) for l in u["zh"]) + "</p>" for u in us)
+            en_html = "".join(f"<p><sup>{u['n']}</sup>" + "<br>".join(u["en"]) + "</p>" for u in us)
+            first, lastu = us[0], us[-1]
+            sections.append({
+                "section": f"c{pg[0]}{pg[1].lower()}",
+                "original_ref": f"Shijing, Mao {mao} {key}, stanza {first['n']}" + (f"-{lastu['n']}" if lastu is not first else "")
+                                + f"; NDL WA7-183 vol. [1] {page_label(pg)}",
+                "original_text": zh_html,
+                "text": en_html,
+                "scan_pages": files,
+                "scan_note": " ".join(note),
+            })
+        for f in files_all:
+            if f not in all_pages:
+                all_pages.append(f)
+        bz, bpy, ben = GF_BOOKS[o["book"]]
+        py = GF_PINYIN[mao]
+        slug = re.sub(r"[^a-z]+", "-", py.lower().replace("ü", "u")).strip("-")
+        tid = f"{PREFIX}{mao}-{slug}"
+        wiki_key, key = key, name
+        title = f"Book of Odes, Mao {mao}: {py} {key} (Keicho-era print)"
+        desc = (f"The ode {key} ({py}) from the Airs of the States, Book {o['book']} ({bz} {bpy}), of the Book of Odes, page by page "
+                "on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.")
+        intro = (
+            f"<p>{key} ({py}, Mao {mao}) is ode {o['roman']} of {bz} <em>{bpy}</em> (\"{ben}\"), the "
+            + {1: "first", 2: "second", 3: "third", 4: "fourth"}[o["book"]] + " book of the Airs of the States (國風 <em>Guofeng</em>), the 160 "
+            "songs of the regional states that open the Book of Odes (詩經 <em>Shijing</em>). The Airs are generally dated to "
+            "the Western and early Eastern Zhou (about the 10th to 7th century BCE). It has "
+            f"{len(units)} stanzas"
+            + (f", as Legge, Zhu Xi and this print divide it (the Wikisource text, following the Mao division, has "
+               f"{o['mao_stanzas']}; its verses are regrouped here to match)" if o["regrouped"] else "") + ".</p>"
+            "<p>The photographs are of a copy of the Book of Odes in the National Diet Library, Tokyo (call no. WA7-183), printed "
+            "with movable type in Japan in the Keicho era (1596-1615): main text only, seven columns of seventeen characters to "
+            "the page, with Japanese reading marks added by hand. Each stanza begins a new column, and a line giving the count of "
+            "stanzas and lines follows each ode. "
+            f"In this copy the ode runs from {page_label(opages[0])} to {page_label(opages[-1])} of the first volume. Each section "
+            "gathers the stanzas that begin on one page and links to that page and to any page the last stanza runs onto; the "
+            "page boundaries were found by reading the first characters of every column on the photographs.</p>"
+            "<p>The Chinese is the Mao text from Wikisource. The English is James Legge's prose translation in The Chinese "
+            f"Classics, volume IV, part I (1871), Part I, Book {o['book']}, ode {o['roman']} ({o['title']}), page "
+            f"{o['pages']}; his notes are not reproduced. Words in square brackets are Legge's own additions.</p>"
+        )
+        entry = {
+            "id": tid, "slug": tid, "title": title,
+            "language": "Classical Chinese / English",
+            "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + "
+                      "James Legge, The She King (Chinese Classics IV, 1871)",
+            "description": desc,
+            "introduction": intro,
+            "translator_notes": [
+                f"English: James Legge, The She King, The Chinese Classics vol. IV part I (1871), Part I, Lessons from the States, "
+                f"Book {o['book']}, ode {o['roman']} ({o['title']}). Stanzas are numbered as in Legge and the Mao text.",
+                "Transcribed for this library from the page images: lines read alike by two OCR programs were kept, and every "
+                "other line was read on the image (data/sources/shijing/legge1871/). Legge's notes are left out.",
+            ],
+            "translation": sections,
+            "verification": {
+                "scan_source": "National Diet Library Digital Collections, 詩經 2卷 [慶長年間] 活字印, vol. [1], " + NDL1_ITEM
+                               + "; IIIF manifest " + NDL1_MANIFEST,
+                "scan_license": "Public domain (NDL access restriction PDM, public domain mark); each page is cut from its two-page opening",
+                "scan_manuscript": "National Diet Library, call no. WA7-183, 詩經 2 vols, movable-type print, Keicho era (1596-1615), "
+                                   "main text only; vol. [1] = 國風 and 小雅",
+                "scan_mapping": "The opening characters of every column on the pages used were read on the images "
+                                "(data/sources/shijing/ndl-vol1/column-heads.tsv) and matched one by one to the stanzas, each of "
+                                "which opens a column; a section starts on the page where its first stanza begins and lists every "
+                                "page its text runs across.",
+                "scan_mapping_urls": [NDL1_ITEM, NDL1_MANIFEST],
+                "scan_local_paths": files_all,
+                "original_text_source": f"Wikisource (zh) 詩經/{wiki_key} " + WS_ZH + "/" + urllib.request.quote(wiki_key)
+                                        + f" (revision {GF_REVS.get('詩經/' + wiki_key, '')})",
+                "original_text_license": "Ancient text public domain; Wikisource transcription CC BY-SA 4.0",
+                "translation_source": "James Legge, The Chinese Classics, vol. IV part I: The She King (Hongkong and London, 1871), "
+                                      f"pp. {o['pages']}; page images " + IA_1871 + "; transcription data/sources/shijing/legge1871/guofeng-en.txt",
+                "translation_license": "Public domain (published 1871; Legge died 1897)",
+                "translator": "James Legge (1871)",
+                "verified_date": TODAY,
+            },
+        }
+        (PUB_DIR / f"{tid}.json").write_text(json.dumps(entry, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        rows.append({
+            "id": tid, "slug": tid, "order": order,
+            "title": title, "author_id": "shijing-poets", "language": "Classical Chinese",
+            "era": "Axial Age", "tradition": "confucian", "category": "sacred-text",
+            "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+            "century": -8,
+            "source": entry["source"], "description": desc,
+            "themes": ["shijing", "book-of-odes", "guofeng", "airs-of-the-states", bpy.lower().replace(" ", "-"), "confucian",
+                       "chinese", "verified"],
+            "is_first_translation": False, "status": "published",
+            "scans": {"pages": [{"file": f, "caption": f"NDL WA7-183 vol. 1, canvas {int(f[-8:-5])}, {side_name(f[-5].upper())} page"}
+                                for f in files_all]},
+        })
+        print(f"  {tid}: {len(sections)} sections, {len(files_all)} pages, {len(units)} stanzas")
+    gf_ensure_scans([(int(f[-8:-5]), f[-5].upper()) for f in all_pages])
+    return rows, all_pages, report
+
+
 # ---------------------------------------------------------------- build
 
 def build():
+    gf_rows, gf_pages, gf_report = build_guofeng(1)
     en = {o[0]: ode_english(o[0]) for o in ODES}
     zh = {o[0]: ode_chinese(o[0], len(en[o[0]])) for o in ODES}
     texts = {}
@@ -291,7 +612,7 @@ def build():
     layout = dict(load_layout())
 
     rows, all_pages = [], []
-    for order, (key, mao, py, sbe_title, sbe_ref, summary) in enumerate(ODES, 1):
+    for order, (key, mao, py, sbe_title, sbe_ref, summary) in enumerate(ODES, len(gf_rows) + 1):
         oc = [c for c in cols if c[0] == key]
         pages = []
         for c in oc:
@@ -372,7 +693,7 @@ def build():
             "how the house of Zhou rose to rule, and it was sung at the Zhou court; it is usually dated to the early Western Zhou "
             "(11th-10th century BCE).</p>"
             "<p>The photographs are of a copy of the Book of Odes in the National Diet Library, Tokyo (call no. WA7-183), printed "
-            "with movable type in Japan in the Keicho era (1596-1615): main text only, eight columns of seventeen characters to the page, "
+            "with movable type in Japan in the Keicho era (1596-1615): main text only, seven columns of seventeen characters to the page, "
             "with Japanese reading marks added by hand, and the count of stanzas and lines after each ode. "
             f"In this copy the ode runs from {page_label(pages[0]['page'])} to {page_label(pages[-1]['page'])} of the second volume. "
             "Each section gathers the stanzas that begin on one page and links to that page and to any page the last stanza runs onto; "
@@ -426,27 +747,32 @@ def build():
     coll = {
         "collection": {
             "key": KEY, "prefix": PREFIX,
-            "label": "Book of Odes: hymns on the founding of Zhou (Keicho-era print)",
+            "label": "Book of Odes (Keicho-era print)",
             "group": "China",
             "date_sort": -1000,
-            "author_name": "Zhou court poets (Major Odes of the Shijing)",
+            "author_name": "Poets of the Book of Odes (Zhou dynasty)",
             "source_url": NDL_ITEM,
             "critical_edition": "Mao text (Wikisource)",
-            "translator_name": "James Legge (1879)",
+            "translator_name": "James Legge (1871, 1879)",
             "original_lang_label": "Classical Chinese · Mao text",
             "original_lang_code": "lzh",
             "edition_label": "",
-            "search_terms": "shijing shi jing book of odes book of songs classic of poetry daya major odes zhou king wen hou ji legge",
-            "description": "Eight Major Odes of the Book of Odes that tell the rise of the Zhou house, from Hou Ji to King Wu, page by page "
-                           "on a Japanese movable-type print of the Keicho era, with the Mao text and James Legge's English.",
+            "search_terms": "shijing shi jing book of odes book of songs classic of poetry guofeng airs of the states zhou nan "
+                            "shao nan bei feng yong feng guan ju daya major odes zhou king wen hou ji legge",
+            "description": "The first four books of the Airs of the States (Zhou nan, Shao nan, Bei feng and Yong feng, 54 odes) and eight Major Odes "
+                           "that tell the rise of the Zhou house, page by page on a Japanese movable-type print of the Keicho era, "
+                           "with the Mao text and James Legge's English (1871 for the Airs, 1879 for the Major Odes).",
         },
-        "texts": rows,
+        "texts": gf_rows + rows,
         "authors": [{"id": "shijing-poets", "name": "Poets of the Book of Odes", "dates": "c. 11th-6th c. BCE", "century": -10,
                      "era": "Axial Age", "tradition": "confucian", "language": "Chinese",
                      "bio": "The anonymous court and local poets whose songs were gathered in the Book of Odes (Shijing)."}],
     }
     COLL.write_text(json.dumps(coll, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    print(f"wrote {len(rows)} entries, {len(all_pages)} page images")
+    print(f"wrote {len(gf_rows) + len(rows)} entries, {len(gf_pages) + len(all_pages)} page images")
+    print(f"Airs of the States: column openings differing from the Wikisource text: {len(gf_report)}")
+    for r in gf_report:
+        print("   ", r)
     for c in low:
         print("  low-score column reading:", c)
 

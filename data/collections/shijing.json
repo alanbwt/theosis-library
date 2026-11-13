@@ -2,24 +2,2018 @@
   "collection": {
     "key": "shijing",
     "prefix": "verified-shijing-",
-    "label": "Book of Odes: hymns on the founding of Zhou (Keicho-era print)",
+    "label": "Book of Odes (Keicho-era print)",
     "group": "China",
     "date_sort": -1000,
-    "author_name": "Zhou court poets (Major Odes of the Shijing)",
+    "author_name": "Poets of the Book of Odes (Zhou dynasty)",
     "source_url": "https://dl.ndl.go.jp/pid/2544552",
     "critical_edition": "Mao text (Wikisource)",
-    "translator_name": "James Legge (1879)",
+    "translator_name": "James Legge (1871, 1879)",
     "original_lang_label": "Classical Chinese · Mao text",
     "original_lang_code": "lzh",
     "edition_label": "",
-    "search_terms": "shijing shi jing book of odes book of songs classic of poetry daya major odes zhou king wen hou ji legge",
-    "description": "Eight Major Odes of the Book of Odes that tell the rise of the Zhou house, from Hou Ji to King Wu, page by page on a Japanese movable-type print of the Keicho era, with the Mao text and James Legge's English."
+    "search_terms": "shijing shi jing book of odes book of songs classic of poetry guofeng airs of the states zhou nan shao nan bei feng yong feng guan ju daya major odes zhou king wen hou ji legge",
+    "description": "The first four books of the Airs of the States (Zhou nan, Shao nan, Bei feng and Yong feng, 54 odes) and eight Major Odes that tell the rise of the Zhou house, page by page on a Japanese movable-type print of the Keicho era, with the Mao text and James Legge's English (1871 for the Airs, 1879 for the Major Odes)."
   },
   "texts": [
     {
+      "id": "verified-shijing-1-guan-ju",
+      "slug": "verified-shijing-1-guan-ju",
+      "order": 1,
+      "title": "Book of Odes, Mao 1: Guan ju 關雎 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 關雎 (Guan ju) from the Airs of the States, Book 1 (周南 Zhou nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "zhou-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-017l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 17, left-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-018r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 18, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-2-ge-tan",
+      "slug": "verified-shijing-2-ge-tan",
+      "order": 2,
+      "title": "Book of Odes, Mao 2: Ge tan 葛覃 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 葛覃 (Ge tan) from the Airs of the States, Book 1 (周南 Zhou nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "zhou-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-018r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 18, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-018l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 18, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-3-juan-er",
+      "slug": "verified-shijing-3-juan-er",
+      "order": 3,
+      "title": "Book of Odes, Mao 3: Juan er 卷耳 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 卷耳 (Juan er) from the Airs of the States, Book 1 (周南 Zhou nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "zhou-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-018l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 18, left-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-019r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 19, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-4-jiu-mu",
+      "slug": "verified-shijing-4-jiu-mu",
+      "order": 4,
+      "title": "Book of Odes, Mao 4: Jiu mu 樛木 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 樛木 (Jiu mu) from the Airs of the States, Book 1 (周南 Zhou nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "zhou-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-019r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 19, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-5-zhong-si",
+      "slug": "verified-shijing-5-zhong-si",
+      "order": 5,
+      "title": "Book of Odes, Mao 5: Zhong si 螽斯 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 螽斯 (Zhong si) from the Airs of the States, Book 1 (周南 Zhou nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "zhou-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-019r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 19, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-019l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 19, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-6-tao-yao",
+      "slug": "verified-shijing-6-tao-yao",
+      "order": 6,
+      "title": "Book of Odes, Mao 6: Tao yao 桃夭 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 桃夭 (Tao yao) from the Airs of the States, Book 1 (周南 Zhou nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "zhou-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-019l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 19, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-7-tu-ju",
+      "slug": "verified-shijing-7-tu-ju",
+      "order": 7,
+      "title": "Book of Odes, Mao 7: Tu ju 兔罝 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 兔罝 (Tu ju) from the Airs of the States, Book 1 (周南 Zhou nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "zhou-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-020r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 20, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-8-fu-yi",
+      "slug": "verified-shijing-8-fu-yi",
+      "order": 8,
+      "title": "Book of Odes, Mao 8: Fu yi 芣苢 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 芣苢 (Fu yi) from the Airs of the States, Book 1 (周南 Zhou nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "zhou-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-020r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 20, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-9-han-guang",
+      "slug": "verified-shijing-9-han-guang",
+      "order": 9,
+      "title": "Book of Odes, Mao 9: Han guang 漢廣 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 漢廣 (Han guang) from the Airs of the States, Book 1 (周南 Zhou nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "zhou-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-020l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 20, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-10-ru-fen",
+      "slug": "verified-shijing-10-ru-fen",
+      "order": 10,
+      "title": "Book of Odes, Mao 10: Ru fen 汝墳 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 汝墳 (Ru fen) from the Airs of the States, Book 1 (周南 Zhou nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "zhou-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-021r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 21, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-11-lin-zhi-zhi",
+      "slug": "verified-shijing-11-lin-zhi-zhi",
+      "order": 11,
+      "title": "Book of Odes, Mao 11: Lin zhi zhi 麟之趾 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 麟之趾 (Lin zhi zhi) from the Airs of the States, Book 1 (周南 Zhou nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "zhou-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-021r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 21, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-021l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 21, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-12-que-chao",
+      "slug": "verified-shijing-12-que-chao",
+      "order": 12,
+      "title": "Book of Odes, Mao 12: Que chao 鵲巢 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 鵲巢 (Que chao) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-021l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 21, left-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-022r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 22, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-13-cai-fan",
+      "slug": "verified-shijing-13-cai-fan",
+      "order": 13,
+      "title": "Book of Odes, Mao 13: Cai fan 采蘩 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 采蘩 (Cai fan) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-022r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 22, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-14-cao-chong",
+      "slug": "verified-shijing-14-cao-chong",
+      "order": 14,
+      "title": "Book of Odes, Mao 14: Cao chong 草蟲 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 草蟲 (Cao chong) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-022r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 22, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-022l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 22, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-15-cai-pin",
+      "slug": "verified-shijing-15-cai-pin",
+      "order": 15,
+      "title": "Book of Odes, Mao 15: Cai pin 采蘋 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 采蘋 (Cai pin) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-022l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 22, left-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-023r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 23, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-16-gan-tang",
+      "slug": "verified-shijing-16-gan-tang",
+      "order": 16,
+      "title": "Book of Odes, Mao 16: Gan tang 甘棠 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 甘棠 (Gan tang) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-023r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 23, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-17-xing-lu",
+      "slug": "verified-shijing-17-xing-lu",
+      "order": 17,
+      "title": "Book of Odes, Mao 17: Xing lu 行露 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 行露 (Xing lu) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-023l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 23, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-18-gao-yang",
+      "slug": "verified-shijing-18-gao-yang",
+      "order": 18,
+      "title": "Book of Odes, Mao 18: Gao yang 羔羊 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 羔羊 (Gao yang) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-023l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 23, left-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-024r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 24, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-19-yin-qi-lei",
+      "slug": "verified-shijing-19-yin-qi-lei",
+      "order": 19,
+      "title": "Book of Odes, Mao 19: Yin qi lei 殷其靁 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 殷其靁 (Yin qi lei) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-024r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 24, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-024l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 24, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-20-biao-you-mei",
+      "slug": "verified-shijing-20-biao-you-mei",
+      "order": 20,
+      "title": "Book of Odes, Mao 20: Biao you mei 摽有梅 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 摽有梅 (Biao you mei) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-024l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 24, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-21-xiao-xing",
+      "slug": "verified-shijing-21-xiao-xing",
+      "order": 21,
+      "title": "Book of Odes, Mao 21: Xiao xing 小星 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 小星 (Xiao xing) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-025r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 25, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-22-jiang-you-si",
+      "slug": "verified-shijing-22-jiang-you-si",
+      "order": 22,
+      "title": "Book of Odes, Mao 22: Jiang you si 江有汜 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 江有汜 (Jiang you si) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-025r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 25, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-025l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 25, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-23-ye-you-si-jun",
+      "slug": "verified-shijing-23-ye-you-si-jun",
+      "order": 23,
+      "title": "Book of Odes, Mao 23: Ye you si jun 野有死麕 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 野有死麕 (Ye you si jun) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-025l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 25, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-24-he-bi-nong-yi",
+      "slug": "verified-shijing-24-he-bi-nong-yi",
+      "order": 24,
+      "title": "Book of Odes, Mao 24: He bi nong yi 何彼襛矣 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 何彼襛矣 (He bi nong yi) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-026r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 26, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-25-zou-yu",
+      "slug": "verified-shijing-25-zou-yu",
+      "order": 25,
+      "title": "Book of Odes, Mao 25: Zou yu 騶虞 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 騶虞 (Zou yu) from the Airs of the States, Book 2 (召南 Shao nan), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "shao-nan",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-026r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 26, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-26-bo-zhou",
+      "slug": "verified-shijing-26-bo-zhou",
+      "order": 26,
+      "title": "Book of Odes, Mao 26: Bo zhou 柏舟 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 柏舟 (Bo zhou) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-026l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 26, left-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-027r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 27, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-27-lu-yi",
+      "slug": "verified-shijing-27-lu-yi",
+      "order": 27,
+      "title": "Book of Odes, Mao 27: Lü yi 綠衣 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 綠衣 (Lü yi) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-027l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 27, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-28-yan-yan",
+      "slug": "verified-shijing-28-yan-yan",
+      "order": 28,
+      "title": "Book of Odes, Mao 28: Yan yan 燕燕 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 燕燕 (Yan yan) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-027l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 27, left-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-028r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 28, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-29-ri-yue",
+      "slug": "verified-shijing-29-ri-yue",
+      "order": 29,
+      "title": "Book of Odes, Mao 29: Ri yue 日月 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 日月 (Ri yue) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-028l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 28, left-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-029r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 29, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-30-zhong-feng",
+      "slug": "verified-shijing-30-zhong-feng",
+      "order": 30,
+      "title": "Book of Odes, Mao 30: Zhong feng 終風 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 終風 (Zhong feng) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-029r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 29, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-31-ji-gu",
+      "slug": "verified-shijing-31-ji-gu",
+      "order": 31,
+      "title": "Book of Odes, Mao 31: Ji gu 擊鼓 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 擊鼓 (Ji gu) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-029l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 29, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-32-kai-feng",
+      "slug": "verified-shijing-32-kai-feng",
+      "order": 32,
+      "title": "Book of Odes, Mao 32: Kai feng 凱風 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 凱風 (Kai feng) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-029l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 29, left-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-030r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 30, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-33-xiong-zhi",
+      "slug": "verified-shijing-33-xiong-zhi",
+      "order": 33,
+      "title": "Book of Odes, Mao 33: Xiong zhi 雄雉 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 雄雉 (Xiong zhi) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-030r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 30, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-030l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 30, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-34-pao-you-ku-ye",
+      "slug": "verified-shijing-34-pao-you-ku-ye",
+      "order": 34,
+      "title": "Book of Odes, Mao 34: Pao you ku ye 匏有苦葉 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 匏有苦葉 (Pao you ku ye) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-030l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 30, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-35-gu-feng",
+      "slug": "verified-shijing-35-gu-feng",
+      "order": 35,
+      "title": "Book of Odes, Mao 35: Gu feng 谷風 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 谷風 (Gu feng) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-031r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 31, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-031l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 31, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-36-shi-wei",
+      "slug": "verified-shijing-36-shi-wei",
+      "order": 36,
+      "title": "Book of Odes, Mao 36: Shi wei 式微 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 式微 (Shi wei) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-032r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 32, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-37-mao-qiu",
+      "slug": "verified-shijing-37-mao-qiu",
+      "order": 37,
+      "title": "Book of Odes, Mao 37: Mao qiu 旄丘 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 旄丘 (Mao qiu) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-032r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 32, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-032l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 32, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-38-jian-xi",
+      "slug": "verified-shijing-38-jian-xi",
+      "order": 38,
+      "title": "Book of Odes, Mao 38: Jian xi 簡兮 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 簡兮 (Jian xi) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-032l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 32, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-39-quan-shui",
+      "slug": "verified-shijing-39-quan-shui",
+      "order": 39,
+      "title": "Book of Odes, Mao 39: Quan shui 泉水 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 泉水 (Quan shui) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-033r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 33, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-033l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 33, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-40-bei-men",
+      "slug": "verified-shijing-40-bei-men",
+      "order": 40,
+      "title": "Book of Odes, Mao 40: Bei men 北門 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 北門 (Bei men) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-033l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 33, left-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-034r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 34, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-41-bei-feng",
+      "slug": "verified-shijing-41-bei-feng",
+      "order": 41,
+      "title": "Book of Odes, Mao 41: Bei feng 北風 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 北風 (Bei feng) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-034r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 34, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-034l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 34, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-42-jing-nu",
+      "slug": "verified-shijing-42-jing-nu",
+      "order": 42,
+      "title": "Book of Odes, Mao 42: Jing nü 靜女 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 靜女 (Jing nü) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-034l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 34, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-43-xin-tai",
+      "slug": "verified-shijing-43-xin-tai",
+      "order": 43,
+      "title": "Book of Odes, Mao 43: Xin tai 新臺 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 新臺 (Xin tai) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-035r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 35, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-44-er-zi-cheng-zhou",
+      "slug": "verified-shijing-44-er-zi-cheng-zhou",
+      "order": 44,
+      "title": "Book of Odes, Mao 44: Er zi cheng zhou 二子乘舟 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 二子乘舟 (Er zi cheng zhou) from the Airs of the States, Book 3 (邶風 Bei feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "bei-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-035r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 35, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-45-bo-zhou",
+      "slug": "verified-shijing-45-bo-zhou",
+      "order": 45,
+      "title": "Book of Odes, Mao 45: Bo zhou 柏舟 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 柏舟 (Bo zhou) from the Airs of the States, Book 4 (鄘風 Yong feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "yong-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-035l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 35, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-46-qiang-you-ci",
+      "slug": "verified-shijing-46-qiang-you-ci",
+      "order": 46,
+      "title": "Book of Odes, Mao 46: Qiang you ci 牆有茨 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 牆有茨 (Qiang you ci) from the Airs of the States, Book 4 (鄘風 Yong feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "yong-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-036r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 36, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-47-junzi-xie-lao",
+      "slug": "verified-shijing-47-junzi-xie-lao",
+      "order": 47,
+      "title": "Book of Odes, Mao 47: Junzi xie lao 君子偕老 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 君子偕老 (Junzi xie lao) from the Airs of the States, Book 4 (鄘風 Yong feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "yong-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-036l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 36, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-48-sang-zhong",
+      "slug": "verified-shijing-48-sang-zhong",
+      "order": 48,
+      "title": "Book of Odes, Mao 48: Sang zhong 桑中 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 桑中 (Sang zhong) from the Airs of the States, Book 4 (鄘風 Yong feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "yong-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-037r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 37, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-037l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 37, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-49-chun-zhi-ben-ben",
+      "slug": "verified-shijing-49-chun-zhi-ben-ben",
+      "order": 49,
+      "title": "Book of Odes, Mao 49: Chun zhi ben ben 鶉之奔奔 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 鶉之奔奔 (Chun zhi ben ben) from the Airs of the States, Book 4 (鄘風 Yong feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "yong-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-037l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 37, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-50-ding-zhi-fang-zhong",
+      "slug": "verified-shijing-50-ding-zhi-fang-zhong",
+      "order": 50,
+      "title": "Book of Odes, Mao 50: Ding zhi fang zhong 定之方中 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 定之方中 (Ding zhi fang zhong) from the Airs of the States, Book 4 (鄘風 Yong feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "yong-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-037l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 37, left-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-038r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 38, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-51-di-dong",
+      "slug": "verified-shijing-51-di-dong",
+      "order": 51,
+      "title": "Book of Odes, Mao 51: Di dong 蝃蝀 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 蝃蝀 (Di dong) from the Airs of the States, Book 4 (鄘風 Yong feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "yong-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-038r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 38, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-038l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 38, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-52-xiang-shu",
+      "slug": "verified-shijing-52-xiang-shu",
+      "order": 52,
+      "title": "Book of Odes, Mao 52: Xiang shu 相鼠 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 相鼠 (Xiang shu) from the Airs of the States, Book 4 (鄘風 Yong feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "yong-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-038l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 38, left-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-53-gan-mao",
+      "slug": "verified-shijing-53-gan-mao",
+      "order": 53,
+      "title": "Book of Odes, Mao 53: Gan mao 干旄 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 干旄 (Gan mao) from the Airs of the States, Book 4 (鄘風 Yong feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "yong-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-038l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 38, left-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-039r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 39, right-hand page"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-shijing-54-zai-chi",
+      "slug": "verified-shijing-54-zai-chi",
+      "order": 54,
+      "title": "Book of Odes, Mao 54: Zai chi 載馳 (Keicho-era print)",
+      "author_id": "shijing-poets",
+      "language": "Classical Chinese",
+      "era": "Axial Age",
+      "tradition": "confucian",
+      "category": "sacred-text",
+      "date_approx": "c. 10th-7th c. BCE (Airs of the States); print Keicho era (1596-1615)",
+      "century": -8,
+      "source": "National Diet Library WA7-183 (Keicho-era movable-type print of the Shijing, vol. 1) + Wikisource Mao text + James Legge, The She King (Chinese Classics IV, 1871)",
+      "description": "The ode 載馳 (Zai chi) from the Airs of the States, Book 4 (鄘風 Yong feng), of the Book of Odes, page by page on a Keicho-era Japanese movable-type print, with the Chinese text and James Legge's English of 1871.",
+      "themes": [
+        "shijing",
+        "book-of-odes",
+        "guofeng",
+        "airs-of-the-states",
+        "yong-feng",
+        "confucian",
+        "chinese",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "shijing/ndl-wa7-183-1-039r.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 39, right-hand page"
+          },
+          {
+            "file": "shijing/ndl-wa7-183-1-039l.jpg",
+            "caption": "NDL WA7-183 vol. 1, canvas 39, left-hand page"
+          }
+        ]
+      }
+    },
+    {
       "id": "verified-shijing-235-wen-wang",
       "slug": "verified-shijing-235-wen-wang",
-      "order": 1,
+      "order": 55,
       "title": "Book of Odes, Mao 235: Wen wang 文王 (Keicho-era print)",
       "author_id": "shijing-poets",
       "language": "Classical Chinese",
@@ -61,7 +2055,7 @@
     {
       "id": "verified-shijing-236-da-ming",
       "slug": "verified-shijing-236-da-ming",
-      "order": 2,
+      "order": 56,
       "title": "Book of Odes, Mao 236: Da ming 大明 (Keicho-era print)",
       "author_id": "shijing-poets",
       "language": "Classical Chinese",
@@ -103,7 +2097,7 @@
     {
       "id": "verified-shijing-237-mian",
       "slug": "verified-shijing-237-mian",
-      "order": 3,
+      "order": 57,
       "title": "Book of Odes, Mao 237: Mian 緜 (Keicho-era print)",
       "author_id": "shijing-poets",
       "language": "Classical Chinese",
@@ -149,7 +2143,7 @@
     {
       "id": "verified-shijing-240-si-qi",
       "slug": "verified-shijing-240-si-qi",
-      "order": 4,
+      "order": 58,
       "title": "Book of Odes, Mao 240: Si qi 思齊 (Keicho-era print)",
       "author_id": "shijing-poets",
       "language": "Classical Chinese",
@@ -187,7 +2181,7 @@
     {
       "id": "verified-shijing-241-huang-yi",
       "slug": "verified-shijing-241-huang-yi",
-      "order": 5,
+      "order": 59,
       "title": "Book of Odes, Mao 241: Huang yi 皇矣 (Keicho-era print)",
       "author_id": "shijing-poets",
       "language": "Classical Chinese",
@@ -237,7 +2231,7 @@
     {
       "id": "verified-shijing-243-xia-wu",
       "slug": "verified-shijing-243-xia-wu",
-      "order": 6,
+      "order": 60,
       "title": "Book of Odes, Mao 243: Xia wu 下武 (Keicho-era print)",
       "author_id": "shijing-poets",
       "language": "Classical Chinese",
@@ -275,7 +2269,7 @@
     {
       "id": "verified-shijing-244-wen-wang-you-sheng",
       "slug": "verified-shijing-244-wen-wang-you-sheng",
-      "order": 7,
+      "order": 61,
       "title": "Book of Odes, Mao 244: Wen wang you sheng 文王有聲 (Keicho-era print)",
       "author_id": "shijing-poets",
       "language": "Classical Chinese",
@@ -317,7 +2311,7 @@
     {
       "id": "verified-shijing-245-sheng-min",
       "slug": "verified-shijing-245-sheng-min",
-      "order": 8,
+      "order": 62,
       "title": "Book of Odes, Mao 245: Sheng min 生民 (Keicho-era print)",
       "author_id": "shijing-poets",
       "language": "Classical Chinese",

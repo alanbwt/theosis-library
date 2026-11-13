@@ -26,7 +26,7 @@ translation of the same passage. These important texts do not yet meet that bar.
 - Ashoka: the Shahbazgarhi, Mansehra, Jaugada and remaining Dhauli rock edicts, the other pillars and the minor rock edicts (all in Hultzsch 1925, not yet transcribed); the Kandahar Greek-Aramaic bilingual (no open English).
 - The Buddha's first sermon (Dhammacakkappavattana Sutta): no openly viewable manuscript found (the British Library EAP and Toronto Myanmar collections refuse automated access).
 - Brihadaranyaka Upanishad: Muller's English (about 150 printed pages) still to be transcribed from the 1884 scans.
-- Book of Odes (the Airs of the States), Classic of Changes, Mencius, Zhuangzi, Art of War: not yet built (clean public-domain English and suitable witnesses still being assembled).
+- Book of Odes, Airs of the States books 5-15 (books 1-4 are in); Mencius, Zhuangzi, Art of War: not yet built.
 - Shang oracle bones: Britton's 'Fifty Shang Inscriptions' (1940) appears unrenewed but is not online.
 - Dunhuang manuscripts: the Paris (Gallica) and IDP image services refuse automated access.
 
