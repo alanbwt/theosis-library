@@ -64,10 +64,19 @@ Each chapter is one section listing all its pages in order. Individual verses we
 
 ## Gaps and open questions
 
-- **Yasna 47-51 and 53 (Spenta Mainyu, Vohu Khshathra and Vahishta Ishti Gathas) are not published.** N22 breaks off in 46.19
-  after "azi" (fol. 160v, as Geldner reports); the "modern" supplement Geldner mentions is not among the OPenn images. No other
-  open witness was mapped in this round. Lead: Columbia MS Or 320 (Vendidad Sade, Surat 1762, OPenn) carries these chapters
-  between Vendidad fargards, but it has no Sanskrit, so the openings would have to be read in the Avestan script.
+- **Yasna 47-51 and 53 (Spenta Mainyu, Vohu Khshathra and Vahishta Ishti Gathas) are not published.** N22 breaks off in
+  46.19 after "azi" (fol. 160v, as Geldner reports); the "modern" supplement Geldner mentions is not among the OPenn images.
+  Second attempt (Nov. 12 2026) on Columbia MS Or 320 (Vendidad Sade, Surat 1762, OPenn), where these Gathas stand between
+  fargards (liturgical order: Vd 11-12, Y47-50 + Vr 19, Vd 13-14, Y51 + Vr 20, ..., Vd 17-18, Y52-53, Vd 19-20):
+  the Persian fargard headings were found by their rosette rows and read on the images: fol. 202v 'yāzdahum' (11th, with
+  the numeral 11 in the rosette row), fol. 206v (numeral 12 in the rosette row), fol. 217v 'sīzdahum' (13th, numeral 13). So
+  Y47-50 lie between the end of fargard 12 and fol. 217v; fol. 212r has a division marked by red rubrics and rosettes,
+  probably the end of fargard 12 and the start of Y47. The Avestan of this hand could not be matched with certainty to the
+  expected opening words (Noto Avestan renderings compared with the page), so no chapter opening was verified and nothing
+  was published. The fargard 14-19 headings were not located. Lead: a reader of Avestan script can confirm fol. 212r and the
+  Y48-50 openings on fol. 212r-217v. MS Or 320 thumbnails and a red-ink survey are not kept (scratch). The English for
+  Y47-51 and 53 (Mills, sacred-texts files sbe31017-022) is already parsed by the importer and aligned with the OCR: two
+  slips, '11.' for 47.1 and '7,' for 49.7, are corrected in `english_file()`; the rest agreed apart from OCR noise.
 - **End of 46.19:** the Avestan and English show the whole verse; the manuscript stops after "gavo azi"; the scan_note says so.
 - **Page-level mapping:** a reader who wants a verse on a single page has to use the chapter's page list. The Sanskrit is legible
   enough to place every verse page by page (first lines of each page, read bottom to top after rotation) if this is done later.

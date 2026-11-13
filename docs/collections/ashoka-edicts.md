@@ -19,8 +19,9 @@ Rummindei (Lumbini) section also shows a photograph of the stone.
 | 7 | Calcutta-Bairat (Bhabru) inscription | 1 | complete (8 lines) |
 | 8 | Rupnath: Minor Rock Edict I | 1 | complete (6 lines, a few damaged letters) |
 | 9 | Allahabad-Kosam pillar: Queen's Edict and Kausambi Edict | 2 (Queen, Kausambi) | Queen's Edict 5 lines (line 4 broken); Kausambi Edict 4 lines, beginnings of 2-3 lost |
+| 10 | Sahasram: Minor Rock Edict I | 1 | 8 lines; upper middle of the rock broken (Hultzsch's double brackets) |
 
-Total: 9 entries, 46 sections.
+Total: 10 entries, 47 sections.
 
 ## Sources
 
@@ -68,10 +69,13 @@ in Brahmi against the transcription.
   `proofread/allahabad-kosam-minor.txt`; text p. 159, English pp. 159-160, read on leaves 328, 330, 332 and compared with the
   OCR). Plate: leaf 331 'Allahabad-Kosam pillar; minor edicts' (page 159), two inked impressions; the Queen's Edict shows five
   Brahmi lines with the line numbers 2 and 4, the Kausambi Edict four lines under heavy later Nagari graffiti.
-- Sahasram plate (leaf 347, page 170) checked on the image: it has two figures, the upper captioned 'From Mr. Beglar's
-  photograph' (not usable) and the lower 'From an inked estampage' (usable, line numbers 2-8 in both margins). Sahasram was
-  not built in this round (text pp. 169-171 still to be typed). Maski, Brahmagiri and the other minor rock edicts were not
-  reached either; the Brahmagiri plate (leaf 356, 'upper half') is an inked impression and can be used.
+- Sahasram added Nov. 12 2026 (`proofread/sahasram.txt`; text p. 170, English p. 171, leaves 346 and 348, compared with the
+  OCR). The plate (leaf 347, page 170) has two figures; only the lower one, captioned 'From an inked estampage', is used
+  (eight lines, line numbers 2-8 in both margins). The upper figure, 'From Mr. Beglar's photograph', is not used.
+- Still not built: Maski (no plate leaf for it was found in this scan between pp. 174 and 175; text pp. 174-175),
+  Brahmagiri (plate leaf 356 'upper half' is an inked impression; the lower half was not located), Siddapura,
+  Jatinga-Ramesvara, Shahbazgarhi, Mansehra, Jaugada, Dhauli I-X and XIV, and the pillars other than Delhi-Topra and the
+  Allahabad-Kosam minor edicts. Not attempted for lack of time.
 - Points found while adding Rupnath (Nov. 2026): Hultzsch prints no translation after his text of the fragmentary
   Bairat rock inscription (p. 172), a version of the Rupnath edict, so Bairat has no English of its own in this source. His Sahasram plate (facing p. 170) is captioned 'from Mr. Beglar's photograph' and must be checked on
   the image before use (a hand-retouched photograph or a drawing would not qualify).
@@ -89,6 +93,6 @@ in Brahmi against the transcription.
 
 ## Check
 
-`python3 scripts/check_collection.py ashoka-edicts` -> `ashoka-edicts: 9 entries, 46 sections, 0 hard failures, 0 warnings`
+`python3 scripts/check_collection.py ashoka-edicts` -> `ashoka-edicts: 10 entries, 47 sections, 0 hard failures, 0 warnings`
 
 Also fixed Nov. 12 2026: the scan notes and introductions of pillar entries no longer print 'pillar pillar'.

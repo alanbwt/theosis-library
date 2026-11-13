@@ -123,6 +123,7 @@ PLATES = {
     "calcutta-bairat": (351, "Calcutta-Bairat rock-inscription", "facing p. 173"),
     "rupnath": (342, "Rupnath rock-inscription", "facing p. 166"),
     "allahabad-minor": (331, "Allahabad-Kosam pillar; minor edicts", "page 159"),
+    "sahasram": (347, "Sahasram rock-inscription (lower figure: from an inked estampage)", "page 170"),
 }
 
 # Photographs of the stones (Wikimedia Commons), used where the lines can be read on the photograph.
@@ -359,6 +360,26 @@ SITES.append({
     },
 })
 
+SITES.append({
+    "slug": "sahasram",
+    "proof": "sahasram.txt",
+    "title": "Ashoka's Sahasram minor rock edict: the 256 nights on tour",
+    "place": "Sahasram, Chandan Shahid hill near Sasaram (Bihar)",
+    "object": "rock",
+    "script": "Brahmi",
+    "ref_names": {"Sahasram": "Minor Rock Edict I (Sahasram version)"},
+    "date_approx": "c. 260-257 BCE (early in Ashoka's reign; undated)",
+    "manuscript": "Rock inscription in a cave shelter on the Chandan Shahid hill near Sasaram (Sahasram), Rohtas district, Bihar: "
+                  "eight-line Brahmi version of Ashoka's first Minor Rock Edict; impression reproduced in Hultzsch 1925",
+    "desc": "The Sahasram version of Ashoka's first Minor Rock Edict, which counts 256 nights spent on tour and orders the text "
+            "to be cut on rocks and stone pillars: Hultzsch's transliteration and 1925 English, with the inked impression of "
+            "the rock.",
+    "themes": ["minor-rock-edicts", "zeal", "upasaka"],
+    "sections": {
+        "Sahasram": (("sahasram", 170, 2089, 3539, 3304), "the lower figure of the plate, captioned 'From an inked estampage' (the upper figure, 'From Mr. Beglar's photograph', is not used): eight lines, numbered 2 to 8 in both margins; the upper middle of the rock is broken away, as Hultzsch's double brackets and dots show, and line 8 is short"),
+    },
+})
+
 SECTION_REF_NAMES = {
     "XIII-east": "Rock Edict XIII (east face)", "XIII-south": "Rock Edict XIII (south face)",
     "elephant": "Label under the elephant (north face)",
@@ -567,6 +588,18 @@ def intro_for(site, eds):
             "monastery; the same order is found on the Sanchi and Sarnath pillars. Much of the Kausambi Edict is lost, and "
             "both edicts are overwritten by later Nagari inscriptions. This entry gives these two edicts; the six Pillar "
             "Edicts of this pillar are not yet included.</p>")
+    elif slug == "sahasram":
+        body = (
+            "<p>The Sahasram inscription is cut on the wall of a small cave shelter near the top of the Chandan Shahid hill, "
+            "east of Sasaram (Sahasram) in Bihar. It is a version of Ashoka's first Minor Rock Edict, the text also found at "
+            "Rupnath, Bairat, Maski and Brahmagiri: the king says he has been a lay follower (<em>upāsaka</em>) for some "
+            "years without much zeal, but for more than a year has been very zealous, and that even a humble man who exerts "
+            "himself can reach heaven. The Sahasram copy is the one that names the number of nights the king had spent on "
+            "tour, 256, in words and in figures, and asks for the text to be cut on rocks and on stone pillars.</p>"
+            "<p>Much of the upper middle of the rock is broken away. Hultzsch prints in double brackets the letters that are "
+            "now lost but could still be seen on an old photograph of the rock; single brackets mark damaged letters and dots "
+            "lost ones. His plate gives two images of the rock: a photograph by J. D. Beglar and an inked impression; only the "
+            "impression is shown here.</p>")
     else:
         body = ""
     obj = site.get("object", "rock")
