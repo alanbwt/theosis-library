@@ -92,6 +92,12 @@
         {% if is_first_translation %}<div class="first-translation-badge">First English Translation</div>{% endif %}
       </div>
 
+      {% if compare_slugs %}
+      <div class="compare-link-banner">Compare with the other manuscripts, verse by verse:
+        {% for c in compare_slugs %}<a href="/compare/{{ c.slug }}">{{ c.label }} ({{ c.n }} manuscripts)</a>{% if not loop.last %} · {% endif %}{% endfor %}
+      </div>
+      {% endif %}
+
       {% if reading.prev or reading.next %}
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
         {% if reading.prev %}

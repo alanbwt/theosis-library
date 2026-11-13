@@ -208,7 +208,7 @@ def build():
   <main>
     <div class="container container--library">
       <h1>Library</h1>
-      <p class="lib-intro">{total_entries:,} entries in {len(colls)} collections, oldest civilisations first. Every section shows the original document, the original language and an English translation.</p>
+      <p class="lib-intro">{total_entries:,} entries in {len(colls)} collections, oldest civilisations first. Every section shows the original document, the original language and an English translation. <a href="/compare/">Compare the Bible manuscripts verse by verse →</a></p>
 
       <div class="search-container">
         <input type="text" class="search-input" id="search-input" placeholder="Search every text: words in English or the original, books, chapters, names...">

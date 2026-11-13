@@ -27,6 +27,8 @@ def build():
     for f in sorted((SITE_DIR / "paths").glob("*.html")):
         if f.stem != "index":
             urls.append((f"{BASE_URL}/paths/{f.stem}", today, "0.6"))
+    for f in sorted((SITE_DIR / "compare").glob("*.html")):
+        urls.append((f"{BASE_URL}/compare/{f.stem}" if f.stem != "index" else f"{BASE_URL}/compare/", today, "0.6"))
     for f in sorted((SITE_DIR / "collections").glob("*.html")):
         urls.append((f"{BASE_URL}/collections/{f.stem}", today, "0.85"))
 

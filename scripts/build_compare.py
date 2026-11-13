@@ -1,0 +1,263 @@
+#!/usr/bin/env python3
+"""
+build_compare.py — verse-by-verse comparison of the same Bible chapter across manuscripts.
+
+For every New Testament chapter (and Isaiah) carried by two or more witnesses in the library
+(the papyri, Vaticanus, Sinaiticus, Alexandrinus, Bezae, Washingtonianus; for Isaiah the Great
+Isaiah Scroll, Sinaiticus and the Leningrad Codex), writes site/compare/<book>-<chapter>.html:
+one row per verse, one column per witness (oldest first), the witness's own text of that verse,
+and the KJV in the last column. Verses a witness lacks are marked; verses outside what survives
+of a witness are left blank. Also writes site/data/compare-index.json (entry id -> compare page)
+for render_verified.py to link from each entry.
+
+Verse numbers come from the <sup> markers in each section ('N' or 'C:N' at a chapter change).
+"""
+import html
+import json
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from collections_lib import ROOT, all_collections  # noqa: E402
+
+PUB = ROOT / "translations" / "published"
+SITE = ROOT / "site"
+OUT = SITE / "compare"
+e = html.escape
+
+BOOKS = [  # key, display name, aliases used in ids/titles
+    ("matt", "Matthew", ["matt", "matthew"]), ("mark", "Mark", ["mark"]), ("luke", "Luke", ["luke"]),
+    ("john", "John", ["john"]), ("acts", "Acts", ["acts"]), ("romans", "Romans", ["romans", "rom"]),
+    ("1cor", "1 Corinthians", ["1cor", "1corinthians"]), ("2cor", "2 Corinthians", ["2cor", "2corinthians"]),
+    ("gal", "Galatians", ["gal", "galatians"]), ("eph", "Ephesians", ["eph", "ephesians"]),
+    ("phil", "Philippians", ["phil", "philippians"]), ("col", "Colossians", ["col", "colossians"]),
+    ("1thess", "1 Thessalonians", ["1thess", "1thessalonians"]), ("2thess", "2 Thessalonians", ["2thess", "2thessalonians"]),
+    ("1tim", "1 Timothy", ["1tim", "1timothy"]), ("2tim", "2 Timothy", ["2tim", "2timothy"]),
+    ("titus", "Titus", ["titus"]), ("philemon", "Philemon", ["philemon", "phlm"]),
+    ("hebrews", "Hebrews", ["hebrews", "heb"]), ("james", "James", ["james"]),
+    ("1peter", "1 Peter", ["1peter", "1pet"]), ("2peter", "2 Peter", ["2peter", "2pet"]),
+    ("1john", "1 John", ["1john"]), ("2john", "2 John", ["2john"]), ("3john", "3 John", ["3john"]),
+    ("jude", "Jude", ["jude"]), ("rev", "Revelation", ["rev", "revelation"]),
+    ("isa", "Isaiah", ["isa", "isaiah"]),
+]
+ALIAS = {a: k for k, _, al in BOOKS for a in al}
+NAME = {k: n for k, n, _ in BOOKS}
+ORDER = {k: i for i, (k, _, _) in enumerate(BOOKS)}
+# witnesses, with sort date and the language of their text
+WITNESS_PREFIXES = [
+    ("verified-p52-", "P52", 150), ("verified-p46-", "P46", 200), ("verified-p66-", "P66", 200),
+    ("verified-p75-", "P75", 200), ("verified-p72-", "P72", 300), ("verified-1qisaa-", "Great Isaiah Scroll", -125),
+    ("verified-vaticanus-", "Codex Vaticanus", 325), ("verified-sinaiticus-", "Codex Sinaiticus", 350),
+    ("verified-bezae-", "Codex Bezae", 400), ("verified-washingtonianus-", "Codex Washingtonianus", 410),
+    ("verified-alexandrinus-", "Codex Alexandrinus", 420), ("verified-leningrad-", "Leningrad Codex", 1008),
+]
+SUP = re.compile(r"<sup>\s*([0-9]+(?::[0-9]+)?)\s*</sup>")
+
+
+def plain(h):
+    h = re.sub(r"<br\s*/?>|</p>|</div>", " ", h or "")
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", h))).strip()
+
+
+def split_verses(h, chapter):
+    """Return [(chapter, verse, text)] from HTML with <sup> verse markers."""
+    out = []
+    parts = SUP.split(h or "")
+    ch = chapter
+    for i in range(1, len(parts), 2):
+        m = parts[i]
+        if ":" in m:
+            c, v = m.split(":")
+            ch, v = int(c), int(v)
+        else:
+            v = int(m)
+        txt = plain(parts[i + 1])
+        if txt:
+            out.append((ch, v, txt))
+    return out
+
+
+def book_chapter_of(tid, title):
+    """(book key, first chapter) for an entry, or None."""
+    m = re.match(r"verified-[a-z0-9]+-([a-z0-9]+)-(\d+)$", tid)
+    if m and m.group(1) in ALIAS:
+        return ALIAS[m.group(1)], int(m.group(2))
+    m = re.search(r"\b(\d?\s?[A-Z][a-z]+)\s(\d+):\d+", title or "")
+    if m:
+        key = m.group(1).replace(" ", "").lower()
+        if key in ALIAS:
+            return ALIAS[key], int(m.group(2))
+    return None
+
+
+def main():
+    texts = json.loads((ROOT / "data" / "texts.json").read_text(encoding="utf-8"))["texts"]
+    published = {t["id"] for t in texts if t.get("status") == "published"}
+    data = defaultdict(lambda: defaultdict(dict))  # (book, ch) -> witness -> {verse: (orig, scans)}
+    kjv = defaultdict(dict)                         # (book, ch) -> {verse: english}
+    entries = defaultdict(lambda: defaultdict(set))  # (book, ch) -> witness -> {entry ids}
+    lang = {}
+    for prefix, wname, _ in WITNESS_PREFIXES:
+        for f in sorted(PUB.glob(f"{prefix}*.json")):
+            tid = f.stem
+            if tid not in published:
+                continue
+            d = json.loads(f.read_text(encoding="utf-8"))
+            bc = book_chapter_of(tid, d.get("title", ""))
+            if not bc:
+                continue
+            book, ch0 = bc
+            lang[wname] = "hbo" if prefix in ("verified-leningrad-", "verified-1qisaa-") else "grc"
+            ch_o = ch_e = ch0
+            for s in d.get("translation", []):
+                ov = split_verses(s.get("original_text", ""), ch_o)
+                ev = split_verses(s.get("text", ""), ch_e)
+                if ov:
+                    ch_o = ov[-1][0]
+                if ev:
+                    ch_e = ev[-1][0]
+                for c, v, t in ov:
+                    data[(book, c)][wname][v] = (t, s.get("scan_pages") or [], s.get("section"))
+                    entries[(book, c)][wname].add(tid)
+                for c, v, t in ev:
+                    kjv[(book, c)].setdefault(v, t)  # every Bible witness here uses the KJV
+    OUT.mkdir(parents=True, exist_ok=True)
+    for old in OUT.glob("*.html"):
+        old.unlink()
+    index = {}
+    pages = []
+    wdate = {w: dt for _, w, dt in WITNESS_PREFIXES}
+    for (book, ch), wit in sorted(data.items(), key=lambda x: (ORDER[x[0][0]], x[0][1])):
+        if len(wit) < 2:
+            continue
+        slug = f"{book}-{ch}"
+        ws = sorted(wit, key=lambda w: wdate[w])
+        verses = sorted(set(kjv[(book, ch)]) | {v for w in ws for v in wit[w]})
+        head = []
+        for w in ws:
+            tids = sorted(entries[(book, ch)][w])
+            link = f"/library/{tids[0]}"
+            head.append(f'<th><a href="{link}">{e(w)}</a><div class="cmp-date">{e(str(wdate[w]) + " AD" if wdate[w] > 0 else str(-wdate[w]) + " BCE")}</div></th>')
+        rows = []
+        for v in verses:
+            cells = []
+            for w in ws:
+                vv = wit[w]
+                if v in vv:
+                    t, scans, sec = vv[v]
+                    tid = sorted(entries[(book, ch)][w])[0]
+                    anchor = "#s" + str(sec).replace(".", "-").replace(" ", "-")
+                    cls = ' class="cmp-absent"' if t.startswith("[not in") else ""
+                    cells.append(f'<td lang="{lang[w]}"{cls}>{e(t)} <a class="cmp-see" href="/library/{tid}{anchor}" title="See this on the manuscript page">page</a></td>')
+                else:
+                    lo, hi = (min(vv), max(vv)) if vv else (0, -1)
+                    note = "not in this manuscript" if lo < v < hi else ""
+                    cells.append(f'<td class="cmp-gap">{note}</td>')
+            rows.append(f'<tr><th class="cmp-v">{v}</th>{"".join(cells)}<td class="cmp-kjv">{e(kjv[(book, ch)].get(v, ""))}</td></tr>')
+        title = f"{NAME[book]} {ch}: {len(ws)} manuscripts compared"
+        page = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{e(title)} | Theosis Library</title>
+  <meta name="description" content="{e(NAME[book])} {ch} verse by verse in {', '.join(ws)}, each linked to the manuscript page.">
+  <link rel="canonical" href="https://theosislibrary.com/compare/{slug}">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Noto+Serif+Hebrew:wght@400;700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+<meta name="generator" content="Noble Growth (https://noblegrowth.co)">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container--wide">
+      <div class="site-title"><a href="/">Theosis Library</a></div>
+      <nav class="site-nav">
+        <a href="/">Home</a>
+        <a href="/library/">Library</a>
+        <a href="/paths/">Paths</a>
+        <a href="/quotes/">Passages</a>
+        <a href="/sources/">Sources</a>
+        <a href="/about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="container container--compare">
+      <nav class="reading-breadcrumb" aria-label="Breadcrumb"><a href="/library/">Library</a><span class="reading-breadcrumb-sep">›</span><a href="/compare/">Compare manuscripts</a><span class="reading-breadcrumb-sep">›</span><span class="reading-breadcrumb-current">{e(NAME[book])} {ch}</span></nav>
+      <h1>{e(NAME[book])} {ch}</h1>
+      <p class="coll-desc">The same chapter in {len(ws)} manuscripts, oldest first, verse by verse. Each cell is that manuscript's own text of the verse; "page" opens the photographed page that carries it. A blank cell means that part of the manuscript does not survive or is not in the library; "not in this manuscript" marks a verse the manuscript omits. English: King James Version.</p>
+      <div class="cmp-scroll"><table class="cmp-table">
+        <thead><tr><th class="cmp-v">v.</th>{''.join(head)}<th>English (KJV)</th></tr></thead>
+        <tbody>
+{chr(10).join(rows)}
+        </tbody>
+      </table></div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container" style="text-align:center;">
+      <p>&copy; Hyperborean Press 2026</p>
+      <p class="ng-credit">Built by <a href="https://noblegrowth.co" rel="author">Noble Growth</a></p>
+    </div>
+  </footer>
+</body>
+</html>
+"""
+        (OUT / f"{slug}.html").write_text(page, encoding="utf-8")
+        pages.append((book, ch, ws))
+        for w in ws:
+            for tid in entries[(book, ch)][w]:
+                index.setdefault(tid, [])
+                if not any(x["slug"] == slug for x in index[tid]):
+                    index[tid].append({"slug": slug, "label": f"{NAME[book]} {ch}", "n": len(ws)})
+    # index page
+    items = defaultdict(list)
+    for book, ch, ws in pages:
+        items[book].append(f'<a href="/compare/{book}-{ch}" title="{e(", ".join(ws))}">{ch}<sup>{len(ws)}</sup></a>')
+    body = "\n".join(f'<div class="cmp-book"><h3>{e(NAME[b])}</h3><p>{" ".join(items[b])}</p></div>'
+                     for b, _, _ in BOOKS if items.get(b))
+    idx = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compare manuscripts | Theosis Library</title>
+  <meta name="description" content="Every Bible chapter the library holds in two or more manuscripts, compared verse by verse.">
+  <link rel="canonical" href="https://theosislibrary.com/compare/">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container--wide">
+      <div class="site-title"><a href="/">Theosis Library</a></div>
+      <nav class="site-nav">
+        <a href="/">Home</a>
+        <a href="/library/">Library</a>
+        <a href="/paths/">Paths</a>
+        <a href="/quotes/">Passages</a>
+        <a href="/sources/">Sources</a>
+        <a href="/about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <div class="container">
+      <h1>Compare manuscripts</h1>
+      <p class="coll-desc">{len(pages)} chapters held in two or more manuscripts, from the 2nd-century papyri to the great codices, compared verse by verse. The small number is how many manuscripts each chapter has.</p>
+      {body}
+    </div>
+  </main>
+</body>
+</html>
+"""
+    (OUT / "index.html").write_text(idx, encoding="utf-8")
+    (SITE / "data").mkdir(exist_ok=True)
+    (SITE / "data" / "compare-index.json").write_text(json.dumps(index), encoding="utf-8")
+    print(f"compare: {len(pages)} chapter pages; {len(index)} entries linked")
+
+
+if __name__ == "__main__":
+    main()

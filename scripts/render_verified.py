@@ -120,6 +120,11 @@ def main():
     texts = json.loads(DATA.read_text(encoding="utf-8"))["texts"]
     by_id = {t["id"]: t for t in texts}
 
+    compare_index = {}
+    ci = ROOT / "site" / "data" / "compare-index.json"
+    if ci.exists():
+        compare_index = json.loads(ci.read_text(encoding="utf-8"))
+
     reading_order = {}
     if READING_ORDER.exists():
         reading_order = json.loads(READING_ORDER.read_text(encoding="utf-8"))
@@ -325,6 +330,7 @@ def main():
             verification=pub.get("verification", {}),
             font_link=font_link_for(original_lang_code),
             rare_font_link=rare_char_link(translation),
+            compare_slugs=compare_index.get(tid, []),
             hero_tradition=HERO_ALIAS.get(tradition, tradition),
             collection_url=f"/collections/{reading_order.get(tid, {}).get('manuscript', '')}" if reading_order.get(tid) else "/library/",
             source_url_label=host_label(source_url),
