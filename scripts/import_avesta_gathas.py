@@ -198,7 +198,7 @@ def scan(folio, idx):
 
 def avestan_all():
     res = {}
-    for f in ["y28to34.htm", "y43to46.htm"]:
+    for f in ["y28to34.htm", "y43to46.htm", "y47to50.htm", "y51.htm", "y53.htm"]:
         s = (SRC / "avesta_org" / f).read_text(encoding="utf-8", errors="replace")
         for m in re.finditer(r'<H3>(?:YASNA - )?Chapter (\d+)\.</H3>(.*?)(?=<H3>(?:YASNA - )?Chapter|\Z)', s, re.S):
             ch = int(m.group(1))
@@ -220,8 +220,26 @@ def avestan_all():
 
 # ----------------------------------------------------------------------------- English (Mills, sacred-texts)
 
+FILE_CH = {"sbe31006.htm": 29, "sbe31007.htm": 28, "sbe31008.htm": 30, "sbe31009.htm": 31, "sbe31010.htm": 32,
+           "sbe31011.htm": 33, "sbe31012.htm": 34, "sbe31013.htm": 43, "sbe31014.htm": 44, "sbe31015.htm": 45,
+           "sbe31016.htm": 46, "sbe31017.htm": 47, "sbe31018.htm": 48, "sbe31019.htm": 49, "sbe31020.htm": 49,
+           "sbe31021.htm": 51, "sbe31022.htm": 53}
+CH_FILES = {}
+for _f, _c in FILE_CH.items():
+    CH_FILES.setdefault(_c, []).append(_f)
+CH_FILES[50] = ["sbe31020.htm"]          # Y 49.12 and Y 50 share one page of sacred-texts
+
+
 def english(ch):
-    s = (SRC / "sacred_texts_sbe31" / ST_FILES[ch]).read_text(encoding="utf-8", errors="replace")
+    verses = []
+    for fname in CH_FILES[ch]:
+        verses += english_file(fname, ch)
+    assert verses, ch
+    return verses
+
+
+def english_file(fname, want):
+    s = (SRC / "sacred_texts_sbe31" / fname).read_text(encoding="utf-8", errors="replace")
     ti = s.find(">Translation.<")
     pm = re.findall(r'NAME="page_(\d+)"', s[:ti])
     start = int(pm[-1])
@@ -239,9 +257,10 @@ def english(ch):
             continue
         t = html.unescape(re.sub(r"<[^>]+>", "", body)).strip()   # italics of single letters in names dropped
         t = re.sub(r"\s+", " ", t)
-        if t:
+        if t and not re.fullmatch(r"_+", t):      # rules drawn as underscores (Y 48)
             out.append(("center" if center else "p", t))
     verses, pend, pre, curpage = [], [], "", start
+    cur_ch = FILE_CH[fname]
     for kind, t in out:
         if kind == "page":
             curpage = t
@@ -251,15 +270,23 @@ def english(ch):
             continue
         cont = t.startswith("@@CONT@@")
         t = t.replace("@@CONT@@", "").strip()
-        m = re.match(r"^(\d+)\.\s+(.*)$", t)
+        # 'Y. XLIX, 12.' and 'Y. L, 1.' open the verses of sbe31020.htm; the transcription has '11.' for 47.1 and
+        # '7,' for 49.7 (printed pp. 147 and 165: '1.' and '7.')
+        mch = re.match(r"^Y\. (XLIX|L), (\d+\. .*)$", t)
+        if mch:
+            cur_ch = {"XLIX": 49, "L": 50}[mch.group(1)]
+            t = mch.group(2)
+        if fname == "sbe31017.htm" and t.startswith("11. And to this"):
+            t = t[1:]
+        m = re.match(r"^(\d+)[.,]\s+(.*)$", t)
         if m and not cont:
-            verses.append({"n": int(m.group(1)), "segs": [("speaker", x) for x in pend] + [("text", m.group(2))],
+            verses.append({"n": int(m.group(1)), "ch": cur_ch, "segs": [("speaker", x) for x in pend] + [("text", m.group(2))],
                            "pages": [curpage]})
             pend = []
             continue
         if not verses:
             if re.search(r"\s1\.\s+", t):        # Yasna 32: Mills's bracketed preface runs into verse 1
-                verses.append({"n": 1, "segs": [("speaker", x) for x in pend] + [("text", (pre + " " + t).strip())],
+                verses.append({"n": 1, "ch": cur_ch, "segs": [("speaker", x) for x in pend] + [("text", (pre + " " + t).strip())],
                                "pages": [curpage]})
                 pend = []
             else:
@@ -275,14 +302,16 @@ def english(ch):
             v["segs"].append(("text", t))
         if curpage not in v["pages"]:
             v["pages"].append(curpage)
-    assert not pend, (ch, pend)
+    assert not pend, (fname, pend)
+    verses = [v for v in verses if v["ch"] == want]
+    ch = want
     # 43.10-11: the transcription runs 11 into 10 and reads 'II.' for '11.' (printed p. 103: '11. Yea, I conceived')
     if ch == 43:
         for i, v in enumerate(verses):
             if v["n"] == 10:
                 a, b = v["segs"][-1][1].split(" II. ", 1)
                 v["segs"][-1] = ("text", a)
-                verses.insert(i + 1, {"n": 11, "segs": [("text", b)], "pages": [103]})
+                verses.insert(i + 1, {"n": 11, "ch": 43, "segs": [("text", b)], "pages": [103]})
                 break
     for chn, n, wrong, right, where in ERRATA:
         if chn != ch:
