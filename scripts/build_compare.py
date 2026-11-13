@@ -94,6 +94,17 @@ def split_verses(h, chapter):
     return out
 
 
+def own_text(prefix, d):
+    """True when the original column is this manuscript's own text (a transcription of it),
+    not a printed critical edition standing in for it."""
+    v = d.get("verification", {})
+    if prefix in ("verified-vaticanus-", "verified-alexandrinus-", "verified-bezae-", "verified-washingtonianus-"):
+        return v.get("primary_greek") in ("ntvmr_transcription", "igntp_transcription", "csp_transcription")
+    if prefix == "verified-lxx-alexandrinus-":
+        return str(v.get("original_text_note", "")).startswith("Text of Codex Alexandrinus")
+    return True  # Sinaiticus (CSP), papyri (NTVMR), Leningrad (UXLC), 1QIsa-a (ETCBC)
+
+
 def book_chapter_of(tid, title):
     """(book key, first chapter) for an entry, or None."""
     m = re.match(r"verified-.+-([a-z0-9]+)-(\d+)$", tid)
@@ -123,6 +134,8 @@ def main():
             bc = book_chapter_of(tid, d.get("title", ""))
             if not bc:
                 continue
+            if not own_text(prefix, d):
+                continue  # the Greek shown is a printed edition, not this manuscript's own text
             if prefix in ("verified-lxx-alexandrinus-", "verified-sinaiticus-") and "Numbering:" in d.get("introduction", ""):
                 continue  # verse numbers differ from the Hebrew; a verse-number table would mislead
             book, ch0 = bc
@@ -136,7 +149,14 @@ def main():
                 if ev:
                     ch_e = ev[-1][0]
                 for c, v, t in ov:
-                    data[(book, c)][wname][v] = (t, s.get("scan_pages") or [], s.get("section"), tid)
+                    prev = data[(book, c)][wname].get(v)
+                    if prev and prev[3] == tid and prev[2] != s.get("section"):
+                        # the verse runs across a page break: keep both parts, link the page where it starts
+                        data[(book, c)][wname][v] = (prev[0] + " | " + t, prev[1] + (s.get("scan_pages") or []), prev[2], tid)
+                    elif prev and prev[3] != tid:
+                        data[(book, c)][wname][v] = (prev[0] + " | " + t, prev[1] + (s.get("scan_pages") or []), prev[2], prev[3])
+                    else:
+                        data[(book, c)][wname][v] = (t, s.get("scan_pages") or [], s.get("section"), tid)
                     entries[(book, c)][wname].add(tid)
                 for c, v, t in ev:
                     if prefix != "verified-lxx-alexandrinus-":  # Brenton, not the KJV
@@ -205,7 +225,7 @@ def main():
     <div class="container container--compare">
       <nav class="reading-breadcrumb" aria-label="Breadcrumb"><a href="/library/">Library</a><span class="reading-breadcrumb-sep">›</span><a href="/compare/">Compare manuscripts</a><span class="reading-breadcrumb-sep">›</span><span class="reading-breadcrumb-current">{e(NAME[book])} {ch}</span></nav>
       <h1>{e(NAME[book])} {ch}</h1>
-      <p class="coll-desc">The same chapter in {len(ws)} manuscripts, oldest first, verse by verse. Each cell is that manuscript's own text of the verse; "page" opens the photographed page that carries it. A blank cell means that part of the manuscript does not survive or is not in the library; "not in this manuscript" marks a verse the manuscript omits. English: King James Version.</p>
+      <p class="coll-desc">The same chapter in {len(ws)} manuscripts, oldest first, verse by verse. Each cell is that manuscript's own text of the verse; "page" opens the photographed page that carries it. A blank cell means that part of the manuscript does not survive, is not in the library, or is shown in the library only in a printed edition; "not in this manuscript" marks a verse the manuscript omits; "|" marks a page break inside a verse. English: King James Version.</p>
       <div class="cmp-scroll"><table class="cmp-table">
         <thead><tr><th class="cmp-v">v.</th>{''.join(head)}<th>English (KJV)</th></tr></thead>
         <tbody>
