@@ -310,6 +310,10 @@ def english(slug):
         for i in range(1, len(parts) - 1, 3):
             body = re.sub(r"\s+([,;:.?!])", r"\1", parts[i + 2].strip())
             body = re.sub(r"\s*\{[^}]*\}\s*", " ", body).strip()
+            # The transcription marks Lightfoot's italics with underscores (_..._); the site shows <em>.
+            # (QC wave 2, 2026-11-12: the underscores had reached the published English.)
+            body = re.sub(r"(?<![\w])_([^_<>]+?)_(?![\w])", r"<em>\1</em>", body)
+            assert "_" not in body, (slug, c, body[:80])
             vs.append((int(parts[i + 1]), body))
         out[c] = vs
     return out
@@ -378,7 +382,7 @@ def main():
                     if n == 4 else "Florence, Biblioteca Medicea Laurenziana, Plut. 57.7 (11th century), the only Greek manuscript of the six other letters in this form")
         intro = (
             f"<p>Ignatius, bishop of Antioch, wrote seven letters while he was being taken under guard to Rome to be put to death, probably in the reign of Trajan (about 110 AD). "
-            f"This is his letter <strong>{title.lower()}</strong>. Together the letters are among the earliest witnesses to the Christian bishop, presbyters and deacons, "
+            f"This is his letter <strong>{title[0].lower() + title[1:]}</strong>. Together the letters are among the earliest witnesses to the Christian bishop, presbyters and deacons, "
             f"to the eucharist as the flesh of Christ, and to faith in Christ as God and man, written against teachers who said that Christ only seemed to suffer.</p>"
             f"<p><strong>The manuscript.</strong> The letter is shown on {wit_desc}. "
             + ("Laur. Plut. 57.7 carries the letters on fol. 242r-252v in the order Smyrnaeans, Polycarp, Ephesians, Magnesians, Philadelphians, Trallians, followed by spurious letters; "

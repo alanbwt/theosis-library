@@ -25,7 +25,13 @@ online), so the 1916 collotype plates are used (rule 5: photographic facsimile p
   every plate whose caption range includes it.
 - Checked on the images: the manuscript's folio numbers written in pencil on the plates (1a, 1b, 2a ... ; e.g. leaf
   129 = 1a, leaf 110 = 10b) agree with the plate order, and the opening words of Odes 7, 14, 23, 29, 38, 39 and 42
-  were read at the top of the plates the captions assign them (`SPOT_CHECKS`).
+  were read on the plates (`SPOT_CHECKS`). Odes 23, 29 and 38 open on the first line of a page (fol. 17b, 22b,
+  27a). Odes 7, 14, 39 and 42 open at the foot of a page, after a faded rubric: 7 on the last line of fol. 3b,
+  14 on the second-to-last line of 10b, 39 on the second-to-last line of 28a, 42 on the last line of 30a; each
+  runs on to the next page (4a, 11a, 28b, 30b). This matches the captions, which end those pages at verse 1 of
+  the Ode ("vi.9-vii.1", "xii.11-xiv.1", "xxxviii.15-xxxix.1", "xli.8-xlii.1"). Corrected after QC wave 2
+  (2026-11-12): an earlier version said these four Odes open at the top of the following page. The page lists
+  were already right, because every plate whose caption range includes an Ode is linked.
 - Not checked individually: the other 33 Ode openings. Their placement rests on the facsimile captions. Reading the
   15th-century Serto hand at plate resolution was slow and uncertain, so a full page-by-page reading was not done.
 
@@ -50,6 +56,6 @@ online), so the 1916 collotype plates are used (rule 5: photographic facsimile p
 
 - Ode 1 (preserved only in Coptic, in the Pistis Sophia) and Ode 2 (lost) are not included; Ode 3 lacks its opening
   in the manuscript.
-- British Library Add. 14538 (10th c., Odes 17-42) is not shown: no images were found (the 1916 volume gives only a
+- British Library Add. 14538 (10th c.; begins in Ode 17 at verse 7 and runs to the end of Ode 42) is not shown: no images were found (the 1916 volume gives only a
   specimen of it).
 - Harris's own Syriac text is not used (see above).

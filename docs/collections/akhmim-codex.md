@@ -79,14 +79,22 @@ and end of each of Robinson's English chapters.
   missing words of 20.4 (ὁ εἷς ... φωστήρων). The Greek is Swete's edited text of the Akhmim manuscript, not a diplomatic
   transcription. Swete's apparatus and his parallel Syncellus texts are left out.
 - **English**: R. H. Charles, The Book of Enoch (1917), from `data/sources/enoch-ethiopic/charles_1917_chapters.json`
-  (prepared by the enoch-ethiopic importer); for chapters where Charles prints a separate translation of the Akhmim Greek
-  beside the Ethiopic, that one is used. Charles translates the Ethiopic, so the English does not always match the Greek.
+  (prepared by the enoch-ethiopic importer). Charles translates the Ethiopic, so the English does not always match the
+  Greek. Only for some verses of chapters 22, 27 and 32 does he print a separate translation of the Akhmim Greek (22: vv.
+  2, 5, 6, 8-14; 27: vv. 2-3; 32: vv. 1 and 3); those are used, and each of these sections now says which verses are from
+  the Greek and which from the Ethiopic (corrected after QC wave 2: the note had said the whole chapter was from the Greek).
+- **Enoch 32.6**: the manuscript stops on the last written line of p. 66 with ‹φρονησεως εξ ου εφαγεν ο πατηρ σου›; the
+  rest of the page is blank. Charles's English for verse 6 goes on with the Ethiopic ("old (in years) and thy aged
+  mother ... driven out of the garden"); the section note and the introduction say these words are not on the page
+  (rule 7). The English was kept whole rather than cut, because Charles's word order ("of which thy father old (in
+  years) and thy aged mother ... have eaten") has no clean break at the Greek's last word.
 - **Mapping**: one section per chapter. The first words of every page were read on the plates (`ENOCH_PAGES`, with
   whether the page opens mid-verse) and checked against Lods's list of page, line, chapter and verse (1893, pp. 230-232;
   e.g. 23,8-9 = 1.1; 33,13 = 8.1; 51,13-16 = 15.1; 57,3-4 = 19.1; 65,26-66,1 = 31.3). A chapter lists every page from
   the one where it begins to the one where it ends.
-- **Doublet**: pages 21-23 (to line 7) carry a second copy of 19.3-21.9 that the scribe wrote before beginning the book
-  at 23, line 8 (Lods's list: 21,5 = 20.3; 21,19 = 21.1; 22,2 = 21.3; 23,7 = 21.9). Those pages are linked from
+- **Doublet**: pages 21-23 (to line 8) carry a second copy of 19.3-21.9 that the scribe wrote before beginning the book
+  in 23, line 8 (line 8 reads '[θη] μοι και ειπεν λογος ευλογιας ε-', and 1.1 begins at λογος; line 9 'νωχ καθως
+  ευλογησεν εκλε-'; corrected after QC wave 2, the note had put line 9's words on line 8) (Lods's list: 21,5 = 20.3; 21,19 = 21.1; 22,2 = 21.3; 23,7 = 21.9). Those pages are linked from
   chapters 19-21 with a note; the Greek shown is the main copy (pages 57-59), not the doublet's wording.
 
 ## Gaps and open questions

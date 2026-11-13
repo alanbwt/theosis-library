@@ -131,11 +131,14 @@ CHARLES_FILE = ROOT / "data" / "sources" / "enoch-ethiopic" / "charles_1917_chap
 CHARLES_URL = "https://www.gutenberg.org/ebooks/77935"
 # What each codex page carries, read on the plates (2026-11-12): (chapter, verse) in progress at
 # the top of the page, whether the page opens in the middle of that verse, and the first words read.
-# Pages 21-23 (to line 7) carry a second copy of 19.3-21.9; the book begins at 23, line 8 (Lods's
+# Pages 21-23 (to the start of line 8) carry a second copy of 19.3-21.9; the book begins at 23, line 8 (Lods's
 # list of corrections: "23, 8-9; 1, 1"). Lods's page/line/chapter/verse list (pp. 230-232)
 # confirms many of these spans (e.g. 26,10-11 = 2.1; 33,13 = 8.1; 51,13-16 = 15.1; 57,3-4 = 19.1).
 ENOCH_PAGES = {
-    23: (1, 1, False, "line 8: ἐνώχ καθως ευλογησεν (lines 1-7: end of the second copy of 21.7-21.9)"),
+    # QC wave 2 (2026-11-12): line 8 is '[θη] μοι και ειπεν λογος ευλογιας ε-' (1.1 begins at λογος); the earlier
+    # note put 'νωχ καθως ευλογησεν', which is line 9, on line 8.
+    23: (1, 1, False, "line 8: [θη] μοι και ειπεν λογος ευλογιας ε- (1.1 begins at λογος, after the end of the second copy of "
+                      "21.7-21.9 in lines 1-8); line 9: νωχ καθως ευλογησεν εκλε-"),
     24: (1, 2, True, "ουσαν εγω λαλω και περι των εκλεκτων νυν λεγω"),
     25: (1, 6, True, "[τ]ακησονται ως κηρος απο προσωπου πυρος"),
     26: (1, 9, True, "ων ησεβησαν και σκληρων ων ελαλησαν λογων"),
@@ -751,7 +754,22 @@ def build_enoch(force=False):
         if c == 3:
             note += " The manuscript goes straight on from 3.1 to 5.1: chapter 4 and the opening of 5.1 in the Ethiopic are not in this Greek text."
         if src == "Gg":
-            note += " The English is Charles's translation of the Akhmim Greek, which he prints beside the Ethiopic for this chapter."
+            # Charles prints a separate translation of the Greek only for some verses of chapters 22, 27 and 32;
+            # for the others his one translation is made from the Ethiopic (QC wave 2, 2026-11-12).
+            gsplit = re.split(r"<sup>(\d+)</sup>", e_html)
+            gver = {gsplit[i]: gsplit[i + 1].strip() for i in range(1, len(gsplit) - 1, 2)}
+            esplit = re.split(r"<sup>(\d+)</sup>", "".join(ch["E"]) if isinstance(ch["E"], list) else ch["E"])
+            ever = {esplit[i]: esplit[i + 1].strip() for i in range(1, len(esplit) - 1, 2)}
+            gv = [v for v in gver if gver[v] != ever.get(v)]
+            ev = [v for v in gver if v not in gv]
+            note += (f" Charles prints a separate translation of the Akhmim Greek for verse{'s' if len(gv) > 1 else ''} {', '.join(gv)} of this chapter, "
+                     f"and that is the English shown there; for verse{'s' if len(ev) > 1 else ''} {', '.join(ev)} he gives one translation, made from the Ethiopic, "
+                     "in which ⌜ ⌝ mark words that are in the Greek but not the Ethiopic and 〚 〛 words that are in the Ethiopic but not the Greek.")
+            if c == 32:
+                note += (" The manuscript's text stops in 32.6 on the last written line of p. 66, ‹φρονησεως εξ ου εφαγεν ο πατηρ σου› "
+                         "(“of which thy father ate”), and the rest of the page is blank. The English of verse 6 goes on past that point with "
+                         "Charles's translation of the Ethiopic (“old (in years) and thy aged mother, who were before thee, have eaten, and they learnt "
+                         "wisdom ... and they were driven out of the garden”); those words are not on the page.")
         else:
             note += " The English is Charles's translation of the Ethiopic version; words he marks ⌜ ⌝ are in the Greek but not the Ethiopic, words in 〚 〛 are in the Ethiopic but not the Greek."
         sections.append({
@@ -782,7 +800,9 @@ def build_enoch(force=False):
             "proofread here against Swete's printed pages (137 digitisation errors corrected). It is an edited text, not a line-by-line transcription. "
             "Each section is one chapter. The page or pages carrying each chapter were found by reading the first words of every page on the plates and by "
             "Lods's list of page, line, chapter and verse (1893). The English is R. H. Charles's translation (1917), made from the Ethiopic with the Greek compared "
-            "(and, for chapters 22, 27 and 32, his separate translation of the Greek), so it does not always match the Greek word for word.</p>"
+            "(and, for some verses of chapters 22, 27 and 32, his separate translation of the Greek), so it does not always match the Greek word for word. "
+            "The manuscript stops in the middle of 32.6; the English of that verse goes on to its end with Charles's translation of the Ethiopic, "
+            "which is not on the page.</p>"
         ),
         "translator_notes": [
             "Greek: H. B. Swete, The Old Testament in Greek according to the Septuagint III (Cambridge 1905), Enoch 1-32, digital text of the First1KGreek project "

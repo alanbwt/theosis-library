@@ -14,7 +14,9 @@ survives on pages 7-10 and 15-19; pages 7-10 and 15-16 are not included.
 - **Photographs**: Staatliche Museen zu Berlin, Agyptisches Museum und Papyrussammlung, scans by Sandra Steiss
   (SMB-digital objects 1388776 and 3555461), on Wikimedia Commons under CC BY-SA 4.0: "Papyrus Berlin
   8502-130-17.jpg" (right half = page 17), "Papyrus Berlin 8502-18-129.jpg" (left half = page 18), "Papyrus Berlin
-  8502 (page 19).tif" (3840 px rendering). Cropped to the single page.
+  8502 (page 19).tif" (3840 px rendering). Cropped to the single page. Page 19 is broken into a left and a
+  right fragment; the crop (x 0.43-0.95 of the Commons image, corrected after QC wave 2) keeps both, so the first
+  word of 19.2 ('ⲃⲱⲕ', on the left fragment) and the first letter of 'ⲙⲁⲣⲓϩⲁⲙⲙ' (19.5) are on the image.
 - **Coptic**: Marcion 1.8 (Milan Konvicka), `CodexAkhmim.msql`, book 820 "Gospel of Mary", GPL v2 project;
   printed edition not named (same open question as for `gospel-of-philip`).
 - **English**: Mark M. Mattison, *The Gospel of Mary* (gospels.net/mary), public domain by the translator's
@@ -26,8 +28,8 @@ Page and line numbers from the Marcion records; each photograph identified by th
 file names and by the page numbers ⲓⲍ (17) and ⲓⲏ (18) written on the papyrus. First and last line of each page
 read on the photograph (`PAGE_CHECKS`; words in each `scan_note`).
 
-Not reproduced from the source: a code before 17.10 (on the photograph the line simply begins a little further
-left, a new paragraph) and the restoration inside the gap at 19.1, which the source gives in an unreadable symbol
+Not reproduced from the source: a code before 17.10 (on the photograph a long paragraph stroke runs below line 9
+into the left margin there; the source does not explain its code) and the restoration inside the gap at 19.1, which the source gives in an unreadable symbol
 coding; the gap is shown as `[ ]` (Mattison restores "[Levi said these things]").
 
 ## Gaps and why

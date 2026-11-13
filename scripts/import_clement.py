@@ -42,6 +42,23 @@ Chain of evidence
               GREEK_FIXES and PRINT_FIXES; misprints of Lake's own are in PRINT_NOTES.
 6. ENGLISH    J. B. Lightfoot, The Apostolic Fathers (1891), transcription at
               earlychristianwritings.com (public domain); Lightfoot's italics kept.
+              QC wave 2 (2026-11-12): the transcription had dropped clauses (1 Clem 57.4,
+              59.3; 2 Clem 13.1, 13.4, 17.3, 20.2), misspelt words (here/hear, head/heed,
+              councils/counsels ...) and modernised spellings. It was aligned word by word
+              with three OCR readings of the printed book: the first printing of 1891
+              (archive.org apostolicfathers00lighuoft, djvu text) and the 1907 reprint
+              (archive.org cu31924024254744, djvu text and a Tesseract reading of its page
+              images, pp. 57-94 = leaves n70-n107). Every difference on which the readings
+              agreed against the transcription was looked up on the page images and the
+              printed wording restored (EN_FIXES, EN_SPELLING). Where the 1907 reprint
+              differs from 1891 (1 Clem 1.1 'are befalling us', 2 Clem 1.6 'maimed'), the
+              1891 wording is kept. All of this is applied here, so a re-run keeps it.
+              The djvu OCR texts used are in data/sources/clement/lightfoot1891-* and
+              lightfoot1907-* (the English of 1 and 2 Clement only).
+              The qc3_fix_entries.py corrections (raw '1Clem 52:4' / '53:3' markers, the
+              verse-number notes for ch. 5, 8, 15, 18, 44, 50 and the Numbering paragraph)
+              are also made here (CLEMENT_NUM; english()), because an earlier re-run of
+              this importer had undone them.
 
 Usage:
     python3 scripts/import_clement.py [--force]
@@ -261,6 +278,158 @@ PRINT_NOTES = {
         "(rough breathing with circumflex), which is given as 'ὥραν'."],
 }
 
+# Verse numbers: Greek verse numbers are Lake's, the English carries the transcription's (Lightfoot's) numbers;
+# they differ in six chapters of 1 Clement (first added by scripts/qc3_fix_entries.py; kept here so a re-run keeps them).
+CLEMENT_NUM = {
+    "5": ("Lake's verses 5-6 are Lightfoot's 5, Lake's 7 is Lightfoot's 6"),
+    "8": ("Lake's verse 2 is Lightfoot's 2-3 and the start of his 4 (\"and He added also a merciful judgment\"), "
+          "Lake's 3 is the rest of Lightfoot's 4, Lake's 4-5 are Lightfoot's 5-6"),
+    "15": ("Lake's verses 6-7 are Lightfoot's 6"),
+    "18": ("Lake's 3-4 are Lightfoot's 3, Lake's 5-6 his 4, Lake's 7-9 his 5-7, Lake's 10-11 his 8, Lake's 12-13 his "
+           "9-10, Lake's 14 and the first sentence of 15 his 11, the rest of Lake's 15 his 12, Lake's 16-17 his 13-14"),
+    "44": ("Lake's verses 2-3 are Lightfoot's 2, Lake's 4-6 are Lightfoot's 3-5"),
+    "50": ("Lake's verses 2-3 are Lightfoot's 2, Lake's 4-7 are Lightfoot's 3-6"),
+}
+NUMBERING_NOTE = ("<p><strong>Numbering:</strong> Greek verse numbers are Lake's; the English carries the verse numbers of the Lightfoot "
+                  "transcription. They differ in six chapters, and each of those sections says how in its heading: "
+                  + "; ".join(f"ch. {k}: {v}" for k, v in CLEMENT_NUM.items()) + ".</p>")
+
+# English: the earlychristianwritings.com transcription of Lightfoot (1891) modernises his spelling and has
+# dropped clauses and misspelt words. QC wave 2 (2026-11-12) aligned it word by word with three OCR readings
+# of the printed book (archive.org apostolicfathers00lighuoft and cu31924024254744, plus a Tesseract reading
+# of the cu31924024254744 page images, pp. 57-94; leaf = page + 13); every difference on which the readings
+# agreed against the transcription was looked up on the page image and the printed wording restored here.
+# (work, verse as numbered in the transcription, transcription text, printed text); applied before EN_SPELLING.
+EN_FIXES = [
+    (1, "2:8", "written on the tablets of your hearts", "written on the tables of your hearts"),
+    (1, "5:4", "endured not one not one but many", "endured not one nor two but many"),
+    (1, "6:2", "insults as Danaids and Dircae,", "insults †as Danaids and Dircæ†,"),
+    (1, "11:1", "having thus fore shown that", "having thus foreshown that"),
+    (1, "12:4", "and are sojourning on the way", "and are journeying on the way"),
+    (1, "14:5", "he was not; and sought out his place", "he was not; and I sought out his place"),
+    (1, "15:1", "them that practice peace", "them that practise peace"),
+    (1, "16:11", "shall see along lived seed", "shall see a long-lived seed"),
+    (1, "17:4", "<em>No man from filth;", "<em>No man is clean from filth;"),
+    (1, "17:5", "the torments which befell them", "the torments which befel them"),
+    (1, "18:11", "Deliver me from blood guiltiness", "Deliver me from bloodguiltiness"),
+    (1, "20:6", "into it's reservoirs", "into its reservoirs"),
+    (1, "20:10", "and the ever flowing fountains", "and the everflowing fountains"),
+    (1, "22:1", "Holy Spirit thus invite thus:", "Holy Spirit thus inviteth us:"),
+    (1, "23:2", "Therefore let us not be double-minded", "Wherefore let us not be double-minded"),
+    (1, "25:2", "named the phoenix.", "named the phœnix."),
+    (1, "25:4", "and in the daytime in the sight", "and in the day time in the sight"),
+    (1, "26:3", "And Thou shall raise", "And Thou shalt raise"),
+    (1, "28:1", "that we maybe shielded", "that we may be shielded"),
+    (1, "29:3", "taketh the first fruits of his", "taketh the firstfruits of his"),
+    (1, "30:3", "being lowlyminded and temperate", "being lowly-minded and temperate"),
+    (1, "30:3", "from all back biting and", "from all backbiting and"),
+    (1, "33:1", "allow this to befall us", "allow this to befal us"),
+    (1, "33:7", "adorned Himself with worlds rejoiced", "adorned Himself with works rejoiced"),
+    (1, "34:2", "zealous unto well doing", "zealous unto well-doing"),
+    (1, "36:3", "His ministers aflame of fire", "His ministers a flame of fire"),
+    (1, "37:5", "the whole body maybe saved", "the whole body may be saved"),
+    (1, "39:6", "He breathed on them", "He breathed upon them"),
+    (1, "39:7", "slayeth him that has gone astray", "slayeth him that is gone astray"),
+    (1, "41:2", "through the high priest and the afore said ministers", "through the high-priest and the aforesaid ministers"),
+    (1, "42:4", "appointed their firstfruits,", "appointed their first-fruits,"),
+    (1, "43:6", "to whom he the glory", "to whom be the glory"),
+    (1, "46:8", "rather than that at he should offend", "rather than that he should offend"),
+    (1, "46:8", "that a millstone were hanged about him, and be cast", "that a mill-stone were hanged about him, and he cast"),
+    (1, "48:2", "enter in thereby and preach the Lord", "enter in thereby and praise the Lord"),
+    (1, "49:4", "The height, where unto love", "The height, whereunto love"),
+    (1, "50:3", "Mine anger and Mine wrath", "Mine anger and My wrath"),
+    (1, "53:2", "whom thou leadest forth", "whom thou leddest forth"),
+    (1, "56:10", "the tongue He shall hide thee and thou", "the tongue shall He hide thee, and thou"),
+    (1, "57:4", "made My councils of none effect", "made My counsels of none effect"),
+    (1, "57:4", "like a whirlwind,</em>", "like a whirlwind, or when anguish and beleaguerment come upon you.</em>"),
+    (1, "57:5", "<em>or when ye call upon Me, yet will I not here you. Evil men shall seek me and not find me:",
+     "<em>For it shall be, when ye call upon Me, yet will I not hear you. Evil men shall seek Me and shall not find Me:"),
+    (1, "57:5", "give head unto My councils", "give heed unto My counsels"),
+    (1, "57:7", "quiet from all fear of all evil", "quiet from fear of all evil"),
+    (1, "59:3", "<em>layest low in the insolence of the proud,</em> who <em>settest",
+     "<em>layest low the insolence of the proud</em>, who <em>scatterest the imaginings of nations</em>; who <em>settest"),
+    (1, "59:3", "who scanest the works", "who scannest the works"),
+    (1, "59:4", "comfort the fainthearted.", "comfort the faint-hearted."),
+    (1, "59:4", "that Thou art the God alone", "that Thou art God alone"),
+    (1, "62:2", "being lowly minded toward their", "being lowly-minded towards their"),
+    (1, "21:1", "good and well pleasing in His sight", "good and well-pleasing in His sight"),
+    # capital letters as printed (all three OCR readings agree; spot-checked on the page images)
+    (1, "15:3", "<em>they blessed with", "<em>They blessed with"),
+    (1, "23:3", "the double-minded, Which doubt", "the double-minded, which doubt"),
+    (1, "35:8", "<em>Yet Thou didst hate", "<em>Yet thou didst hate"),
+    (1, "35:9", "<em>These things Thou hast done", "<em>These things thou hast done"),
+    (1, "36:4", "have begotten thee.", "have begotten Thee."),
+    (1, "56:6", "and he restoreth again", "and He restoreth again"),
+    (1, "56:9", "In famine he shall deliver", "In famine He shall deliver"),
+    (1, "59:3", "</em>; The Creator and Overseer", "</em>; the Creator and Overseer"),
+    (1, "61:2", "gentleness with Godliness the power", "gentleness with godliness the power"),
+    (2, "1:3", "Him? Or what fruit", "Him? or what fruit"),
+    (2, "1:5", "Him? Or what payment", "Him? or what payment"),
+    (2, "1:6", "We who were maimed", "we who were maimed"),
+    (2, "3:5", "This people honoreth me with", "This people honoreth Me with"),
+    (2, "5:4", "into the Gehenna of fire", "into the gehenna of fire"),
+    (2, "9:11", "These are my brethren", "These are My brethren"),
+    (2, "12:2", "certain person when his kingdom", "certain person when His kingdom"),
+    (2, "12:4", "by the inside he meaneth", "by the inside He meaneth"),
+    (2, "12:5", "</em>, he meaneth this;", "</em>, He meaneth this;"),
+    (2, "12:6", "the kingdom of my father shall come", "the kingdom of my Father shall come"),
+    (2, "2:1", "thou barren that barest not. Break", "thou barren that bearest not. Break"),
+    (2, "2:1", "thou barren that barest not</em>", "thou barren that bearest not</em>"),
+    (2, "4:2", "saith unto Me, Lord, shall be saved", "saith unto Me, Lord, Lord, shall be saved"),
+    (2, "8:5", "is also faithful in much", "is faithful also in much"),
+    (2, "10:3", "For this cause is a man unable to *attain happiness*,", "For for this cause is a man unable to †attain happiness†,"),
+    (2, "11:2", "day after day and seen none", "day after day and have seen none"),
+    (2, "11:3", "First it sheds its leaves", "First it sheddeth its leaves"),
+    (2, "11:7", "If therefore we shalt have", "If therefore we shall have"),
+    (2, "11:7", "God, we shalt enter", "God, we shall enter"),
+    (2, "11:7", "nor eye seen, nor eye seen, neither", "nor eye seen, neither"),
+    (2, "12:2", "neither male or female", "neither male nor female"),
+    (2, "12:4", "be manifest by its good works", "be manifest in its good works"),
+    (2, "12:5", "thought of her as a female", "thought of her as of a female"),
+    (2, "12:5", "thought of him as a male", "thought of him as of a male"),
+    (2, "13:1", "and let us not be found to be men pleasers.",
+     "and let us repent with our whole soul and be saved. And let us not be found men-pleasers."),
+    (2, "13:3", "hear from our mouths the oracles", "hear from our mouth the oracles"),
+    (2, "13:4", "For when they here from us", "For when they hear from us"),
+    (2, "13:4", "we not only do not love us,", "we not only do not love them that hate us, but not even them that love us,"),
+    (2, "14:1", "before the sun and the moon", "before the sun and moon"),
+    (2, "14:4", "Such and one therefore", "Such an one therefore"),
+    (2, "14:4", "which is Christ&gt;.", "which is Christ."),
+    (2, "15:1", "any mean council respecting", "any mean counsel respecting"),
+    (2, "15:1", "me his councilor.", "me his counsellor."),
+    (2, "15:1", "to convert a wondering and", "to convert a wandering and"),
+    (2, "15:3", "Let is therefore abide", "Let us therefore abide"),
+    (2, "15:3", "with boldness as of God", "with boldness ask of God"),
+    (2, "16:4", "repentance from sin&gt; Fasting", "repentance from sin. Fasting"),
+    (2, "16:4", "but almsgiving better than both", "but almsgiving than both"),
+    (2, "17:1", "should make this our business", "should make this also our business"),
+    (2, "17:3", "go forward in the commandments of the Lord", "go forward in the commands of the Lord"),
+    (2, "17:3", "believe now only, while we have departed home",
+     "believe now only, while we are admonished by the presbyters; but likewise when we have departed home"),
+    (2, "17:6", "among us that live ungodly lives", "among us that lived ungodly lives"),
+    (2, "17:7", "But the righteous, done good", "But the righteous, having done good"),
+    (2, "17:7", "and hated pleasures", "and hated the pleasures"),
+    (2, "19:1", "I read unto you an exhortation", "I read to you an exhortation"),
+    (2, "19:1", "which are written, for that ye may", "which are written, so that ye may"),
+    (2, "19:2", "And let is not be", "And let us not be"),
+    (2, "19:2", "any one admonish us", "any one admonisheth us"),
+    (2, "19:3", "Let us therefore practice righteousness", "Let us therefore practise righteousness"),
+    (2, "19:4", "in heaven with our fathers", "in heaven with the fathers"),
+    (2, "20:2", "brothers and sisters. We are trained",
+     "brothers and sisters. We are contending in the lists of a living God; and we are trained"),
+    (2, "20:4", "godly, but which is gainful", "godly, but that which is gainful"),
+]
+# Lightfoot's British spellings, which the transcription modernises (applied to every verse after EN_FIXES;
+# each replaced word was checked against the printed pages by the same alignment).
+EN_SPELLING = [
+    (r"([Hh])onor", r"\1onour"), (r"([Nn])eighbor", r"\1eighbour"), (r"([Ss])teadfast", r"\1tedfast"),
+    (r"([Mm])arvelous", r"\1arvellous"), (r"([Ss])avior", r"\1aviour"), (r"([Ll])abor", r"\1abour"),
+    (r"([Ff])avor", r"\1avour"), (r"([Hh])umor", r"\1umour"), (r"([Ss])plendor", r"\1plendour"),
+    (r"([Ss])uccor", r"\1uccour"), (r"([Mm])olded", r"\1oulded"), (r"([Ss])cepter", r"\1ceptre"),
+    (r"\b([Ff])ulfill\b", r"\1ulfil"), (r"([Ff])ulfillment", r"\1ulfilment"), (r"([Ff])ullness", r"\1ulness"),
+    (r"([Uu])nblamabl", r"\1nblameabl"), (r"([Oo])ffense", r"\1ffence"), (r"\b([Ff])orever\b", r"\1or ever"),
+]
+
 WORKS = {
     1: {"slug": "1-clement", "tei": "tlg1271.tlg001.1st1K-grc1.xml", "html": "1clement-lightfoot.html", "label": "1Clem",
         "chapters": 65},
@@ -392,6 +561,10 @@ def english(work):
     t = (SRC / WORKS[work]["html"]).read_text(encoding="latin-1")
     lab = WORKS[work]["label"]
     out, notes = {}, []
+    # A few verse markers stand inside a paragraph after a line break (1 Clem 52:4, 53:3) instead of opening
+    # a <p>; start a new paragraph there so they become verse numbers (QC wave 2: the raw '1Clem 52:4' and
+    # '1Clem 53:3' had reached the published English when the importer was re-run after qc3_fix_entries.py).
+    t = re.sub(rf"<br>\s*({lab} (?:prologue|\d+):\d+\s*<br>)", r"</p>\n<p>\1", t, flags=re.I)
     for m in re.finditer(rf"<p>\s*{lab} (prologue|\d+):(\d+)\s*<br>(.*?)</p>", t, re.S | re.I):
         c = 0 if m.group(1) == "prologue" else int(m.group(1))
         body = m.group(3)
@@ -405,7 +578,20 @@ def english(work):
         body = re.sub(r"\s+([,;:.?!])", r"\1", body)
         body = re.sub(r"(<em>)\s+", r"\1", body)
         body = re.sub(r"\s+(</em>)", r"\1", body)
+        ref = f"{c}:{m.group(2)}"
+        for w, r, wrong, right in EN_FIXES:
+            if w == work and r == ref:
+                assert body.count(wrong) == 1, (work, ref, wrong)
+                body = body.replace(wrong, right)
+        for pat, rep in EN_SPELLING:
+            body = re.sub(pat, rep, body)
+        if EN_FIXES:   # no raw verse markers, stray '>' or '*' left in the English
+            assert not re.search(r"\dClem \d|&gt;|&lt;|[<>*]", re.sub(r"</?em>", "", body)), (work, ref, body[:80])
         out.setdefault(c, []).append((int(m.group(2)), body))
+    for w, r, wrong, right in EN_FIXES:
+        if w == work:
+            c, v = (int(x) for x in r.split(":"))
+            assert any(vv == v for vv, _ in out.get(c, [])), (work, r)
     return out, notes
 
 
@@ -461,7 +647,8 @@ def build_work(work, force):
             wit.append("Hierosolymitanus 54 fol. " + ", ".join(hfol))
         sections.append({
             "section": label,
-            "original_ref": f"{work} Clement {'salutation' if c == 0 else c}; " + "; ".join(wit),
+            "original_ref": f"{work} Clement {'salutation' if c == 0 else c}; " + "; ".join(wit)
+                            + (f" (verse numbers differ: {CLEMENT_NUM[str(c)]})" if work == 1 and str(c) in CLEMENT_NUM else ""),
             "original_text": g,
             "text": e,
             "scan_pages": pages,
@@ -501,7 +688,7 @@ def main():
                 "Each section is linked to the facsimile plate or plates that carry the chapter, using the caption the facsimile prints beneath each plate.</p>\n\n"
                 "<p>One leaf of Alexandrinus is lost between fol. 167v and fol. 168r, taking 57.7 to the end of chapter 63, and the foot of the second column of fol. 167v is damaged. "
                 "Those chapters are shown on the only other complete Greek manuscript, Codex Hierosolymitanus 54 (Jerusalem, dated 1056), from the Library of Congress microfilm. "
-                "The Greek is Kirsopp Lake's edition (1912); the English is J. B. Lightfoot's translation (1891).</p>"),
+                "The Greek is Kirsopp Lake's edition (1912); the English is J. B. Lightfoot's translation (1891).</p>" + NUMBERING_NOTE),
         },
         2: {
             "title": "2 Clement (an early Christian sermon), on Codex Alexandrinus",
@@ -539,6 +726,16 @@ def main():
                      f"{len(fixes)} errors of the digital text were corrected to the printed reading: "
                      + "; ".join(f"{r} '{w}' to '{c}'" for _, r, w, c in fixes) + ".")
         notes += PRINT_NOTES[work]
+        efix = [f for f in EN_FIXES if f[0] == work]
+        notes.append("English proofreading: the earlychristianwritings.com transcription was compared word by word with Lightfoot's printed text "
+                     "(1891 first printing, archive.org apostolicfathers00lighuoft; 1907 reprint, archive.org cu31924024254744, whose page images were "
+                     "used to check each difference; where the reprint differs from 1891, the 1891 wording is kept). Lightfoot's British spellings, "
+                     "which the transcription modernises, are restored (honour, neighbour, Saviour, stedfast, marvellous, labour, favour, fulfil, "
+                     "unblameable and the like), and these "
+                     f"{len(efix)} readings of the transcription were corrected to the print: "
+                     + "; ".join(f"{r} '{re.sub(r'<[^>]+>', '', w)}' to '{re.sub(r'<[^>]+>', '', c)}'" for _, r, w, c in efix)
+                     + ". Punctuation and the hyphens of some compound words (e.g. 'dearly beloved', printed 'dearly-beloved' in places) "
+                     "follow the transcription, which drops some of them.")
         if eng_notes:
             notes.append("Alternative renderings that the English transcription gives in braces are left out of the text: " + " | ".join(eng_notes))
         if work == 1:

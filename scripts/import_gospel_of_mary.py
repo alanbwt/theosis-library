@@ -71,7 +71,9 @@ SCANS = {
     19: ("Papyrus_Berlin_8502_(page_19).tif",
          "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Papyrus_Berlin_8502_%28page_19%29.tif/"
          "lossy-page1-3840px-Papyrus_Berlin_8502_%28page_19%29.tif.jpg",
-         (0.62, 0.08, 1.0, 0.92), "https://id.smb.museum/object/3555461"),
+         # QC wave 2 (2026-11-12): the earlier box started at x 0.62 and cut off page 19's own left fragment
+         # (the first word of 19.2 and the first letter of 19.5); the box now holds the whole sheet.
+         (0.43, 0.08, 0.95, 0.92), "https://id.smb.museum/object/3555461"),
 }
 PAGES = [17, 18, 19]
 SCAN_LICENSE = ("CC BY-SA 4.0 (Wikimedia Commons). Credit: Staatliche Museen zu Berlin, Agyptisches Museum und "
@@ -84,14 +86,17 @@ EXTRA = {"=": "̂", "%": ""}
 PAGE_CHECKS = {
     17: (1, 22, "'ⲃⲟⲗ ϩⲛ̄ⲛ ⲟⲩⲕⲟⲥⲙⲟⲥ ... ϩⲛ ⲟⲩ', below the page number ⲓⲍ (17)",
          "'ⲛⲥⲱⲥ ⲛ̄ⲧ.ϥⲥⲟⲧⲡⲥ ⲛϩⲟⲩⲟ ⲉⲣⲟⲛ' (without the ⲁ the editor adds)",
-         "line 10, 'ⲁϥⲟⲩⲱϣⲃ̄ ⲇⲉ ⲛ̄ϭⲓ ⲁⲛⲇⲣⲉⲁⲥ', begins a little further left than the next line (a new paragraph); "
-         "no separate sign stands before it"),
+         "line 10, 'ⲁϥⲟⲩⲱϣⲃ̄ ⲇⲉ ⲛ̄ϭⲓ ⲁⲛⲇⲣⲉⲁⲥ', begins a new paragraph: a long horizontal stroke runs below line 9 "
+         "into the left margin (a paragraph mark), at the place where the source has a code it does not explain"),
     18: (1, 21, "'ⲧⲟⲧⲉ ... ⲣⲓⲙⲉ ⲡⲉϫⲁⲥ ⲙ̄', below the page number ⲓⲏ (18)",
          "'ⲣⲁ ⲡⲉⲛⲧⲁⲡⲥ︤ⲱ︦ⲣ︥ ϫⲟⲟϥ ...' (faint), below line 20 'ⲛⲕⲉϩⲟⲣⲟⲥ ⲟⲩⲇⲉ ⲕⲉⲛⲟⲙⲟⲥ ⲡⲁ'",
          "the lower lines are faded"),
     19: (1, 5, "'...ⲁⲓ̈ ⲁⲩⲱ ⲁⲩⲣ̄ⲁⲣⲭⲉⲓ ⲛ̄'", "'...ⲣⲓϩⲁⲙⲙ', the last of three short centred title lines (ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ, ⲕⲁⲧⲁ, ⲙⲁⲣⲓϩⲁⲙⲙ)",
-         "line 2 reads 'ⲃⲱⲕ ⲉⲧⲣⲉⲩⲧⲁⲙⲟ ⲛ̄ⲥⲉⲧⲁϣⲉⲟⲉⲓϣ'; the Apocryphon of John begins below the title; the photograph "
-         "also shows, at its left edge, a strip of another leaf"),
+         "the page is broken into a left and a right fragment: on line 2 'ⲃⲱⲕ' stands on the left fragment and "
+         "'...ⲁⲙⲟ ⲛ̄ⲥⲉⲧⲁϣⲉⲟⲉⲓϣ' on the right one; the first letter of 'ⲙⲁⲣⲓϩⲁⲙⲙ' (line 5) is at the right edge of "
+         "the left fragment, and a sign with a stroke above it stands in the left margin beside the title; the "
+         "Apocryphon of John begins below the title; at the far left of the photograph is a narrow strip with no "
+         "writing on it"),
 }
 
 
@@ -154,7 +159,8 @@ SIGN_NOTES = [
     "mark letters lost in a gap (restored by the editor, or dots for the number of lost letters); angle brackets mark "
     "a letter added by the editor; \\ / letters written above the line by the scribe. A hyphen at the end of a line "
     "marks a word that runs on to the next line (the transcription's convention).",
-    "Two codes of the source are not reproduced: one before the first word of 17.10 (its meaning is not stated), and "
+    "Two codes of the source are not reproduced: one before the first word of 17.10 (its meaning is not stated; on "
+    "the photograph a paragraph stroke runs into the margin there), and "
     "the editor's restoration in the gap at the start of 19.1, which the source gives in a symbol coding that cannot "
     "be read; the gap is shown as [ ]. Mattison restores it as '[Levi said these things]'.",
     "English: Mark M. Mattison, The Gospel of Mary (public domain), split at Mattison's own page numbers. Mattison's "

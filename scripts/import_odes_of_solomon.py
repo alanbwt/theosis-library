@@ -13,9 +13,11 @@ Chain of evidence
              number written in pencil (1a, 1b, 2a ... 31b). Rule 5: photographic facsimile plates of the
              object count as photographs of the original.
 2. MAPPING   Documented: the plate captions (table PLATES; Harris and Mingana's verse numbers). Read on
-             the images (2026-11-12): the folio numbers on the plates, and the opening words of the Odes
-             that begin at the top of a plate (SPOT_CHECKS). An Ode section links to every plate whose
-             caption range includes it.
+             the images (2026-11-12): the folio numbers on the plates, and the opening words of seven Odes
+             (SPOT_CHECKS). Odes 7, 14, 39 and 42 open at the foot of a page, after a faded rubric, and run
+             on to the next page; Odes 23, 29 and 38 open on the first line of a page (corrected after QC
+             wave 2, 2026-11-12). An Ode section links to every plate whose caption range includes it, so
+             the page where an Ode opens and the pages after it are all linked.
 3. SYRIAC    Digital Syriac Corpus (syriaccorpus.org, TEI files 146-185), the text of J. H. Charlesworth,
              The Odes of Solomon: The Syriac Texts (1973); "The Syriac base text is in the public domain.
              The TEI XML edition is copyrighted by James E. Walters and is released under CC BY 4.0." The
@@ -79,11 +81,21 @@ PLATES = {
     73: "xxxix.11-xl.5", 72: "xl.5-xli.8", 71: "xli.8-xlii.1", 70: "xlii.1-xlii.10", 69: "xlii.10-xlii.18",
     68: "xlii.18-xlii.fin",
 }
-# Ode openings read at the top of the plate that the caption assigns them (2026-11-12)
+# Ode openings read on the images (2026-11-12; re-read after QC wave 2): ode -> (leaf where the Ode opens,
+# where on that page, opening words, what precedes them, what the next page carries). Odes 7, 14, 39 and 42
+# open at the foot of the page whose caption ends with verse 1 of the Ode, not at the top of the next one.
 SPOT_CHECKS = {
-    7: (123, "ܐܝܟ ܪܗܛܗ ܕܚܡܬܐ ܥܠ ܥܘܠܐ"), 14: (109, "ܐܝܟ ܥܝܢܘܗܝ ܕܒܪܐ ܥܠ ܐܒܘܗܝ"), 23: (96, "ܚܕܘܬܐ ܕܩܕܝܫܐ ܗܝ ܘܡܢܘ ܢܠܒܫܝܗ"),
-    29: (86, "ܡܪܝܐ ܗܘ ܣܒܪܝ ܠܐ ܐܒܗܬ ܒܗ"), 38: (77, "ܣܠܩܬ ܠܢܘܗܪܐ ܕܫܪܪܐ ܐܝܟ"), 39: (74, "ܢܗܪܘܬܐ ܥܫܝܢܐ ܚܝܠܗ ܕܡܪܝܐ"),
-    42: (70, "ܦܫܛܬ ܐܝܕܝ ܘܐܬܩܪܒܬ ܠܘܬ ܡܪܝ"),
+    7: (124, "on the last line of", "ܐܝܟ ܪܗܛܗ ܕܚܡܬܐ", "after the faded rubric that closes Ode 6",
+        "fol. 4a goes on with the rest of verse 1"),
+    14: (110, "on the second-to-last line of", "ܐܝܟ ܥܝ̈ܢܘܗܝ", "after a faded rubric",
+         "the last line goes on ‹ܕܒܪܐ ܥܠ ܐܒܘܗܝ ܗܟܢܐ ܥܝ̈ܢܝ›, and fol. 11a begins ‹ܡܪܝܐ ܒܟܠܙܒܢ ܠܘܬܟ ܐܝܬܝܗܝܢ›, the end of verse 1"),
+    23: (96, "on the first line of", "ܚܕܘܬܐ ܕܩܕܝ̈ܫܐ ܗܝ ܘܡܢܘ ܢܠܒܫܝܗ", "", ""),
+    29: (86, "on the first line of", "ܡܪܝܐ ܗܘ ܣܒܪܝ ܠܐ ܐܒܗܬ ܒܗ", "", ""),
+    38: (77, "on the first line of", "ܣܠܩܬ ܠܢܘܗܪܐ ܕܫܪܪܐ ܐܝܟ", "", ""),
+    39: (75, "on the second-to-last line of", "ܢܗܪ̈ܘܬܐ ܥܫܝ̈ܢܐ ܚܝܠܗ ܕܡܪܝܐ", "after the faded rubric that closes Ode 38",
+         "fol. 28b goes on with the Ode"),
+    42: (71, "on the last line of", "ܦܫܛܬ ܐܝܕ̈ܝ ܘܐܬܩܪܒܬ", "after a faded rubric",
+         "fol. 30b begins ‹ܠܘܬ ܡܪܝ. ܡܛܠ ܕܡܬܚܐ ܕܐܝܕ̈ܝ›"),
 }
 ROMAN = {"i": 1, "v": 5, "x": 10, "l": 50}
 
@@ -169,8 +181,10 @@ def main():
         notes = [f"fol. {folio(lf)} (plate captioned ‘Odes of Solomon, {PLATES[lf].replace('-', ' to ').replace('.fin', ' end')}’)" for lf in leaves]
         chk = ""
         if ode in SPOT_CHECKS:
-            lf, words = SPOT_CHECKS[ode]
-            chk = f" Checked on the image: the Ode opens at the top of fol. {folio(lf)} with ‹{words}›."
+            lf, where, words, before, after = SPOT_CHECKS[ode]
+            assert any(f"rylands-syr-9-f{folio(lf)}.jpg" in f for f in files), (ode, lf)
+            chk = (f" Checked on the image: the Ode opens {where} fol. {folio(lf)}"
+                   + (f", {before}," if before else "") + f" with ‹{words}›" + (f"; {after}" if after else "") + ".")
         extra = ""
         if ode == 3:
             extra = (" The beginning of this Ode is lost with the first leaves of the manuscript, which starts with the words ‘I put on’; "
@@ -195,8 +209,9 @@ def main():
         "<p><strong>The manuscript.</strong> Harris's manuscript, now Manchester, John Rylands Library, Syriac MS 9 (15th-16th century, paper), lost its "
         "first leaves, so it begins in the middle of Ode 3. Ode 1 is known only in Coptic (in the Pistis Sophia) and Ode 2 is lost, so they are not included. "
         "The manuscript is not digitised; its pages are shown from the photographic facsimile published by Harris and Mingana in 1916, which reproduces "
-        "every page. A second manuscript, British Library Add. 14538 (10th century), has Odes 17 to 42; it is not shown here. Each section is one Ode, linked "
-        "to the page or pages that carry it, following the facsimile's captions.</p>"
+        "every page. A second manuscript, British Library Add. 14538 (10th century), begins in Ode 17 (at verse 7) and runs to the end of Ode 42; it is not shown here. "
+        "Each section is one Ode, linked to the page or pages that carry it, following the facsimile's captions. Several Odes begin at the foot of a page, "
+        "so that page is linked together with the pages after it.</p>"
         "<p><strong>Texts.</strong> The Syriac is James H. Charlesworth's edition (1973) as published in the Digital Syriac Corpus, with his vowel signs. "
         "The English is Harris's translation of 1911. The Syriac and the English number the verses differently in some Odes.</p>")
     entry = {
@@ -219,7 +234,7 @@ def main():
         "verification": {
             "scan_source": f"J. R. Harris and A. Mingana, The Odes and Psalms of Solomon I (Manchester 1916), photographic facsimile plates, {HM_URL} (leaves 68-129)",
             "scan_license": "public domain (published 1916); photographs of Manchester, John Rylands Library, Syriac MS 9, credit the John Rylands Library",
-            "scan_manuscript": "Manchester, John Rylands Library, Syriac MS 9 (formerly Harris Cod. Syr. 152), paper, 15th-16th century; Odes of Solomon 3-42 on fol. 1a-31b, followed by the Psalms of Solomon",
+            "scan_manuscript": "Manchester, John Rylands Library, Syriac MS 9, paper, 15th-16th century; Odes of Solomon 3-42 on fol. 1a-31b, followed by the Psalms of Solomon",
             "scan_mapping": "Plate captions of the 1916 facsimile (table PLATES in scripts/import_odes_of_solomon.py); folio numbers and Ode openings checked on the images (SPOT_CHECKS)",
             "scan_mapping_urls": [HM_URL, MDC],
             "scan_local_paths": scan_paths,

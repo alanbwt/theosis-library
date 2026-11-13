@@ -55,7 +55,29 @@ Both works are complete. 33 images (22 Alexandrinus plates, 10 Hierosolymitanus 
   61.1 δεσποτα; 2 Clem 7.1 ἀδελφοι. At 2 Clem 12.1 Lake prints ὧραν; ὥραν is given.
 - English: Lightfoot's italics kept as <em>. One alternative rendering the transcription gives in
   braces (1 Clem 4:5) is moved to the translator notes. Lightfoot's verse numbers differ from Lake's
-  in 1 Clem 5, 8, 15, 18, 44, 50.
+  in 1 Clem 5, 8, 15, 18, 44, 50; each of those sections says how in its heading, and the 1 Clement
+  introduction has a Numbering paragraph (`CLEMENT_NUM` in the importer).
+- English proofread against the print (QC wave 2, 2026-11-12). The earlychristianwritings.com
+  transcription had dropped clauses: 1 Clem 57.4 "or when anguish and beleaguerment come upon you. For
+  it shall be," 59.3 "who scatterest the imaginings of nations", 17.4 "is clean"; 2 Clem 13.1 "repent
+  with our whole soul and be saved. And let us", 13.4 "them that hate us, but not even them that love
+  us", 17.3 "are admonished by the presbyters; but likewise when we", 20.2 "We are contending in the
+  lists of a living God; and", 4.2 a second "Lord". It also had misspellings (here/hear, head/heed,
+  councils/counsels, barest/bearest, "Such and one", stray "&gt;" in 2 Clem 14.4 and 16.4, "worlds" for
+  works, "preach" for praise ...), raw verse markers "1Clem 52:4" and "1Clem 53:3" inside the text, and
+  American spellings for Lightfoot's British ones. The whole English of both works was aligned word by
+  word with three OCR readings: the 1891 first printing (archive.org apostolicfathers00lighuoft) and
+  the 1907 reprint (archive.org cu31924024254744, its djvu text and a Tesseract reading of its page
+  images, pp. 57-94). Every difference on which the readings agreed against the transcription was
+  looked up on the page images; 111 corrections (19 of them capital letters) are in `EN_FIXES` and the spelling rules in
+  `EN_SPELLING`, all applied by the importer (so a re-run keeps them), and listed in the translator
+  notes. The 1907 reprint changes a few words (1 Clem 1.1 "have befallen us", 2 Clem 1.6 "blinded");
+  the 1891 wording ("are befalling us", "maimed") is kept. A capital-letter check found 19 more
+  differences (He/he, Me/me and the like), also restored (included in the 111). Not restored: punctuation the transcription
+  drops and the hyphens of some compounds (e.g. "dearly beloved", "High priest"). The OCR texts used
+  are saved in `data/sources/clement/lightfoot1891-*` and `lightfoot1907-*`.
+- Lesson: the qc3_fix_entries.py corrections for 1 Clement (raw markers, numbering notes) were lost
+  when this importer was re-run; they now live in the importer.
 - The Greek is Lake's edited text, not a transcription of either manuscript.
 
 ## Gaps and open questions
