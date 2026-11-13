@@ -38,6 +38,10 @@ translation of the same passage. These important texts do not yet meet that bar.
 ## Dead Sea Scrolls and Second Temple
 - War Scroll, Thanksgiving Hymns, Genesis Apocryphon, Temple Scroll, Copper Scroll: no public-domain or open English translation.
 
+## Early Christian
+- Protevangelium of James on Papyrus Bodmer V: not yet built.
+- Odes of Solomon 1 (Coptic only) and 2 (lost).
+
 ## New Testament papyri
 - P45 and P47 (Chester Beatty): page labels conflict with the transcription assignments, or the transcription is not openly licensed.
 - P75: 6 of 102 pages; P46: 18 of 172 pages (too damaged to identify, or no image).
