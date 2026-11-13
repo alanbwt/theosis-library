@@ -80,6 +80,12 @@ def main():
             <h3>{html.escape(x['title'])}</h3>
             <p>{html.escape(x['description'])}</p>
           </a>''' for x in paths[:5]]
+    n_cmp = len(list((ROOT / "site" / "compare").glob("*-*.html")))
+    pc.append(f'''          <a href="/compare/" class="paths-card">
+            <div class="paths-card-label">{n_cmp} chapters · papyri to codices</div>
+            <h3>Compare the manuscripts</h3>
+            <p>The same Bible chapter in every manuscript the library holds, verse by verse, oldest first, each verse linked to its photographed page.</p>
+          </a>''')
     pc.append('''          <a href="/paths/" class="paths-card">
             <div class="paths-card-label">Browse all</div>
             <h3>All reading paths →</h3>
