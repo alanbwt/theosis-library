@@ -4,8 +4,11 @@
 shelf Greece, era Classical. Each section is the text of one page of the manuscript (or the part of a page that
 falls within the entry's chapters). Built by `scripts/import_herodotus.py` from `data/sources/herodotus/page_map.json`.
 
-Status: books 1-3 complete (42 entries, 325 sections, fol. 1r-146v). Books 4-9 not yet built (mapping in
-progress; book 4 begins on fol. 147r).
+Status: books 1-3 complete (42 entries, 325 sections, fol. 1r-146v; `check_collection.py herodotus`: 0 hard
+failures, 0 warnings). Books 4-9 are not built. Book 4 begins on fol. 147r; its page breaks are verified (continuous
+joins) from fol. 147r to 175v (`verified_through` in the page map), and partial readings exist to about fol. 188r.
+To continue: read the remaining breaks, raise `verified_through`, add book 4 to `complete_books` and its chapter
+groups to GROUPS, and rerun the importer.
 
 Prefix: `verified-herodotus-book-`, not `verified-herodotus-`, because the shorter prefix would also match the
 existing `verified-herodotus-egypt-*` files (the checker would report them as orphans and `collections_lib` would
@@ -55,6 +58,12 @@ Many pages carry readers' notes in the lower or upper margin (summaries such as 
 the seven conspirators at 3.70, an oracle in hexameters at 1.65); these are mentioned in the notes. On fol. 64v three
 lines in the lower margin give words of 2.36.1. Books end with the red subscription Ἡροδότου α´ (55v), β´ (102r),
 γ´ (146v); books begin under red titles with the Muse names (Εὐτέρπη 56r, Θάλεια 102v, Μελπομένη 147r).
+
+## Uncertainties
+- 1.203.1 (fol. 52r/52v): the edition's ἐστὶ before ἑτέρη was not read at the break; 3.117.3 (fol. 134r/134v): τοῦ
+  appears to stand at the end of one page and the start of the next. Both are stated in the notes.
+- English section numbers are placed by an automatic word alignment with the Perseus version of Godley; a number
+  can sit a clause away from where Perseus puts it. The page cuts use only section starts that fall at sentence ends.
 
 ## Open questions
 - The page map records readings, not full transcriptions; the Greek shown is the edition, whose wording differs from
