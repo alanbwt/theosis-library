@@ -36,7 +36,6 @@ translation of the same passage. These important texts do not yet meet that bar.
 
 ## Dead Sea Scrolls and Second Temple
 - War Scroll, Thanksgiving Hymns, Genesis Apocryphon, Temple Scroll, Copper Scroll: no public-domain or open English translation.
-- Apocalypse of Peter and Greek 1 Enoch 1-32 from the Akhmim codex: Greek text still to be proofread from the 1893 edition.
 
 ## New Testament papyri
 - P45 and P47 (Chester Beatty): page labels conflict with the transcription assignments, or the transcription is not openly licensed.

@@ -60,6 +60,7 @@ FONT_FAMILIES = {
     "uga": ["Noto+Sans+Ugaritic", "Gentium+Plus:ital,wght@0,400;0,700;1,400"],
     "ar": ["Amiri:ital,wght@0,400;0,700;1,400"],
     "pi": ["Gentium+Plus:ital,wght@0,400;0,700;1,400"],
+    "syc": ["Noto+Sans+Syriac:wght@400;700", "Gentium+Plus:ital,wght@0,400;0,700;1,400"],
     "pra": ["Gentium+Plus:ital,wght@0,400;0,700;1,400", "Noto+Sans+Brahmi"],
     "inc": ["Gentium+Plus:ital,wght@0,400;0,700;1,400", "Noto+Sans+Brahmi"],
 }
