@@ -23,7 +23,7 @@ translation of the same passage. These important texts do not yet meet that bar.
 - Avesta: Gathas Yasna 47-51 and 53 (the Columbia manuscript N22 breaks off at 46.19) and Yasht 19.
 
 ## India and China
-- Ashoka: the Shahbazgarhi, Mansehra, Jaugada and remaining Dhauli rock edicts, the other pillars and the minor rock edicts (all in Hultzsch 1925, not yet transcribed); the Kandahar Greek-Aramaic bilingual (no open English).
+- Ashoka: the Brahmagiri and Maski minor rock edicts (Maski has no plate in the scanned Hultzsch volume); the Kandahar Greek-Aramaic bilingual (no open English). All fourteen Major Rock Edicts at the main sites and the pillar edicts are in.
 - The Buddha's first sermon (Dhammacakkappavattana Sutta): no openly viewable manuscript found (the British Library EAP and Toronto Myanmar collections refuse automated access).
 - Brihadaranyaka Upanishad: Muller's English (about 150 printed pages) still to be transcribed from the 1884 scans.
 - Book of Odes: the Lesser Odes (Xiaoya), the rest of the Greater Odes and the Hymns (Song) not yet built (all 160 Airs and the Daya founding hymns are in). Mencius, Zhuangzi and the Art of War not yet built (the open early prints interleave commentary, so main-text openings must be read inside columns).

@@ -124,6 +124,27 @@ PLATES = {
     "rupnath": (342, "Rupnath rock-inscription", "facing p. 166"),
     "allahabad-minor": (331, "Allahabad-Kosam pillar; minor edicts", "page 159"),
     "sahasram": (347, "Sahasram rock-inscription (lower figure: from an inked estampage)", "page 170"),
+    "mirath-north": (300, "Delhi-Mirath pillar: North face", "facing p. 138"),
+    "mirath-west": (301, "Delhi-Mirath pillar: West face", "facing p. 139"),
+    "mirath-south": (304, "Delhi-Mirath pillar: South face", "facing p. 140"),
+    "araraj-east": (307, "Lauriya-Araraj pillar: East face", "facing p. 142"),
+    "araraj-west": (310, "Lauriya-Araraj pillar: West face", "facing p. 144"),
+    "nandangarh-east": (315, "Lauriya-Nandangarh pillar: East face", "facing p. 148"),
+    "nandangarh-west": (318, "Lauriya-Nandangarh pillar: West face", "facing p. 150"),
+    "rampurva-north": (321, "Rampurva pillar: North face", "facing p. 152"),
+    "dhauli-middle": (238, "Dhauli rock: middle column", "facing p. 88"),
+    "jaugada-1": (257, "Jaugada rock: first column", "facing p. 104"),
+    "jaugada-2": (264, "Jaugada rock: second column", "facing p. 110"),
+    "jaugada-3": (271, "Jaugada rock: third column", "facing p. 116"),
+    "shah-left": (197, "First to eleventh rock-edicts: Shahbazgarhi, left half", "between pp. 56 and 57"),
+    "shah-right": (198, "First to eleventh rock-edicts: Shahbazgarhi, right half", "between pp. 56 and 57"),
+    "shah-7-12": (207, "Seventh and twelfth rock-edicts: Shahbazgarhi", "facing p. 64"),
+    "shah-13-left": (212, "Thirteenth and fourteenth rock-edicts: Shahbazgarhi, left half", "between pp. 68 and 69"),
+    "shah-13-right": (213, "Thirteenth and fourteenth rock-edicts: Shahbazgarhi, right half", "between pp. 68 and 69"),
+    "mans-1-8": (224, "First to eighth rock-edicts: Mansehra", "facing p. 78"),
+    "mans-9-11": (227, "Ninth to eleventh rock-edicts: Mansehra", "facing p. 80"),
+    "mans-12": (229, "Twelfth rock-edict: Mansehra", "facing p. 81"),
+    "mans-13-14": (233, "Thirteenth and fourteenth rock-edicts: Mansehra", "facing p. 84"),
 }
 
 # Photographs of the stones (Wikimedia Commons), used where the lines can be read on the photograph.
@@ -207,19 +228,35 @@ SITES = [
     {
         "slug": "dhauli",
         "proof": "dhauli.txt",
-        "title": "Edicts of Ashoka at Dhauli: the two Separate Edicts to the officers of Tosali",
+        "title": "Edicts of Ashoka at Dhauli: Rock Edicts I-X and XIV and the two Separate Edicts",
         "place": "Dhauli, near Bhubaneswar (Odisha)",
         "script": "Brahmi",
         "ref_names": {"Sep-I": "First Separate Rock Edict", "Sep-II": "Second Separate Rock Edict"},
-        "date_approx": "c. 256 BCE (undated; issued with the Major Rock Edicts in conquered Kalinga)",
-        "manuscript": "Dhauli rock, near Bhubaneswar (Odisha), ancient Tosali in Kalinga: the two Separate Rock Edicts of Ashoka in "
-                      "Brahmi script, cut beside the Major Rock Edicts I-X and XIV; impressions taken for the Archaeological Survey "
-                      "of India and reproduced in Hultzsch 1925",
-        "desc": "The two Separate Edicts at Dhauli in Kalinga, in which Ashoka tells the officers of Tosali that all men are his "
-                "children and how to treat prisoners and the unconquered border peoples: Hultzsch's transliteration and 1925 "
-                "English, each with the inked impression of the rock.",
-        "themes": ["separate-edicts", "kalinga", "tosali", "justice"],
+        "date_approx": "c. 256 BCE (Rock Edicts dated 12 and 13 years after Ashoka's consecration; Separate Edicts undated)",
+        "manuscript": "Dhauli rock, near Bhubaneswar (Odisha), ancient Tosali in Kalinga: Major Rock Edicts I-X and XIV and the two "
+                      "Separate Rock Edicts of Ashoka in Brahmi script, in three columns; impressions taken for the Archaeological "
+                      "Survey of India and reproduced in Hultzsch 1925",
+        "desc": "Ashoka's rock edicts at Dhauli in Kalinga: the Major Rock Edicts I-X and XIV and the two Separate Edicts, in which "
+                "he tells the officers of Tosali that all men are his children: Hultzsch's transliteration and 1925 English, each "
+                "edict with the inked impression of the rock.",
+        "themes": ["rock-edicts", "major-rock-edicts", "separate-edicts", "kalinga", "tosali", "justice"],
+        "en_ref": {"proof": "jaugada.txt", "place": "Jaugada", "joint": True},
+        "en_notes": {"I": ("Hultzsch prints no English for the Dhauli version of Rock Edict I, of which only scattered words survive. "
+                           "The English shown is his translation of the Jaugada version (Hultzsch 1925, {pages}), which names the "
+                           "Khēpiṅgala mountain; at Dhauli the name of the hill is lost, and most of what the English says is "
+                           "not on this rock.")},
         "sections": {
+            "I": (("dhauli-middle", 120, 480, 3400, 930), "the top of the middle column, marked I in the left margin and numbered 2, 4: 4 lines, the upper part of the rock weathered"),
+            "II": (("dhauli-middle", 120, 870, 3400, 1300), "the middle column from the numeral II in the left margin, numbered 2, 4: 4 lines"),
+            "III": (("dhauli-middle", 120, 1240, 3400, 1560), "the middle column from the numeral III in the left margin, numbered 2: 3 lines"),
+            "IV": (("dhauli-middle", 120, 1500, 3400, 2250), "the middle column from the numeral IV in the left margin, numbered 2 to 8: 8 lines"),
+            "V": (("dhauli-middle", 120, 2190, 3400, 2920), "the middle column from the numeral V in the left margin, numbered 2 to 8: 8 lines"),
+            "VI": (("dhauli-middle", 120, 2860, 3400, 3560), "the foot of the middle column, from the numeral VI in the left margin, numbered 2, 4, 6: 7 lines"),
+            "VII": (("dhauli-right", 300, 490, 3400, 760), "the top of the right column, marked VII in the left margin and numbered 2: 2 lines"),
+            "VIII": (("dhauli-right", 300, 700, 3400, 1000), "the right column from the numeral VIII in the left margin, numbered 2: 3 lines"),
+            "IX": (("dhauli-right", 300, 940, 3400, 1650), "the right column from the numeral IX in the left margin, numbered 2, 4, 6: 7 lines, much of the surface weathered (Hultzsch's dots)"),
+            "X": (("dhauli-right", 300, 1590, 3400, 2020), "the right column from the numeral X in the left margin, numbered 2, 4: 4 lines"),
+            "XIV": (("dhauli-right", 300, 1960, 3400, 2300), "the right column from the numeral XIV in the left margin down to the ruled line above the Second Separate Edict, numbered 2: 3 lines"),
             "Sep-I": (("dhauli-left", 150, 380, 2720, 3360), "the whole left column of the rock, headed 'Sep. ed. I' in the margin and numbered 2 to 26 at the left (2 to 24 at the right): 26 lines. The upper left corner of the rock is broken away, so the first lines begin further right"),
             "Sep-II": (("dhauli-right", 120, 2330, 3260, 3520), "the lower part of the right column, from the label 'Sep. ed. II' in the left margin to the last line, numbered 2 to 10 in both margins: 11 lines. Above it on the plate are the ends of Rock Edicts VII-X and XIV"),
         },
@@ -380,6 +417,346 @@ SITES.append({
     },
 })
 
+JAUGADA_JOINT = ("English: Hultzsch's joint translation of the Dhauli and Jaugada versions ('Translation (Dhauli and Jaugada)', Hultzsch 1925, {pages}); square brackets in it mark only words lost in both versions, so words without brackets may be lost at Jaugada (dots in the transliteration) and survive only at Dhauli.")
+
+SITES.append({
+    "slug": "jaugada",
+    "proof": "jaugada.txt",
+    "title": "Edicts of Ashoka at Jaugada: Rock Edicts I-X and XIV and the two Separate Edicts",
+    "ref_names": {"Sep-I": "First Separate Rock Edict", "Sep-II": "Second Separate Rock Edict"},
+    "place": "Jaugada, Ganjam district (Odisha)",
+    "script": "Brahmi",
+    "date_approx": "c. 256 BCE (Rock Edicts dated 12 and 13 years after Ashoka's consecration)",
+    "manuscript": "Jaugada rock, in the ruined fort of Jaugada on the Rushikulya river, Ganjam district (Odisha), in ancient "
+                  "Kalinga: Major Rock Edicts I-X and XIV and the two Separate Rock Edicts of Ashoka in Brahmi script, in three "
+                  "columns; impressions reproduced in Hultzsch 1925",
+    "desc": "Ashoka's Major Rock Edicts I-X and XIV and the two Separate Edicts to the officers at Samapa on the Jaugada rock in "
+            "southern Kalinga (Odisha): Hultzsch's transliteration and 1925 English, each edict with the inked impression of the rock.",
+    "themes": ["rock-edicts", "major-rock-edicts", "separate-edicts", "kalinga", "odisha", "samapa"],
+    "en_notes": {k: JAUGADA_JOINT for k in ("II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XIV")},
+    "sections": {
+        "I": (("jaugada-1", 120, 360, 3560, 930), "the top of the first column, marked I in the left margin and numbered 2, 4: 5 lines"),
+        "II": (("jaugada-1", 120, 890, 3560, 1320), "the first column from the numeral II in the left margin, numbered 2, 4: 4 lines"),
+        "III": (("jaugada-1", 120, 1300, 3560, 1750), "the first column from the numeral III in the left margin, numbered 2, 4: 4 lines, their right ends lost where the surface has flaked away"),
+        "IV": (("jaugada-1", 120, 1730, 3560, 2590), "the first column from the numeral IV in the left margin, numbered 2 to 8: 8 lines, of which only the left ends survive (the rest of the surface is broken, Hultzsch's dots)"),
+        "V": (("jaugada-1", 120, 2560, 3560, 3380), "the foot of the first column, from the numeral V in the left margin, numbered 2, 4, 6: 8 lines, of which only a few letters at the left ends survive"),
+        "VI": (("jaugada-2", 250, 480, 3700, 1200), "the top of the second column, marked VI in the left margin and numbered 2, 4, 6: 7 lines; the left ends of the lines are broken away (Hultzsch's dots)"),
+        "VII": (("jaugada-2", 250, 1180, 3700, 1430), "the second column from the numeral VII in the left margin, numbered 2: 2 lines, their left ends broken away"),
+        "VIII": (("jaugada-2", 250, 1400, 3700, 1800), "the second column from the numeral VIII in the left margin, numbered 2, 4: 4 lines, much of them lost in the broken middle of the rock"),
+        "IX": (("jaugada-2", 250, 1780, 3700, 2480), "the second column from the numeral IX in the left margin, numbered 2, 4, 6: 7 lines; the left part of the lower lines is broken away"),
+        "X": (("jaugada-2", 250, 2460, 3700, 2790), "the second column from the numeral X in the left margin, numbered 2: 3 lines; only the right halves survive"),
+        "XIV": (("jaugada-2", 250, 2780, 3700, 3020), "the foot of the second column, from the numeral XIV in the left margin, numbered 2: the right halves of lines 1 and 2 (line 3 is lost)"),
+        "Sep-I": (("jaugada-3", 150, 1960, 4250, 3260), "the lower part of the third column, below the long ruled line, labelled 'Sep. ed. I' in the left margin and numbered 2 to 12 in both margins: 12 lines; the two symbols above the ruled line at the left are not part of the text"),
+        "Sep-II": (("jaugada-3", 1450, 400, 4250, 2040), "the upper part of the third column, labelled 'Sep. ed. II' in the left margin and numbered 2 to 16 at the right (2 to 12 at the left): 16 lines, down to the ruled line above the First Separate Edict"),
+    },
+})
+
+# ---------------------------------------------------------------------------
+# Shahbazgarhi (Kharoshthi, written from right to left). Edicts I-XI (except VII) run over lines 1-25 of the east face,
+# which Hultzsch prints in two plates: the right half holds the beginnings of the lines, the left half their ends. The
+# edicts are not marked on these plates and the lines bend downwards towards the left, so each of these sections shows
+# both whole half-plates (shared files) and its note gives the line numbers to look for.
+# ---------------------------------------------------------------------------
+SHAH_LINES = {"I": "1-3", "II": "3-5", "III": "5-7", "IV": "7-10", "V": "11-13", "VI": "14-16", "VIII": "17",
+              "IX": "18-20", "X": "21-22", "XI": "23-25"}
+
+
+def shah_east(name):
+    ln = SHAH_LINES[name]
+    lines = f"line {ln}" if "-" not in ln else f"lines {ln}"
+    return {"crops": [
+        ("shah-right", (250, 330, 4450, 3520),
+         f"the whole right half of the east face, which holds the beginnings of the lines (Kharoshthi runs from right to "
+         f"left): Hultzsch's line numbers 2 to 24 stand in the left margin and, boxed, at the right edge where each even "
+         f"line begins; edict {name} is {lines}", "shahbazgarhi-east-right.jpg"),
+        ("shah-left", (200, 330, 5450, 3720),
+         f"the whole left half, which holds the ends of the same lines (numbered 2 to 24 in the right margin; towards the "
+         f"left the lines bend downwards, and the line numbers set beside the lower left part of the impression mark "
+         f"where they end); edict {name} is {lines}. The small separate impression at the upper left is edict VII",
+         "shahbazgarhi-east-left.jpg"),
+    ]}
+
+
+SITES.append({
+    "slug": "shahbazgarhi",
+    "proof": "shahbazgarhi.txt",
+    "title": "Edicts of Ashoka at Shahbazgarhi: the fourteen Major Rock Edicts in Kharoshthi",
+    "place": "Shahbazgarhi, Mardan district (Khyber Pakhtunkhwa, Pakistan)",
+    "script": "Kharoshthi",
+    "date_approx": "c. 256 BCE (edicts dated 12 and 13 years after Ashoka's consecration)",
+    "manuscript": "Two boulders at Shahbazgarhi, Mardan district, Khyber Pakhtunkhwa, Pakistan: the fourteen Major Rock Edicts "
+                  "of Ashoka in Kharoshthi script (I-XI and XIII-XIV on the large rock, XII on a separate boulder); "
+                  "impressions reproduced in Hultzsch 1925",
+    "desc": "The fourteen Major Rock Edicts of Ashoka at Shahbazgarhi in the far north-west, written in the Kharoshthi script, "
+            "including the Kalinga edict XIII and its list of Greek kings: Hultzsch's transliteration and 1925 English, each "
+            "edict with the inked impression of the rock.",
+    "themes": ["rock-edicts", "major-rock-edicts", "kharoshthi", "gandhara", "kalinga", "greek-kings"],
+    "sections": {
+        "I": shah_east("I"), "II": shah_east("II"), "III": shah_east("III"), "IV": shah_east("IV"),
+        "V": shah_east("V"), "VI": shah_east("VI"), "VIII": shah_east("VIII"), "IX": shah_east("IX"),
+        "X": shah_east("X"), "XI": shah_east("XI"),
+        "VII": (("shah-7-12", 1300, 380, 3850, 1650), "the upper figure of the plate (scale one-fourth), marked VII in the right margin and numbered 2, 4: five lines, cut separately at the top of the left part of the east face"),
+        "XII": (("shah-7-12", 300, 1780, 5150, 3500), "the lower figure of the plate, the separate boulder, marked XII in the right margin and numbered 2 to 10 in both margins: 10 lines, the last short"),
+        "XIII": {"crops": [
+            ("shah-13-right", (250, 900, 3650, 2360), "the right half of the west face (beginnings of the lines), from the top down to line 12: numbered 2 to 12 at the right edge where the even lines begin and 2 to 10 in the left margin; the lines slope down towards the right", "shahbazgarhi-xiii-right.jpg"),
+            ("shah-13-left", (300, 900, 3500, 2280), "the left half (ends of the same lines), numbered 2 to 10 in the right margin, down to line 12", "shahbazgarhi-xiii-left.jpg"),
+        ]},
+        "XIV": {"crops": [
+            ("shah-13-right", (250, 2150, 3650, 2560), "the foot of the right half, lines 13 and 14 (numbered 13 and 14 in the left margin; line 14 begins at the boxed 14 at the lower right); the last line of edict XIII shows above", "shahbazgarhi-xiv-right.jpg"),
+            ("shah-13-left", (300, 2150, 3500, 2520), "the foot of the left half, the ends of lines 13 and 14 (numbered 13 and 14 in the right margin)", "shahbazgarhi-xiv-left.jpg"),
+        ]},
+    },
+})
+
+# ---------------------------------------------------------------------------
+# Mansehra (Kharoshthi). Hultzsch's plates carry several edicts each without edict numerals, only line numbers, so each
+# section shows the whole plate that carries it (shared files) and its note gives the lines. Hultzsch prints no English
+# for Mansehra: the English is his Shahbazgarhi translation of the same edict (the section letters agree).
+# ---------------------------------------------------------------------------
+MANS_LINES = {"I": "1-5", "II": "5-8", "III": "9-12", "IV": "12-18", "V": "19-26", "VI": "26-32", "VII": "32-34",
+              "VIII": "34-37", "IX": "1-8", "X": "9-11", "XI": "12-14", "XII": "1-9", "XIII": "1-13", "XIV": "13-14"}
+
+
+def mans(name):
+    ln = MANS_LINES[name]
+    if name in ("I", "II", "III", "IV", "V", "VI", "VII", "VIII"):
+        return {"crops": [("mans-1-8", (130, 380, 3613, 3780),
+                           f"the whole plate of the first rock (edicts I-VIII, 37 lines), which Hultzsch prints sideways; it is "
+                           f"turned here a quarter turn clockwise so that the lines run across, line 1 at the top, with his line "
+                           f"numbers 2 to 34 in both margins (the scan of the plate ends below line 34, so lines 35-37 are not "
+                           f"on it). Edict {name} is lines {ln}; the edicts are not marked on the plate",
+                           "mansehra-i-viii.jpg")]}
+    if name in ("IX", "X", "XI"):
+        return {"crops": [("mans-9-11", (450, 650, 5850, 3050),
+                           f"the whole plate of the north face of the second rock (edicts IX-XI, 14 lines), numbered 2 to 12 in "
+                           f"the right margin, where the lines begin (Kharoshthi runs from right to left), 10 and 12 at the left, "
+                           f"and 14 boxed at the lower right. Edict {name} is lines {ln}; the edicts are not marked on the plate",
+                           "mansehra-ix-xi.jpg")]}
+    if name == "XII":
+        return {"crops": [("mans-12", (100, 600, 5600, 2950),
+                           "the whole plate of the south face of the second rock, which carries edict XII alone: lines 1-9, "
+                           "numbered in the margins", "mansehra-xii.jpg")]}
+    return {"crops": [("mans-13-14", (100, 300, 5905, 3600),
+                       f"the whole plate of the west face of the second rock (edicts XIII and XIV, 14 lines), numbered in the "
+                       f"margins. Edict {name} is lines {ln}; edict XIV begins in line 13", "mansehra-xiii-xiv.jpg")]}
+
+
+SITES.append({
+    "slug": "mansehra",
+    "proof": "mansehra.txt",
+    "title": "Edicts of Ashoka at Mansehra: the fourteen Major Rock Edicts in Kharoshthi",
+    "place": "Mansehra, Mansehra district (Khyber Pakhtunkhwa, Pakistan)",
+    "script": "Kharoshthi",
+    "date_approx": "c. 256 BCE (edicts dated 12 and 13 years after Ashoka's consecration)",
+    "manuscript": "Three boulders at Mansehra, Khyber Pakhtunkhwa, Pakistan: the fourteen Major Rock Edicts of Ashoka in "
+                  "Kharoshthi script (I-VIII on the first rock, IX-XIV on the second); impressions reproduced in Hultzsch 1925",
+    "desc": "The fourteen Major Rock Edicts of Ashoka at Mansehra in the far north-west, the second Kharoshthi version beside "
+            "Shahbazgarhi: Hultzsch's transliteration, each edict with the inked impression of the rock, and Hultzsch's 1925 "
+            "English of the Shahbazgarhi version of the same edict.",
+    "themes": ["rock-edicts", "major-rock-edicts", "kharoshthi", "gandhara", "kalinga"],
+    "en_ref": {"proof": "shahbazgarhi.txt", "place": "Shahbazgarhi", "ranges": {}},
+    "en_intro": ("<p><strong>The English.</strong> Hultzsch prints no translation of the Mansehra text, since it agrees with "
+                 "Shahbazgarhi edict by edict and section by section. Each section shows his Shahbazgarhi translation of the "
+                 "same edict. Where the Mansehra rock has lost words (dots in the transliteration, much of edict XIII), the "
+                 "English renders the Shahbazgarhi text, and each section's note says so.</p>"),
+    "sections": {k: mans(k) for k in MANS_LINES},
+    "rotate": {k: -90 for k in ("I", "II", "III", "IV", "V", "VI", "VII", "VIII")},
+    # VIII (lines 34-37): the scanned plate ends below line 34, so lines 35-37 are on no image; not published.
+    "skip": ["VIII"],
+})
+
+# ---------------------------------------------------------------------------
+# Other pillars with Pillar Edicts I-VI. Hultzsch prints a translation only after the Delhi-Topra text; for the
+# other pillars the English shown is his Delhi-Topra translation of the same edict (en_ref), limited to the
+# sections (A), (B) ... whose words are on the stone, and every scan_note says so.
+# The plates of the east faces of Lauriya-Araraj and Lauriya-Nandangarh are printed sideways; those crops are turned
+# a quarter turn clockwise, which puts line 1 at the top and the plate's line numbers in the left margin.
+# ---------------------------------------------------------------------------
+PILLAR_EN = {"proof": "delhi-topra.txt", "place": "Delhi-Topra"}
+PILLAR_DATE = "c. 243 BCE (Pillar Edicts dated 26 years after Ashoka's consecration)"
+
+SITES.append({
+    "slug": "delhi-mirath",
+    "proof": "delhi-mirath.txt",
+    "title": "Edicts of Ashoka on the Delhi-Mirath pillar: fragments of Pillar Edicts I-VI",
+    "place": "Delhi-Mirath pillar, the Ridge, Delhi (originally at Meerut, Uttar Pradesh)",
+    "object": "pillar",
+    "script": "Brahmi",
+    "ref_kind": "Pillar Edict",
+    "date_approx": PILLAR_DATE,
+    "manuscript": "Delhi-Mirath pillar on the Ridge, Delhi (brought from Meerut by Firoz Shah Tughluq, broken by an explosion "
+                  "in the early eighteenth century and set up again in 1867): fragments of Pillar Edicts I-VI of Ashoka in "
+                  "Brahmi script; impressions reproduced in Hultzsch 1925",
+    "desc": "What survives of Ashoka's six Pillar Edicts on the broken Delhi-Mirath pillar: Hultzsch's transliteration, "
+            "each edict with the inked impression of the face that carries it, and Hultzsch's 1925 English of the "
+            "Delhi-Topra version for the same passages.",
+    "themes": ["pillar-edicts", "delhi", "meerut"],
+    "en_ref": dict(PILLAR_EN, ranges={"I": ("G", "G"), "IV": ("H", "O"), "V": ("C", "L"), "VI": ("F", "G")}),
+    "sections": {
+        "I": (("mirath-north", 300, 690, 2450, 1060), "the top of the north face, marked I in the left margin: the two damaged lines of the end of edict I (line 2 numbered), above the numeral II"),
+        "II": (("mirath-north", 300, 1000, 2450, 1960), "the north face from the numeral II in the left margin to the row above the numeral III, numbered 2, 4, 6: 7 lines"),
+        "III": (("mirath-north", 300, 1930, 2450, 2960), "the lower part of the north face, from the numeral III in the left margin to the foot of the plate, numbered 2, 4, 6: 6 lines"),
+        "IV": (("mirath-west", 450, 560, 2620, 3060), "the whole west face, two pieces of the broken shaft: the narrow left piece marked IV and numbered 4 to 14 in the left margin, the wider right piece numbered 2 to 14 in the right margin; 15 lines, the first lost, the middle of every line lost in the gap between the pieces (Hultzsch's dots)"),
+        "V": (("mirath-south", 380, 420, 2460, 2950), "the upper figure of the south-face plate, marked V and numbered 2 to 14 in both margins: 15 lines, their left ends worn (Hultzsch's dots)"),
+        "VI": (("mirath-south", 780, 3080, 1980, 3570), "the small lower figure of the south-face plate, marked VI and 2: the two surviving lines of edict VI"),
+    },
+})
+
+SITES.append({
+    "slug": "lauriya-araraj",
+    "proof": "lauriya-araraj.txt",
+    "title": "Edicts of Ashoka on the Lauriya-Araraj pillar: Pillar Edicts I-VI",
+    "place": "Lauriya-Araraj, East Champaran district (Bihar)",
+    "object": "pillar",
+    "script": "Brahmi",
+    "ref_kind": "Pillar Edict",
+    "date_approx": PILLAR_DATE,
+    "manuscript": "Ashoka pillar at Lauriya-Araraj, East Champaran district, Bihar: Pillar Edicts I-VI in Brahmi script "
+                  "(I-IV on the east face, V-VI on the west face); impressions reproduced in Hultzsch 1925",
+    "desc": "Ashoka's six Pillar Edicts on the Lauriya-Araraj pillar in Bihar (c. 243 BCE): Hultzsch's transliteration, "
+            "each edict with the inked impression of the face that carries it, and Hultzsch's 1925 English of the "
+            "Delhi-Topra version of the same edict.",
+    "themes": ["pillar-edicts", "bihar", "champaran"],
+    "en_ref": dict(PILLAR_EN, ranges={}),
+    "rotate": {"I": -90, "II": -90, "III": -90, "IV": -90},
+    "sections": {
+        "I": (("araraj-east", 380, 450, 1260, 3500), "the first band of the east-face impression (printed sideways on the plate; turned here so that the lines run across), marked I and numbered 2, 4, 6: 6 lines, the last short"),
+        "II": (("araraj-east", 1240, 450, 1820, 3500), "the second band of the east-face impression (turned as for edict I), marked II and numbered 2, 4: 4 lines"),
+        "III": (("araraj-east", 1800, 450, 2250, 3500), "the third band of the east-face impression (turned as for edict I), marked III and numbered 2: 3 lines"),
+        "IV": (("araraj-east", 2240, 450, 3760, 3500), "the last band of the east-face impression (turned as for edict I), marked IV and numbered 2 to 10: 10 lines"),
+        "V": (("araraj-west", 380, 480, 3420, 2430), "the upper part of the west-face impression, marked V and numbered 2 to 12 in both margins: 13 lines"),
+        "VI": (("araraj-west", 380, 2390, 3420, 3200), "the lower part of the west-face impression, marked VI and numbered 2, 4: 5 lines"),
+    },
+})
+
+SITES.append({
+    "slug": "lauriya-nandangarh",
+    "proof": "lauriya-nandangarh.txt",
+    "title": "Edicts of Ashoka on the Lauriya-Nandangarh pillar: Pillar Edicts I-VI",
+    "place": "Lauriya-Nandangarh, West Champaran district (Bihar)",
+    "object": "pillar",
+    "script": "Brahmi",
+    "ref_kind": "Pillar Edict",
+    "date_approx": PILLAR_DATE,
+    "manuscript": "Ashoka pillar with its lion capital at Lauriya-Nandangarh, West Champaran district, Bihar: Pillar Edicts I-VI "
+                  "in Brahmi script (I-IV on the east face, V-VI on the west face); impressions reproduced in Hultzsch 1925",
+    "desc": "Ashoka's six Pillar Edicts on the Lauriya-Nandangarh pillar in Bihar, which still stands with its lion capital "
+            "(c. 243 BCE): Hultzsch's transliteration, each edict with the inked impression of the face that carries it, "
+            "and Hultzsch's 1925 English of the Delhi-Topra version of the same edict.",
+    "themes": ["pillar-edicts", "bihar", "champaran", "lion-capital"],
+    "en_ref": dict(PILLAR_EN, ranges={}),
+    "rotate": {"I": -90, "II": -90, "III": -90, "IV": -90},
+    "sections": {
+        "I": (("nandangarh-east", 428, 560, 1498, 3420), "the first band of the east-face impression (printed sideways on the plate; turned here so that the lines run across), marked I and numbered 2, 4, 6: 7 lines, the last short"),
+        "II": (("nandangarh-east", 1498, 560, 2238, 3420), "the second band of the east-face impression (turned as for edict I), marked II and numbered 2, 4: 5 lines"),
+        "III": (("nandangarh-east", 2238, 560, 2843, 3420), "the third band of the east-face impression (turned as for edict I), marked III and numbered 2, 4: 4 lines"),
+        "IV": (("nandangarh-east", 2843, 560, 4600, 3420), "the last band of the east-face impression (turned as for edict I), marked IV and numbered 2 to 10: 11 lines"),
+        "V": (("nandangarh-west", 330, 760, 2907, 3720), "the first part of the west-face impression (printed sideways; turned as for the east face), marked V and numbered 2 to 14: 15 lines; the modern names scratched on the stone (A.C.S., S. N. Roy) are visitors' graffiti"),
+        "VI": (("nandangarh-west", 2907, 760, 4150, 3720), "the last part of the west-face impression (turned as for the east face), marked VI and numbered 2, 4, 6: 6 lines; the names scratched over the right end and below (S. L. Hosain, Burrow) are modern graffiti"),
+    },
+})
+SITES[-1]["rotate"].update({"V": -90, "VI": -90})
+
+SITES.append({
+    "slug": "rampurva",
+    "proof": "rampurva.txt",
+    "title": "Edicts of Ashoka on the Rampurva pillar: Pillar Edicts I-IV",
+    "place": "Rampurva, West Champaran district (Bihar)",
+    "object": "pillar",
+    "script": "Brahmi",
+    "ref_kind": "Pillar Edict",
+    "date_approx": PILLAR_DATE,
+    "manuscript": "Ashoka pillar at Rampurva, West Champaran district, Bihar (the pillar of the lion capital): Pillar Edicts I-IV "
+                  "on the north face in Brahmi script; impression reproduced in Hultzsch 1925",
+    "desc": "Pillar Edicts I-IV of Ashoka on the north face of the Rampurva pillar in Bihar (c. 243 BCE): Hultzsch's "
+            "transliteration, each edict with the inked impression of the lines that carry it, and Hultzsch's 1925 English "
+            "of the Delhi-Topra version of the same edict.",
+    "themes": ["pillar-edicts", "bihar", "champaran"],
+    "en_ref": dict(PILLAR_EN, ranges={}),
+    "sections": {
+        "I": (("rampurva-north", 100, 420, 3320, 1125), "the top of the north-face impression, marked I and numbered 2, 4 in both margins: 5 lines"),
+        "II": (("rampurva-north", 100, 1110, 3320, 1545), "the band marked II and numbered 2: 3 lines"),
+        "III": (("rampurva-north", 100, 1530, 3320, 1960), "the band marked III and numbered 2: 3 lines"),
+        "IV": (("rampurva-north", 100, 1945, 3320, 3260), "the lower part of the north-face impression, marked IV and numbered 2 to 8 in both margins: 9 lines"),
+    },
+})
+
+INTROS = {
+    "mansehra": (
+        "<p>Mansehra lies in the Hazara country of Khyber Pakhtunkhwa (Pakistan), north-east of Shahbazgarhi, on the road "
+        "towards Kashmir. Its version of Ashoka's fourteen Major Rock Edicts is the second one written in the Kharoshthi "
+        "script, which runs from right to left and does not mark long vowels. The text is cut on boulders: edicts I-VIII on "
+        "the first rock (37 lines), IX-XI on the north face of a second rock, XII on its south face, and XIII and XIV on its "
+        "west face. The wording follows Shahbazgarhi closely. Many letters are worn; Hultzsch marks damaged letters with "
+        "square brackets and lost ones with dots, and edict XIII, on the Kalinga war and the Greek kings, survives only in "
+        "part.</p>"
+        "<p>Hultzsch's plates do not mark the edicts, only the lines, so each section shows the whole plate that carries it, "
+        "and its note gives the lines to look for. Edict VIII (lines 34-37 of the first rock) is not included: in the scan "
+        "used here the plate of the first rock ends below line 34.</p>"),
+    "shahbazgarhi": (
+        "<p>Shahbazgarhi lies near Mardan in Khyber Pakhtunkhwa (Pakistan), in ancient Gandhara, the north-western "
+        "region where edict V names the Yonas, Kambojas and Gandharas. Here, and at Mansehra, "
+        "Ashoka's fourteen Major Rock Edicts are written in Kharoshthi, a script derived from Aramaic that runs from right "
+        "to left, instead of the Brahmi of the other sites. Edicts I-XI and XIII-XIV are cut on a large rock, XII on a "
+        "separate boulder. The language is the north-western Prakrit of the region: it keeps "
+        "<em>r</em> and groups like <em>pr</em> and <em>dhr</em> (<em>dhrama</em>, <em>Priyadraśi</em>), and Kharoshthi "
+        "does not mark long vowels, so Hultzsch's transliteration has none.</p>"
+        "<p>Edicts I-XI fill the east face of the rock in 25 long lines (VII is cut apart, at the top of the face); XIII and "
+        "XIV are on the west face. Edict XIII tells of the conquest of Kalinga and names the Greek kings Amtiyoka "
+        "(Antiochus II), Turamaya (Ptolemy II), Amtikini (Antigonus Gonatas), Maka (Magas) and Alikasudara (Alexander). "
+        "Hultzsch prints the long faces in two plates each, a right half with the beginnings of the lines and a left half "
+        "with their ends; the sections of edicts I-XI therefore show both whole halves, and each note gives the lines to "
+        "look for by Hultzsch's line numbers.</p>"),
+    "jaugada": (
+        "<p>The Jaugada rock lies inside the ruined earthen fort of Jaugada on the Rushikulya river in the Ganjam district of "
+        "Odisha, in the south of the ancient province of Kalinga. Like Dhauli it carries Ashoka's Major Rock Edicts I-X and "
+        "XIV, without XI-XIII (the edict on the Kalinga war among them), and two Separate Edicts in their place. Its first "
+        "edict names the place as the Khepingala mountain; the Separate Edicts are addressed to the <em>Mahāmātras</em> at "
+        "Samāpā, the local seat of government.</p>"
+        "<p>The text is cut in three columns. The first holds edicts I-V, the second VI-X and XIV, the third the two "
+        "Separate Edicts, the second of them above the first. Much of the surface of the first two columns has flaked away, so "
+        "many lines survive only in part; Hultzsch marks the losses with dots and damaged letters with square brackets. "
+        "Hultzsch translates the Rock Edicts II-X and XIV of Dhauli and Jaugada together ('Translation (Dhauli and Jaugada)'), "
+        "using square brackets only where words are lost in both versions; that joint translation is shown here, so some of "
+        "its words survive only at Dhauli. Edict I and the two Separate Edicts have Hultzsch's own translations of the Jaugada "
+        "text. The First Separate Edict tells the city judges that all men are the king's children and that no one should "
+        "suffer imprisonment or harsh treatment without cause; the Second asks the officers to win the trust of the "
+        "unconquered peoples on the border.</p>"),
+    "delhi-mirath": (
+        "<p>The Delhi-Mirath pillar stands on the Ridge in Delhi. Like the Delhi-Topra pillar it was brought to Delhi by the "
+        "sultan Firoz Shah Tughluq (r. 1351-1388), from Meerut (Mirath). An explosion broke it into pieces in the early "
+        "eighteenth century; the pieces were joined and the pillar set up again in 1867. It carried the first six Pillar "
+        "Edicts of Ashoka (c. 243 BCE), the same texts as the other pillars, but much of the inscribed surface is lost.</p>"
+        "<p>What survives: the last words of edict I and most of II and III on the north face; edict IV on the west face, "
+        "where the shaft is split into two pieces and the middle of every line is lost; edict V on the south face; and two "
+        "broken lines of VI. Hultzsch marks lost letters with dots and damaged ones with square brackets.</p>"),
+    "lauriya-araraj": (
+        "<p>The Lauriya-Araraj pillar is a plain polished shaft without its capital, standing near Lauriya in the East "
+        "Champaran district of Bihar. It carries Ashoka's first six "
+        "Pillar Edicts (c. 243 BCE): I-IV on the east face, V and VI on the west face. The text is well preserved. Its "
+        "wording follows the Delhi-Topra version closely, with small differences of spelling (for example "
+        "<em>vasābhisitena</em> where Delhi-Topra has <em>vasa-abhisitena</em>).</p>"
+        "<p>The edicts speak of the king's zeal for dharma and the officers who carry it out (I), what dharma includes (II), "
+        "self-examination (III), the powers of the <em>Lajūkas</em> and the respite for prisoners condemned to death (IV), "
+        "the protection of animals (V), and the king's care for all classes and sects (VI).</p>"),
+    "lauriya-nandangarh": (
+        "<p>The Lauriya-Nandangarh pillar stands near the village of Lauriya in the West Champaran district of Bihar, close "
+        "to a large brick stupa mound (Nandangarh). It is one of the best preserved Ashokan pillars and still carries its "
+        "lion capital. Its first six Pillar Edicts (c. 243 BCE) are cut in two groups, I-IV on the east face and V-VI on the "
+        "west face, in the same wording as at Lauriya-Araraj and close to the Delhi-Topra text.</p>"
+        "<p>Later visitors scratched their names on the shaft; several of them (for example 'Burrow') "
+        "show on the impressions and are not part of the inscription.</p>"),
+    "rampurva": (
+        "<p>Rampurva, in the West Champaran district of Bihar near the Nepal border, has two Ashokan pillars; the inscribed "
+        "one bore the lion capital now in the Indian Museum, Kolkata. Its Pillar Edicts I-IV are on the north face, V and "
+        "VI on the south face. This entry gives edicts I-IV. Edicts V and VI are not included, because the plate of the "
+        "south face is missing from the scan of Hultzsch's book used here.</p>"),
+}
+
+SITE_ORDER = ["girnar", "kalsi", "shahbazgarhi", "mansehra", "dhauli", "jaugada", "delhi-topra", "delhi-mirath", "lauriya-araraj", "lauriya-nandangarh",
+              "rampurva", "allahabad-kosam-minor", "rummindei", "nigali-sagar", "calcutta-bairat", "rupnath", "sahasram"]
+SITES.sort(key=lambda st: SITE_ORDER.index(st["slug"]) if st["slug"] in SITE_ORDER else len(SITE_ORDER))
+
 SECTION_REF_NAMES = {
     "XIII-east": "Rock Edict XIII (east face)", "XIII-south": "Rock Edict XIII (south face)",
     "elephant": "Label under the elephant (north face)",
@@ -433,6 +810,24 @@ def parse_proof(path):
     return out
 
 
+_REF_CACHE = {}
+
+
+def ref_english(site, name):
+    """English for a site that Hultzsch does not translate: his translation of the same edict at the
+    reference site (en_ref), limited to the section letters given in en_ref['ranges'] (inclusive)."""
+    ref = site["en_ref"]
+    if ref["proof"] not in _REF_CACHE:
+        _REF_CACHE[ref["proof"]] = {e["name"]: e for e in parse_proof(PROOF / ref["proof"])}
+    paras = _REF_CACHE[ref["proof"]][name]["en"]
+    rng = ref.get("ranges", {}).get(name)
+    if not rng:
+        return paras, None
+    letters = [re.match(r"^\(([A-Z]+)\)", p).group(1) for p in paras]
+    i0, i1 = letters.index(rng[0]), letters.index(rng[1])
+    return paras[i0:i1 + 1], rng
+
+
 def esc(t):
     # keep <em> tags written in the transcription; escape everything else
     t = html.escape(t, quote=False)
@@ -445,6 +840,25 @@ def orig_html(lines):
 
 def en_html(paras):
     return "".join(f"<p>{esc(p)}</p>" for p in paras)
+
+
+def pad_box(box, rotate=0, min_short=540):
+    """Widen a narrow band (a single short edict) along its short axis so that the saved image keeps a short side of
+    at least min_short px after the 2600 px reduction; returns (box, padded?). The extra strip shows the
+    neighbouring lines of the plate and is mentioned in the scan note."""
+    x0, y0, x1, y1 = box
+    w, h = x1 - x0, y1 - y0
+    if rotate in (90, -90, 270):
+        w, h = h, w
+    s = min(1.0, 2600 / max(w, h))
+    need = int(min_short / s) + 1
+    if min(w, h) * s >= 500:          # only bands that would fall under 500 px are widened
+        return box, False
+    extra = (need - min(w, h) + 1) // 2
+    across_y = (h <= w) != (rotate in (90, -90, 270))   # the short side of the saved image runs along source y
+    if across_y:
+        return (x0, max(0, y0 - extra), x1, y1 + extra), True
+    return (max(0, x0 - extra), y0, x1 + extra, y1), True
 
 
 def save_crop(src, box, out, rotate=0, mode="L"):
@@ -523,9 +937,12 @@ def intro_for(site, eds):
             "harshly treated without cause; inspectors will come every five years from the capital, and every three years from Ujjayini "
             "and Taxila. The Second Separate Edict, to the prince and the <em>Mahāmātras</em> of Tosali, concerns the unconquered peoples "
             "on the border: they should not fear the king, who wishes them only happiness and will forgive what can be forgiven. "
-            "Both edicts are to be read out on the days of the Tishya constellation. This entry gives these two edicts; Dhauli's "
-            "version of the Major Rock Edicts I-X and XIV is not yet included. The rock is weathered and many letters are "
-            "uncertain or lost; Hultzsch marks them with brackets and dots.</p>")
+            "Both edicts are to be read out on the days of the Tishya constellation.</p>"
+            "<p>The inscription is cut in three columns: Rock Edicts I-VI in the middle, VII-X and XIV with the Second Separate "
+            "Edict on the right, and the First Separate Edict on the left. The rock is weathered and many letters are uncertain "
+            "or lost; Hultzsch marks them with brackets and dots. Hultzsch translates the Rock Edicts II-X and XIV of Dhauli and "
+            "Jaugada together, after the Jaugada texts; that joint translation is shown for them here. For Rock Edict I, of which "
+            "only scattered words survive at Dhauli, his translation of the Jaugada version is shown.</p>")
     elif slug == "delhi-topra":
         body = (
             "<p>The Delhi-Topra pillar is a polished sandstone column that Ashoka set up at Topra (Haryana); the sultan Firoz Shah "
@@ -600,8 +1017,18 @@ def intro_for(site, eds):
             "now lost but could still be seen on an old photograph of the rock; single brackets mark damaged letters and dots "
             "lost ones. His plate gives two images of the rock: a photograph by J. D. Beglar and an inked impression; only the "
             "impression is shown here.</p>")
+    elif slug in INTROS:
+        body = INTROS[slug]
     else:
         body = ""
+    if site.get("en_intro"):
+        body += site["en_intro"]
+    elif site.get("en_ref") and not site["en_ref"].get("joint"):
+        body += ("<p><strong>The English.</strong> Hultzsch translates the Pillar Edicts once, after his Delhi-Topra text, and "
+                 "prints the other pillars without a translation, since their wording is nearly the same. Each section "
+                 "here therefore shows his Delhi-Topra English for the same edict" +
+                 (", limited to the sections (A), (B) ... whose words survive on this pillar" if site["en_ref"].get("ranges") else "") +
+                 ". Small differences of wording between the pillars are not reflected in it, and each section's note says so.</p>")
     obj = site.get("object", "rock")
     common = (
         f"<p><strong>Sources.</strong> Original text and English: {html.escape(HULTZSCH)}, transcribed from the page images of "
@@ -648,14 +1075,20 @@ def build():
         plate_keys = []
         place = short_place(site)
         obj = site.get("object", "rock")
+        eds = [e for e in eds if e["name"] not in site.get("skip", ())]
         for ed in eds:
             name = ed["name"]
             if name not in site["sections"]:
                 raise SystemExit(f"{site['slug']}: no image config for section {name}")
-            (pk, x0, y0, x1, y1), what = site["sections"][name]
-            leaf = PLATES[pk][0]
-            if pk not in plate_keys:
-                plate_keys.append(pk)
+            spec = site["sections"][name]
+            if isinstance(spec, dict):           # several crops (e.g. the two halves of a plate), files may be shared
+                crops = spec["crops"]
+            else:
+                (pk0, bx0, by0, bx1, by1), what0 = spec
+                crops = [(pk0, (bx0, by0, bx1, by1), what0, None)]
+            for c_ in crops:
+                if c_[0] not in plate_keys:
+                    plate_keys.append(c_[0])
             first, last = ed["lines"][0][0], ed["lines"][-1][0]
             lines_ref = f"line {first}" if first == last else f"lines {first}-{last}"
             pages, notes = [], []
@@ -666,23 +1099,53 @@ def build():
                 save_crop(PHOTOS[pkey]["path"], box, ROOT / "site" / "assets" / "scans" / out_p, mode="RGB")
                 pages.append(out_p)
                 notes.append(f"Photograph of the stone: {PHOTOS[pkey]['credit']}, cropped to {pwhat}.")
-            out_rel = scan_file(site["slug"], name)
-            save_crop(fetch_leaf(leaf), (x0, y0, x1, y1), ROOT / "site" / "assets" / "scans" / out_rel,
-                      rotate=site.get("rotate", {}).get(name, 0))
-            pages.append(out_rel)
             place_obj = place if place.lower().endswith(obj) else f"{place} {obj}"   # avoid 'pillar pillar'
-            notes.append(f"Inked impression (estampage) of the {place_obj}, not a photograph of the stone: "
-                         f"{plate_desc(pk)}, cropped to {what}.")
+            for ci, (pk, (x0, y0, x1, y1), what, fname) in enumerate(crops):
+                leaf = PLATES[pk][0]
+                out_rel = f"{KEY}/{fname}" if fname else scan_file(site["slug"], name)
+                rot = site.get("rotate", {}).get(name, 0)
+                box, padded = pad_box((x0, y0, x1, y1), rot)
+                if padded:
+                    what += "; a narrow strip of the neighbouring lines is included above and below"
+                save_crop(fetch_leaf(leaf), box, ROOT / "site" / "assets" / "scans" / out_rel, rotate=rot)
+                if out_rel not in pages:
+                    pages.append(out_rel)
+                lead = (f"Inked impression (estampage) of the {place_obj}, not a photograph of the stone: " if ci == 0
+                        else "Second image, also an inked impression: ")
+                notes.append(f"{lead}{plate_desc(pk)}, cropped to {what}.")
             for p_ in pages:
                 if p_ not in local:
                     local.append(p_)
             note = " ".join(notes) + (f" Checked on the image against the transcription ({lines_ref}). "
                                       f"Text and English: Hultzsch 1925, {ed['pages']} (archive.org {ed['leaves']}).")
+            en = ed["en"]
+            if not en and site.get("en_ref"):
+                ref = site["en_ref"]
+                en, rng = ref_english(site, name)
+                part = (f"sections ({rng[0]})" + (f" to ({rng[1]})" if rng[1] != rng[0] else "")
+                        + ", the sections whose words survive on this stone") if rng else "the whole edict"
+                note = note.replace(f"Text and English: Hultzsch 1925, {ed['pages']}", f"Text: Hultzsch 1925, {ed['pages']}")
+                ref_pages = _REF_CACHE[ref['proof']][name]['pages']
+                if name in site.get("en_notes", {}):
+                    note += " " + site["en_notes"][name].format(pages=ref_pages)
+                elif ref.get("joint"):
+                    note += (f" English: Hultzsch's joint translation of the {place} and {ref['place']} versions ('Translation "
+                             f"({place} and {ref['place']})'), printed after the {ref['place']} text (Hultzsch 1925, {ref_pages}); "
+                             "square brackets in it mark words lost in both versions, so words in it without brackets may be "
+                             "lost on this rock and survive only at " + ref['place'] + ".")
+                else:
+                    note += (f" Hultzsch prints no English for the {place} version. The English shown is his translation of "
+                             f"the {ref['place']} version of the same edict, {part} (Hultzsch 1925, {ref_pages}); "
+                             "it renders that text, so where this version differs in wording or has lost letters (dots in the "
+                             "transliteration), the English goes beyond what this stone shows.")
+            elif name in site.get("en_notes", {}):
+                note += " " + site["en_notes"][name].format(pages=ed["pages"])
+            assert en, (site["slug"], name, "no English")
             sections.append({
                 "section": name,
                 "original_ref": f"{section_ref(name, site)}, {place}, {lines_ref} (Hultzsch 1925, {ed['pages']})",
                 "original_text": orig_html(ed["lines"]),
-                "text": en_html(ed["en"]),
+                "text": en_html(en),
                 "scan_pages": pages,
                 "scan_note": note,
             })
@@ -694,6 +1157,14 @@ def build():
                                     "; ".join(f"{PHOTOS[k]['credit']}, {PHOTOS[k]['page']}" for k in dict.fromkeys(photo_keys)))
             verif["scan_license"] = (common_verif["scan_license"] + "; photograph: " +
                                      "; ".join(PHOTOS[k]["license"] for k in dict.fromkeys(photo_keys)))
+        if site.get("en_ref") and site["en_ref"].get("joint"):
+            verif["translation_source"] = (common_verif["translation_source"] + f"; for the Rock Edicts, Hultzsch's joint "
+                                           f"translation of the {place} and {site['en_ref']['place']} versions, printed after the "
+                                           f"{site['en_ref']['place']} texts, as each section's note says")
+        elif site.get("en_ref"):
+            verif["translation_source"] = (common_verif["translation_source"] + f"; Hultzsch prints no English for this "
+                                           f"{obj}, so his translation of the {site['en_ref']['place']} version of the same "
+                                           "edicts is used, as each section's note says")
         verif["scan_manuscript"] = site["manuscript"]
         verif["scan_mapping"] = site.get("mapping", (
             "Edict to lines: Hultzsch's line numbers. Lines to image: the edict numerals and line numbers printed "
@@ -755,7 +1226,7 @@ def build():
         "texts": rows,
     }
     COLL.write_text(json.dumps(coll, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"{len(rows)} entries, {sum(len(parse_proof(PROOF / s['proof'])) for s in SITES)} sections")
+    print(f"{len(rows)} entries, {sum(len([e for e in parse_proof(PROOF / s['proof']) if e['name'] not in s.get('skip', ())]) for s in SITES)} sections")
 
 
 if __name__ == "__main__":
