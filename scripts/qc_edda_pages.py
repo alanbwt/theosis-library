@@ -54,9 +54,7 @@ Diplomatic text (QC 2026-11-12, upgrade in progress)
    transcribed (DIPL_POEMS), original_text is the diplomatic text of the
    section's stanzas in manuscript order, with the manuscript's line breaks
    (<br>) and page breaks (‖), and Gudni Jonsson's normalized text moves to
-   edition_text. Done so far: pages 1-16 (Voluspa, Havamal, Vafthrudnismal). The
-   other poems keep the normalized text as original_text until their pages are
-   transcribed.
+   edition_text. Done: pages 1-39, all eleven poems (QC 2026-11-12).
 
 Run from the repo root:  python3 scripts/qc_edda_pages.py [--dry-run] [poem ...]
 Re-runnable: rebuilds the entries from the cached sources every time.
@@ -207,6 +205,11 @@ POEMS = {
         title="Vǫlundarkviða", hk="V%C3%B6lundarkvi%C3%B0a", thorpe="THE LAY OF VOLUND.",
         pages=[(35, 1, 7), (36, 8, 22), (37, 23, 37), (38, 38, 41)],
         cont={7: "gengu inn þaðan", 22: "at it mik fyndið"},
+        text_note={
+            4: "The lines in square brackets in Guðni Jónsson's stanza 4 are supplied by the editor; on fol. 17v the stanza runs 'Kom þar af veiði vegreygr skyti' straight on to 'slagfiþr oc egill' (Wimmer and Jónsson 1891 page 35, lines 26-27).",
+            16: "The bracketed first line of Guðni Jónsson's stanza 16 ([Úti stóð kunnig kván Níðaðar]) is not written here in Codex Regius: on fol. 18r the stanza begins 'hon ın vm gecc' (Wimmer and Jónsson 1891 page 36, line 15).",
+            26: "Stanza 26 is incomplete in Codex Regius: after 'Þa nam bꜹðvılðꝛ bꜹgı at hroſa' the manuscript goes straight on to 'er brotıþ haꝼðı' (Wimmer and Jónsson 1891 page 37, line 7); the dashes and the bracketed line in Guðni Jónsson's text mark the gap and a supplied line.",
+        },
     ),
     "alvissmal": dict(
         title="Alvíssmál", hk="Alv%C3%ADssm%C3%A1l", thorpe="THE LAY OF THE DWARF ALVIS.",
