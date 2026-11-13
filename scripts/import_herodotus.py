@@ -315,10 +315,31 @@ def align_sections(ptexts, wtext):
 def english_sections(books):
     """{(book, chapter): [(section, text, starts_a_sentence)]} for Godley's English."""
     pers = perseus_english()
+    gsecs = greek_sections()
     res = {}
     for book in books:
         chs = english_book(book)
+        # Greek chapters that Godley does not print as chapters of their own (5.92A-G, 6.86A-D, 7.8A-D,
+        # 7.9A-C, 7.10A-H, 7.16A-C, 8.9, 8.60A-C, 8.68A-C, 8.140A-B, 9.7A-B) are covered by his chapter of
+        # the same number, or else by the preceding one; their sections are placed by the same alignment.
+        cover, cur = {}, None
+        for g in dict.fromkeys(c for b, c, s, t in gsecs if b == book):
+            base = re.match(r"\d+", g).group()
+            if g in chs:
+                cur = g
+            elif base in chs:
+                cur = base
+            cover.setdefault(cur, []).append(g)
         for c, t in chs.items():
+            gl = cover.get(c, [c])
+            if gl != [c]:
+                ptexts = [(f"{g}|{s}", x) for g in gl for s, x in pers.get((book, g), [])]
+                al = align_sections(ptexts, t)
+                for k, (lab, pos, ok) in enumerate(al):
+                    end = al[k + 1][1] if k + 1 < len(al) else len(t)
+                    g, sec = lab.split("|")
+                    res.setdefault((book, g), []).append((sec, t[pos:end].strip(), ok))
+                continue
             p = pers.get((book, c))
             if not p:
                 res[(book, c)] = [("1", t, True)]
@@ -502,6 +523,48 @@ GROUPS = {
         (200, 205, "the-siege-of-barca", "The siege of Barca and the death of Pheretime",
          "The Persian siege and capture of Barca, the march to Euesperides and back, and the end of Pheretime."),
     ],
+    5: [
+        (1, 16, "megabazus-in-thrace-paeonians", "Megabazus in Thrace; the Paeonians",
+         "Megabazus subdues Perinthus and the Thracians; the customs of the Thracians, and the Paeonians carried off to Asia after Darius sees a Paeonian woman at Sardis."),
+        (17, 27, "alexander-and-the-persian-envoys", "Alexander of Macedon and the Persian envoys",
+         "The Persian envoys killed at the court of Amyntas by his son Alexander, Alexander at Olympia, the recall of Histiaeus to Susa, and the conquests of Otanes."),
+        (28, 38, "naxos-and-the-ionian-revolt", "The expedition to Naxos and the beginning of the Ionian revolt",
+         "The failed attack of Aristagoras and Megabates on Naxos, the message tattooed on a slave's head, and the revolt of Miletus and the Ionian cities."),
+        (39, 48, "cleomenes-and-dorieus", "Cleomenes and Dorieus",
+         "The birth of Cleomenes and his brothers, and the wanderings and death of Dorieus in Libya and Sicily."),
+        (49, 61, "aristagoras-at-sparta-royal-road", "Aristagoras at Sparta; the Royal Road; the Cadmean letters",
+         "Aristagoras shows Cleomenes his map and is sent away by the king's daughter Gorgo; the stations of the Royal Road to Susa; the Gephyraei and the letters brought to Greece by Cadmus."),
+        (62, 78, "the-freeing-of-athens", "The freeing of Athens; Cleisthenes; Athens against her neighbours",
+         "The Alcmaeonidae and Sparta drive out Hippias, Cleisthenes makes ten tribes, Cleomenes fails to restore Isagoras, and the Athenians defeat the Boeotians and the Chalcidians."),
+        (79, 96, "aegina-and-the-speech-of-socles", "Thebes and Aegina; the speech of Socles",
+         "The Thebans call on the Aeginetans, the old feud of Athens and Aegina, the Spartan plan to restore Hippias, and Socles of Corinth on the tyrants Cypselus and Periander."),
+        (97, 113, "the-burning-of-sardis-cyprus", "The burning of Sardis; the revolt of Cyprus",
+         "Aristagoras wins over the Athenians, the Ionians and Athenians burn Sardis, Darius vows revenge, and the Cypriots under Onesilus revolt and are defeated."),
+        (114, 126, "the-carians-and-the-end-of-aristagoras", "The Carians and the end of Aristagoras",
+         "The Persians retake Cyprus and the cities of the Hellespont, fight the Carians at the Marsyas, and Aristagoras leaves Miletus and dies in Thrace."),
+    ],
+    6: [
+        (1, 17, "histiaeus-and-the-battle-of-lade", "Histiaeus; the battle of Lade",
+         "Histiaeus flees from Sardis and turns pirate at Byzantium; the Ionian fleet gathers at Lade under Dionysius of Phocaea, the Samians desert, and the Ionians are defeated."),
+        (18, 33, "the-fall-of-miletus", "The fall of Miletus and the end of the Ionian revolt",
+         "Miletus is taken and its people carried off, Phrynichus is fined for his play, the Samians sail to Zancle, Histiaeus is captured and killed, and the Persians subdue the islands and the Hellespont."),
+        (34, 47, "miltiades-in-the-chersonese-mardonius", "Miltiades in the Chersonese; the expedition of Mardonius",
+         "How the elder Miltiades became lord of the Chersonese and how the younger Miltiades escaped to Athens; Mardonius' fleet wrecked off Athos; Thasos and its mines."),
+        (48, 60, "earth-and-water-the-spartan-kings", "Earth and water; the kings of Sparta",
+         "Darius demands earth and water, Aegina submits and Cleomenes acts against it; the double kingship of Sparta and the honours of its kings."),
+        (61, 72, "demaratus-and-leotychides", "Demaratus and Leotychides",
+         "The birth of Demaratus, his deposition through Cleomenes and the Delphic oracle, his mother's story, his flight to Darius, and the fate of Leotychides."),
+        (73, 84, "cleomenes-at-argos-and-his-death", "Cleomenes at Aegina and Argos; his madness and death",
+         "Cleomenes takes hostages from Aegina, burns the Argives in the sacred grove, goes mad and dies by his own hand, and the reasons given for his madness."),
+        (85, 94, "glaucus-athens-and-aegina", "Glaucus; Athens and Aegina",
+         "The Aeginetans demand their hostages, Leotychides tells the story of Glaucus who asked the oracle about a deposit, and the war of Athens and Aegina."),
+        (95, 110, "eretria-and-the-march-to-marathon", "Naxos, Delos and Eretria; before Marathon",
+         "Datis and Artaphrenes sail through the islands, spare Delos and take Eretria, land at Marathon, and the Athenians send Phidippides to Sparta and debate whether to fight."),
+        (111, 124, "the-battle-of-marathon", "The battle of Marathon",
+         "The battle of Marathon, the race back to Athens, the Spartans who came too late, and Herodotus' defence of the Alcmaeonidae against the charge of the shield signal."),
+        (125, 140, "agariste-paros-and-lemnos", "The wooing of Agariste; Miltiades at Paros and Lemnos",
+         "The wealth of the Alcmaeonidae, the suitors of Agariste at Sicyon and Hippocleides who danced away his marriage, and Miltiades' failure at Paros, his trial and death, and his capture of Lemnos."),
+    ],
 }
 
 BOOK_INTRO = {
@@ -509,6 +572,8 @@ BOOK_INTRO = {
     2: "Book 2 is Herodotus' account of Egypt, written as background to Cambyses' invasion: the land and the Nile, the customs and religion of the Egyptians, and the history of their kings as the priests told it, down to Amasis.",
     4: "Book 4 tells of Darius' expedition against the Scythians, with Herodotus' account of Scythia, its peoples, rivers and customs, and of the shape of the world, and of the Persian expedition against Barca, with the history of Cyrene and a description of the peoples of Libya.",
     3: "Book 3 tells of Cambyses' conquest of Egypt and his madness, Polycrates of Samos, the rising of the Magi and the seven Persians who overthrew them, the accession of Darius and his provinces, and the revolt and recapture of Babylon.",
+    5: "Book 5 tells of the Persian advance in Thrace and Macedonia, the outbreak of the Ionian revolt under Aristagoras of Miletus, his appeals to Sparta and Athens, with Herodotus' accounts of Sparta and of Athens after the tyrants, and the burning of Sardis and the first years of the revolt.",
+    6: "Book 6 tells of the end of the Ionian revolt at Lade and Miletus, the first Persian expeditions against Greece under Mardonius and under Datis and Artaphrenes, the quarrels of Sparta, Athens and Aegina, and the battle of Marathon.",
 }
 
 
@@ -686,7 +751,7 @@ def build(books, cache=None):
             # English: each section goes with the page part holding most of its Greek letters
             ens = []
             for c in chs:
-                for s, t, ok in eng[(book, c)]:
+                for s, t, ok in eng.get((book, c), []):
                     ens.append((c, s, t, ok))
             assign = []
             prevk = 0
