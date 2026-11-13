@@ -44,7 +44,18 @@ BOOKS = [  # key, display name, aliases used in ids/titles
     ("gen", "Genesis", ["gen", "genesis"]), ("exod", "Exodus", ["exod", "exodus"]), ("lev", "Leviticus", ["lev", "leviticus"]),
     ("num", "Numbers", ["num", "numbers"]), ("deut", "Deuteronomy", ["deut", "deuteronomy"]), ("josh", "Joshua", ["josh", "joshua"]),
     ("judg", "Judges", ["judg", "judges"]), ("ruth", "Ruth", ["ruth"]),
+    ("1sam", "1 Samuel (1 Kingdoms)", ["1sam", "1kingdoms"]), ("2sam", "2 Samuel (2 Kingdoms)", ["2sam", "2kingdoms"]),
+    ("1kgs", "1 Kings (3 Kingdoms)", ["1kgs", "3kingdoms"]), ("2kgs", "2 Kings (4 Kingdoms)", ["2kgs", "4kingdoms"]),
+    ("1chr", "1 Chronicles", ["1chr", "1chronicles"]), ("2chr", "2 Chronicles", ["2chr", "2chronicles"]),
+    ("ezra", "Ezra", ["ezra"]), ("neh", "Nehemiah", ["neh", "nehemiah"]),
+    ("ezek", "Ezekiel", ["ezek", "ezekiel"]), ("lam", "Lamentations", ["lam", "lamentations"]),
+    ("hos", "Hosea", ["hos", "hosea"]), ("joel", "Joel", ["joel"]), ("amos", "Amos", ["amos"]),
+    ("obad", "Obadiah", ["obad", "obadiah"]), ("jonah", "Jonah", ["jonah"]), ("mic", "Micah", ["mic", "micah"]),
+    ("nah", "Nahum", ["nah", "nahum"]), ("hab", "Habakkuk", ["hab", "habakkuk"]), ("zeph", "Zephaniah", ["zeph", "zephaniah"]),
+    ("hag", "Haggai", ["hag", "haggai"]), ("zech", "Zechariah", ["zech", "zechariah"]), ("mal", "Malachi", ["mal", "malachi"]),
 ]
+# Jeremiah (different chapter order in the Greek), Daniel and Esther (Greek additions) and Psalms
+# (different numbering) are left out: comparing them by chapter and verse number would mislead.
 ALIAS = {a: k for k, _, al in BOOKS for a in al}
 NAME = {k: n for k, n, _ in BOOKS}
 ORDER = {k: i for i, (k, _, _) in enumerate(BOOKS)}
@@ -112,7 +123,7 @@ def main():
             bc = book_chapter_of(tid, d.get("title", ""))
             if not bc:
                 continue
-            if prefix == "verified-lxx-alexandrinus-" and "Numbering:" in d.get("introduction", ""):
+            if prefix in ("verified-lxx-alexandrinus-", "verified-sinaiticus-") and "Numbering:" in d.get("introduction", ""):
                 continue  # verse numbers differ from the Hebrew; a verse-number table would mislead
             book, ch0 = bc
             lang[wname] = "hbo" if prefix in ("verified-leningrad-", "verified-1qisaa-") else "grc"
