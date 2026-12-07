@@ -502,14 +502,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_papyrus_prisse_kagemni,\n' +
-            '  author = {Papyrus Prisse, Thebes (12th Dynasty, c. 1850 BCE)},\n' +
-            '  title = {The Instruction for Kagemni (Papyrus Prisse, pages 1-2)},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-papyrus-prisse-kagemni},\n' +
-            '  note = {Original-language text: Thesaurus Linguae Aegyptiae, ed. Peter Dils (2018 data, AED-TEI). English translation: Battiscombe G. Gunn (1906). Source: Papyrus Prisse, BnF Egyptien 183 (photographs by Zunkir, Wikimedia Commons, CC BY-SA 4.0) + TLA transliteration (ed. P. Dils, CC BY-SA 4.0) + English of Battiscombe Gunn (1906, public domain)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_papyrus_prisse_kagemni,\n  author = {Papyrus Prisse, Thebes (12th Dynasty, c. 1850 BCE)},\n  title = {The Instruction for Kagemni (Papyrus Prisse, pages 1-2)},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-papyrus-prisse-kagemni},\n  note = {Original-language text: Thesaurus Linguae Aegyptiae, ed. Peter Dils (2018 data, AED-TEI). English translation: Battiscombe G. Gunn (1906). Source: Papyrus Prisse, BnF Egyptien 183 (photographs by Zunkir, Wikimedia Commons, CC BY-SA 4.0) + TLA transliteration (ed. P. Dils, CC BY-SA 4.0) + English of Battiscombe Gunn (1906, public domain)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

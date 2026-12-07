@@ -223,14 +223,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_ketef_hinnom_kh2,\n' +
-            '  author = {Burial cave at Ketef Hinnom, Jerusalem (about 600 BCE)},\n' +
-            '  title = {Ketef Hinnom silver amulet KH2 (the priestly blessing), Israel Museum},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-ketef-hinnom-kh2},\n' +
-            '  note = {Original-language text: Wikipedia, 'Ketef Hinnom scrolls' (text and transliteration of KH2). English translation: Wikipedia contributors. Source: Ketef Hinnom amulet KH2, Israel Museum: photograph via Wikimedia Commons + text, transliteration and English from English Wikipedia (CC BY-SA 4.0)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_ketef_hinnom_kh2,\n  author = {Burial cave at Ketef Hinnom, Jerusalem (about 600 BCE)},\n  title = {Ketef Hinnom silver amulet KH2 (the priestly blessing), Israel Museum},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-ketef-hinnom-kh2},\n  note = {Original-language text: Wikipedia, \u0027Ketef Hinnom scrolls\u0027 (text and transliteration of KH2). English translation: Wikipedia contributors. Source: Ketef Hinnom amulet KH2, Israel Museum: photograph via Wikimedia Commons + text, transliteration and English from English Wikipedia (CC BY-SA 4.0)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

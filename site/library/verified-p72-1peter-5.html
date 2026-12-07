@@ -321,14 +321,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_p72_1peter_5,\n' +
-            '  author = {Papyrus P72, Egypt (3rd/4th century AD)},\n' +
-            '  title = {P72 (Papyrus Bodmer VIII): 1 Peter 5:2-14 (pages 20-22)},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-p72-1peter-5},\n' +
-            '  note = {Original-language text: INTF NTVMR diplomatic transcription (CC BY 4.0). English translation: King James Version (1611). Source: Papyrus Bodmer VIII (Vatican Library): photographs from DigiVatLib; Greek from the INTF NTVMR transcription of P72; English from the King James Version}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_p72_1peter_5,\n  author = {Papyrus P72, Egypt (3rd/4th century AD)},\n  title = {P72 (Papyrus Bodmer VIII): 1 Peter 5:2-14 (pages 20-22)},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-p72-1peter-5},\n  note = {Original-language text: INTF NTVMR diplomatic transcription (CC BY 4.0). English translation: King James Version (1611). Source: Papyrus Bodmer VIII (Vatican Library): photographs from DigiVatLib; Greek from the INTF NTVMR transcription of P72; English from the King James Version}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

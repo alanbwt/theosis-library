@@ -496,14 +496,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_black_obelisk_epigraphs,\n' +
-            '  author = {Shalmaneser III, king of Assyria (858-824 BCE)},\n' +
-            '  title = {Black Obelisk of Shalmaneser III: the five epigraphs (Jehu's tribute), BM 118885},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-black-obelisk-epigraphs},\n' +
-            '  note = {Original-language text: A. K. Grayson, RIMA 3 (1996), A.0.102.87-91, via ORACC RIAo. English translation: A. K. Grayson / ORACC RIAo. Source: British Museum BM 118885, photographs on Wikimedia Commons (CC BY-SA 4.0) + ORACC RIAo text and translation (CC BY-SA 3.0)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_black_obelisk_epigraphs,\n  author = {Shalmaneser III, king of Assyria (858-824 BCE)},\n  title = {Black Obelisk of Shalmaneser III: the five epigraphs (Jehu\u0027s tribute), BM 118885},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-black-obelisk-epigraphs},\n  note = {Original-language text: A. K. Grayson, RIMA 3 (1996), A.0.102.87-91, via ORACC RIAo. English translation: A. K. Grayson / ORACC RIAo. Source: British Museum BM 118885, photographs on Wikimedia Commons (CC BY-SA 4.0) + ORACC RIAo text and translation (CC BY-SA 3.0)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

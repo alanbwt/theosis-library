@@ -232,14 +232,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_atlantis_pliny_natural_history_2_205,\n' +
-            '  author = {Greek and Latin writers after Plato, 5th c. BCE - 3rd c. AD (medieval manuscripts)},\n' +
-            '  title = {Pliny the Elder, Natural History 2.205: lands taken by the sea, 'if we believe Plato' in the Atlantic},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-atlantis-pliny-natural-history-2-205},\n' +
-            '  note = {Original-language text: Perseus editions named per passage. English translation: John Bostock and H. T. Riley (1855). Source: Leiden, UB, VLF 4 (Pliny A, 8th c.) fol. 4v-5r + Mayhoff's Latin (Perseus) + Bostock and Riley's English (1855, Perseus)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_atlantis_pliny_natural_history_2_205,\n  author = {Greek and Latin writers after Plato, 5th c. BCE - 3rd c. AD (medieval manuscripts)},\n  title = {Pliny the Elder, Natural History 2.205: lands taken by the sea, \u0027if we believe Plato\u0027 in the Atlantic},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-atlantis-pliny-natural-history-2-205},\n  note = {Original-language text: Perseus editions named per passage. English translation: John Bostock and H. T. Riley (1855). Source: Leiden, UB, VLF 4 (Pliny A, 8th c.) fol. 4v-5r + Mayhoff\u0027s Latin (Perseus) + Bostock and Riley\u0027s English (1855, Perseus)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

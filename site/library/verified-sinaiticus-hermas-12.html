@@ -210,14 +210,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_sinaiticus_hermas_12,\n' +
-            '  author = {Codex Sinaiticus (4th c.) — biblical authors},\n' +
-            '  title = {Shepherd of Hermas, Chapter 12},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-sinaiticus-hermas-12},\n' +
-            '  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: J. B. Lightfoot, The Apostolic Fathers (1891). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + J. B. Lightfoot, The Apostolic Fathers (1891)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_sinaiticus_hermas_12,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Shepherd of Hermas, Chapter 12},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-hermas-12},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: J. B. Lightfoot, The Apostolic Fathers (1891). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + J. B. Lightfoot, The Apostolic Fathers (1891)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

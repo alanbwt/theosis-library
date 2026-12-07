@@ -3129,14 +3129,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_inanas_descent_ob,\n' +
-            '  author = {Sumerian scribes (Old Babylonian copies)},\n' +
-            '  title = {Inana's Descent to the Netherworld},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-inanas-descent-ob},\n' +
-            '  note = {Original-language text: CDLI transliterations of the tablets; ETCSL 1.4.1 composite. English translation: ETCSL (Black, Cunningham, Flückiger-Hawker, Robson, Taylor, Zólyomi). Source: CDLI photographs and transliterations of Old Babylonian tablets (Nippur, Ur and others) + ETCSL 1.4.1 English translation (CC BY-NC-SA 3.0)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_inanas_descent_ob,\n  author = {Sumerian scribes (Old Babylonian copies)},\n  title = {Inana\u0027s Descent to the Netherworld},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-inanas-descent-ob},\n  note = {Original-language text: CDLI transliterations of the tablets; ETCSL 1.4.1 composite. English translation: ETCSL (Black, Cunningham, Flückiger-Hawker, Robson, Taylor, Zólyomi). Source: CDLI photographs and transliterations of Old Babylonian tablets (Nippur, Ur and others) + ETCSL 1.4.1 English translation (CC BY-NC-SA 3.0)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

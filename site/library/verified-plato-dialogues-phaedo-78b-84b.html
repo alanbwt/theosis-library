@@ -1596,14 +1596,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_plato_dialogues_phaedo_78b_84b,\n' +
-            '  author = {Plato (c. 428-348 BCE); Clarke Plato manuscript of 895 AD},\n' +
-            '  title = {Plato, Phaedo 78b-84b: the soul's kinship with the divine},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-plato-dialogues-phaedo-78b-84b},\n' +
-            '  note = {Original-language text: Burnet, Platonis Opera (1900-1907), via Perseus. English translation: H. N. Fowler (1914). Source: Oxford, Bodleian Library, MS. E. D. Clarke 39 fol. 37r-40v (Bodleian Libraries, University of Oxford, Digital Bodleian (IIIF)) + Burnet Greek (Perseus) + H. N. Fowler (1914) English (Perseus)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_plato_dialogues_phaedo_78b_84b,\n  author = {Plato (c. 428-348 BCE); Clarke Plato manuscript of 895 AD},\n  title = {Plato, Phaedo 78b-84b: the soul\u0027s kinship with the divine},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-plato-dialogues-phaedo-78b-84b},\n  note = {Original-language text: Burnet, Platonis Opera (1900-1907), via Perseus. English translation: H. N. Fowler (1914). Source: Oxford, Bodleian Library, MS. E. D. Clarke 39 fol. 37r-40v (Bodleian Libraries, University of Oxford, Digital Bodleian (IIIF)) + Burnet Greek (Perseus) + H. N. Fowler (1914) English (Perseus)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

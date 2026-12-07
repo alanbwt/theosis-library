@@ -215,14 +215,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_siloam_inscription_istanbul_2195,\n' +
-            '  author = {Hezekiah's tunnel, Jerusalem (late 8th century BCE)},\n' +
-            '  title = {Siloam inscription (Hezekiah's tunnel), Istanbul 2195 T},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-siloam-inscription-istanbul-2195},\n' +
-            '  note = {Original-language text: S. R. Driver, Notes on the Hebrew Text ... of Samuel, 2nd ed. (1913), p. ix. English translation: S. R. Driver (1913). Source: Istanbul Archaeology Museums 2195 T, photographs on Wikimedia Commons (CC0) + S. R. Driver's 1913 text and translation (public domain)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_siloam_inscription_istanbul_2195,\n  author = {Hezekiah\u0027s tunnel, Jerusalem (late 8th century BCE)},\n  title = {Siloam inscription (Hezekiah\u0027s tunnel), Istanbul 2195 T},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-siloam-inscription-istanbul-2195},\n  note = {Original-language text: S. R. Driver, Notes on the Hebrew Text ... of Samuel, 2nd ed. (1913), p. ix. English translation: S. R. Driver (1913). Source: Istanbul Archaeology Museums 2195 T, photographs on Wikimedia Commons (CC0) + S. R. Driver\u0027s 1913 text and translation (public domain)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

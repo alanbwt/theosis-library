@@ -231,14 +231,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_hyperborea_strabo_15_1_57,\n' +
-            '  author = {Greek and Latin writers, 5th c. BCE - 2nd c. AD (medieval manuscripts)},\n' +
-            '  title = {Strabo, Geography 15.1.57: Megasthenes' marvels and the thousand-year Hyperboreans},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-hyperborea-strabo-15-1-57},\n' +
-            '  note = {Original-language text: Perseus editions named per passage. English translation: H. C. Hamilton and W. Falconer (1854-1857). Source: Paris, BnF, grec 1393 (Strabo C) fol. 207v via Gallica (BnF) + Meineke's Greek (Perseus) + Hamilton and Falconer's English (1854-1857, Perseus)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_hyperborea_strabo_15_1_57,\n  author = {Greek and Latin writers, 5th c. BCE - 2nd c. AD (medieval manuscripts)},\n  title = {Strabo, Geography 15.1.57: Megasthenes\u0027 marvels and the thousand-year Hyperboreans},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-hyperborea-strabo-15-1-57},\n  note = {Original-language text: Perseus editions named per passage. English translation: H. C. Hamilton and W. Falconer (1854-1857). Source: Paris, BnF, grec 1393 (Strabo C) fol. 207v via Gallica (BnF) + Meineke\u0027s Greek (Perseus) + Hamilton and Falconer\u0027s English (1854-1857, Perseus)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

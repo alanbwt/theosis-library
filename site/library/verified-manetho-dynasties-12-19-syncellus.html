@@ -1088,14 +1088,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_manetho_dynasties_12_19_syncellus,\n' +
-            '  author = {Manetho of Sebennytus (c. 280 BCE), quoted by Josephus and Syncellus},\n' +
-            '  title = {Manetho's Dynasties XII-XIX (Book II): Sesostris, the Shepherd Kings, the Exodus and the Fall of Troy, in Africanus and Eusebius (George Syncellus)},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-manetho-dynasties-12-19-syncellus},\n' +
-            '  note = {Original-language text: Niese 1889 (Josephus, via Perseus). English translation: W. G. Waddell (1940). Source: Paris gr. 1764 (11th c.), fols. 4v-5v and 9r-10v, via Gallica IIIF + Müller FHG II Greek (DFHG, checked against the print) + Waddell English (Loeb 1940, public domain)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_manetho_dynasties_12_19_syncellus,\n  author = {Manetho of Sebennytus (c. 280 BCE), quoted by Josephus and Syncellus},\n  title = {Manetho\u0027s Dynasties XII-XIX (Book II): Sesostris, the Shepherd Kings, the Exodus and the Fall of Troy, in Africanus and Eusebius (George Syncellus)},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-manetho-dynasties-12-19-syncellus},\n  note = {Original-language text: Niese 1889 (Josephus, via Perseus). English translation: W. G. Waddell (1940). Source: Paris gr. 1764 (11th c.), fols. 4v-5v and 9r-10v, via Gallica IIIF + Müller FHG II Greek (DFHG, checked against the print) + Waddell English (Loeb 1940, public domain)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

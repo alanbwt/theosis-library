@@ -308,14 +308,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_josephus_antiquities_18_63,\n' +
-            '  author = {Flavius Josephus (c. 93/94 AD; Vatican manuscripts 10th-14th c.)},\n' +
-            '  title = {Josephus, Jewish Antiquities 18.63-64 (Testimonium Flavianum)},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-josephus-antiquities-18-63},\n' +
-            '  note = {Original-language text: Niese, Flavii Iosephi opera (1885-1890), via Perseus. English translation: William Whiston (1737). Source: Vatican Library manuscripts Vat. gr. 148, 342, 984 via DigiVatLib IIIF + folio identifications from T. C. Schmidt (OUP 2025) + Niese Greek (Perseus) + Whiston English (Perseus)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_josephus_antiquities_18_63,\n  author = {Flavius Josephus (c. 93/94 AD; Vatican manuscripts 10th-14th c.)},\n  title = {Josephus, Jewish Antiquities 18.63-64 (Testimonium Flavianum)},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-josephus-antiquities-18-63},\n  note = {Original-language text: Niese, Flavii Iosephi opera (1885-1890), via Perseus. English translation: William Whiston (1737). Source: Vatican Library manuscripts Vat. gr. 148, 342, 984 via DigiVatLib IIIF + folio identifications from T. C. Schmidt (OUP 2025) + Niese Greek (Perseus) + Whiston English (Perseus)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

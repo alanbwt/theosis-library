@@ -271,14 +271,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_philo_confusion_of_tongues_146_147,\n' +
-            '  author = {Philo of Alexandria (c. 20 BCE-c. 50 AD); Vatican manuscript Pal. gr. 248},\n' +
-            '  title = {Philo of Alexandria, On the Confusion of Tongues 146-147: the Logos, God's firstborn and image},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-philo-confusion-of-tongues-146-147},\n' +
-            '  note = {Original-language text: Cohn-Wendland, Philonis Alexandrini opera (1896-1898), via First1KGreek. English translation: C. D. Yonge (1854). Source: Vatican City, Biblioteca Apostolica Vaticana, Pal. gr. 248 fol. 205r (Biblioteca Apostolica Vaticana, DigiVatLib (IIIF)) + Cohn-Wendland Greek (First1KGreek) + C. D. Yonge English (1854, First1KGreek)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_philo_confusion_of_tongues_146_147,\n  author = {Philo of Alexandria (c. 20 BCE-c. 50 AD); Vatican manuscript Pal. gr. 248},\n  title = {Philo of Alexandria, On the Confusion of Tongues 146-147: the Logos, God\u0027s firstborn and image},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-philo-confusion-of-tongues-146-147},\n  note = {Original-language text: Cohn-Wendland, Philonis Alexandrini opera (1896-1898), via First1KGreek. English translation: C. D. Yonge (1854). Source: Vatican City, Biblioteca Apostolica Vaticana, Pal. gr. 248 fol. 205r (Biblioteca Apostolica Vaticana, DigiVatLib (IIIF)) + Cohn-Wendland Greek (First1KGreek) + C. D. Yonge English (1854, First1KGreek)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

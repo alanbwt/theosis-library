@@ -247,15 +247,18 @@
           <button class="export-btn" onclick="window.print()">Print</button>
         </div>
         <script>
+        {%- set bib -%}
+@misc{theosis_{{ slug | replace("-", "_") }},
+  author = { {{- author_name -}} },
+  title = { {{- title -}} },
+  year = { {{- pub_year -}} },
+  publisher = {Theosis Library},
+  url = {https://theosislibrary.com/library/{{ slug }}},
+  note = {Original-language text: {{ critical_edition }}. English translation: {{ translator_name }}. Source: {{ source }}}
+}
+        {%- endset %}
         function copyBibtex() {
-          var bib = '@misc{theosis_{{ slug | replace("-", "_") }},\n' +
-            '  author = { {{- author_name -}} },\n' +
-            '  title = { {{- title -}} },\n' +
-            '  year = { {{- pub_year -}} },\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/{{ slug }}},\n' +
-            '  note = {Original-language text: {{ critical_edition }}. English translation: {{ translator_name }}. Source: {{ source }}}\n' +
-            '}';
+          var bib = {{ bib | tojson }};
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

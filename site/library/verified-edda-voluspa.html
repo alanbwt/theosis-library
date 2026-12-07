@@ -456,14 +456,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_edda_voluspa,\n' +
-            '  author = {Anonymous (Codex Regius, c. 1270)},\n' +
-            '  title = {Völuspá},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-edda-voluspa},\n' +
-            '  note = {Original-language text: Diplomatic text of Codex Regius, Wimmer and Finnur Jónsson 1891; normalized text (Guðni Jónsson) for comparison. English translation: Benjamin Thorpe (1866). Source: Codex Regius (GKS 2365 4to) page images via handrit.is + Wimmer and Jónsson's 1891 diplomatic text + Guðni Jónsson's normalized Old Norse via heimskringla.no + Thorpe (1866) English}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_edda_voluspa,\n  author = {Anonymous (Codex Regius, c. 1270)},\n  title = {Völuspá},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-edda-voluspa},\n  note = {Original-language text: Diplomatic text of Codex Regius, Wimmer and Finnur Jónsson 1891; normalized text (Guðni Jónsson) for comparison. English translation: Benjamin Thorpe (1866). Source: Codex Regius (GKS 2365 4to) page images via handrit.is + Wimmer and Jónsson\u0027s 1891 diplomatic text + Guðni Jónsson\u0027s normalized Old Norse via heimskringla.no + Thorpe (1866) English}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

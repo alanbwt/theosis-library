@@ -439,14 +439,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_aristotle_metaphysics_lambda_6_10,\n' +
-            '  author = {Aristotle (384-322 BCE); Paris manuscript of the 10th century},\n' +
-            '  title = {Aristotle, Metaphysics 12.6-10 (Lambda): the unmoved mover and the life of god},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-aristotle-metaphysics-lambda-6-10},\n' +
-            '  note = {Original-language text: Ross, Aristotle's Metaphysics (1924), via Perseus. English translation: W. D. Ross (1928). Source: Paris gr. 1853 fol. 293r-296v (Gallica, 10th c.) + Ross Greek (Perseus) + W. D. Ross English (1928, MIT Internet Classics Archive)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_aristotle_metaphysics_lambda_6_10,\n  author = {Aristotle (384-322 BCE); Paris manuscript of the 10th century},\n  title = {Aristotle, Metaphysics 12.6-10 (Lambda): the unmoved mover and the life of god},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-aristotle-metaphysics-lambda-6-10},\n  note = {Original-language text: Ross, Aristotle\u0027s Metaphysics (1924), via Perseus. English translation: W. D. Ross (1928). Source: Paris gr. 1853 fol. 293r-296v (Gallica, 10th c.) + Ross Greek (Perseus) + W. D. Ross English (1928, MIT Internet Classics Archive)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

@@ -727,14 +727,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_ignatius_philadelphians,\n' +
-            '  author = {Ignatius of Antioch (c. 110 AD); Laur. Plut. 57.7 and Paris gr. 1451 (11th c.)},\n' +
-            '  title = {Ignatius of Antioch, To the Philadelphians (Laur. Plut. 57.7)},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-ignatius-philadelphians},\n' +
-            '  note = {Original-language text: Kirsopp Lake, The Apostolic Fathers I (1912), via First1KGreek. English translation: J. B. Lightfoot (1891). Source: Laur. Plut. 57.7 (BML IIIF) + Lake 1912 Greek (First1KGreek, CC BY-SA 4.0) + Lightfoot 1891 English (public domain)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_ignatius_philadelphians,\n  author = {Ignatius of Antioch (c. 110 AD); Laur. Plut. 57.7 and Paris gr. 1451 (11th c.)},\n  title = {Ignatius of Antioch, To the Philadelphians (Laur. Plut. 57.7)},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-ignatius-philadelphians},\n  note = {Original-language text: Kirsopp Lake, The Apostolic Fathers I (1912), via First1KGreek. English translation: J. B. Lightfoot (1891). Source: Laur. Plut. 57.7 (BML IIIF) + Lake 1912 Greek (First1KGreek, CC BY-SA 4.0) + Lightfoot 1891 English (public domain)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

@@ -219,14 +219,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_gezer_calendar_istanbul_2089,\n' +
-            '  author = {Gezer (about 10th century BCE)},\n' +
-            '  title = {Gezer calendar, Istanbul 2089 T},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-gezer-calendar-istanbul-2089},\n' +
-            '  note = {Original-language text: M. Lidzbarski's reading, in S. R. Driver, Notes on the Hebrew Text ... of Samuel, 2nd ed. (1913), p. vii. English translation: S. R. Driver (1913). Source: Gezer tablet, Istanbul 2089 T: Driver 1913 Plate I (public domain) and a Commons photograph (CC BY-SA 4.0) + Driver's 1913 text and translation (public domain)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_gezer_calendar_istanbul_2089,\n  author = {Gezer (about 10th century BCE)},\n  title = {Gezer calendar, Istanbul 2089 T},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-gezer-calendar-istanbul-2089},\n  note = {Original-language text: M. Lidzbarski\u0027s reading, in S. R. Driver, Notes on the Hebrew Text ... of Samuel, 2nd ed. (1913), p. vii. English translation: S. R. Driver (1913). Source: Gezer tablet, Istanbul 2089 T: Driver 1913 Plate I (public domain) and a Commons photograph (CC BY-SA 4.0) + Driver\u0027s 1913 text and translation (public domain)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

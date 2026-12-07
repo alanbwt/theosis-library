@@ -227,14 +227,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_atlantis_strabo_2_3_6,\n' +
-            '  author = {Greek and Latin writers after Plato, 5th c. BCE - 3rd c. AD (medieval manuscripts)},\n' +
-            '  title = {Strabo, Geography 2.3.6: Posidonius on Plato's Atlantis},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-atlantis-strabo-2-3-6},\n' +
-            '  note = {Original-language text: Perseus editions named per passage. English translation: H. C. Hamilton and W. Falconer (1854-1857). Source: Paris, BnF, grec 1397 (Strabo A) fol. 58r via Gallica (BnF) + Meineke's Greek (Perseus) + Hamilton and Falconer's English (1854-1857, Perseus)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_atlantis_strabo_2_3_6,\n  author = {Greek and Latin writers after Plato, 5th c. BCE - 3rd c. AD (medieval manuscripts)},\n  title = {Strabo, Geography 2.3.6: Posidonius on Plato\u0027s Atlantis},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-atlantis-strabo-2-3-6},\n  note = {Original-language text: Perseus editions named per passage. English translation: H. C. Hamilton and W. Falconer (1854-1857). Source: Paris, BnF, grec 1397 (Strabo A) fol. 58r via Gallica (BnF) + Meineke\u0027s Greek (Perseus) + Hamilton and Falconer\u0027s English (1854-1857, Perseus)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

@@ -1136,14 +1136,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_clement_2_clement,\n' +
-            '  author = {Clement of Rome (c. 96 AD) and an anonymous 2nd-century preacher; Codex Alexandrinus (5th c.)},\n' +
-            '  title = {2 Clement (an early Christian sermon), on Codex Alexandrinus},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-clement-2-clement},\n' +
-            '  note = {Original-language text: Kirsopp Lake, The Apostolic Fathers I (1912), via First1KGreek. English translation: J. B. Lightfoot (1891). Source: Codex Alexandrinus (1909 BM facsimile, archive.org) + Codex Hierosolymitanus 54 (LoC microfilm) + Lake 1912 Greek (First1KGreek, CC BY-SA 4.0) + Lightfoot 1891 English (public domain)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_clement_2_clement,\n  author = {Clement of Rome (c. 96 AD) and an anonymous 2nd-century preacher; Codex Alexandrinus (5th c.)},\n  title = {2 Clement (an early Christian sermon), on Codex Alexandrinus},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-clement-2-clement},\n  note = {Original-language text: Kirsopp Lake, The Apostolic Fathers I (1912), via First1KGreek. English translation: J. B. Lightfoot (1891). Source: Codex Alexandrinus (1909 BM facsimile, archive.org) + Codex Hierosolymitanus 54 (LoC microfilm) + Lake 1912 Greek (First1KGreek, CC BY-SA 4.0) + Lightfoot 1891 English (public domain)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

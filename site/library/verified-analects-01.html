@@ -474,14 +474,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_analects_01,\n' +
-            '  author = {Confucius and his disciples (manuscript attributed to Kiyohara Yoshieda, c. 1300)},\n' +
-            '  title = {Analects, Book 1: Xue er 學而 (Kamakura-period manuscript)},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-analects-01},\n' +
-            '  note = {Original-language text: Received text (Wikisource) in Legge's chapter and paragraph division. English translation: James Legge (1861/1893). Source: Kyoto University Library RB00007936 (Analects manuscript attributed to Kiyohara Yoshieda, c. 1300) + Wikisource received text + James Legge's English (Project Gutenberg)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_analects_01,\n  author = {Confucius and his disciples (manuscript attributed to Kiyohara Yoshieda, c. 1300)},\n  title = {Analects, Book 1: Xue er 學而 (Kamakura-period manuscript)},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-analects-01},\n  note = {Original-language text: Received text (Wikisource) in Legge\u0027s chapter and paragraph division. English translation: James Legge (1861/1893). Source: Kyoto University Library RB00007936 (Analects manuscript attributed to Kiyohara Yoshieda, c. 1300) + Wikisource received text + James Legge\u0027s English (Project Gutenberg)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

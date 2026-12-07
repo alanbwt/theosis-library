@@ -321,14 +321,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_p75_john_7,\n' +
-            '  author = {Papyrus P75, Egypt (c. 175-225 AD)},\n' +
-            '  title = {P75 (Papyrus Hanna 1): John 7:17-8:22 (fols. 53v-54v)},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-p75-john-7},\n' +
-            '  note = {Original-language text: INTF NTVMR diplomatic transcription (CC BY 4.0). English translation: King James Version (1611). Source: Papyrus Hanna 1 (Mater Verbi), Vatican Library: photographs from DigiVatLib; Greek from the INTF NTVMR transcription of P75; English from the King James Version}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_p75_john_7,\n  author = {Papyrus P75, Egypt (c. 175-225 AD)},\n  title = {P75 (Papyrus Hanna 1): John 7:17-8:22 (fols. 53v-54v)},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-p75-john-7},\n  note = {Original-language text: INTF NTVMR diplomatic transcription (CC BY 4.0). English translation: King James Version (1611). Source: Papyrus Hanna 1 (Mater Verbi), Vatican Library: photographs from DigiVatLib; Greek from the INTF NTVMR transcription of P75; English from the King James Version}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

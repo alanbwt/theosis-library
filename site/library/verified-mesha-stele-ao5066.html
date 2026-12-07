@@ -552,14 +552,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_mesha_stele_ao5066,\n' +
-            '  author = {Mesha, king of Moab (c. 840 BCE)},\n' +
-            '  title = {Mesha Stele (Moabite Stone), Louvre AO 5066},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-mesha-stele-ao5066},\n' +
-            '  note = {Original-language text: H. F. B. Compston, The Inscription on the Stele of Mesa (1919). English translation: H. F. B. Compston (1919). Source: Louvre AO 5066 photograph (Wikimedia Commons, CC BY-SA 4.0) + H. F. B. Compston's 1919 text and translation (public domain)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_mesha_stele_ao5066,\n  author = {Mesha, king of Moab (c. 840 BCE)},\n  title = {Mesha Stele (Moabite Stone), Louvre AO 5066},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-mesha-stele-ao5066},\n  note = {Original-language text: H. F. B. Compston, The Inscription on the Stele of Mesa (1919). English translation: H. F. B. Compston (1919). Source: Louvre AO 5066 photograph (Wikimedia Commons, CC BY-SA 4.0) + H. F. B. Compston\u0027s 1919 text and translation (public domain)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

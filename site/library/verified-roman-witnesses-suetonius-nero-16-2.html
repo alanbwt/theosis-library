@@ -223,14 +223,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_roman_witnesses_suetonius_nero_16_2,\n' +
-            '  author = {Tacitus and Suetonius (early 2nd c. AD; 11th-century manuscripts)},\n' +
-            '  title = {Suetonius, Nero 16.2: 'punishment was inflicted on the Christians'},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-roman-witnesses-suetonius-nero-16-2},\n' +
-            '  note = {Original-language text: Fisher 1906 (Tacitus) and Ihm 1908 (Suetonius), via Perseus. English translation: J. C. Rolfe (1914). Source: Wolfenbuettel, HAB, Cod. Guelf. 268 Gud. lat., fol. 121r (Wolfenbuetteler Digitale Bibliothek) + Ihm's Latin (Perseus) + Rolfe's English (LacusCurtius)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_roman_witnesses_suetonius_nero_16_2,\n  author = {Tacitus and Suetonius (early 2nd c. AD; 11th-century manuscripts)},\n  title = {Suetonius, Nero 16.2: \u0027punishment was inflicted on the Christians\u0027},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-roman-witnesses-suetonius-nero-16-2},\n  note = {Original-language text: Fisher 1906 (Tacitus) and Ihm 1908 (Suetonius), via Perseus. English translation: J. C. Rolfe (1914). Source: Wolfenbuettel, HAB, Cod. Guelf. 268 Gud. lat., fol. 121r (Wolfenbuetteler Digitale Bibliothek) + Ihm\u0027s Latin (Perseus) + Rolfe\u0027s English (LacusCurtius)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

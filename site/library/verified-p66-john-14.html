@@ -453,14 +453,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_p66_john_14,\n' +
-            '  author = {Papyrus P66, Egypt (c. 200 AD)},\n' +
-            '  title = {P66 (Papyrus Bodmer II): John 14:3-30 (pages 104-109)},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-p66-john-14},\n' +
-            '  note = {Original-language text: INTF NTVMR diplomatic transcription (CC BY 4.0). English translation: King James Version (1611). Source: Papyrus Bodmer II (P66), Fondation Martin Bodmer: images from the Bodmer Lab, University of Geneva; Greek from the INTF NTVMR transcription of P66; English from the King James Version}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_p66_john_14,\n  author = {Papyrus P66, Egypt (c. 200 AD)},\n  title = {P66 (Papyrus Bodmer II): John 14:3-30 (pages 104-109)},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-p66-john-14},\n  note = {Original-language text: INTF NTVMR diplomatic transcription (CC BY 4.0). English translation: King James Version (1611). Source: Papyrus Bodmer II (P66), Fondation Martin Bodmer: images from the Bodmer Lab, University of Geneva; Greek from the INTF NTVMR transcription of P66; English from the King James Version}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

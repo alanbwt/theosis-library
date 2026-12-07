@@ -753,14 +753,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_anzu_sb_tablet_ii,\n' +
-            '  author = {Anonymous Babylonian poet (early 2nd millennium BCE)},\n' +
-            '  title = {Anzu, Standard Babylonian Tablet II: Ninurta goes to war},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-anzu-sb-tablet-ii},\n' +
-            '  note = {Original-language text: electronic Babylonian Library, Anzu, manuscript transliterations. English translation: B. R. Foster (eBL edition). Source: Yale Peabody Museum and British Museum tablet photographs + eBL manuscript transliterations (eBL corpus edition L I.10, Anzu, SB II) + English of the eBL edition (B. R. Foster (eBL edition))}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_anzu_sb_tablet_ii,\n  author = {Anonymous Babylonian poet (early 2nd millennium BCE)},\n  title = {Anzu, Standard Babylonian Tablet II: Ninurta goes to war},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-anzu-sb-tablet-ii},\n  note = {Original-language text: electronic Babylonian Library, Anzu, manuscript transliterations. English translation: B. R. Foster (eBL edition). Source: Yale Peabody Museum and British Museum tablet photographs + eBL manuscript transliterations (eBL corpus edition L I.10, Anzu, SB II) + English of the eBL edition (B. R. Foster (eBL edition))}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

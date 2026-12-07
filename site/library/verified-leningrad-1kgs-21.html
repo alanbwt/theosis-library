@@ -360,14 +360,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_leningrad_1kgs_21,\n' +
-            '  author = {Leningrad Codex, Firkovich B19a (1008 AD, National Library of Russia)},\n' +
-            '  title = {1 Kings, Chapter 21 (Leningrad Codex)},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-leningrad-1kgs-21},\n' +
-            '  note = {Original-language text: Unicode/XML Leningrad Codex (tanach.us), transcription of this manuscript. English translation: King James Version (1611). Source: Leningrad Codex folios (Internet Archive, WSRP photographs) + tanach.us LC folio index + UXLC Hebrew + KJV}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_leningrad_1kgs_21,\n  author = {Leningrad Codex, Firkovich B19a (1008 AD, National Library of Russia)},\n  title = {1 Kings, Chapter 21 (Leningrad Codex)},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-leningrad-1kgs-21},\n  note = {Original-language text: Unicode/XML Leningrad Codex (tanach.us), transcription of this manuscript. English translation: King James Version (1611). Source: Leningrad Codex folios (Internet Archive, WSRP photographs) + tanach.us LC folio index + UXLC Hebrew + KJV}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

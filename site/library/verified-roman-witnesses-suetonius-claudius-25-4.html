@@ -236,14 +236,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_roman_witnesses_suetonius_claudius_25_4,\n' +
-            '  author = {Tacitus and Suetonius (early 2nd c. AD; 11th-century manuscripts)},\n' +
-            '  title = {Suetonius, Claudius 25.4: the Jews expelled from Rome 'at the instigation of Chrestus'},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-roman-witnesses-suetonius-claudius-25-4},\n' +
-            '  note = {Original-language text: Fisher 1906 (Tacitus) and Ihm 1908 (Suetonius), via Perseus. English translation: J. C. Rolfe (1914). Source: Wolfenbuettel, HAB, Cod. Guelf. 268 Gud. lat., fol. 109v-110r (Wolfenbuetteler Digitale Bibliothek) + Ihm's Latin (Perseus) + Rolfe's English (LacusCurtius)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_roman_witnesses_suetonius_claudius_25_4,\n  author = {Tacitus and Suetonius (early 2nd c. AD; 11th-century manuscripts)},\n  title = {Suetonius, Claudius 25.4: the Jews expelled from Rome \u0027at the instigation of Chrestus\u0027},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-roman-witnesses-suetonius-claudius-25-4},\n  note = {Original-language text: Fisher 1906 (Tacitus) and Ihm 1908 (Suetonius), via Perseus. English translation: J. C. Rolfe (1914). Source: Wolfenbuettel, HAB, Cod. Guelf. 268 Gud. lat., fol. 109v-110r (Wolfenbuetteler Digitale Bibliothek) + Ihm\u0027s Latin (Perseus) + Rolfe\u0027s English (LacusCurtius)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

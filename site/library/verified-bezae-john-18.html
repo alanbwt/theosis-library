@@ -521,14 +521,7 @@ at all.</p>
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_bezae_john_18,\n' +
-            '  author = {Codex Bezae (5th c., Cambridge UL)},\n' +
-            '  title = {John, Chapter 18 (Codex Bezae)},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-bezae-john-18},\n' +
-            '  note = {Original-language text: Tischendorf 8th edition (1869). English translation: King James Version (1611). Source: Codex Bezae (5th c.) via Cambridge IIIF + NTVMR mapping + Tischendorf + KJV}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_bezae_john_18,\n  author = {Codex Bezae (5th c., Cambridge UL)},\n  title = {John, Chapter 18 (Codex Bezae)},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-bezae-john-18},\n  note = {Original-language text: Tischendorf 8th edition (1869). English translation: King James Version (1611). Source: Codex Bezae (5th c.) via Cambridge IIIF + NTVMR mapping + Tischendorf + KJV}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

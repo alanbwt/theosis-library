@@ -376,14 +376,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_hyperborea_homeric_hymn_7_dionysus,\n' +
-            '  author = {Greek and Latin writers, 5th c. BCE - 2nd c. AD (medieval manuscripts)},\n' +
-            '  title = {Homeric Hymn 7, To Dionysus: the pirates, 'to Egypt or Cyprus or the Hyperboreans'},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-hyperborea-homeric-hymn-7-dionysus},\n' +
-            '  note = {Original-language text: Perseus editions named per passage. English translation: H. G. Evelyn-White (1914). Source: Leiden, UB, BPG 33 H (M), fol. via Leiden University Libraries (IIIF) + Evelyn-White's Greek and English (1914; Perseus and Project Gutenberg)}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_hyperborea_homeric_hymn_7_dionysus,\n  author = {Greek and Latin writers, 5th c. BCE - 2nd c. AD (medieval manuscripts)},\n  title = {Homeric Hymn 7, To Dionysus: the pirates, \u0027to Egypt or Cyprus or the Hyperboreans\u0027},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-hyperborea-homeric-hymn-7-dionysus},\n  note = {Original-language text: Perseus editions named per passage. English translation: H. G. Evelyn-White (1914). Source: Leiden, UB, BPG 33 H (M), fol. via Leiden University Libraries (IIIF) + Evelyn-White\u0027s Greek and English (1914; Perseus and Project Gutenberg)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>

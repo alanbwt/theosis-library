@@ -658,14 +658,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = '@misc{theosis_verified_qumran_1qs_community_rule,\n' +
-            '  author = {Qumran Cave 1 scroll (about 100-75 BCE)},\n' +
-            '  title = {The Community Rule (1QS), columns I-XI},\n' +
-            '  year = {2026},\n' +
-            '  publisher = {Theosis Library},\n' +
-            '  url = {https://theosislibrary.com/library/verified-qumran-1qs-community-rule},\n' +
-            '  note = {Original-language text: ETCBC dss Text-Fabric transcription (Abegg, Bowley, Cook). English translation: W. H. Brownlee (1951). Source: Israel Museum photograph of scroll 1QS (Digital Dead Sea Scrolls) + ETCBC dss transcription (Abegg; CC BY-NC 4.0) + English of W. H. Brownlee, The Dead Sea Manual of Discipline (1951), public domain}\n' +
-            '}';
+          var bib = "@misc{theosis_verified_qumran_1qs_community_rule,\n  author = {Qumran Cave 1 scroll (about 100-75 BCE)},\n  title = {The Community Rule (1QS), columns I-XI},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-qumran-1qs-community-rule},\n  note = {Original-language text: ETCBC dss Text-Fabric transcription (Abegg, Bowley, Cook). English translation: W. H. Brownlee (1951). Source: Israel Museum photograph of scroll 1QS (Digital Dead Sea Scrolls) + ETCBC dss transcription (Abegg; CC BY-NC 4.0) + English of W. H. Brownlee, The Dead Sea Manual of Discipline (1951), public domain}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
