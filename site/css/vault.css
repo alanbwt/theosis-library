@@ -901,3 +901,9 @@ dialog.tv a.tv-open, dialog.tv a.tv-open:hover { color: #0b0907; text-decoration
   .v-art-cap { left: 50%; transform: translateX(-50%); bottom: 12.4rem; max-width: 80%; align-items: center; text-align: center; }
   .v-art-n { display: none; }
 }
+/* portrait dots: 24px tap targets, 9px dot drawn inside */
+.v-art-dots { gap: 0; }
+.v-art-dots button { width: 24px; height: 24px; border: 0; background: transparent; transform: none; }
+.v-art-dots button::after { content: ""; position: absolute; inset: 7.5px; border-radius: 50%; border: 1px solid var(--v-gold); transition: background .3s, transform .3s; }
+.v-art-dots button[aria-current="true"] { background: transparent; transform: none; }
+.v-art-dots button[aria-current="true"]::after { background: var(--v-gold2); transform: scale(1.25); }

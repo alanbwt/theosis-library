@@ -28,7 +28,7 @@
     var narrow = window.innerWidth < 640;
     var LPAD = narrow ? 104 : 150;
     function labelOf(k) { return narrow ? (R[k].short || R[k].label) : R[k].label; }
-    var TW = compact ? 40 : 48, TH = compact ? 51 : 60, LANE_PAD = compact ? 8 : 10, ROW = compact ? 21 : 25, MIN_GAP = compact ? 22 : 27, MAXROWS = compact ? 2 : 3, FAN = compact ? 8 : 10;
+    var TW = compact ? 40 : 48, TH = compact ? 51 : 60, LANE_PAD = compact ? 8 : 10, ROW = compact ? 25 : 25, MIN_GAP = compact ? 24 : 27, MAXROWS = compact ? 2 : 3, FAN = compact ? 24 : 26;
     var mode = 'written', ppy = compact ? (narrow ? 0.55 : 0.62) : (narrow ? 0.7 : 0.9);
     root.style.setProperty('--tw', TW + 'px'); root.style.setProperty('--th', TH + 'px');
 
