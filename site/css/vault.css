@@ -786,10 +786,10 @@ body.vault { padding-left: 84px; padding-right: 84px; }
 .v-art-dots button::after { content: ""; position: absolute; inset: -9px; }
 .v-art-dots button[aria-current="true"] { background: var(--v-gold2); transform: scale(1.25); }
 @media (max-width: 760px) {
-  .v-hero.v-hero--glyph { min-height: 100svh; }
+  .v-hero.v-hero--glyph { min-height: calc(100svh - 6.4rem); }
   .v-hero--glyph .v-hero-in { padding-bottom: 4.4rem; }
   .v-hero--glyph .v-h1--min { font-size: clamp(1.9rem, 9vw, 2.6rem); margin-bottom: 1.1rem; }
-  .v-art-cap { left: 1rem; right: 1rem; bottom: 12.2rem; max-width: none; align-items: center; text-align: center; }
+  .v-art-cap { left: 1rem; right: 1rem; bottom: 11.6rem; max-width: none; align-items: center; text-align: center; }
   .v-art-t { font-size: 1rem; } .v-art-n { display: none; }
   .v-art-dots { right: 50%; transform: translateX(50%); bottom: 1.4rem; }
   .v-ascii-veil { background: linear-gradient(180deg, rgba(5,4,3,.8) 0, rgba(5,4,3,0) 18%, rgba(5,4,3,0) 60%, rgba(5,4,3,.7) 74%, var(--v-bg) 92%); }
@@ -907,3 +907,4 @@ dialog.tv a.tv-open, dialog.tv a.tv-open:hover { color: #0b0907; text-decoration
 .v-art-dots button::after { content: ""; position: absolute; inset: 7.5px; border-radius: 50%; border: 1px solid var(--v-gold); transition: background .3s, transform .3s; }
 .v-art-dots button[aria-current="true"] { background: transparent; transform: none; }
 .v-art-dots button[aria-current="true"]::after { background: var(--v-gold2); transform: scale(1.25); }
+@media (min-width: 761px) and (max-width: 1024px) { .v-hero.v-hero--glyph { min-height: calc(100svh - 6rem); } }

@@ -67,8 +67,8 @@
 
   // where the portrait sits, in cells, for an artwork of aspect a (width / height)
   function boxFor(a) {
-    var bw, bh, top, left, navH = phone ? 74 : 0;
-    if (phone) { bw = W; bh = Math.min(W / a, H * 0.76); bw = Math.min(W, bh * a); top = navH; }
+    var bw, bh, top, left, navH = phone ? 10 : 0;
+    if (phone) { bw = W; bh = Math.min(W / a, H * 0.7); bw = Math.min(W, bh * a); top = navH; }
     else { bh = H; bw = bh * a; if (bw > W * 0.94) { bw = W * 0.94; bh = bw / a; } top = (H - bh) * 0.42; }
     left = (W - bw) / 2;
     var c0 = Math.round(left * dpr / cw), r0 = Math.round(top * dpr / ch);

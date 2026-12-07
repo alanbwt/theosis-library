@@ -3322,3 +3322,9 @@ body:has(.tradition-hero) .tl-header { margin-bottom: 0; }
 
 /* Long source URLs wrap instead of widening the page (QC 2026-12-06) */
 main li, main dd { overflow-wrap: break-word; }
+/* phones: all eight sections visible in two rows (was a sideways scroll that hid five) */
+@media (max-width: 860px) {
+  .tl-nav { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 0 0.6rem; overflow: visible; -webkit-mask-image: none; mask-image: none; padding-bottom: 0.3rem; }
+  .tl-nav a { font-size: 0.7rem; letter-spacing: 0.11em; padding: 0.4rem 0; min-height: 24px; }
+}
+@media (min-width: 561px) and (max-width: 860px) { .tl-nav { grid-template-columns: repeat(8, auto); } }
