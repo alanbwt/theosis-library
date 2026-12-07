@@ -43,6 +43,8 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
 # ---------------------------------------------------------------- page shell
 
 def vault_page(title, desc, canonical, body, active=None, scripts="", og_image="", extra_head=""):
+    if "verify.js" not in scripts:    # one tap on any document opens its photograph, original and English (Matt 12/6)
+        scripts = '\n  <script src="/js/verify.js" defer></script>' + scripts
     if "columns.js" not in scripts:   # the Corinthian columns stand on every vault page (Matt 12/6)
         scripts += '\n  <script src="/js/glyph-engine.js" defer></script>\n  <script src="/js/columns.js" defer></script>'
     og = f'\n  <meta property="og:image" content="https://theosislibrary.com{og_image}">\n  <meta name="twitter:image" content="https://theosislibrary.com{og_image}">' if og_image else ""

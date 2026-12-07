@@ -908,3 +908,44 @@ dialog.tv a.tv-open, dialog.tv a.tv-open:hover { color: #0b0907; text-decoration
 .v-art-dots button[aria-current="true"] { background: transparent; transform: none; }
 .v-art-dots button[aria-current="true"]::after { background: var(--v-gold2); transform: scale(1.25); }
 @media (min-width: 761px) and (max-width: 1024px) { .v-hero.v-hero--glyph { min-height: calc(100svh - 6rem); } }
+/* verify panel: what you tapped into (a material, a language, a reading path) and the step's own heading */
+.tv-ctx { font-family: var(--v-caps); font-size: 0.72rem; letter-spacing: 0.14em; color: var(--v-gold2); margin: 0 0 0.35rem; display: inline-flex; gap: 0.6rem; align-items: center; padding: 0.2rem 0.6rem; border: 1px solid var(--v-line2); border-radius: 999px; }
+.tv-ctx b { font-weight: 400; color: var(--v-ink3); }
+.tv-note { margin: 0 0 1rem; padding: 0.7rem 0.9rem; border-left: 2px solid var(--v-gold); background: rgba(214, 168, 90, 0.06); }
+.tv-note b { display: block; font-family: var(--v-display); font-weight: 500; font-size: 1.2rem; color: var(--v-ink); line-height: 1.2; }
+.tv-note span { display: block; font-size: 0.82rem; color: var(--v-ink3); margin-top: 0.2rem; }
+a.v-medium, a.v-lang, a.v-path, a.v-res, .v-treasure a, a.apc { cursor: pointer; }
+@media (max-width: 860px) { .tv-ctx { font-size: 0.62rem; } .tv-note b { font-size: 1.02rem; } }
+/* phones: the photograph leads; the header shrinks to one title line and one control row */
+@media (max-width: 860px) {
+  .tv-when { display: none; }
+  .tv-top { padding: 0.6rem 0.9rem 0.55rem; gap: 0.35rem; }
+  .tv-x { top: 0.55rem; right: 0.6rem; }
+  .tv-head { padding-right: 5.2rem; }
+  .tv-ctx { margin-bottom: 0.25rem; padding: 0.12rem 0.5rem; max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: block; }
+  .tv-eyebrow { font-size: 0.62rem; }
+  .tv-title { font-size: 1.32rem; margin: 0.05rem 0 0.15rem; }
+  .tv-facts div:nth-child(n+3) { display: none; }
+  .tv-facts { font-size: 0.74rem; }
+  .tv-sel { padding: 0.3rem 0.5rem; font-size: 0.82rem; }
+  .tv-step button { width: 1.9rem; height: 1.9rem; font-size: 1.2rem; }
+  .tv-body { grid-template-rows: minmax(0, 50%) minmax(0, 1fr); }
+  .tv-note { margin-bottom: 0.7rem; padding: 0.5rem 0.7rem; }
+}
+/* the three layers side by side: photograph | original | English */
+.tv-ctx[hidden], .tv-note[hidden] { display: none !important; }
+@media (min-width: 1100px) {
+  .tv-body { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
+  .tv-layers { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1.6rem; }
+  .tv-layers .tv-orig { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; padding-right: 1.6rem; border-right: 1px solid var(--v-line); font-size: 1.04rem; }
+  .tv-layers .tv-en { font-size: 1rem; }
+}
+@media (max-width: 860px) {
+  .tv-body { grid-template-rows: minmax(0, 40%) minmax(0, 1fr); }
+  .tv-layers { display: grid; grid-template-columns: 1fr 1fr; gap: 0 0.8rem; }
+  .tv-layers .tv-orig { border-bottom: 0; padding: 0 0.8rem 0 0; margin: 0; border-right: 1px solid var(--v-line); font-size: 0.9rem; line-height: 1.5; overflow-wrap: anywhere; }
+  .tv-layers .tv-en { font-size: 0.88rem; line-height: 1.5; }
+  .tv-orig[lang="he"], .tv-orig[lang="hbo"], .tv-orig[lang="syc"], .tv-orig[lang="ar"], .tv-orig[lang="arc"] { font-size: 1.05rem; }
+  .tv-text .parallel-col-label { font-size: 0.6rem; letter-spacing: 0.08em; }
+  .tv-text { padding: 0.8rem 0.9rem 1rem; }
+}

@@ -33,3 +33,10 @@ for c in atlas["colls"]:
     (out_dir / f"{k}.json").write_text(json.dumps({"k": k, "start": start, "sec": FEAT.get(start), "texts": texts}, ensure_ascii=False, separators=(",", ":")))
     n += 1
 print(f"verify index: {n} collections")
+
+# reading paths as passage sequences for the panel (tap a path card: step 1 opens at once, Next walks the path)
+paths = json.loads((ROOT / "data/paths.json").read_text())["paths"]
+slim = {p["slug"]: {"t": p["title"], "steps": [[st["id"], st.get("section"), st.get("heading", ""), st.get("meta", "")] for st in p["steps"]
+        if (SITE / "library" / f"{st['id']}.html").exists()]} for p in paths}
+(out_dir / "_paths.json").write_text(json.dumps(slim, ensure_ascii=False, separators=(",", ":")))
+print(f"paths: {len(slim)} sequences, {sum(len(v['steps']) for v in slim.values())} steps")
