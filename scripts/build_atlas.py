@@ -231,7 +231,7 @@ def region_bar_html(d):
         items.append(f'<button class="atb" type="button" data-region="{r["key"]}" style="--c:{r["color"]}">'
                      f'<span class="atb-th">{th}</span><span class="atb-n"><i></i>{e(r["label"])}</span>'
                      f'<span class="atb-c">{r["n_coll"]} {"collection" if r["n_coll"] == 1 else "collections"} · {r["n_entries"]:,} {"text" if r["n_entries"] == 1 else "texts"}</span></button>')
-    return '<div class="atlas-bar" role="list">' + "".join(items) + "</div>"
+    return '<div class="atlas-bar" role="group" aria-label="Regions">' + "".join(items) + "</div>"
 
 
 def atlas_markup(d, mode="home"):

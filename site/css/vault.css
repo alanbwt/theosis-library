@@ -751,3 +751,6 @@ button.atp-place-h { width: 100%; background: none; border: 0; border-bottom: 1p
 .atp-place-h--static:hover { color: var(--v-ink2); }
 .atp-t:focus { outline: none; }
 .atp-t:focus-visible { outline: 2px solid var(--v-gold2); outline-offset: 4px; }
+
+/* QC 2026-12-06: links in running text are underlined (contrast alone was 1.1:1) */
+.v-small a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }

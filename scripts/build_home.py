@@ -124,8 +124,8 @@ def home(d, n_entries, n_sections, langs):
         if not c or not c["cover"]:
             continue
         src = c["cover"] if span else c["cover_s"]
-        lazy = ' loading="lazy"' if i >= 36 else ""
-        tiles.append(f'<figure class="{span}"><img src="{src}" alt="" decoding="async"{lazy}></figure>')
+        lazy = ' loading="lazy"' if i >= 16 else ""  # first 16 cover a phone hero; the rest arrive as they show
+        tiles.append(f'<figure class="{span}"><img src="{src}" alt="" decoding="async" fetchpriority="low"{lazy}></figure>')
 
     # ---- doors and stats
     doors = [("I", "The Atlas", "By place", f"{len(d['regions'])} lands from Iceland to China", "#atlas"),
