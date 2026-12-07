@@ -3319,3 +3319,6 @@ section > h2:first-child {
 }
 @media print { .tl-header, .tl-footer { display: none !important; } }
 body:has(.tradition-hero) .tl-header { margin-bottom: 0; }
+
+/* Long source URLs wrap instead of widening the page (QC 2026-12-06) */
+main li, main dd { overflow-wrap: break-word; }
