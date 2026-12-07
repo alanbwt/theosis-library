@@ -758,7 +758,11 @@ button.atp-place-h { width: 100%; background: none; border: 0; border-bottom: 1p
 /* QC 2026-12-06: links in running text are underlined (contrast alone was 1.1:1) */
 .v-small a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
 
-/* Round 2 hero plate inside the vault hero: the illuminated glyph portrait (js/particle-hero.js), framed in gold */
-.v-hero .particle-hero-wrap.v-plate { width: min(360px, 76vw); max-width: none; margin: 0 auto 2.4rem; border-radius: 14px; background: #000;
-  box-shadow: 0 34px 90px -30px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(214, 168, 90, 0.3), 0 0 70px rgba(214, 168, 90, 0.1); }
-@media (max-width: 760px) { .v-hero .particle-hero-wrap.v-plate { width: min(320px, 74vw); margin-bottom: 1.8rem; } }
+/* Round 4 hero (Matt 12/6): the high-resolution glyph portrait is the hero; copy is one short line and the search */
+.v-hero .particle-hero-wrap.v-plate { width: min(540px, 74vh, 84vw); max-width: none; aspect-ratio: 1.117; margin: 0 auto 2.2rem; border-radius: 14px; background: #050403; overflow: hidden;
+  box-shadow: 0 34px 90px -30px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(214, 168, 90, 0.3), 0 0 80px rgba(214, 168, 90, 0.1); }
+.v-hero .particle-hero-wrap .glyph-hero { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 1.2s ease; }
+.v-hero .particle-hero-wrap.is-ready .glyph-hero { opacity: 1; }
+.v-h1.v-h1--min { font-size: clamp(1.9rem, 8.2vw, 4rem); line-height: 1.1; white-space: nowrap; margin-bottom: 1.6rem; }  /* one line in any font: no rewrap jump when the web font swaps in */
+.v-hero-in:has(.v-h1--min) { padding-top: 6.6rem; padding-bottom: 4.6rem; }
+@media (max-width: 760px) { .v-hero .particle-hero-wrap.v-plate { width: min(360px, 88vw); margin-bottom: 1.6rem; } .v-hero-in:has(.v-h1--min) { padding-top: 5.6rem; } }
