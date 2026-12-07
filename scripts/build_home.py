@@ -212,6 +212,7 @@ def home(d, n_entries, n_sections, langs):
       <div class="v-wall" aria-hidden="true">{''.join(tiles)}</div>
       <div class="v-dark"></div><div class="v-glow"></div><canvas class="v-dust" aria-hidden="true"></canvas><div class="v-hero-veil"></div>
       <div class="v-hero-in">
+        <div class="particle-hero-wrap v-plate v-reveal" id="particle-hero" aria-hidden="true"></div>
         <div class="v-eyebrow v-eyebrow--c v-reveal">A library of original documents</div>
         <h1 class="v-h1 v-reveal">The ancient world, <em>in its own hand.</em></h1>
         <p class="v-hero-lede v-reveal">Tablets from Sumer, papyri from Egypt, scrolls from Qumran, silk from China and codices from Sinai to Iceland. Each of the library's <strong>{n_sections:,} passages</strong> sits beside a photograph of the document that carries it, with the original language and an English translation.</p>
@@ -312,7 +313,9 @@ def home(d, n_entries, n_sections, langs):
       </div>
     </section>
 '''
-    scripts = ('\n  <script src="/js/vault.js" defer></script>\n  <script src="/js/atlas.js" defer></script>\n  <script src="/js/timeline.js" defer></script>'
+    # Round 2 favourites kept in the vault (Matt 12/6): the illuminated glyph portrait and the Gibbon columns
+    scripts = ('\n  <script src="/js/particle-hero.js" defer></script>\n  <script src="/js/columns.js" defer></script>'
+               '\n  <script src="/js/vault.js" defer></script>\n  <script src="/js/atlas.js" defer></script>\n  <script src="/js/timeline.js" defer></script>'
                '\n  <script type="module" src="/js/home-search.js"></script>\n  <script>'
                "document.addEventListener('click',function(e){var b=e.target.closest('.v-layers-tabs button');if(!b)return;"
                "[].forEach.call(document.querySelectorAll('.v-layers-tabs button'),function(x){x.setAttribute('aria-selected',x===b?'true':'false')});"

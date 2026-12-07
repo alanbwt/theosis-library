@@ -757,3 +757,8 @@ button.atp-place-h { width: 100%; background: none; border: 0; border-bottom: 1p
 
 /* QC 2026-12-06: links in running text are underlined (contrast alone was 1.1:1) */
 .v-small a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+
+/* Round 2 hero plate inside the vault hero: the illuminated glyph portrait (js/particle-hero.js), framed in gold */
+.v-hero .particle-hero-wrap.v-plate { width: min(360px, 76vw); max-width: none; margin: 0 auto 2.4rem; border-radius: 14px; background: #000;
+  box-shadow: 0 34px 90px -30px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(214, 168, 90, 0.3), 0 0 70px rgba(214, 168, 90, 0.1); }
+@media (max-width: 760px) { .v-hero .particle-hero-wrap.v-plate { width: min(320px, 74vw); margin-bottom: 1.8rem; } }
