@@ -429,7 +429,7 @@ body.vault a.v-btn { color: var(--v-ink); }
 .tl-tick--minor { height: 6px; top: auto; bottom: 0; border-color: rgba(214, 168, 90, 0.2); }
 .tl-tick span { position: absolute; left: 5px; top: 7px; font-size: 0.72rem; color: var(--v-ink3); white-space: nowrap; font-variant-numeric: lining-nums; }
 .tl-event { position: absolute; top: 30px; bottom: 0; border-left: 1px dashed rgba(169, 192, 191, 0.18); z-index: 1; pointer-events: none; }
-.tl-event span { position: absolute; bottom: 8px; left: 5px; font-size: 0.72rem; font-style: italic; color: rgba(169, 192, 191, 0.6); white-space: nowrap; }
+.tl-event span { position: absolute; bottom: 8px; left: 5px; font-size: 0.72rem; font-style: italic; color: rgba(169, 192, 191, 0.7); white-space: nowrap; }
 .tl-event.alt span { bottom: 26px; }
 .tl-lane { position: absolute; left: 0; right: 0; border-top: 1px solid rgba(214, 168, 90, 0.07); transition: top 0.8s var(--v-ease), height 0.8s var(--v-ease); }
 .tl-lane::before { content: ""; position: absolute; inset: 0; background: none; pointer-events: none;
