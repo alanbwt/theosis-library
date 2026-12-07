@@ -160,7 +160,9 @@ body.vault a.v-btn { color: var(--v-ink); }
 
 .v-reveal { opacity: 0; transform: translateY(18px); transition: opacity 1s var(--v-ease), transform 1s var(--v-ease); }
 .v-reveal.is-in { opacity: 1; transform: none; }
-.v-hero .v-reveal { transition-duration: 1.4s; }
+/* Hero rises on first paint with CSS (same 1.4s rise as before) so the opening text does not wait for scripts (QC 2026-12-06: phone LCP) */
+.v-hero .v-reveal { opacity: 1; transform: none; transition: none; animation: v-hero-in 1.4s var(--v-ease) both; }
+@keyframes v-hero-in { from { opacity: 0; transform: translateY(18px); } }
 
 /* search results on the home page */
 .v-results { padding: 3rem 0 2rem; }
@@ -676,6 +678,7 @@ body.vault a.v-btn { color: var(--v-ink); }
 }
 @media (prefers-reduced-motion: reduce) {
   .v-reveal { opacity: 1; transform: none; transition: none; }
+  .v-hero .v-reveal { animation: none; }
   .atlas-world.is-anim, .tl-tile, .tl-lane, .tl-lab, .tl-thread, .tov-dot { transition: none; }
   .amy-ring, .v-scroll-cue::after, .ap { animation: none; }
 }
