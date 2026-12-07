@@ -43,6 +43,8 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
 # ---------------------------------------------------------------- page shell
 
 def vault_page(title, desc, canonical, body, active=None, scripts="", og_image="", extra_head=""):
+    if "columns.js" not in scripts:   # the Corinthian columns stand on every vault page (Matt 12/6)
+        scripts += '\n  <script src="/js/glyph-engine.js" defer></script>\n  <script src="/js/columns.js" defer></script>'
     og = f'\n  <meta property="og:image" content="https://theosislibrary.com{og_image}">\n  <meta name="twitter:image" content="https://theosislibrary.com{og_image}">' if og_image else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -257,7 +259,7 @@ def timeline_markup(d, mode="home"):
       <div class="tline-bar">
         <div class="tline-bar-l">
           <div class="seg" role="group" aria-label="Place each document by"><button type="button" data-tm="written" aria-pressed="true">When written</button><button type="button" data-tm="copy" aria-pressed="false">When this copy was made</button></div>
-          <p class="tline-note" data-note-written="Each document sits at the date its text was composed. Switch to see when the copy you read was actually made." data-note-copy="Each document sits at the date this copy was made. The dashed line runs back to when the text was written.">Each document sits at the date its text was composed. Switch to see when the copy you read was actually made.</p>
+          <p class="tline-note" data-note-written="Each document sits at the date its text was composed. Click any one to verify it: the photograph, the original and the English." data-note-copy="Each document sits at the date this copy was made. The dashed line runs back to when the text was written. Click any one to verify it.">Each document sits at the date its text was composed. Click any one to verify it: the photograph, the original and the English.</p>
         </div>
         <div class="tline-zoom"><button type="button" data-tz="out" aria-label="Zoom out">&minus;</button><button type="button" data-tz="in" aria-label="Zoom in">+</button></div>
       </div>
@@ -358,7 +360,7 @@ def build():
     </section></div>'''
     page = vault_page("Timeline of Ancient Texts | Theosis Library",
                       f"Every collection of ancient primary sources in the Theosis Library on one timeline, 3200 BCE to 1270 AD, by date of composition and by date of the surviving copy.",
-                      "/timeline/", tl_body, active="timeline", scripts='\n  <script src="/js/timeline.js" defer></script>',
+                      "/timeline/", tl_body, active="timeline", scripts='\n  <script src="/js/verify.js" defer></script>\n  <script src="/js/timeline.js" defer></script>',
                       og_image="/assets/og-home.jpg")
     (SITE / "timeline").mkdir(exist_ok=True)
     (SITE / "timeline" / "index.html").write_text(page, encoding="utf-8")

@@ -208,18 +208,15 @@ def home(d, n_entries, n_sections, langs):
           <span class="v-path-t">Compare the manuscripts</span><span class="v-path-d">The same Bible chapter in every manuscript the library holds, verse by verse, oldest first, each verse linked to its photographed page.</span></span></a>''')
 
     body = f'''
-    <section class="v-hero" aria-label="Theosis Library">
-      <div class="v-wall" aria-hidden="true">{''.join(tiles)}</div>
-      <div class="v-dark"></div><div class="v-glow"></div><canvas class="v-dust" aria-hidden="true"></canvas><div class="v-hero-veil"></div>
+    <section class="v-hero v-hero--glyph" aria-label="Theosis Library">
+      <div class="v-ascii" id="particle-hero" aria-hidden="true"></div>
+      <div class="v-ascii-veil" aria-hidden="true"></div>
+      <p class="v-art-cap" aria-live="polite"></p>
+      <div class="v-art-dots" role="group" aria-label="Choose a portrait"></div>
       <div class="v-hero-in">
-        <div class="particle-hero-wrap v-plate v-reveal" id="particle-hero" aria-hidden="true"></div>
-        <div class="v-eyebrow v-eyebrow--c v-reveal">A library of original documents</div>
-        <h1 class="v-h1 v-reveal">The ancient world, <em>in its own hand.</em></h1>
-        <p class="v-hero-lede v-reveal">Tablets from Sumer, papyri from Egypt, scrolls from Qumran, silk from China and codices from Sinai to Iceland. Each of the library's <strong>{n_sections:,} passages</strong> sits beside a photograph of the document that carries it, with the original language and an English translation.</p>
-        <div class="v-search v-reveal">{SEARCH_ICON}<input type="search" id="v-search" placeholder="Search {n_sections:,} passages in {len(langs)} languages" autocomplete="off" aria-label="Search every passage"></div>
-        <div class="v-suggest" id="v-suggest"><button type="button">Atlantis</button><button type="button">the flood</button><button type="button">creation</button><button type="button">Hyperborea</button><button type="button">the soul</button><button type="button">divine nature</button><button type="button">Osiris</button><button type="button">the Tao</button></div>
-        <nav class="v-doors v-reveal" aria-label="Ways into the library">{doors_html}</nav>
-        <div class="v-stats v-reveal">{stats_html}</div>
+        <h1 class="v-h1 v-h1--min v-reveal">Verify ancient texts.</h1>
+        <div class="v-search v-reveal">{SEARCH_ICON}<input type="search" id="v-search" placeholder="Search {n_sections:,} passages" autocomplete="off" aria-label="Search every passage in the library"></div>
+        <div class="v-suggest" id="v-suggest" hidden></div>
       </div>
       <div class="v-scroll-cue" aria-hidden="true">Enter</div>
     </section>
@@ -313,9 +310,9 @@ def home(d, n_entries, n_sections, langs):
       </div>
     </section>
 '''
-    # Round 2 favourites kept in the vault (Matt 12/6): the illuminated glyph portrait and the Gibbon columns
-    scripts = ('\n  <script src="/js/particle-hero.js" defer></script>\n  <script src="/js/columns.js" defer></script>'
-               '\n  <script src="/js/vault.js" defer></script>\n  <script src="/js/atlas.js" defer></script>\n  <script src="/js/timeline.js" defer></script>'
+    # Round 2 favourites kept in the vault (Matt 12/6); hero copy kept minimal (Matt 12/6: "no lengthy headlines, sub headlines, text"): the illuminated glyph portrait and the Gibbon columns
+    scripts = ('\n  <script src="/js/glyph-engine.js" defer></script>\n  <script src="/js/particle-hero.js" defer></script>\n  <script src="/js/columns.js" defer></script>'
+               '\n  <script src="/js/vault.js" defer></script>\n  <script src="/js/atlas.js" defer></script>\n  <script src="/js/verify.js" defer></script>\n  <script src="/js/timeline.js" defer></script>'
                '\n  <script type="module" src="/js/home-search.js"></script>\n  <script>'
                "document.addEventListener('click',function(e){var b=e.target.closest('.v-layers-tabs button');if(!b)return;"
                "[].forEach.call(document.querySelectorAll('.v-layers-tabs button'),function(x){x.setAttribute('aria-selected',x===b?'true':'false')});"

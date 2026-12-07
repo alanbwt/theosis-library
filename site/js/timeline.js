@@ -6,6 +6,7 @@
   if (!roots.length) return;
   fetch('/data/atlas.json').then(function (r) { return r.json(); }).then(function (D) {
     roots.forEach(function (root) { init(root, D); });
+    if (window.TLVerify) window.TLVerify.init(D, roots[0]._verifyHooks);
   }).catch(function () {});
 
   var Y0 = -3300, Y1 = 1900, RPAD = 60, TOP = 62, BOTTOM = 58;
@@ -206,6 +207,24 @@
     });
     canvas.addEventListener('mouseout', function (ev) { if (ev.target.closest('.tl-tile')) hideTip(); });
 
+    // ---------- verify: click any document to open its photograph, original and English right here ----------
+    canvas.addEventListener('click', function (ev) {
+      var a = ev.target.closest('.tl-tile'); if (!a || !window.TLVerify) return;
+      if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button > 0) return;   // new-tab clicks still open the page
+      ev.preventDefault(); hideTip();
+      window.TLVerify.open(a._c);
+    });
+    var lastOn = null;
+    root._verifyHooks = {
+      focus: function (c) {
+        var it = items.filter(function (x) { return x.c === c; })[0]; if (!it) return;
+        if (lastOn) lastOn.classList.remove('is-verify');
+        it.el.classList.add('is-verify'); lastOn = it.el;
+        scroller.scrollTo({ left: Math.max(0, it.x + TW / 2 - scroller.clientWidth / 2), behavior: 'smooth' });
+      },
+      closed: function () { if (lastOn) { var el = lastOn; setTimeout(function () { el.classList.remove('is-verify'); }, 1600); try { el.focus({ preventScroll: true }); } catch (e) {} } }
+    };
+
     // ---------- controls ----------
     function setMode(m) {
       if (m === mode) return;
@@ -215,6 +234,7 @@
       [].forEach.call(root.querySelectorAll('[data-tm]'), function (b) { b.setAttribute('aria-pressed', b.dataset.tm === m ? 'true' : 'false'); });
       if (note) note.textContent = note.getAttribute('data-note-' + m);
       layout();
+      if (window.TLVerify) window.TLVerify.setMode(m);
     }
     function setZoom(f) {
       var centerYear = Y0 + (scroller.scrollLeft + scroller.clientWidth / 2 - LPAD) / ppy;
