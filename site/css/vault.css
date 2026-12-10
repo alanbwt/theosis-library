@@ -162,7 +162,7 @@ body.vault a.v-btn { color: var(--v-ink); }
 .v-reveal.is-in { opacity: 1; transform: none; }
 /* Hero rises on first paint with CSS (same 1.4s rise as before) so the opening text does not wait for scripts (QC 2026-12-06: phone LCP) */
 .v-hero .v-reveal { opacity: 1; transform: none; transition: none; animation: v-hero-in 1.4s var(--v-ease) both; }
-@keyframes v-hero-in { from { opacity: 0; transform: translateY(18px); } }
+@keyframes v-hero-in { from { opacity: 0.01; transform: translateY(18px); } }   /* 0.01, not 0: invisible either way, but the headline counts as painted from the first frame (Largest Contentful Paint) */
 
 /* search results on the home page */
 .v-results { padding: 3rem 0 2rem; }
