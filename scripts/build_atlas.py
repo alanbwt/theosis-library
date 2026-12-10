@@ -301,9 +301,9 @@ def timeline_markup(d, mode="home"):
         </div>
         <div class="tline-zoom"><button type="button" data-tz="out" aria-label="Zoom out">&minus;</button><button type="button" data-tz="in" aria-label="Zoom in">+</button></div>
       </div>
-      <div class="tline-eras" aria-label="Jump to an age"></div>
+      <div class="tline-eras" role="group" aria-label="Jump to an age"></div>
       <div class="tline-ov" aria-hidden="true"></div>
-      <div class="tline-main"><div class="tline-labels"></div><div class="tline-scroll" tabindex="0" aria-label="Timeline of every collection, scroll sideways"><div class="tline-canvas"></div></div></div>
+      <div class="tline-main"><div class="tline-labels"></div><div class="tline-scroll" role="region" tabindex="0" aria-label="Timeline of every collection, scroll sideways"><div class="tline-canvas"></div></div></div>
       <div class="tl-tip" aria-hidden="true"></div>
     </div>'''
 
