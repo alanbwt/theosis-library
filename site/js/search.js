@@ -4,7 +4,7 @@
  * Faceted filtering by era, tradition, language, category.
  */
 
-import MiniSearch from 'https://esm.sh/minisearch@7.1.1';
+import MiniSearch from '/js/vendor/minisearch.js';
 
 (function () {
   'use strict';

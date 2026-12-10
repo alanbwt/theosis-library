@@ -17,7 +17,7 @@
   <meta property="og:image" content="https://theosislibrary.com/assets/covers/virgil.jpg">
   <meta name="twitter:image" content="https://theosislibrary.com/assets/covers/virgil.jpg">
   <meta name="theme-color" content="#0b0907">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IM+Fell+English:ital@1&family=IM+Fell+English+SC&display=swap">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-normal-latin.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/assets/fonts/im-fell-english-sc-normal-latin.woff2" crossorigin><link rel="stylesheet" href="/css/fonts.css">
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="/css/vault.css">
 <meta name="generator" content="Noble Growth (https://noblegrowth.co)">
@@ -27,13 +27,14 @@
 <body class="vault">
 
   <header class="tl-header">
+    <a class="tl-skip" href="#main">Skip to content</a>
     <div class="tl-header-in">
       <a class="tl-brand" href="/" aria-label="Theosis Library, home"><svg class="tl-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 29V14.5a11 11 0 0 1 22 0V29" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9.5 29V15.5a6.5 6.5 0 0 1 13 0V29" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><path d="M16 16.6c-2.2 2.4-2.9 4.1-2.9 5.5a2.9 2.9 0 0 0 5.8 0c0-1.4-.7-3.1-2.9-5.5z" fill="currentColor"/><path d="M2.5 29h27" stroke="currentColor" stroke-width="1.7"/></svg><span class="tl-brand-name">Theosis Library</span></a>
       <nav class="tl-nav" aria-label="Main"><a href="/atlas/">Atlas</a><a href="/timeline/">Timeline</a><a href="/library/" aria-current="page">Library</a><a href="/paths/">Paths</a><a href="/compare/">Compare</a><a href="/quotes/">Passages</a><a href="/sources/">Sources</a><a href="/about">About</a></nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
 
     <div class="v-wrap">
       <div class="coll-hero">
@@ -53,15 +54,15 @@
           <p class="coll-actions"><a class="v-btn v-btn--gold" href="/library/verified-virgil-eclogue-4">Start reading <span class="arr">&rarr;</span></a><a class="v-btn" href="/atlas/#place-rome">On the map</a><a class="v-btn" href="/timeline/">On the timeline</a></p>
         </div>
         <aside>
-          <div class="coll-cover"><img src="/assets/covers/virgil.jpg" alt="Virgil: the golden age and the return of souls: photograph of the document" width="400" height="500"></div>
+          <div class="coll-cover"><img src="/assets/covers/virgil.jpg" srcset="/assets/covers/virgil-t.webp 100w, /assets/covers/virgil-s.webp 200w, /assets/covers/virgil.webp 400w" sizes="(max-width: 900px) 92vw, 360px" alt="Virgil: the golden age and the return of souls: photograph of the document" width="400" height="500"></div>
           <div class="coll-locator" style="background-image:url(/assets/atlas/map.svg);background-size:3840px 2076px;background-position:calc(50% + 699px) calc(50% + 34px);--c:#b86fa6"><i style="left:50%;top:50%"></i><span>Rome</span><a href="/atlas/#place-rome" aria-label="Open Rome on the atlas"></a></div>
         </aside>
       </div>
       <section style="padding-bottom:4rem">
         <div class="shelf-v-h"><h2>Texts in this collection</h2><p>In reading order</p></div>
         <div class="vgrid">
-<a href="/library/verified-virgil-eclogue-4" class="vcard" style="--c:#b86fa6"><div class="vcard-img"><img src="/assets/thumbs/1f2b6eadc2212c90.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Virgil, Eclogue 4: the return of the golden age</div><div class="vcard-m">c. 40 BCE (composition); manuscript 5th century</div><div class="vcard-n">11 passages</div></div></a>
-<a href="/library/verified-virgil-aeneid-6-724-751" class="vcard" style="--c:#b86fa6"><div class="vcard-img"><img src="/assets/thumbs/495b72c124554eed.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Virgil, Aeneid 6.724-751: Anchises on the world-soul and the return of souls</div><div class="vcard-m">29-19 BCE (composition); manuscript c. 400 (BAV: 4th century)</div><div class="vcard-n">3 passages</div></div></a>
+<a href="/library/verified-virgil-eclogue-4" class="vcard" style="--c:#b86fa6"><div class="vcard-img"><img src="/assets/thumbs/1f2b6eadc2212c90.jpg" alt="Virgil, Eclogue 4: the return of the golden age: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Virgil, Eclogue 4: the return of the golden age</div><div class="vcard-m">c. 40 BCE (composition); manuscript 5th century</div><div class="vcard-n">11 passages</div></div></a>
+<a href="/library/verified-virgil-aeneid-6-724-751" class="vcard" style="--c:#b86fa6"><div class="vcard-img"><img src="/assets/thumbs/495b72c124554eed.jpg" alt="Virgil, Aeneid 6.724-751: Anchises on the world-soul and the return of souls: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Virgil, Aeneid 6.724-751: Anchises on the world-soul and the return of souls</div><div class="vcard-m">29-19 BCE (composition); manuscript c. 400 (BAV: 4th century)</div><div class="vcard-n">3 passages</div></div></a>
 </div>
       </section>
     </div>
@@ -73,7 +74,7 @@
       <nav class="tl-footer-nav" aria-label="Explore"><p class="tl-footer-h">Explore</p><a href="/atlas/">Atlas</a><a href="/timeline/">Timeline</a><a href="/library/">Library</a><a href="/paths/">Reading paths</a><a href="/compare/">Compare manuscripts</a><a href="/quotes/">Passages</a></nav>
       <nav class="tl-footer-nav" aria-label="About"><p class="tl-footer-h">About</p><a href="/sources/">Sources and licences</a><a href="/about">About the library</a><a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a></nav>
     </div>
-    <div class="tl-footer-base"><img src="/assets/hyperborean-press-logo.webp" alt="Hyperborean Press" width="44" height="44" loading="lazy"><p>&copy; Hyperborean Press 2026</p><p class="ng-credit">Built by <a href="https://noblegrowth.co" rel="author">Noble Growth</a></p></div>
+    <div class="tl-footer-base"><img src="/assets/hyperborean-press-logo-s.webp" alt="Hyperborean Press" width="44" height="44" loading="lazy"><p>&copy; Hyperborean Press 2026</p><p class="ng-credit">Built by <a href="https://noblegrowth.co" rel="author">Noble Growth</a></p></div>
   </footer>
 
   <script src="/js/verify.js" defer></script>

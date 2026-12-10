@@ -79,7 +79,7 @@ def main():
                     errors.append(f"{p['slug']} step {i}: {st['id']} has no section {st['section']!r}")
                 href += "#" + anchor(st["section"])
             t = build_library.thumb(step_scan(pub, st.get("section")), width=300)
-            img = f'<img src="{t}" alt="" loading="lazy" width="120" height="150">' if t else ""
+            img = f'<img src="{t}" alt="{e(st["heading"])}: photograph of the document" loading="lazy" width="120" height="150">' if t else ""
             steps.append(
                 f'        <li class="v-step"><span class="v-step-n">{i}</span>'
                 f'<a class="v-step-img" href="{href}" tabindex="-1" aria-hidden="true">{img}</a>'

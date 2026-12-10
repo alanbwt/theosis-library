@@ -5,10 +5,30 @@
   var roots = [].slice.call(document.querySelectorAll('[data-atlas]'));
   if (!roots.length) return;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  fetch('/data/atlas.json').then(function (r) { return r.json(); }).then(function (D) {
-    roots.forEach(function (root) { init(root, D); });
-  }).catch(function () {});
+  whenNeeded(function () {
+    fetch('/data/atlas.json').then(function (r) { return r.json(); }).then(function (D) {
+      roots.forEach(function (root) { init(root, D); });
+    }).catch(function () {});
+  });
 
+  // On the home page this section sits a screen or more below the first one. Its data, its tiles and their images
+  // wait until the reader is within a screen of it, or until the page has been open and idle for a few seconds,
+  // so the first screen is never competing with work that cannot be seen yet. Other pages start at once.
+  function whenNeeded(go) {
+    var home = roots.every(function (r) { return r.getAttribute('data-mode') === 'home'; }), done = false, io = null;
+    function run() { if (done) return; done = true; if (io) io.disconnect(); go(); }
+    if (!home || !('IntersectionObserver' in window)) return run();
+    io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) run(); }, { rootMargin: '100% 0px' });
+    roots.forEach(function (r) { io.observe(r); });
+    var idle = function () { setTimeout(function () { (window.requestIdleCallback || setTimeout)(run); }, 4000); };
+    if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle);
+  }
+
+  // a cover thumbnail: the JPEG stays as the fallback; the browser picks a WebP 100 or 200 px wide for a slot w px wide
+  function cov(src, w, alt, more) {
+    var b = String(src).replace(/-s\.jpg$/, '');
+    return '<img src="' + src + '" srcset="' + b + '-t.webp 100w, ' + b + '-s.webp 200w" sizes="' + w + 'px" alt="' + (alt || '') + '"' + (more || '') + '>';
+  }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function fmt(n) { return n.toLocaleString('en-US'); }
   function el(tag, cls, html) { var x = document.createElement(tag); if (cls) x.className = cls; if (html != null) x.innerHTML = html; return x; }
@@ -180,7 +200,7 @@
     }
     function hideTip() { tip.classList.remove('show'); }
     function placeTip(p) {
-      var imgs = p.cs.slice(0, 4).map(function (c) { return '<img src="' + c.cv + '" alt="">'; }).join('');
+      var imgs = p.cs.slice(0, 4).map(function (c) { return cov(c.cv, 62); }).join('');
       var list = p.cs.slice(0, 6).map(function (c) { return '<li>' + esc(c.t) + '</li>'; }).join('') + (p.cs.length > 6 ? '<li>and ' + (p.cs.length - 6) + ' more</li>' : '');
       var note = p.cs.length === 1 ? '<div class="atlas-tip-n">' + esc(p.cs[0].note) + '</div>' : '';
       return '<div class="atlas-tip-imgs">' + imgs + '</div><div class="atlas-tip-t">' + esc(p.name) + '</div><div class="atlas-tip-m" style="color:' + R[p.region].color + '">' + esc(R[p.region].label) + ' · ' + p.cs.length + (p.cs.length === 1 ? ' collection' : ' collections') + ' · ' + fmt(p.entries) + ' texts</div><ul class="atlas-tip-l">' + list + '</ul>' + note;
@@ -188,7 +208,7 @@
 
     // ---------- panel ----------
     function card(c) {
-      return '<a class="apc" href="' + c.u + '" data-k="' + c.k + '"><img src="' + c.cv + '" alt="" loading="lazy" width="58" height="72"><span><span class="apc-t">' + esc(c.t) + '</span><span class="apc-m">' + esc(c.cl) + ' · ' + esc(c.lg) + ' · ' + fmt(c.n) + (c.n === 1 ? ' text' : ' texts') + '</span><span class="apc-n">' + esc(c.note) + '</span></span></a>';
+      return '<a class="apc" href="' + c.u + '" data-k="' + c.k + '">' + cov(c.cv, 58, esc(c.t) + ': photograph of the document', ' loading="lazy" width="58" height="72"') + '<span><span class="apc-t">' + esc(c.t) + '</span><span class="apc-m">' + esc(c.cl) + ' · ' + esc(c.lg) + ' · ' + fmt(c.n) + (c.n === 1 ? ' text' : ' texts') + '</span><span class="apc-n">' + esc(c.note) + '</span></span></a>';
     }
     function openPanel(html, focus) {
       panelIn.innerHTML = html;
@@ -227,7 +247,7 @@
         return '<div class="atp-place"><button type="button" class="atp-place-h" data-place="' + p.id + '">' + esc(p.name) + '<span>' + p.cs.length + '</span></button>' + p.cs.map(card).join('') + '</div>';
       }).join('');
       var sites = key === 'india' ? '<div class="atp-place"><div class="atp-place-h atp-place-h--static">Ashoka\'s edicts, site by site<span>' + D.sites.length + '</span></div>' +
-        D.sites.map(function (st) { return '<a class="apc" href="' + st.url + '"><img src="' + st.cover_s + '" alt="" loading="lazy" width="58" height="72"><span><span class="apc-t">' + esc(st.name) + '</span><span class="apc-n">' + esc(st.title) + '</span></span></a>'; }).join('') + '</div>' : '';
+        D.sites.map(function (st) { return '<a class="apc" href="' + st.url + '">' + cov(st.cover_s, 58, esc(st.name) + ': photograph of the inscription', ' loading="lazy" width="58" height="72"') + '<span><span class="apc-t">' + esc(st.name) + '</span><span class="apc-n">' + esc(st.title) + '</span></span></a>'; }).join('') + '</div>' : '';
       openPanel('<div class="atp-k" style="color:' + r.color + '">' + esc(r.sub) + '</div><h3 class="atp-t">' + esc(r.label) + '</h3><p class="atp-d">' + esc(r.desc) + '</p>' +
         '<div class="atp-stats"><span><b>' + r.n_coll + '</b>' + (r.n_coll === 1 ? 'collection' : 'collections') + '</span><span><b>' + fmt(r.n_entries) + '</b>texts</span><span><b>' + fmt(r.n_sections) + '</b>passages</span></div>' + groups + sites);
       setBar(key);
@@ -281,7 +301,7 @@
       if (b.dataset.place) showTip(placeTip(P[b.dataset.place]), parseFloat(b.style.left), parseFloat(b.style.top));
       else if (b.dataset.site) {
         var st = D.sites.filter(function (x) { return x.id === b.dataset.site; })[0];
-        showTip('<div class="atlas-tip-imgs"><img src="' + st.cover_s + '" alt=""></div><div class="atlas-tip-t">' + esc(st.name) + '</div><div class="atlas-tip-m">Edicts of Ashoka</div><div class="atlas-tip-n">' + esc(st.title) + '</div>', st.x, st.y);
+        showTip('<div class="atlas-tip-imgs">' + cov(st.cover_s, 62) + '</div><div class="atlas-tip-t">' + esc(st.name) + '</div><div class="atlas-tip-m">Edicts of Ashoka</div><div class="atlas-tip-n">' + esc(st.title) + '</div>', st.x, st.y);
       } else if (b.dataset.myth) {
         var m = D.mythic.filter(function (x) { return x.key === b.dataset.myth; })[0];
         showTip('<div class="atlas-tip-t">' + esc(m.label) + '</div><div class="atlas-tip-m">A legendary place</div><div class="atlas-tip-n">' + esc(m.desc) + '</div>', m.x, m.y);

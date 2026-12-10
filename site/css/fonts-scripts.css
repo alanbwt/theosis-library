@@ -1,0 +1,109 @@
+/* source: https://fonts.googleapis.com/css2?family=Noto+Sans+Cuneiform&family=Noto+Sans+Egyptian+Hieroglyphs&family=Noto+Serif+Hebrew&family=Noto+Sans+Phoenician&family=Noto+Sans+Avestan&family=Noto+Serif+Devanagari&family=Noto+Serif+Sinhala&family=Noto+Sans+Brahmi&family=Noto+Serif+TC&family=Noto+Sans+Coptic&family=Noto+Serif+Ethiopic&family=Noto+Sans+Syriac&family=Noto+Naskh+Arabic&display=swap&text=%CE%B3%CE%BB%CE%BF%CF%82%CF%8C%D6%B0%D6%B4%D6%B5%D6%BC%D7%81%D7%90%D7%91%D7%99%D7%A8%D7%A9%D7%AA%D8%A2%D8%B1%D9%82%D9%84%D9%86%D9%8F%D9%92%D9%B1%DC%90%DC%99%DC%9D%DC%A1%DC%AA%DC%AC%E0%A4%8B%E0%A4%97%E0%A4%A6%E0%A4%B5%E0%A5%87%E0%A5%8D%E0%B6%AF%E0%B6%B0%E0%B6%B4%E0%B6%B8%E0%B7%8A%E1%88%84%E1%8A%96%E1%8A%AD%E2%B2%81%E2%B2%85%E2%B2%89%E2%B2%93%E2%B2%97%E2%B2%9B%E2%B2%9F%E2%B2%A1%E2%B2%A9%E9%81%93%F0%90%A4%81%F0%90%A4%83%F0%90%A4%85%F0%90%A4%89%F0%90%A4%8C%F0%90%A4%8F%F0%90%A4%94%F0%90%A4%95%F0%90%AC%80%F0%90%AC%8E%F0%90%AC%AD%F0%90%AC%B5%F0%91%80%81%F0%91%80%A5%F0%91%80%AB%F0%92%82%8A%F0%92%87%BA%F0%92%88%97%F0%92%88%A0%F0%92%89%A1%F0%93%8B%B9 */
+@font-face {
+  font-family: 'Noto Naskh Arabic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/noto-naskh-arabic-normal-kit-069940d4.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}
+@font-face {
+  font-family: 'Noto Sans Avestan';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/noto-sans-avestan-normal-kit-91ce3605.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}
+@font-face {
+  font-family: 'Noto Sans Brahmi';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/noto-sans-brahmi-normal-kit-444b4f1e.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}
+@font-face {
+  font-family: 'Noto Sans Coptic';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/noto-sans-coptic-normal-kit-5763399c.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}
+@font-face {
+  font-family: 'Noto Sans Cuneiform';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/noto-sans-cuneiform-normal-kit-31dd6fe7.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}
+@font-face {
+  font-family: 'Noto Sans Egyptian Hieroglyphs';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/noto-sans-egyptian-hieroglyphs-normal-kit-e711100d.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}
+@font-face {
+  font-family: 'Noto Sans Phoenician';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/noto-sans-phoenician-normal-kit-47a7b673.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}
+@font-face {
+  font-family: 'Noto Sans Syriac';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/noto-sans-syriac-normal-kit-e86d8f1a.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}
+@font-face {
+  font-family: 'Noto Serif Devanagari';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/fonts/noto-serif-devanagari-normal-kit-2caa8b24.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}
+@font-face {
+  font-family: 'Noto Serif Ethiopic';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/fonts/noto-serif-ethiopic-normal-kit-0f1948ce.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}
+@font-face {
+  font-family: 'Noto Serif Hebrew';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/fonts/noto-serif-hebrew-normal-kit-3cbb5bde.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}
+@font-face {
+  font-family: 'Noto Serif Sinhala';
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url(/assets/fonts/noto-serif-sinhala-normal-kit-249fba2c.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}
+@font-face {
+  font-family: 'Noto Serif TC';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(/assets/fonts/noto-serif-tc-normal-kit-c71cedbf.woff2) format('woff2');
+  unicode-range: U+301, U+3b3, U+3bb, U+3bf, U+3c2, U+3cc, U+5b0, U+5b4-5b5, U+5bc, U+5c1, U+5d0-5d1, U+5d9, U+5e8-5ea, U+622, U+627, U+631, U+642, U+644, U+646, U+64f, U+652-653, U+671, U+710, U+719, U+71d, U+721, U+72a, U+72c, U+90b, U+917, U+926, U+935, U+947, U+94d, U+daf-db0, U+db4, U+db8, U+dca, U+1204, U+1296, U+12ad, U+2c81, U+2c85, U+2c89, U+2c93, U+2c97, U+2c9b, U+2c9f, U+2ca1, U+2ca9, U+9053, U+10901, U+10903, U+10905, U+10909, U+1090c, U+1090f, U+10914-10915, U+10b00, U+10b0e, U+10b2d, U+10b35, U+11001, U+11025, U+1102b, U+1208a, U+121fa, U+12217, U+12220, U+12261, U+132f9;
+}

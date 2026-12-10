@@ -20,18 +20,26 @@
 
   function loadFonts() {
     if (fontReady) return fontReady;
-    var txt = '';
-    Object.keys(SCRIPTS).forEach(function (k) { txt += SCRIPTS[k].chars; });
+    // the three hero fonts, cut down to the letters used above, served from the site (scripts/fetch_fonts.py)
     var l = document.createElement('link');
     l.rel = 'stylesheet';
-    l.href = 'https://fonts.googleapis.com/css2?family=Gentium+Plus:wght@700&family=Noto+Sans+Cuneiform&family=Noto+Serif+Hebrew:wght@700&display=block&text=' + encodeURIComponent(txt + LIGHT.join(''));
+    l.href = '/css/fonts-glyph.css';
     document.head.appendChild(l);
     var wait = function (f, s) { return document.fonts && document.fonts.load ? document.fonts.load(f, s).catch(function () {}) : Promise.resolve(); };
-    var all = Promise.all([wait('700 20px "Gentium Plus"', 'ΑΩ'), wait('20px "Noto Sans Cuneiform"', SCRIPTS.cuneiform.chars.slice(0, 4)), wait('700 20px "Noto Serif Hebrew"', 'אב')]);
     fontReady = new Promise(function (res) {
-      l.onload = function () { all.then(res); };
-      l.onerror = res;
-      setTimeout(res, 3500);
+      var done = false, finish = function () { if (!done) { done = true; res(); } };
+      // The stylesheet only names the faces; the letters are drawn on a canvas, which never waits for a font. So wait
+      // for the three files themselves. Without this a first visit drew every portrait in whatever system fonts the
+      // device had, and only return visits (fonts already cached) saw the real letters.
+      l.onload = function () {
+        Promise.all([
+          wait('700 20px "Gentium Plus"', SCRIPTS.greek.chars + SCRIPTS.latin.chars + LIGHT.join('')),
+          wait('700 20px "Noto Sans Cuneiform"', SCRIPTS.cuneiform.chars),
+          wait('700 20px "Noto Serif Hebrew"', SCRIPTS.hebrew.chars)
+        ]).then(finish, finish);
+      };
+      l.onerror = finish;
+      setTimeout(finish, 3500);
     });
     return fontReady;
   }

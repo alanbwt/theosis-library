@@ -101,6 +101,14 @@ def short_src(s, n=110):
     return clip(s, n)
 
 
+def scan_img(jpg, alt):
+    """A lazy scan thumbnail: the WebP twin where the browser takes it, the JPEG otherwise (same pixels either way)."""
+    webp = build_library.thumb_webp(jpg)
+    if not webp:
+        return f'<img src="{jpg}" alt="{e(alt)}" loading="lazy">'
+    return f'<picture><source srcset="{webp}" type="image/webp"><img src="{jpg}" alt="{e(alt)}" loading="lazy"></picture>'
+
+
 def section_row(tid, sec):
     pub = json.loads((PUB / f"{tid}.json").read_text(encoding="utf-8"))
     for x in pub["translation"]:
@@ -143,7 +151,7 @@ def home(d, n_entries, n_sections, langs):
         if not m["n_coll"]:
             continue
         cov = C[MEDIUM_COVER[m["key"]]]["cover"]
-        media.append(f'''<a class="v-medium v-reveal" href="/library/?medium={m['key']}"><img src="{cov}" alt="" loading="lazy">
+        media.append(f'''<a class="v-medium v-reveal" href="/library/?medium={m['key']}">{build_atlas.cover_img(cov, "(max-width: 760px) 46vw, 260px", build_atlas.cover_alt(C[MEDIUM_COVER[m["key"]]]["label"]), ' loading="lazy" width="400" height="500"')}
           <span class="v-medium-in"><span class="v-medium-n">{m['n_coll']} {'collection' if m['n_coll'] == 1 else 'collections'} · {m['n_entries']:,} {'text' if m['n_entries'] == 1 else 'texts'}</span>
           <span class="v-medium-t">{e(m['plural'])}</span><span class="v-medium-d">{e(m['desc'])}</span></span></a>''')
 
@@ -160,8 +168,10 @@ def home(d, n_entries, n_sections, langs):
           <span class="v-lang-n">{e(lg)}</span><span class="v-lang-m">{e(g[2])}{', ' if g[2] else ''}“{e(g[3])}”</span>
           <span class="v-lang-c">{len(cs)} {'collection' if len(cs) == 1 else 'collections'} · from {e(oldest['composed_label'])}</span></a>''')
     glyph_text = "".join(sorted({ch for g in GLYPHS.values() for ch in g[0] if ord(ch) > 0x2FF}))
-    script_link = ("https://fonts.googleapis.com/css2?" + "&".join(f"family={f}" for f in SCRIPT_FONTS)
-                   + "&display=swap&text=" + quote(glyph_text))
+    # the script samples sit far below the first screen: their fonts are served from the site and do not block rendering
+    build_atlas.fetch_fonts.local_css("fonts-scripts", "https://fonts.googleapis.com/css2?" + "&".join(f"family={f}" for f in SCRIPT_FONTS)
+                                      + "&display=swap&text=" + quote(glyph_text))
+    script_link = "/css/fonts-scripts.css"
 
     # ---- treasures (verbatim-checked)
     feats = json.loads((ROOT / "data" / "featured.json").read_text(encoding="utf-8"))["featured"]
@@ -175,7 +185,7 @@ def home(d, n_entries, n_sections, langs):
             raise SystemExit(f"featured quote not verbatim in {f['id']} {f.get('section')}: {f['quote']}")
         thumb = build_library.thumb(sec["scan_pages"][0], width=640)
         anchor = "#s" + str(sec["section"]).replace(".", "-").replace(" ", "-") if f.get("section") else ""
-        treasures.append(f'''<a class="v-treasure v-reveal" href="/library/{f['id']}{anchor}"><div class="v-treasure-img"><img src="{thumb}" alt="" loading="lazy"></div>
+        treasures.append(f'''<a class="v-treasure v-reveal" href="/library/{f['id']}{anchor}"><div class="v-treasure-img">{scan_img(thumb, "Photograph of the document: " + f['meta'])}</div>
           <div class="v-treasure-b"><div class="v-treasure-q">“{e(f['quote'])}”</div><div class="v-treasure-c">{e(f['context'])}</div><div class="v-treasure-m">{e(f['meta'])}</div></div></a>''')
 
     # ---- the three layers, live from the catalog
@@ -190,7 +200,7 @@ def home(d, n_entries, n_sections, langs):
         lang_attr = {"verified-daodejing-01": ' lang="zh-Hant"', "verified-sinaiticus-john-1": ' lang="grc"'}.get(tid, "")
         tabs.append(f'<button type="button" role="tab" id="vt{i}" aria-controls="vp{i}" aria-selected="{"true" if i == 0 else "false"}">{e(label)}</button>')
         panes.append(f'''<div class="v-layers" role="tabpanel" id="vp{i}" aria-labelledby="vt{i}"{'' if i == 0 else ' hidden'}>
-          <div class="v-layer"><div class="v-layer-scan"><img src="{img}" alt="Photograph of the document" loading="lazy"><span class="v-layer-k"><b>1</b>The document</span></div></div>
+          <div class="v-layer"><div class="v-layer-scan">{scan_img(img, "Photograph of the document: " + label.split(" · ", 1)[-1])}<span class="v-layer-k"><b>1</b>The document</span></div></div>
           <div class="v-layer"><span class="v-layer-k"><b>2</b>{e(orig_label)}</span><div class="v-layer-orig"{lang_attr}>{e(orig)}</div><div class="v-layer-src">{e(short_src(v.get('original_text_source', '')))}</div></div>
           <div class="v-layer"><span class="v-layer-k"><b>3</b>English translation</span><div class="v-layer-en">{e(eng)}</div><div class="v-layer-src">{e(short_src(v.get('translation_source', '')))}</div>
             <a class="v-btn v-layer-cta" href="/library/{tid}{anchor}">Read it on the page <span class="arr">&rarr;</span></a></div>
@@ -200,11 +210,12 @@ def home(d, n_entries, n_sections, langs):
     paths = json.loads((ROOT / "data" / "paths.json").read_text(encoding="utf-8"))["paths"]
     pcards = []
     for p in paths:
-        cov = C.get(PATH_COVER.get(p["slug"], ""), {}).get("cover_s", "")
-        pcards.append(f'''<a class="v-path v-reveal" href="/paths/{p['slug']}"><img src="{cov}" alt="" loading="lazy"><span><span class="v-path-k">{e(p['card_label'])}</span>
+        pc = C.get(PATH_COVER.get(p["slug"], ""), {})
+        cov = pc.get("cover_s", "")
+        pcards.append(f'''<a class="v-path v-reveal" href="/paths/{p['slug']}">{build_atlas.cover_img(cov, "76px", build_atlas.cover_alt(pc["label"]) if pc else "", ' loading="lazy" width="76" height="96"')}<span><span class="v-path-k">{e(p['card_label'])}</span>
           <span class="v-path-t">{e(p['title'])}</span><span class="v-path-d">{e(p['description'])}</span></span></a>''')
     n_cmp = len(list((ROOT / "site" / "compare").glob("*-*.html")))
-    pcards.append(f'''<a class="v-path v-reveal" href="/compare/"><img src="{C['p66']['cover_s']}" alt="" loading="lazy"><span><span class="v-path-k">{n_cmp} chapters · papyri to codices</span>
+    pcards.append(f'''<a class="v-path v-reveal" href="/compare/">{build_atlas.cover_img(C['p66']['cover_s'], "76px", build_atlas.cover_alt(C['p66']['label']), ' loading="lazy" width="76" height="96"')}<span><span class="v-path-k">{n_cmp} chapters · papyri to codices</span>
           <span class="v-path-t">Compare the manuscripts</span><span class="v-path-d">The same Bible chapter in every manuscript the library holds, verse by verse, oldest first, each verse linked to its photographed page.</span></span></a>''')
 
     body = f'''
@@ -321,7 +332,8 @@ def home(d, n_entries, n_sections, langs):
                      "potentialAction": {"@type": "SearchAction", "target": "https://theosislibrary.com/library/?q={search_term_string}", "query-input": "required name=search_term_string"},
                      "creator": {"@type": "Organization", "@id": "https://noblegrowth.co/#organization", "name": "Noble Growth", "url": "https://noblegrowth.co"},
                      "maintainer": {"@type": "Organization", "@id": "https://noblegrowth.co/#organization", "name": "Noble Growth", "url": "https://noblegrowth.co"}})
-    extra = (f'\n  <link rel="stylesheet" href="{e(script_link)}">\n  <link rel="preload" as="image" href="{C["enki-and-ninhursag"]["cover"]}">'
+    extra = (f'\n  <link rel="stylesheet" href="{e(script_link)}" media="print" onload="this.media=\'all\'">'
+             f'<noscript><link rel="stylesheet" href="{e(script_link)}"></noscript>'
              f'\n  <script type="application/ld+json">{ld}</script>')
     desc = (f"{n_entries:,} ancient texts in {n_coll} collections, from the first Sumerian writing to the Codex Regius, explored by map and timeline. "
             "Every passage sits beside a photograph of the original document, with the original language and an English translation.")

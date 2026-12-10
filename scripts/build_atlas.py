@@ -20,6 +20,7 @@ from PIL import Image, ImageOps
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import atlas_geo  # noqa: E402
+import fetch_fonts  # noqa: E402
 import site_chrome  # noqa: E402
 from catalog_meta import first_scan, lang_of, mid, section_count, span_label  # noqa: E402
 from collections_lib import ROOT, all_collections, load_all  # noqa: E402
@@ -35,9 +36,11 @@ EXACT_COPY = {"leningrad", "bhagavad-gita", "vendidad", "didache", "sanchuniatho
               "code-of-hammurabi", "mesha-stele", "pyramid-texts-unas"}
 EXACT_COMPOSED = {"rosetta-stone"}
 
-FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500'
-         '&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IM+Fell+English:ital@1&family=IM+Fell+English+SC&display=swap">')
+# The four families are served from the site itself (scripts/fetch_fonts.py): no render-blocking request to another
+# origin. The two faces every first screen uses (headlines, the wordmark and labels) are preloaded.
+_FACES = fetch_fonts.local_css("fonts", fetch_fonts.MAIN_URL)
+_PRELOAD = [h for f, st, w, h in _FACES if h.endswith(("cormorant-garamond-normal-latin.woff2", "im-fell-english-sc-normal-latin.woff2"))]
+FONTS = "".join(fetch_fonts.preload(h) for h in dict.fromkeys(_PRELOAD)) + '<link rel="stylesheet" href="/css/fonts.css">'
 
 
 # ---------------------------------------------------------------- page shell
@@ -76,7 +79,7 @@ def vault_page(title, desc, canonical, body, active=None, scripts="", og_image="
 
   {site_chrome.header(active)}
 
-  <main>
+  <main id="main">
 {body}
   </main>
 
@@ -88,6 +91,38 @@ def vault_page(title, desc, canonical, body, active=None, scripts="", og_image="
 
 
 # ---------------------------------------------------------------- covers
+
+def webp_covers():
+    """Beside every cover JPEG, WebP copies at 400, 200 and 100 px wide (<key>.webp, <key>-s.webp, <key>-t.webp)
+    for cover_img()'s srcset. Written once; written again only when the JPEG is newer."""
+    n = 0
+    for big in sorted(COVERS.glob("*.jpg")):
+        if big.stem.endswith("-s"):
+            continue
+        targets = [(COVERS / f"{big.stem}.webp", None), (COVERS / f"{big.stem}-s.webp", (200, 250)), (COVERS / f"{big.stem}-t.webp", (100, 125))]
+        if all(t.exists() and t.stat().st_mtime >= big.stat().st_mtime for t, _ in targets):
+            continue
+        with Image.open(big) as im:
+            im = im.convert("RGB")
+            for out, size in targets:
+                (im if size is None else im.resize(size, Image.LANCZOS)).save(out, "WEBP", quality=72, method=6)   # q72 is visually level with the q80 JPEG, about 30% lighter
+        n += 1
+    return n
+
+
+def cover_img(src, sizes, alt="", attrs=""):
+    """An <img> for a collection cover. The JPEG stays as src (any browser); srcset offers WebP at three widths and
+    `sizes` says how wide the slot is, so a phone fetches a few KB for a thumbnail instead of the 200 px JPEG."""
+    if not src.startswith("/assets/covers/") or not src.endswith(".jpg"):
+        return f'<img src="{src}" alt="{e(alt)}"{attrs}>'
+    base = src[:-6] if src.endswith("-s.jpg") else src[:-4]
+    return (f'<img src="{src}" srcset="{base}-t.webp 100w, {base}-s.webp 200w, {base}.webp 400w" sizes="{sizes}" '
+            f'alt="{e(alt)}"{attrs}>')
+
+
+def cover_alt(label):
+    return f"{label}: photograph of the document"
+
 
 def _lock():
     try:
@@ -177,6 +212,7 @@ def load():
             sites.append({"coll": k, "id": tid, "name": name, "title": row["title"], "x": round(x, 1), "y": round(y, 1),
                           "url": f"/library/{row['slug']}", "cover_s": cvs})
     LOCK.write_text(json.dumps(lock, indent=1, sort_keys=True))
+    webp_covers()
     for r in cfg["regions"]:
         x, y = atlas_geo.project(r["lat"], r["lon"])
         r["x"], r["y"] = round(x, 1), round(y, 1)
@@ -231,7 +267,7 @@ def region_bar_html(d):
     items = []
     for r in d["regions"]:
         cs = sorted([c for c in d["colls"] if c["region"] == r["key"]], key=lambda c: -c["sections"])[:3]
-        th = "".join(f'<img src="{c["cover_s"]}" alt="" loading="lazy" width="30" height="38">' for c in cs)
+        th = "".join(cover_img(c["cover_s"], "30px", "", ' loading="lazy" width="30" height="38"') for c in cs)
         items.append(f'<button class="atb" type="button" data-region="{r["key"]}" style="--c:{r["color"]}">'
                      f'<span class="atb-th">{th}</span><span class="atb-n"><i></i>{e(r["label"])}</span>'
                      f'<span class="atb-c">{r["n_coll"]} {"collection" if r["n_coll"] == 1 else "collections"} · {r["n_entries"]:,} {"text" if r["n_entries"] == 1 else "texts"}</span></button>')
@@ -299,7 +335,7 @@ def chronicle_html(d):
             continue
         cs.sort(key=lambda c: (mid(c["composed"]), c["label"]))
         items = "".join(
-            f'''<a class="v-chron-item" href="{c['url']}" style="--c:{regions[c['region']]['color']}"><img src="{c['cover_s']}" alt="" loading="lazy" width="50" height="62">
+            f'''<a class="v-chron-item" href="{c['url']}" style="--c:{regions[c['region']]['color']}">{cover_img(c['cover_s'], "50px", cover_alt(c['label']), ' loading="lazy" width="50" height="62"')}
             <span><span class="v-chron-t">{e(c['label'])}</span><span class="v-chron-m">{e(c['composed_label'])} · {e(c['place_name'])} · {e(c['lang'])}</span>
             <span class="v-chron-m">This copy: {e(c['copy_label'])}</span></span></a>''' for c in cs)
         span = f"{abs(era['from'])} {'BCE' if era['from'] < 0 else 'AD'} to {abs(era['to'])} {'BCE' if era['to'] <= 0 else 'AD'}"
@@ -368,7 +404,7 @@ def build():
     (SITE / "timeline" / "index.html").write_text(page, encoding="utf-8")
     # 404: shown by Cloudflare Pages for any path that does not exist
     picks = [c for c in d["colls"] if c["key"] in ("enki-and-ninhursag", "daodejing", "1qisaa", "p52", "rosetta-stone", "edda")]
-    strip = "".join(f'<a href="{c["url"]}"><img src="{c["cover_s"]}" alt="{e(c["label"])}" width="100" height="125" loading="lazy"></a>' for c in picks)
+    strip = "".join(f'<a href="{c["url"]}">{cover_img(c["cover_s"], "100px", c["label"], ' width="100" height="125" loading="lazy"')}</a>' for c in picks)
     nf_body = f'''
     <div class="v-wrap v-wrap--narrow" style="text-align:center;padding:6rem 1rem 7rem">
       <div class="v-eyebrow v-eyebrow--c">Page not found</div>

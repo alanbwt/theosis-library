@@ -51,6 +51,22 @@ def thumb(scan_rel, width=420):
     return f"/assets/thumbs/{out.name}"
 
 
+def thumb_webp(jpg_path):
+    """A WebP twin of a thumbnail made by thumb() (same pixels, about a third lighter); returns its site path, or ''
+    if it cannot be made. Only pages that ask get one: the site has a file-count ceiling (Cloudflare Pages, 20,000)."""
+    if not jpg_path:
+        return ""
+    src = SITE / jpg_path.lstrip("/")
+    out = src.with_suffix(".webp")
+    if not out.exists() or out.stat().st_mtime < src.stat().st_mtime:
+        try:
+            with Image.open(src) as im:
+                im.convert("RGB").save(out, "WEBP", quality=74, method=6)
+        except Exception:
+            return ""
+    return jpg_path[:-4] + ".webp"
+
+
 def head(title, desc, canonical):
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -197,7 +213,7 @@ def build():
             items = []
             for row in rows:
                 t = thumb(first_scan(row))
-                img = f'<div class="vcard-img"><img src="{t}" alt="" loading="lazy"></div>' if t else ""
+                img = f'<div class="vcard-img"><img src="{t}" alt="{e(row["title"])}: photograph of the document" loading="lazy"></div>' if t else ""
                 n = section_count(row["id"])
                 items.append(f'<a href="/library/{row["slug"]}" class="vcard" style="--c:{r["color"]}">{img}'
                              f'<div class="vcard-b"><div class="vcard-t">{e(row["title"])}</div>'
@@ -238,7 +254,7 @@ def build():
             f'          {src_html}\n'
             f'          <p class="coll-actions">{start_btn}<a class="v-btn" href="/atlas/#place-{c["place"]}">On the map</a><a class="v-btn" href="/timeline/">On the timeline</a></p>\n'
             '        </div>\n        <aside>\n'
-            f'          <div class="coll-cover"><img src="{c["cover"]}" alt="{e(c["label"])}: photograph of the document" width="400" height="500"></div>\n'
+            f'          <div class="coll-cover">{build_atlas.cover_img(c["cover"], "(max-width: 900px) 92vw, 360px", build_atlas.cover_alt(c["label"]), ' width="400" height="500"')}</div>\n'
             f'          {locator}\n'
             '        </aside>\n      </div>\n'
             '      <section style="padding-bottom:4rem">\n'
@@ -262,6 +278,7 @@ def build():
     era_items = [(er, er, sum(1 for c in colls if era_of(mid(c["composed"]), eras) == er), "", "") for er in present_eras]
 
     shelves_html = []
+    n_cards = 0
     for shelf in SHELVES + sorted({c["group"] for c in colls} - set(SHELVES)):
         cs = sorted([c for c in colls if c["group"] == shelf], key=lambda c: (mid(c["composed"]), c["label"]))
         if not cs:
@@ -272,10 +289,12 @@ def build():
             era = era_of(mid(c["composed"]), eras)
             search = " ".join([c["label"], c.get("desc", ""), c["place_name"], r["label"], c["lang"], media[c["medium"]]["label"], shelf]).lower()
             n_e, n_s = c["entries"], c["sections"]
+            lazy = ' loading="lazy"' if n_cards >= 4 else ""   # the first row is on the first screen
+            n_cards += 1
             cards.append(
                 f'<a href="{c["url"]}" class="vcard" style="--c:{r["color"]}" data-region="{c["region"]}" data-medium="{c["medium"]}" '
                 f'data-lang="{e(c["lang"])}" data-era="{e(era)}" data-search="{e(search)}">'
-                f'<div class="vcard-img"><img src="{c["cover"]}" alt="" loading="lazy" width="400" height="500"><span class="vcard-tag">{e(media[c["medium"]]["label"])}</span></div>'
+                f'<div class="vcard-img">{build_atlas.cover_img(c["cover"], "(max-width: 760px) 46vw, 260px", build_atlas.cover_alt(c["label"]), lazy + ' width="400" height="500"')}<span class="vcard-tag">{e(media[c["medium"]]["label"])}</span></div>'
                 f'<div class="vcard-b"><div class="vcard-t">{e(c["label"])}</div>'
                 f'<div class="vcard-m">{e(("W" + c["both_label"][1:]) if c["both_label"].startswith("written") else c["both_label"])}<br>{e(c["place_name"])} · {e(c["lang"])}</div>'
                 f'<div class="vcard-d">{e(c.get("desc", ""))}</div>'

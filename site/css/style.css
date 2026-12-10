@@ -3240,6 +3240,13 @@ section > h2:first-child {
   position: relative;
   z-index: 20;
 }
+/* Skip link: the first stop for keyboard and screen-reader users; off screen until it has focus */
+.tl-skip, .tl-skip:hover {
+  position: absolute; left: 0.75rem; top: 0; z-index: 1000; transform: translateY(-120%);
+  padding: 0.65rem 1.1rem; background: #f1cb7f; color: #14100b; border: 0; border-radius: 0 0 4px 4px;
+  font-family: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif; font-size: 0.95rem; text-decoration: none;
+}
+.tl-skip:focus { transform: none; outline: 2px solid #14100b; outline-offset: -5px; }
 .tl-header-in {
   max-width: 1320px;
   margin: 0 auto;

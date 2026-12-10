@@ -326,7 +326,11 @@
     if (imgs[a.id]) return Promise.resolve();
     return new Promise(function (res) {
       var im = new Image(); im.decoding = 'async';
-      im.onload = function () { imgs[a.id] = im; res(); }; im.onerror = function () { res(); };
+      im.onload = function () {
+        var done = function () { imgs[a.id] = im; res(); };
+        if (im.decode) im.decode().then(done, done); else done();   // decoded off the main thread, so sampling it costs nothing later
+      };
+      im.onerror = function () { res(); };
       im.src = '/assets/glyph/' + a.id + '-' + (phone ? 'm' : 'd') + '.webp?v=5';
     });
   }
@@ -338,6 +342,63 @@
     paintAll(g, a.script); cur = g; curScript = a.script; tr = null;
     bloom(); caption(a, g);
     compose(performance.now());
+  }
+
+  /**
+   * The first build, in short slices. It paints exactly what build() paints, in the same order, but hands the main
+   * thread back every few milliseconds, so the page stays responsive on a slow phone while ~30,000 letters are laid.
+   */
+  var SLICE = 7;
+  function buildSliced() {
+    var a, g, at, si;
+    var steps = [
+      function () { measure(); AMB.x.clearRect(0, 0, AMB.c.width, AMB.c.height); },
+      function () { atlases('cuneiform'); },
+      function () { atlases('hebrew'); },
+      function () { atlases('greek'); },
+      function () { atlases('latin'); },
+      ranged(function (i) { ambient(i, false); }, [AMB]),
+      function () {
+        a = art[idx]; g = gridFor(a); at = atlases(a.script); si = SCRIPT_IDS.indexOf(a.script);
+        BASE.x.clearRect(0, 0, BASE.c.width, BASE.c.height); LIT.x.clearRect(0, 0, LIT.c.width, LIT.c.height); showT.fill(0);
+      },
+      ranged(function (i) {
+        var t = g.t[i]; if (!t) return;
+        put(BASE, at.base, i, g.g[i], t - 1); put(LIT, at.lit, i, g.g[i], t - 1);
+        showT[i] = t; showG[i] = g.g[i]; showS[i] = si;
+      }, [BASE, LIT]),
+      function () { cur = g; curScript = a.script; tr = null; bloom(); },
+      function () { caption(a, g); compose(performance.now()); }
+    ];
+    // a step over every cell, resumable: returns true while there is more to do
+    function ranged(fn, layers) {
+      var i = 0;
+      return function (deadline) {
+        while (i < N) {
+          var end = Math.min(N, i + 400);
+          for (; i < end; i++) fn(i);
+          if (performance.now() > deadline) break;
+        }
+        settle(layers);
+        return i < N;
+      };
+    }
+    // Canvas drawing is recorded and only turned into pixels when the layer is next read. Reading one pixel of each
+    // layer after every slice makes that happen a little at a time, instead of all at once on the first frame.
+    var probe = document.createElement('canvas'); probe.width = probe.height = 1;
+    var px = probe.getContext('2d');
+    function settle(layers) { for (var j = 0; j < layers.length; j++) px.drawImage(layers[j].c, 0, 0, 1, 1, 0, 0, 1, 1); }
+    return new Promise(function (res) {
+      var k = 0;
+      (function run() {
+        var deadline = performance.now() + SLICE;
+        while (k < steps.length) {
+          if (!steps[k](deadline)) k++;
+          if (performance.now() > deadline) break;
+        }
+        if (k < steps.length) setTimeout(run, 0); else res();
+      })();
+    });
   }
 
   // ------------------------------------------------------------------ boot
@@ -359,17 +420,25 @@
     rz = setTimeout(function () { if (!ready || Math.abs(host.clientWidth - lastW) < 2) return; lastW = host.clientWidth; build(); }, 200);
   }, { passive: true });
 
+  // The data, the fonts and the first plate are requested as soon as this script runs (network only); the letters are
+  // laid once the page has loaded and painted, so the headline and the search box are never held up by the portrait.
+  var early = Promise.all([fetch('/data/glyph-art.json?v=5').then(function (r) { return r.json(); }), E.loadFonts()]).then(function (res) {
+    art = res[0];
+    return ensure(0);
+  });
+  early.catch(function () {});
   function boot() {
-    Promise.all([fetch('/data/glyph-art.json?v=5').then(function (r) { return r.json(); }), E.loadFonts()]).then(function (res) {
-      art = res[0];
+    early.then(function () {
       if (dotsEl) dotsEl.innerHTML = art.map(function (a, k) { return '<button type="button" data-i="' + k + '" aria-label="Show ' + a.title + '"></button>'; }).join('');
-      return ensure(0);
-    }).then(function () {
       lastW = host.clientWidth;
-      build(); ready = true;
+      return buildSliced();
+    }).then(function () {
+      if (Math.abs(host.clientWidth - lastW) >= 2) { lastW = host.clientWidth; build(); }   // the window changed size while the letters were being laid
+      ready = true;
       host.classList.add('is-ready');
       ensure(1); schedule(); start();
     }).catch(function () {});
   }
-  if (document.readyState === 'complete') setTimeout(boot, 30); else window.addEventListener('load', function () { setTimeout(boot, 30); });
+  function afterPaint() { requestAnimationFrame(function () { setTimeout(boot, 30); }); }
+  if (document.readyState === 'complete') afterPaint(); else window.addEventListener('load', afterPaint);
 })();

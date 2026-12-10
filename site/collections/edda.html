@@ -17,7 +17,7 @@
   <meta property="og:image" content="https://theosislibrary.com/assets/covers/edda.jpg">
   <meta name="twitter:image" content="https://theosislibrary.com/assets/covers/edda.jpg">
   <meta name="theme-color" content="#0b0907">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=IM+Fell+English:ital@1&family=IM+Fell+English+SC&display=swap">
+  <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/cormorant-garamond-normal-latin.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="/assets/fonts/im-fell-english-sc-normal-latin.woff2" crossorigin><link rel="stylesheet" href="/css/fonts.css">
   <link rel="stylesheet" href="/css/style.css">
   <link rel="stylesheet" href="/css/vault.css">
 <meta name="generator" content="Noble Growth (https://noblegrowth.co)">
@@ -27,13 +27,14 @@
 <body class="vault">
 
   <header class="tl-header">
+    <a class="tl-skip" href="#main">Skip to content</a>
     <div class="tl-header-in">
       <a class="tl-brand" href="/" aria-label="Theosis Library, home"><svg class="tl-mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 29V14.5a11 11 0 0 1 22 0V29" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9.5 29V15.5a6.5 6.5 0 0 1 13 0V29" fill="none" stroke="currentColor" stroke-width="1" opacity=".55"/><path d="M16 16.6c-2.2 2.4-2.9 4.1-2.9 5.5a2.9 2.9 0 0 0 5.8 0c0-1.4-.7-3.1-2.9-5.5z" fill="currentColor"/><path d="M2.5 29h27" stroke="currentColor" stroke-width="1.7"/></svg><span class="tl-brand-name">Theosis Library</span></a>
       <nav class="tl-nav" aria-label="Main"><a href="/atlas/">Atlas</a><a href="/timeline/">Timeline</a><a href="/library/" aria-current="page">Library</a><a href="/paths/">Paths</a><a href="/compare/">Compare</a><a href="/quotes/">Passages</a><a href="/sources/">Sources</a><a href="/about">About</a></nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
 
     <div class="v-wrap">
       <div class="coll-hero">
@@ -53,24 +54,24 @@
           <p class="coll-actions"><a class="v-btn v-btn--gold" href="/library/verified-edda-voluspa">Start reading <span class="arr">&rarr;</span></a><a class="v-btn" href="/atlas/#place-iceland">On the map</a><a class="v-btn" href="/timeline/">On the timeline</a></p>
         </div>
         <aside>
-          <div class="coll-cover"><img src="/assets/covers/edda.jpg" alt="Poetic Edda (Codex Regius): photograph of the document" width="400" height="500"></div>
+          <div class="coll-cover"><img src="/assets/covers/edda.jpg" srcset="/assets/covers/edda-t.webp 100w, /assets/covers/edda-s.webp 200w, /assets/covers/edda.webp 400w" sizes="(max-width: 900px) 92vw, 360px" alt="Poetic Edda (Codex Regius): photograph of the document" width="400" height="500"></div>
           <div class="coll-locator" style="background-image:url(/assets/atlas/map.svg);background-size:3840px 2076px;background-position:calc(50% + 912px) calc(50% + 824px);--c:#a9b8c8"><i style="left:50%;top:50%"></i><span>Iceland</span><a href="/atlas/#place-iceland" aria-label="Open Iceland on the atlas"></a></div>
         </aside>
       </div>
       <section style="padding-bottom:4rem">
         <div class="shelf-v-h"><h2>Texts in this collection</h2><p>In reading order</p></div>
         <div class="vgrid">
-<a href="/library/verified-edda-voluspa" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/5b20c3dfd353b0aa.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Völuspá</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">5 passages</div></div></a>
-<a href="/library/verified-edda-havamal" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/0c975d1d7c18c0d8.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Hávamál</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">10 passages</div></div></a>
-<a href="/library/verified-edda-vafthrudnismal" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/68072d45c22067dc.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Vafþrúðnismál</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">3 passages</div></div></a>
-<a href="/library/verified-edda-grimnismal" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/173d12248962eb9c.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Grímnismál</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">6 passages</div></div></a>
-<a href="/library/verified-edda-skirnismal" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/a3b2ddf9dfa07c31.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Skírnismál</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">3 passages</div></div></a>
-<a href="/library/verified-edda-harbardsljod" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/9c566f42f07b74d4.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Hárbarðsljóð</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">4 passages</div></div></a>
-<a href="/library/verified-edda-hymiskvida" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/d670870737d9c3c2.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Hymiskviða</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">4 passages</div></div></a>
-<a href="/library/verified-edda-lokasenna" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/4d24e978b5ef562a.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Lokasenna</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">5 passages</div></div></a>
-<a href="/library/verified-edda-thrymskvida" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/9ab5da6885e97c99.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Þrymskviða</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">3 passages</div></div></a>
-<a href="/library/verified-edda-volundarkvida" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/ec9130a1f009f860.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Vǫlundarkviða</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">4 passages</div></div></a>
-<a href="/library/verified-edda-alvissmal" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/d898764c7794243a.jpg" alt="" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Alvíssmál</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">2 passages</div></div></a>
+<a href="/library/verified-edda-voluspa" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/5b20c3dfd353b0aa.jpg" alt="Völuspá: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Völuspá</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">5 passages</div></div></a>
+<a href="/library/verified-edda-havamal" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/0c975d1d7c18c0d8.jpg" alt="Hávamál: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Hávamál</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">10 passages</div></div></a>
+<a href="/library/verified-edda-vafthrudnismal" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/68072d45c22067dc.jpg" alt="Vafþrúðnismál: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Vafþrúðnismál</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">3 passages</div></div></a>
+<a href="/library/verified-edda-grimnismal" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/173d12248962eb9c.jpg" alt="Grímnismál: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Grímnismál</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">6 passages</div></div></a>
+<a href="/library/verified-edda-skirnismal" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/a3b2ddf9dfa07c31.jpg" alt="Skírnismál: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Skírnismál</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">3 passages</div></div></a>
+<a href="/library/verified-edda-harbardsljod" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/9c566f42f07b74d4.jpg" alt="Hárbarðsljóð: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Hárbarðsljóð</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">4 passages</div></div></a>
+<a href="/library/verified-edda-hymiskvida" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/d670870737d9c3c2.jpg" alt="Hymiskviða: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Hymiskviða</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">4 passages</div></div></a>
+<a href="/library/verified-edda-lokasenna" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/4d24e978b5ef562a.jpg" alt="Lokasenna: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Lokasenna</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">5 passages</div></div></a>
+<a href="/library/verified-edda-thrymskvida" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/9ab5da6885e97c99.jpg" alt="Þrymskviða: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Þrymskviða</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">3 passages</div></div></a>
+<a href="/library/verified-edda-volundarkvida" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/ec9130a1f009f860.jpg" alt="Vǫlundarkviða: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Vǫlundarkviða</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">4 passages</div></div></a>
+<a href="/library/verified-edda-alvissmal" class="vcard" style="--c:#a9b8c8"><div class="vcard-img"><img src="/assets/thumbs/d898764c7794243a.jpg" alt="Alvíssmál: photograph of the document" loading="lazy"></div><div class="vcard-b"><div class="vcard-t">Alvíssmál</div><div class="vcard-m">c. 9th-13th c.; MS c. 1270</div><div class="vcard-n">2 passages</div></div></a>
 </div>
       </section>
     </div>
@@ -82,7 +83,7 @@
       <nav class="tl-footer-nav" aria-label="Explore"><p class="tl-footer-h">Explore</p><a href="/atlas/">Atlas</a><a href="/timeline/">Timeline</a><a href="/library/">Library</a><a href="/paths/">Reading paths</a><a href="/compare/">Compare manuscripts</a><a href="/quotes/">Passages</a></nav>
       <nav class="tl-footer-nav" aria-label="About"><p class="tl-footer-h">About</p><a href="/sources/">Sources and licences</a><a href="/about">About the library</a><a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a></nav>
     </div>
-    <div class="tl-footer-base"><img src="/assets/hyperborean-press-logo.webp" alt="Hyperborean Press" width="44" height="44" loading="lazy"><p>&copy; Hyperborean Press 2026</p><p class="ng-credit">Built by <a href="https://noblegrowth.co" rel="author">Noble Growth</a></p></div>
+    <div class="tl-footer-base"><img src="/assets/hyperborean-press-logo-s.webp" alt="Hyperborean Press" width="44" height="44" loading="lazy"><p>&copy; Hyperborean Press 2026</p><p class="ng-credit">Built by <a href="https://noblegrowth.co" rel="author">Noble Growth</a></p></div>
   </footer>
 
   <script src="/js/verify.js" defer></script>

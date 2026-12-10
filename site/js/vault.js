@@ -16,6 +16,9 @@
   // ---------- the lamp ----------
   var hero = document.querySelector('.v-hero');
   if (!hero) return;
+  // The lamp belongs to the wall-of-documents hero. A hero without the lamp layers (the glyph hero) has nothing to
+  // light, so nothing is animated here: no per-frame style work for an effect that is not on the page.
+  if (!hero.querySelector('.v-dark, .v-glow, .v-dust')) return;
   var canvas = hero.querySelector('.v-dust');
   var W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
   var lx = 0.5, ly = 0.42, tx = 0.5, ty = 0.42, following = false, lastMove = 0, t0 = performance.now(), visible = true;

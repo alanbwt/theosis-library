@@ -4,12 +4,32 @@
   'use strict';
   var roots = [].slice.call(document.querySelectorAll('[data-timeline]'));
   if (!roots.length) return;
-  fetch('/data/atlas.json').then(function (r) { return r.json(); }).then(function (D) {
-    roots.forEach(function (root) { init(root, D); });
-    if (window.TLVerify) window.TLVerify.init(D, roots[0]._verifyHooks);
-  }).catch(function () {});
+  whenNeeded(function () {
+    fetch('/data/atlas.json').then(function (r) { return r.json(); }).then(function (D) {
+      roots.forEach(function (root) { init(root, D); });
+      if (window.TLVerify) window.TLVerify.init(D, roots[0]._verifyHooks);
+    }).catch(function () {});
+  });
+
+  // On the home page this section sits a screen or more below the first one. Its data, its tiles and their images
+  // wait until the reader is within a screen of it, or until the page has been open and idle for a few seconds,
+  // so the first screen is never competing with work that cannot be seen yet. Other pages start at once.
+  function whenNeeded(go) {
+    var home = roots.every(function (r) { return r.getAttribute('data-mode') === 'home'; }), done = false, io = null;
+    function run() { if (done) return; done = true; if (io) io.disconnect(); go(); }
+    if (!home || !('IntersectionObserver' in window)) return run();
+    io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) run(); }, { rootMargin: '100% 0px' });
+    roots.forEach(function (r) { io.observe(r); });
+    var idle = function () { setTimeout(function () { (window.requestIdleCallback || setTimeout)(run); }, 4000); };
+    if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle);
+  }
 
   var Y0 = -3300, Y1 = 1900, RPAD = 60, TOP = 62, BOTTOM = 58;
+  // a cover thumbnail: the JPEG stays as the fallback; the browser picks a WebP 100 or 200 px wide for a slot w px wide
+  function cov(src, w, alt, more) {
+    var b = String(src).replace(/-s\.jpg$/, '');
+    return '<img src="' + src + '" srcset="' + b + '-t.webp 100w, ' + b + '-s.webp 200w" sizes="' + w + 'px" alt="' + (alt || '') + '"' + (more || '') + '>';
+  }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function mid(p) { return (p[0] + p[1]) / 2; }
   function yl(y) { return y < 0 ? (-y) + ' BCE' : (y === 0 ? 'BCE / AD' : y + ' AD'); }
@@ -59,7 +79,7 @@
       a.className = 'tl-tile'; a.href = c.u; a.draggable = false;
       a.style.setProperty('--c', R[c.r].color);
       a.setAttribute('aria-label', c.t + ', ' + c.cl);
-      a.innerHTML = '<img src="' + c.cv + '" alt="" loading="lazy" draggable="false">';
+      a.innerHTML = cov(c.cv, TW, '', ' loading="lazy" draggable="false"');
       var th = document.createElement('div'); th.className = 'tl-thread'; th.style.setProperty('--c', R[c.r].color);
       canvas.appendChild(th); canvas.appendChild(a);
       a._c = c; a._th = th;
@@ -195,7 +215,7 @@
     canvas.addEventListener('mouseover', function (ev) {
       var a = ev.target.closest('.tl-tile'); if (!a) return;
       var c = a._c, r = R[c.r];
-      tip.innerHTML = '<img src="' + c.cv + '" alt=""><div><div class="tl-tip-t">' + esc(c.t) + '</div><div class="tl-tip-r" style="color:' + r.color + '">' + esc(r.label) + ' · ' + esc(c.pn) + '</div>' +
+      tip.innerHTML = cov(c.cv, 74) + '<div><div class="tl-tip-t">' + esc(c.t) + '</div><div class="tl-tip-r" style="color:' + r.color + '">' + esc(r.label) + ' · ' + esc(c.pn) + '</div>' +
         '<div class="tl-tip-d"><b>Written</b> ' + esc(c.cl) + '<br><b>This copy</b> ' + esc(c.ml) + '<br>' + esc(c.lg) + ' · ' + c.n.toLocaleString('en-US') + (c.n === 1 ? ' text' : ' texts') + '</div></div>';
       var rr = root.getBoundingClientRect(), ar = a.getBoundingClientRect();
       var left = ar.right - rr.left + 12, top = ar.top - rr.top - 10;

@@ -185,7 +185,7 @@
     [].forEach.call(els.dots.children, function (b) { b.classList.toggle('on', b.dataset.k === c.k); });
     if (hooks && hooks.focus) hooks.focus(c);
     // the cover shows at once while the passage loads
-    if (!opts.keepImg) { els.scan.hidden = false; els.img.src = c.cv.replace('-s.jpg', '.jpg'); els.img.alt = c.t; els.orig.innerHTML = ''; els.en.innerHTML = ''; els.cap.textContent = ''; }
+    if (!opts.keepImg) { els.scan.hidden = false; els.img.src = c.cv.replace('-s.jpg', '.webp'); els.img.alt = c.t; els.orig.innerHTML = ''; els.en.innerHTML = ''; els.cap.textContent = ''; }
     var t = ++token;
     els.sel.innerHTML = ''; els.sel.disabled = true;
     loading(true);

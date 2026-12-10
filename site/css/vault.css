@@ -949,3 +949,11 @@ a.v-medium, a.v-lang, a.v-path, a.v-res, .v-treasure a, a.apc { cursor: pointer;
   .tv-text .parallel-col-label { font-size: 0.6rem; letter-spacing: 0.08em; }
   .tv-text { padding: 0.8rem 0.9rem 1rem; }
 }
+/* Phones narrower than 375px (a 360px Android): the two language columns could not shrink below their widest script
+   sample, which pushed the whole page 14px wider than the screen. Equal columns, samples a little smaller so none is cut. */
+@media (max-width: 374px) {
+  .v-langs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .v-lang-g { font-size: min(1.6rem, 7.1vw); }
+  .v-lang-g[style*="font-size:1.95rem"] { font-size: min(1.7rem, 7.5vw) !important; }
+  .v-lang-g[style*="font-size:1.45rem"] { font-size: min(1.45rem, 6.4vw) !important; }
+}
