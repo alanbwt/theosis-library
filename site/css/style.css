@@ -3541,3 +3541,12 @@ main li, main dd { overflow-wrap: break-word; }
 .passage-photo span { position: absolute; left: 0.6rem; bottom: 0.5rem; padding: 0.18rem 0.5rem; border-radius: 2px; background: rgba(20,16,12,0.72); color: #f1e6cf; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; }
 .passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: #b8960c; margin-bottom: -0.3rem; }
 .passage-card--three .passage-english { font-weight: 400; }
+.cmp-lead { margin-bottom: 0.4rem; }
+.cmp-how { margin: 0 0 0.6rem; font-size: 0.9rem; color: #5a4e3f; }
+.cmp-how summary { cursor: pointer; color: #6b1d2a; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 0.78rem; font-weight: 600; }
+.cmp-how p { margin: 0.5rem 0 0; max-width: 60rem; line-height: 1.6; }
+.cmp-how + .cmp-scroll { margin-top: 0.6rem; }
+@media (max-width: 720px) {
+  .container--compare h1 { font-size: 1.4rem; margin-bottom: 0.3rem; }
+  .cmp-lead { font-size: 0.92rem; line-height: 1.5; }
+}
