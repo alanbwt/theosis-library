@@ -24,6 +24,7 @@ def build():
         (f"{BASE_URL}/paths/", today, "0.8"),
         (f"{BASE_URL}/quotes/", today, "0.7"),
         (f"{BASE_URL}/sources/", today, "0.7"),
+        (f"{BASE_URL}/coverage/", today, "0.7"),
         (f"{BASE_URL}/about", today, "0.5"),
     ]
     for f in sorted((SITE_DIR / "paths").glob("*.html")):

@@ -15,6 +15,7 @@ python3 scripts/build_home.py
 [ -f data/paths.json ] && python3 scripts/build_paths.py
 python3 scripts/build_search.py
 python3 scripts/build_quotes.py
+python3 scripts/build_coverage.py     # /coverage/: every important ancient text, in or not, and why (data/canon.json)
 python3 scripts/build_sitemap.py
 python3 scripts/apply_chrome.py       # one header and footer on every page
 python3 scripts/check_collection.py --all

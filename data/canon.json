@@ -1,0 +1,1366 @@
+{
+ "_doc": "The coverage list for /coverage/ (scripts/build_coverage.py). k = collection keys; a work is shown as in the library only when those keys are released. part = what is here and what is missing. building = a builder is working on it. todo = not built yet (note optional). gap = which of the three parts cannot be had.",
+ "intro": "A text enters the library only when every passage has three things: a photograph of the original document that carries it, the original-language text, and a public-domain or openly licensed English translation of the same words. This page lists the important texts of the ancient world from the first writing to the New Testament and its first readers, and says plainly which are here, which are not, and why.",
+ "foot": "If you know of an open photograph, text or translation that would fill one of these gaps, we would like to hear about it.",
+ "shelves": [
+  {
+   "id": "sumer",
+   "shelf": "Earliest writing and Sumer",
+   "items": [
+    {
+     "t": "Proto-cuneiform tablets (Uruk, Jemdet Nasr)",
+     "d": "c. 3200-3000 BCE",
+     "k": [
+      "proto-cuneiform"
+     ]
+    },
+    {
+     "t": "Instructions of Shuruppak",
+     "d": "c. 2600 BCE",
+     "k": [
+      "instructions-of-shuruppak"
+     ]
+    },
+    {
+     "t": "Kesh Temple Hymn",
+     "d": "c. 2600 BCE",
+     "k": [
+      "kesh-temple-hymn"
+     ]
+    },
+    {
+     "t": "Exaltation of Inana (Enheduanna)",
+     "d": "c. 2300 BCE",
+     "k": [
+      "exaltation-of-inana"
+     ]
+    },
+    {
+     "t": "Cylinders of Gudea",
+     "d": "c. 2125 BCE",
+     "todo": "The two cylinders are photographed and an open line-by-line edition exists."
+    },
+    {
+     "t": "Code of Ur-Nammu",
+     "d": "c. 2100 BCE",
+     "gap": "No public-domain or openly licensed English translation."
+    },
+    {
+     "t": "Sumerian King List",
+     "d": "c. 1800 BCE",
+     "k": [
+      "sumerian-king-list"
+     ]
+    },
+    {
+     "t": "Lament for Ur",
+     "d": "c. 1900 BCE",
+     "k": [
+      "lament-for-ur"
+     ]
+    },
+    {
+     "t": "Curse of Agade",
+     "d": "c. 2000 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Gilgamesh and Huwawa (Sumerian)",
+     "d": "c. 1800 BCE",
+     "k": [
+      "sumerian-gilgamesh-huwawa"
+     ]
+    },
+    {
+     "t": "Inana's Descent to the Netherworld",
+     "d": "c. 1800 BCE",
+     "k": [
+      "inanas-descent"
+     ]
+    },
+    {
+     "t": "Enki and Ninhursaga",
+     "d": "c. 1800 BCE",
+     "k": [
+      "enki-and-ninhursag"
+     ]
+    },
+    {
+     "t": "Sumerian Flood Story (Eridu Genesis)",
+     "d": "c. 1600 BCE",
+     "k": [
+      "eridu-genesis"
+     ]
+    },
+    {
+     "t": "Enmerkar and the Lord of Aratta",
+     "d": "c. 1800 BCE",
+     "gap": "Too few of its lines are on openly photographed tablets."
+    },
+    {
+     "t": "Code of Lipit-Ishtar",
+     "d": "c. 1930 BCE",
+     "gap": "No public-domain or openly licensed English translation."
+    }
+   ]
+  },
+  {
+   "id": "mesopotamia",
+   "shelf": "Babylonia, Assyria and their neighbours",
+   "items": [
+    {
+     "t": "Code of Hammurabi",
+     "d": "c. 1754 BCE",
+     "k": [
+      "code-of-hammurabi"
+     ],
+     "part": "Prologue, laws 1-65 and 100-282, epilogue. Laws 66-99 were erased from the stele in antiquity."
+    },
+    {
+     "t": "Atrahasis",
+     "d": "c. 1700 BCE",
+     "k": [
+      "atrahasis"
+     ],
+     "part": "Old Babylonian Tablet I and the Standard Babylonian tablets. Most Old Babylonian tablets have no open photographs."
+    },
+    {
+     "t": "Epic of Gilgamesh",
+     "d": "c. 1200 BCE",
+     "k": [
+      "gilgamesh"
+     ],
+     "part": "All twelve tablets as far as openly photographed tablets carry them, with the Old Babylonian Yale tablet. Lines that survive only on unphotographed tablets are not shown."
+    },
+    {
+     "t": "Enuma Elish",
+     "d": "c. 1100 BCE",
+     "k": [
+      "enuma-elish"
+     ]
+    },
+    {
+     "t": "Etana",
+     "d": "c. 1000 BCE",
+     "k": [
+      "etana"
+     ]
+    },
+    {
+     "t": "Adapa",
+     "d": "c. 1400 BCE",
+     "k": [
+      "adapa"
+     ]
+    },
+    {
+     "t": "Anzu",
+     "d": "c. 1000 BCE",
+     "k": [
+      "anzu"
+     ]
+    },
+    {
+     "t": "Descent of Ishtar",
+     "d": "c. 1000 BCE",
+     "k": [
+      "descent-of-ishtar"
+     ]
+    },
+    {
+     "t": "Erra and Ishum",
+     "d": "c. 750 BCE",
+     "k": [
+      "erra-and-ishum"
+     ]
+    },
+    {
+     "t": "Ludlul bel nemeqi (the Righteous Sufferer)",
+     "d": "c. 1300 BCE",
+     "k": [
+      "ludlul"
+     ]
+    },
+    {
+     "t": "Babylonian Theodicy",
+     "d": "c. 1000 BCE",
+     "k": [
+      "theodicy"
+     ]
+    },
+    {
+     "t": "Counsels of Wisdom",
+     "d": "c. 1300 BCE",
+     "k": [
+      "counsels-of-wisdom"
+     ]
+    },
+    {
+     "t": "Great Hymn to Shamash",
+     "d": "c. 1000 BCE",
+     "k": [
+      "great-hymn-to-shamash"
+     ]
+    },
+    {
+     "t": "Cuthaean Legend of Naram-Sin",
+     "d": "c. 1000 BCE",
+     "k": [
+      "cuthaean-legend"
+     ]
+    },
+    {
+     "t": "Nergal and Ereshkigal",
+     "d": "c. 700 BCE",
+     "gap": "Too few of its lines are on openly photographed tablets."
+    },
+    {
+     "t": "Amarna letters",
+     "d": "c. 1350 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Black Obelisk of Shalmaneser III",
+     "d": "c. 825 BCE",
+     "k": [
+      "black-obelisk"
+     ],
+     "part": "The five captions, with the Jehu panel. The 190-line main inscription cannot be tied to the faces from any open source."
+    },
+    {
+     "t": "Annals of Sennacherib (the prism)",
+     "d": "691 BCE",
+     "k": [
+      "sennacherib-prism"
+     ],
+     "building": true
+    },
+    {
+     "t": "Babylonian Chronicles (fall of Nineveh, Nabonidus)",
+     "d": "c. 550 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Cyrus Cylinder",
+     "d": "539 BCE",
+     "k": [
+      "cyrus-cylinder"
+     ],
+     "part": "Lines 6-36. Lines 1-5 and 37-46 are not in any open photograph."
+    },
+    {
+     "t": "Berossus, History of Babylonia",
+     "d": "c. 280 BCE",
+     "k": [
+      "berossus"
+     ]
+    },
+    {
+     "t": "Hittite myths and laws (Kumarbi, Illuyanka, the Laws)",
+     "d": "c. 1400-1200 BCE",
+     "gap": "No public-domain or openly licensed English translation."
+    },
+    {
+     "t": "Ugaritic poems (Baal Cycle, Keret, Aqhat)",
+     "d": "c. 1300 BCE",
+     "gap": "Found from 1929 on; no public-domain or openly licensed English translation."
+    }
+   ]
+  },
+  {
+   "id": "egypt",
+   "shelf": "Egypt",
+   "items": [
+    {
+     "t": "Pyramid Texts of Unas",
+     "d": "c. 2350 BCE",
+     "k": [
+      "pyramid-texts-unas"
+     ],
+     "part": "The texts of the pyramid of Unas wall by wall. Utterance 271 is not in the open data."
+    },
+    {
+     "t": "Palermo Stone (royal annals)",
+     "d": "c. 2400 BCE",
+     "gap": "No open digital text of the hieroglyphs."
+    },
+    {
+     "t": "Instructions of Ptahhotep and Kagemni (Papyrus Prisse)",
+     "d": "c. 1900 BCE",
+     "k": [
+      "papyrus-prisse"
+     ]
+    },
+    {
+     "t": "Tale of the Shipwrecked Sailor",
+     "d": "c. 1900 BCE",
+     "k": [
+      "shipwrecked-sailor"
+     ]
+    },
+    {
+     "t": "Story of Sinuhe",
+     "d": "c. 1875 BCE",
+     "k": [
+      "sinuhe"
+     ],
+     "building": true
+    },
+    {
+     "t": "Tale of the Eloquent Peasant",
+     "d": "c. 1850 BCE",
+     "k": [
+      "eloquent-peasant"
+     ],
+     "building": true
+    },
+    {
+     "t": "Dispute of a Man with his Soul",
+     "d": "c. 1850 BCE",
+     "k": [
+      "dispute-with-ba"
+     ],
+     "building": true
+    },
+    {
+     "t": "Teaching for King Merikare",
+     "d": "c. 2050 BCE",
+     "k": [
+      "merikare"
+     ],
+     "building": true
+    },
+    {
+     "t": "Prophecy of Neferti",
+     "d": "c. 1950 BCE",
+     "k": [
+      "prophecy-of-neferti"
+     ],
+     "building": true
+    },
+    {
+     "t": "Admonitions of Ipuwer",
+     "d": "c. 1800 BCE",
+     "k": [
+      "admonitions-of-ipuwer"
+     ],
+     "building": true
+    },
+    {
+     "t": "Tales of the Magicians (Papyrus Westcar)",
+     "d": "c. 1600 BCE",
+     "k": [
+      "papyrus-westcar"
+     ]
+    },
+    {
+     "t": "Coffin Texts",
+     "d": "c. 2000 BCE",
+     "gap": "The standard edition is hand copies, not photographs, and there is no public-domain English."
+    },
+    {
+     "t": "Book of the Dead",
+     "d": "c. 1550 BCE on",
+     "k": [
+      "book-of-the-dead"
+     ],
+     "part": "Spells 1-165 on the Turin papyrus of Iuefankh. The Papyrus of Ani has no open Egyptian text."
+    },
+    {
+     "t": "Great Hymn to the Aten",
+     "d": "c. 1340 BCE",
+     "gap": "No open photograph of the whole inscription; the standard record is a drawing."
+    },
+    {
+     "t": "Merneptah Stele (the Israel Stele)",
+     "d": "c. 1208 BCE",
+     "k": [
+      "merneptah-stele"
+     ],
+     "building": true
+    },
+    {
+     "t": "Tale of Two Brothers",
+     "d": "c. 1200 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Report of Wenamun",
+     "d": "c. 1075 BCE",
+     "gap": "No open photographs of the papyrus."
+    },
+    {
+     "t": "Instruction of Amenemope",
+     "d": "c. 1100 BCE",
+     "k": [
+      "amenemope"
+     ],
+     "part": "Chapters 9-11 (pages 11-14 of the papyrus). The rest is not built yet."
+    },
+    {
+     "t": "Memphite Theology (Shabaka Stone)",
+     "d": "c. 710 BCE",
+     "gap": "No open digital text."
+    },
+    {
+     "t": "Rosetta Stone",
+     "d": "196 BCE",
+     "k": [
+      "rosetta-stone"
+     ],
+     "part": "The Greek text. The hieroglyphic and Demotic texts have no open digital text."
+    },
+    {
+     "t": "Medical and mathematical papyri (Edwin Smith, Rhind)",
+     "d": "c. 1600 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Herodotus on the kings of Egypt",
+     "d": "c. 430 BCE",
+     "k": [
+      "herodotus-egypt"
+     ]
+    },
+    {
+     "t": "Manetho, History of Egypt",
+     "d": "c. 280 BCE",
+     "k": [
+      "manetho"
+     ]
+    },
+    {
+     "t": "Diodorus Siculus on the gods of Egypt",
+     "d": "c. 50 BCE",
+     "k": [
+      "diodorus-egypt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "levant",
+   "shelf": "The Levant and Israel",
+   "items": [
+    {
+     "t": "Gezer Calendar",
+     "d": "c. 925 BCE",
+     "k": [
+      "gezer-calendar"
+     ]
+    },
+    {
+     "t": "Mesha Stele",
+     "d": "c. 840 BCE",
+     "k": [
+      "mesha-stele"
+     ]
+    },
+    {
+     "t": "Tel Dan Stele",
+     "d": "c. 840 BCE",
+     "k": [
+      "tel-dan-stele"
+     ]
+    },
+    {
+     "t": "Siloam Inscription",
+     "d": "c. 700 BCE",
+     "k": [
+      "siloam-inscription"
+     ]
+    },
+    {
+     "t": "Ketef Hinnom amulet (the priestly blessing)",
+     "d": "c. 600 BCE",
+     "k": [
+      "ketef-hinnom"
+     ]
+    },
+    {
+     "t": "Phoenician and Aramaic royal inscriptions (Ahiram, Eshmunazar, Zakkur and others)",
+     "d": "c. 1000-300 BCE",
+     "k": [
+      "phoenician-aramaic-inscriptions"
+     ],
+     "building": true
+    },
+    {
+     "t": "Sanchuniathon, Phoenician History",
+     "d": "c. 100 AD (older sources)",
+     "k": [
+      "sanchuniathon"
+     ]
+    },
+    {
+     "t": "Deir Alla inscription (Balaam)",
+     "d": "c. 800 BCE",
+     "gap": "Found in 1967; no public-domain or openly licensed English translation."
+    },
+    {
+     "t": "Lachish letters",
+     "d": "c. 588 BCE",
+     "gap": "Found in 1935; no public-domain or openly licensed English translation."
+    },
+    {
+     "t": "Elephantine papyri (Passover letter, temple petition, Ahiqar)",
+     "d": "c. 495-400 BCE",
+     "k": [
+      "elephantine-papyri"
+     ],
+     "building": true
+    },
+    {
+     "t": "Nash Papyrus (Ten Commandments and Shema)",
+     "d": "c. 150 BCE",
+     "k": [
+      "nash-papyrus"
+     ],
+     "building": true
+    }
+   ]
+  },
+  {
+   "id": "old-testament",
+   "shelf": "Old Testament",
+   "items": [
+    {
+     "t": "The whole Old Testament in Hebrew (Leningrad Codex)",
+     "d": "copied 1008 AD",
+     "k": [
+      "leningrad"
+     ]
+    },
+    {
+     "t": "Great Isaiah Scroll (1QIsa-a)",
+     "d": "c. 125 BCE",
+     "k": [
+      "1qisaa"
+     ]
+    },
+    {
+     "t": "Septuagint in Codex Alexandrinus",
+     "d": "5th c. AD",
+     "k": [
+      "lxx-alexandrinus"
+     ],
+     "part": "Genesis to 4 Maccabees except Judges and the poetic books (Psalms, Job, Proverbs, Ecclesiastes, Song, Wisdom, Sirach), which are not built yet."
+    },
+    {
+     "t": "Septuagint in Codex Sinaiticus",
+     "d": "4th c. AD",
+     "k": [
+      "sinaiticus"
+     ],
+     "part": "Isaiah, the wisdom books, most of the Twelve Prophets, Tobit, Judith, 1 and 4 Maccabees, 50 Psalms and Jeremiah 1-10. The remaining Psalms, Jeremiah 11-52 and the smaller surviving parts are being added."
+    },
+    {
+     "t": "Septuagint in Codex Vaticanus",
+     "d": "4th c. AD",
+     "todo": "The New Testament of this codex is in; its Old Testament is not built yet."
+    },
+    {
+     "t": "Other biblical Dead Sea Scrolls (Psalms Scroll and others)",
+     "d": "c. 150 BCE-70 AD",
+     "todo": ""
+    },
+    {
+     "t": "Aleppo Codex",
+     "d": "c. 930 AD",
+     "todo": ""
+    },
+    {
+     "t": "Ancient versions (Samaritan Pentateuch, Targums, Peshitta, Vulgate)",
+     "d": "c. 200 BCE-400 AD",
+     "todo": ""
+    }
+   ]
+  },
+  {
+   "id": "persia",
+   "shelf": "Persia",
+   "items": [
+    {
+     "t": "Gathas of Zarathustra",
+     "d": "c. 1200-1000 BCE",
+     "k": [
+      "avesta-gathas"
+     ],
+     "part": "Yasna 28-34 and 43-46. Yasna 47-51 and 53 are missing because the manuscript photographed breaks off at 46.19."
+    },
+    {
+     "t": "Vendidad",
+     "d": "c. 500 BCE",
+     "k": [
+      "vendidad"
+     ],
+     "part": "Fargards 1 and 2 of 22."
+    },
+    {
+     "t": "Yashts (hymns to Mithra, Anahita and others)",
+     "d": "c. 600-400 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Achaemenid royal inscriptions (Darius, Xerxes)",
+     "d": "c. 520-460 BCE",
+     "k": [
+      "achaemenid-inscriptions"
+     ],
+     "building": true
+    },
+    {
+     "t": "Behistun inscription of Darius",
+     "d": "c. 520 BCE",
+     "gap": "No open photograph shows an Old Persian column legibly. The text and an open translation are ready."
+    }
+   ]
+  },
+  {
+   "id": "india",
+   "shelf": "India",
+   "items": [
+    {
+     "t": "Rigveda",
+     "d": "c. 1500-1000 BCE",
+     "k": [
+      "rigveda"
+     ]
+    },
+    {
+     "t": "Atharvaveda, Yajurveda, Samaveda",
+     "d": "c. 1200-800 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Principal Upanishads",
+     "d": "c. 800-300 BCE",
+     "k": [
+      "upanishads"
+     ],
+     "part": "Isa, Kena, Katha, Prasna, Mundaka, Mandukya, Aitareya, Taittiriya, Svetasvatara and Chandogya. The Brihadaranyaka is being added."
+    },
+    {
+     "t": "Edicts of Ashoka",
+     "d": "c. 260-232 BCE",
+     "k": [
+      "ashoka-edicts"
+     ],
+     "part": "The fourteen Major Rock Edicts and the pillar edicts, on ink impressions of the rock. The Brahmagiri and Maski minor edicts and the Kandahar bilingual are not in."
+    },
+    {
+     "t": "Dhammapada",
+     "d": "c. 250 BCE",
+     "k": [
+      "dhammapada"
+     ]
+    },
+    {
+     "t": "The Buddha's discourses (first sermon and others)",
+     "d": "c. 250 BCE",
+     "gap": "No openly viewable manuscript found."
+    },
+    {
+     "t": "Bhagavad Gita",
+     "d": "c. 200 BCE",
+     "k": [
+      "bhagavad-gita"
+     ]
+    },
+    {
+     "t": "Yoga Sutras of Patanjali",
+     "d": "c. 200 BCE-400 AD",
+     "todo": ""
+    },
+    {
+     "t": "Mahabharata and Ramayana (beyond the Gita)",
+     "d": "c. 400 BCE-400 AD",
+     "todo": ""
+    },
+    {
+     "t": "Laws of Manu",
+     "d": "c. 100 BCE-200 AD",
+     "todo": ""
+    },
+    {
+     "t": "Heart Sutra and Diamond Sutra",
+     "d": "c. 100 BCE-400 AD",
+     "todo": ""
+    }
+   ]
+  },
+  {
+   "id": "china",
+   "shelf": "China",
+   "items": [
+    {
+     "t": "Shang oracle bones",
+     "d": "c. 1250-1050 BCE",
+     "k": [
+      "oracle-bones"
+     ],
+     "building": true
+    },
+    {
+     "t": "Classic of Changes (Yijing)",
+     "d": "c. 1000-300 BCE",
+     "k": [
+      "yijing"
+     ]
+    },
+    {
+     "t": "Book of Odes (Shijing)",
+     "d": "c. 1000-600 BCE",
+     "k": [
+      "shijing"
+     ],
+     "part": "All 160 Airs of the States and the Daya founding hymns. The Lesser Odes, the rest of the Greater Odes and the Hymns are not built yet."
+    },
+    {
+     "t": "Book of Documents (Shujing)",
+     "d": "c. 1000-300 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Spring and Autumn Annals with the Zuo Commentary",
+     "d": "c. 480-300 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Analects of Confucius",
+     "d": "c. 450-250 BCE",
+     "k": [
+      "analects"
+     ]
+    },
+    {
+     "t": "Mencius",
+     "d": "c. 300 BCE",
+     "k": [
+      "mencius"
+     ],
+     "building": true
+    },
+    {
+     "t": "Great Learning and Doctrine of the Mean",
+     "d": "c. 400-200 BCE",
+     "k": [
+      "great-learning",
+      "doctrine-of-the-mean"
+     ],
+     "building": true
+    },
+    {
+     "t": "Daodejing",
+     "d": "c. 400-250 BCE",
+     "k": [
+      "daodejing"
+     ]
+    },
+    {
+     "t": "Zhuangzi",
+     "d": "c. 300 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Sunzi, The Art of War",
+     "d": "c. 450-350 BCE",
+     "k": [
+      "sunzi"
+     ],
+     "building": true
+    },
+    {
+     "t": "Mozi, Xunzi, Han Feizi",
+     "d": "c. 400-230 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Songs of Chu (Li Sao)",
+     "d": "c. 300 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Bamboo and silk manuscripts beyond the Mawangdui Laozi (Guodian and others)",
+     "d": "c. 300-168 BCE",
+     "gap": "The photographs are in copyright."
+    }
+   ]
+  },
+  {
+   "id": "greece",
+   "shelf": "Greece",
+   "items": [
+    {
+     "t": "Linear B tablets",
+     "d": "c. 1400-1200 BCE",
+     "gap": "Deciphered in 1952; no public-domain or openly licensed English translation."
+    },
+    {
+     "t": "Homer, Iliad",
+     "d": "c. 750 BCE",
+     "k": [
+      "venetus"
+     ]
+    },
+    {
+     "t": "Homer, Odyssey",
+     "d": "c. 725 BCE",
+     "k": [
+      "odyssey"
+     ]
+    },
+    {
+     "t": "Hesiod: Theogony, Works and Days, Shield",
+     "d": "c. 700 BCE",
+     "k": [
+      "hesiod-theogony",
+      "hesiod-works-and-days",
+      "hesiod-shield"
+     ]
+    },
+    {
+     "t": "Homeric Hymns",
+     "d": "c. 650-500 BCE",
+     "k": [
+      "homeric-hymns"
+     ],
+     "part": "Hymns 1-18. Hymns 19-33 are not built yet."
+    },
+    {
+     "t": "Sappho and the lyric poets (papyri)",
+     "d": "c. 600 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Pindar",
+     "d": "c. 480 BCE",
+     "todo": "Pythian 10, lines 25-44, is in the Hyperborea collection."
+    },
+    {
+     "t": "Bacchylides (British Library papyrus)",
+     "d": "c. 470 BCE",
+     "k": [
+      "bacchylides"
+     ],
+     "building": true
+    },
+    {
+     "t": "Aeschylus",
+     "d": "c. 460 BCE",
+     "k": [
+      "aeschylus-prometheus"
+     ],
+     "part": "Prometheus Bound, complete. The Oresteia and the other plays are not built yet."
+    },
+    {
+     "t": "Sophocles",
+     "d": "c. 440-430 BCE",
+     "k": [
+      "sophocles-oedipus-tyrannus",
+      "sophocles-antigone"
+     ],
+     "building": true
+    },
+    {
+     "t": "Euripides",
+     "d": "c. 430-405 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Aristophanes",
+     "d": "c. 420 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Herodotus, Histories",
+     "d": "c. 430 BCE",
+     "k": [
+      "herodotus"
+     ],
+     "part": "Books 1-6. Books 7-9 are not built yet."
+    },
+    {
+     "t": "Thucydides",
+     "d": "c. 400 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Presocratic philosophers (Heraclitus, Parmenides, Empedocles)",
+     "d": "c. 500-440 BCE",
+     "todo": "They survive only as quotations in later authors."
+    },
+    {
+     "t": "Orphic gold tablets",
+     "d": "c. 400-200 BCE",
+     "k": [
+      "orphic-gold-tablets"
+     ],
+     "part": "The Petelia tablet. The others have no open photographs or no public-domain edition."
+    },
+    {
+     "t": "Derveni Papyrus",
+     "d": "c. 340 BCE",
+     "gap": "Found in 1962; no public-domain or openly licensed English translation."
+    },
+    {
+     "t": "Hippocratic Oath",
+     "d": "c. 400 BCE",
+     "k": [
+      "hippocratic-oath"
+     ],
+     "building": true
+    },
+    {
+     "t": "Plato: Apology, Crito, Phaedo, Euthyphro",
+     "d": "c. 390-380 BCE",
+     "k": [
+      "plato-apology",
+      "plato-crito",
+      "plato-phaedo",
+      "plato-euthyphro"
+     ],
+     "building": true
+    },
+    {
+     "t": "Plato: Timaeus and Critias",
+     "d": "c. 360 BCE",
+     "k": [
+      "plato-timaeus",
+      "plato-critias"
+     ]
+    },
+    {
+     "t": "Plato: Republic",
+     "d": "c. 375 BCE",
+     "k": [
+      "plato-republic"
+     ],
+     "part": "The Sun, the Divided Line and the Cave (6.506d-7.521b). The rest is not built yet."
+    },
+    {
+     "t": "Plato: other dialogues",
+     "d": "c. 385-350 BCE",
+     "k": [
+      "plato-dialogues",
+      "plato-laws-3"
+     ],
+     "part": "Passages of the Symposium, Phaedrus, Phaedo, Theaetetus and Laws. The complete dialogues are not built yet."
+    },
+    {
+     "t": "Aristotle",
+     "d": "c. 335 BCE",
+     "k": [
+      "aristotle-metaphysics",
+      "aristotle-ethics"
+     ],
+     "part": "Metaphysics 12.6-10 and Nicomachean Ethics 10.6-8. The rest is not built yet."
+    },
+    {
+     "t": "Aristotle, Constitution of the Athenians (papyrus)",
+     "d": "c. 325 BCE",
+     "k": [
+      "aristotle-athenian-constitution"
+     ],
+     "building": true
+    },
+    {
+     "t": "Euclid, Elements",
+     "d": "c. 300 BCE",
+     "k": [
+      "euclid-elements-1"
+     ],
+     "building": true
+    },
+    {
+     "t": "Epicurus and the early Stoics",
+     "d": "c. 300-230 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Law Code of Gortyn",
+     "d": "c. 450 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Hyperborea and Atlantis: the ancient testimonia",
+     "d": "c. 700 BCE-200 AD",
+     "k": [
+      "hyperborea",
+      "atlantis"
+     ]
+    },
+    {
+     "t": "Corpus Hermeticum",
+     "d": "c. 100-300 AD",
+     "k": [
+      "corpus-hermeticum"
+     ],
+     "part": "Treatises I (Poimandres) and XIII of seventeen."
+    }
+   ]
+  },
+  {
+   "id": "second-temple",
+   "shelf": "Dead Sea Scrolls and Second Temple Judaism",
+   "items": [
+    {
+     "t": "Community Rule (1QS)",
+     "d": "c. 100 BCE",
+     "k": [
+      "qumran-1qs"
+     ]
+    },
+    {
+     "t": "Pesher Habakkuk (1QpHab)",
+     "d": "c. 50 BCE",
+     "k": [
+      "qumran-1qphab"
+     ]
+    },
+    {
+     "t": "War Scroll, Thanksgiving Hymns, Temple Scroll, Genesis Apocryphon, Copper Scroll",
+     "d": "c. 150 BCE-70 AD",
+     "gap": "No public-domain or openly licensed English translation."
+    },
+    {
+     "t": "Damascus Document",
+     "d": "c. 100 BCE",
+     "k": [
+      "damascus-document"
+     ],
+     "building": true
+    },
+    {
+     "t": "Wisdom of Ben Sira in Hebrew",
+     "d": "c. 180 BCE",
+     "k": [
+      "ben-sira-hebrew"
+     ],
+     "building": true
+    },
+    {
+     "t": "1 Enoch",
+     "d": "c. 300 BCE-50 AD",
+     "k": [
+      "enoch-ethiopic",
+      "akhmim-codex"
+     ]
+    },
+    {
+     "t": "Tobit, Judith, Wisdom of Solomon, Sirach, 1 and 4 Maccabees (Greek)",
+     "d": "c. 250 BCE-50 AD",
+     "k": [
+      "sinaiticus"
+     ]
+    },
+    {
+     "t": "Jubilees",
+     "d": "c. 150 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Testaments of the Twelve Patriarchs, Psalms of Solomon, 4 Ezra, 2 Baruch",
+     "d": "c. 150 BCE-100 AD",
+     "todo": ""
+    },
+    {
+     "t": "Philo of Alexandria",
+     "d": "c. 20-50 AD",
+     "k": [
+      "philo"
+     ],
+     "part": "Parts of On the Creation, On the Confusion of Tongues and Who is the Heir."
+    },
+    {
+     "t": "Josephus",
+     "d": "c. 75-95 AD",
+     "k": [
+      "josephus"
+     ],
+     "part": "Antiquities 18.63-64. The rest is not built yet."
+    },
+    {
+     "t": "Sayings of the Fathers (Mishnah Avot)",
+     "d": "c. 200 AD (older sayings)",
+     "todo": ""
+    }
+   ]
+  },
+  {
+   "id": "rome",
+   "shelf": "Rome",
+   "items": [
+    {
+     "t": "Lucretius, On the Nature of Things",
+     "d": "c. 55 BCE",
+     "todo": ""
+    },
+    {
+     "t": "Cicero",
+     "d": "c. 51 BCE",
+     "k": [
+      "cicero-dream-of-scipio"
+     ],
+     "part": "The Dream of Scipio."
+    },
+    {
+     "t": "Virgil",
+     "d": "c. 40-19 BCE",
+     "k": [
+      "virgil"
+     ],
+     "part": "Eclogue 4 and Aeneid 6.724-751. The Aeneid as a whole is not built yet."
+    },
+    {
+     "t": "Ovid, Metamorphoses",
+     "d": "c. 8 AD",
+     "k": [
+      "ovid-metamorphoses-1"
+     ],
+     "part": "Book 1, lines 1-415."
+    },
+    {
+     "t": "Res Gestae of Augustus",
+     "d": "14 AD",
+     "todo": ""
+    },
+    {
+     "t": "Livy, Horace, Seneca",
+     "d": "c. 30 BCE-65 AD",
+     "todo": ""
+    },
+    {
+     "t": "Roman witnesses to Christ and the Christians (Tacitus, Suetonius)",
+     "d": "c. 110-120 AD",
+     "k": [
+      "roman-witnesses"
+     ]
+    },
+    {
+     "t": "Pliny's letter to Trajan on the Christians",
+     "d": "c. 112 AD",
+     "gap": "The only manuscript is lost; the letter survives in a printed edition of 1508."
+    },
+    {
+     "t": "Epictetus and Marcus Aurelius",
+     "d": "c. 108-180 AD",
+     "todo": ""
+    }
+   ]
+  },
+  {
+   "id": "new-testament",
+   "shelf": "New Testament",
+   "items": [
+    {
+     "t": "The whole New Testament (Codex Sinaiticus)",
+     "d": "4th c. AD",
+     "k": [
+      "sinaiticus"
+     ]
+    },
+    {
+     "t": "Codex Vaticanus",
+     "d": "4th c. AD",
+     "k": [
+      "vaticanus"
+     ]
+    },
+    {
+     "t": "Codex Alexandrinus",
+     "d": "5th c. AD",
+     "k": [
+      "alexandrinus"
+     ]
+    },
+    {
+     "t": "Codex Washingtonianus (the four Gospels)",
+     "d": "c. 400 AD",
+     "k": [
+      "washingtonianus"
+     ]
+    },
+    {
+     "t": "Codex Bezae",
+     "d": "c. 400 AD",
+     "k": [
+      "bezae"
+     ],
+     "part": "Matthew and John. Luke, Mark and Acts are not built yet."
+    },
+    {
+     "t": "P52 (John 18)",
+     "d": "c. 125-175 AD",
+     "k": [
+      "p52"
+     ]
+    },
+    {
+     "t": "P46 (letters of Paul)",
+     "d": "c. 200 AD",
+     "k": [
+      "p46"
+     ],
+     "part": "154 of 172 pages; the rest are too damaged to identify or have no image."
+    },
+    {
+     "t": "P66 (John)",
+     "d": "c. 200 AD",
+     "k": [
+      "p66"
+     ]
+    },
+    {
+     "t": "P75 (Luke and John)",
+     "d": "c. 200 AD",
+     "k": [
+      "p75"
+     ],
+     "part": "96 of 102 pages; the others have no usable image."
+    },
+    {
+     "t": "P72 (1-2 Peter, Jude)",
+     "d": "c. 300 AD",
+     "k": [
+      "p72"
+     ]
+    },
+    {
+     "t": "P45 and P47 (Chester Beatty)",
+     "d": "c. 250 AD",
+     "gap": "Page labels conflict with the transcriptions, or the transcription is not openly licensed."
+    },
+    {
+     "t": "Other early papyri (P1, P4, P5, P13, P90, P104, P115 and others)",
+     "d": "c. 150-300 AD",
+     "todo": ""
+    }
+   ]
+  },
+  {
+   "id": "early-christian",
+   "shelf": "The first Christian writings outside the New Testament",
+   "items": [
+    {
+     "t": "1 and 2 Clement",
+     "d": "c. 96-140 AD",
+     "k": [
+      "clement"
+     ]
+    },
+    {
+     "t": "Didache",
+     "d": "c. 100 AD",
+     "k": [
+      "didache"
+     ]
+    },
+    {
+     "t": "Letters of Ignatius",
+     "d": "c. 110 AD",
+     "k": [
+      "ignatius"
+     ]
+    },
+    {
+     "t": "Polycarp to the Philippians",
+     "d": "c. 110-140 AD",
+     "k": [
+      "polycarp"
+     ]
+    },
+    {
+     "t": "Epistle of Barnabas and Shepherd of Hermas",
+     "d": "c. 100-150 AD",
+     "k": [
+      "sinaiticus"
+     ]
+    },
+    {
+     "t": "Odes of Solomon",
+     "d": "c. 100 AD",
+     "k": [
+      "odes-of-solomon"
+     ],
+     "part": "Odes 3-42. Ode 1 survives only in Coptic and Ode 2 is lost."
+    },
+    {
+     "t": "Gospel of Thomas (Coptic)",
+     "d": "c. 100-150 AD",
+     "k": [
+      "gospel-of-thomas"
+     ]
+    },
+    {
+     "t": "Gospel of Thomas, Greek fragments (Oxyrhynchus)",
+     "d": "c. 200 AD",
+     "k": [
+      "oxyrhynchus-thomas"
+     ],
+     "building": true
+    },
+    {
+     "t": "Gospel of Peter and Apocalypse of Peter",
+     "d": "c. 100-150 AD",
+     "k": [
+      "akhmim-codex"
+     ]
+    },
+    {
+     "t": "Gospel of Mary",
+     "d": "c. 120-180 AD",
+     "k": [
+      "gospel-of-mary"
+     ]
+    },
+    {
+     "t": "Gospel of Philip",
+     "d": "c. 150-250 AD",
+     "k": [
+      "gospel-of-philip"
+     ]
+    },
+    {
+     "t": "Gospel of Truth",
+     "d": "c. 140-180 AD",
+     "k": [
+      "gospel-of-truth"
+     ]
+    },
+    {
+     "t": "Other Nag Hammadi books and the Gospel of Judas",
+     "d": "c. 150-350 AD",
+     "gap": "No public-domain or openly licensed English translation."
+    },
+    {
+     "t": "Muratorian Fragment",
+     "d": "c. 170-200 AD",
+     "k": [
+      "muratorian-fragment"
+     ],
+     "building": true
+    },
+    {
+     "t": "Oxyrhynchus 840 and the Abercius inscription",
+     "d": "c. 200 AD",
+     "k": [
+      "p-oxy-840",
+      "abercius-inscription"
+     ],
+     "building": true
+    },
+    {
+     "t": "Protevangelium of James",
+     "d": "c. 150 AD",
+     "todo": ""
+    },
+    {
+     "t": "Epistle to Diognetus",
+     "d": "c. 150-200 AD",
+     "gap": "The only manuscript burned in 1870."
+    }
+   ]
+  }
+ ]
+}

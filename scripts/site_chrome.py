@@ -35,7 +35,7 @@ def active_for(path):
     p = "/" + path.lstrip("/")
     for key, prefix in (("atlas", "/atlas"), ("timeline", "/timeline"), ("library", "/library"), ("library", "/collections"),
                         ("paths", "/paths"), ("compare", "/compare"), ("passages", "/quotes"), ("sources", "/sources"),
-                        ("about", "/about")):
+                        ("about", "/about"), ("library", "/coverage")):
         if p.startswith(prefix):
             return key
     return None
@@ -59,7 +59,7 @@ def footer():
             '<a href="/atlas/">Atlas</a><a href="/timeline/">Timeline</a><a href="/library/">Library</a><a href="/paths/">Reading paths</a>'
             '<a href="/compare/">Compare manuscripts</a><a href="/quotes/">Passages</a></nav>\n'
             '      <nav class="tl-footer-nav" aria-label="About"><p class="tl-footer-h">About</p>'
-            '<a href="/sources/">Sources and licences</a><a href="/about">About the library</a>'
+            '<a href="/coverage/">Coverage: what is in and what is not</a><a href="/sources/">Sources and licences</a><a href="/about">About the library</a>'
             '<a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a></nav>\n'
             '    </div>\n'
             '    <div class="tl-footer-base"><img src="/assets/hyperborean-press-logo-s.webp" alt="Hyperborean Press" width="44" height="44" loading="lazy">'
