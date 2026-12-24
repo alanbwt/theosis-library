@@ -72,7 +72,10 @@ def validate_entry(tid, pub_data):
 
         # Rule 1: original MUST NOT equal English
         eng_clean = re.sub(r"<[^>]+>", "", eng).strip()
-        if orig_clean[:200] == eng_clean[:200]:
+        # editorial markers for verses a manuscript omits stand in both columns; compare what is left
+        _mk = re.compile(r"\[[^\[\]]*\b(not in|is lost|are lost|lost with|lost in|broken away)\b[^\[\]]*\]")
+        _o, _e = _mk.sub("", orig_clean).strip(), _mk.sub("", eng_clean).strip()
+        if _o[:200] == _e[:200] and (_o or _e):
             failures.append(f"ORIGINAL_EQUALS_ENGLISH (section {i})")
             break
 

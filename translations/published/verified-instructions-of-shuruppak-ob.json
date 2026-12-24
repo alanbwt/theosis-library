@@ -9,7 +9,8 @@
   "translator_notes": [
     "Transliteration: CDLI ATF rendered in Unicode (sz = š, s, = ṣ, t, = ṭ, sign indices as subscripts). [ ] broken signs, # damaged sign, ? uncertain reading, ! corrected sign, x unreadable sign. After a sign, @v marks it as a variant form.",
     "Where several tablets carry a paragraph, the first tablet's lines are given in full and later tablets add only lines the first does not carry (or a line whose first copy keeps no readable sign).",
-    "A line marked + is on the tablet but matches no line of the ETCSL composite (an added or repeated line, a variant, or too little preserved to place); it is shown where it stands and is not translated."
+    "A line marked + is on the tablet but matches no line of the ETCSL composite (an added or repeated line, a variant, or too little preserved to place); it is shown where it stands and is not translated.",
+    "ETCSL 5.6.1 lines 215; 3N-T916,335 obverse 1': Almost nothing of this passage survives on the photographed object (under 15 percent of its text), so it is not shown. 3N-T916,335 (CDLI P356389), obverse line 1' = ETCSL lines 215. Line correspondence from the CDLI transliterations' own links to the composite (Q000782, ETCSL numbering), each link checked against the ETCSL composite text. The photograph is CDLI's image of the whole tablet, checked by eye for each tablet used; the transliteration names the face and column of every block. The English is ETCSL's translation of the composite text."
   ],
   "translation": [
     {
@@ -666,17 +667,7 @@
       "scan_pages": [
         "instructions-of-shuruppak/n-3298.jpg"
       ],
-      "scan_note": "N 3298 (CDLI P278340), reverse line 9 = ETCSL lines 213. Line correspondence from the CDLI transliterations' own links to the composite (Q000782, ETCSL numbering), each link checked against the ETCSL composite text. The photograph is CDLI's image of the whole tablet, checked by eye for each tablet used; the transliteration names the face and column of every block. ETCSL line(s) 214 are not shown from the tablet(s) here (not preserved on them, or the correspondence could not be confirmed): for those lines the English renders other manuscripts. The English is ETCSL's translation of the composite text."
-    },
-    {
-      "section": "215",
-      "original_ref": "ETCSL 5.6.1 lines 215; 3N-T916,335 obverse 1'",
-      "original_text": "<em>[3N-T916,335, obverse]</em><br>\n<sup>215</sup>[...] lu₂ x [...]",
-      "text": "<p><sup>215</sup> One appoints (?) a reliable woman for a good household.</p>",
-      "scan_pages": [
-        "instructions-of-shuruppak/3n-t916-335.jpg"
-      ],
-      "scan_note": "3N-T916,335 (CDLI P356389), obverse line 1' = ETCSL lines 215. Line correspondence from the CDLI transliterations' own links to the composite (Q000782, ETCSL numbering), each link checked against the ETCSL composite text. The photograph is CDLI's image of the whole tablet, checked by eye for each tablet used; the transliteration names the face and column of every block. The English is ETCSL's translation of the composite text."
+      "scan_note": "N 3298 (CDLI P278340), reverse line 9 = ETCSL lines 213. Line correspondence from the CDLI transliterations' own links to the composite (Q000782, ETCSL numbering), each link checked against the ETCSL composite text. The photograph is CDLI's image of the whole tablet, checked by eye for each tablet used; the transliteration names the face and column of every block. ETCSL line(s) 214 are not shown from the tablet(s) here (not preserved on them, or the correspondence could not be confirmed): for those lines the English renders other manuscripts. The English is ETCSL's translation of the composite text. ETCSL 5.6.1 lines 215; 3N-T916,335 obverse 1': almost nothing of this passage survives on the photographed object (under 15 percent of its text), so it is not shown. 3N-T916,335 (CDLI P356389), obverse line 1' = ETCSL lines 215. Line correspondence from the CDLI transliterations' own links to the composite (Q000782, ETCSL numbering), each link checked against the ETCSL composite text. The photograph is CDLI's image of the whole tablet, checked by eye for each tablet used; the transliteration names the face and column of every block. The English is ETCSL's translation of the composite text."
     },
     {
       "section": "216-217",
@@ -975,6 +966,9 @@
     "translation_source": "J. A. Black, G. Cunningham, E. Flückiger-Hawker, E. Robson, J. Taylor and G. Zólyomi, The Electronic Text Corpus of Sumerian Literature (Oxford 1998-2006), 5.6.1 'The instructions of Šuruppag: translation', https://etcsl.orinst.ox.ac.uk/section5/tr561.htm",
     "translation_license": "CC BY-NC-SA 3.0 Unported: ETCSL data distributed by the Oxford Text Archive (http://ota.ox.ac.uk/desc/2518); licence stated at https://oracc.museum.upenn.edu/epsd2/literary/",
     "translator": "ETCSL (Black, Cunningham, Flückiger-Hawker, Robson, Taylor, Zólyomi)",
-    "verified_date": "2026-11-12"
+    "verified_date": "2026-11-12",
+    "sections_removed_not_in_manuscript": [
+      "ETCSL 5.6.1 lines 215; 3N-T916,335 obverse 1'"
+    ]
   }
 }

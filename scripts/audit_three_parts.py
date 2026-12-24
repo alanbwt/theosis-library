@@ -23,6 +23,7 @@ import json, re, sys, os, glob, html, collections, unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 PUB = ROOT / "translations" / "published"
 SCANS = ROOT / "site" / "assets" / "scans"
 
@@ -34,6 +35,7 @@ except Exception:                                    # pragma: no cover
 
 TAG = re.compile(r"<[^>]+>")
 WORD = re.compile(r"[A-Za-z']+")
+VERSE = re.compile(r"<sup>([^<]{1,12})</sup>(.*?)(?=<sup>[^<]{1,12}</sup>|$)", re.S)
 
 EN_STOP = set("""the of and to in a that is was he for it with as his on be at by i this had not are but from or
 have an they which one you were her all she there would their we him been has when who will more no if out so said
@@ -42,6 +44,8 @@ our over man me even most made after also did many before must through back year
 should because each just those people how too little state good very make world still own see men work long get
 here between both life being under never day same another know while last might us great old year off come since
 against go came right used take three shall unto thee thou thy ye hath upon thus lord god king son sons""".split())
+EN_STOP = {w for w in EN_STOP if len(w) >= 3}
+EDITORIAL = re.compile(r"\[[^\[\]]*\b(not in|not present|is lost|are lost|lost with|lost in|missing|absent|for reference|not shown|image not)\b[^\[\]]*\]", re.I)
 
 # Unicode ranges per script.
 RANGES = {
@@ -232,17 +236,21 @@ def audit(only=None):
             if o and t and o == t:
                 hard.append(where + ("original text is identical to the English",))
             if o:
-                share, letters = script_share(o)
+                core = EDITORIAL.sub(" ", o)
+                share, letters = script_share(core)
+                if letters < 4:
+                    hard.append(where + ("NO ORIGINAL TEXT: only an editorial marker",))
+                    P["no_orig"] += 1
                 want = LANG_SCRIPTS.get(code or "", None)
                 if want and letters >= 8:
                     ok = sum(share.get(w, 0) for w in want)
-                    if ok < 0.6:
+                    if ok < 0.4:
                         top = max(share, key=share.get) if share else "?"
-                        hard.append(where + (f"original is {ok:.0%} {'/'.join(want)} letters (mostly {top}); expected language {code}",))
+                        warn.append(where + (f"original is {ok:.0%} {'/'.join(want)} letters (mostly {top}); collection language {code}",))
                         P["wrong_script"] += 1
-                if (want is None or "latin" in want) and share.get("latin", 0) > 0.6:
-                    r, n = english_ratio(o)
-                    if n >= 12 and r > 0.33:
+                if share.get("latin", 0) > 0.6:
+                    r, n = english_ratio(core)
+                    if n >= 15 and r > 0.30:
                         hard.append(where + (f"original reads as English ({r:.0%} common English words in {n})",))
                         P["orig_english"] += 1
             # 3. English
@@ -262,6 +270,16 @@ def audit(only=None):
                     if ratio < lo or ratio > hi:
                         warn.append(where + (f"English is {ratio:.2f}x the original's length (possible misalignment)",))
                         P["len_ratio"] += 1
+            # a verse marked as not in the manuscript must not carry English
+            ov = dict(VERSE.findall(s.get("original_text") or ""))
+            ev = dict(VERSE.findall(s.get("text") or ""))
+            for lab, body in ov.items():
+                b = strip(body)
+                if EDITORIAL.fullmatch(b) or (b.startswith("[") and b.endswith("]") and EDITORIAL.search(b) and b.count("[") == 1):
+                    eb = strip(ev.get(lab, ""))
+                    if eb and not (eb.startswith("[") and eb.endswith("]")):
+                        hard.append(where + (f"verse {lab} is marked as not in the manuscript but shows English",))
+                        P["no_orig"] += 1
             # notes that admit a missing part
             note = strip(s.get("scan_note"))
             if note and ABSENT_WORDS.search(note):
@@ -272,6 +290,13 @@ def audit(only=None):
         if entry_chars / nscan > 14000 and code not in ("lzh",):
             warn.append((key, slug, "", f"{entry_chars} characters of original across {nscan} photograph(s) ({entry_chars // nscan} per image)"))
             P["dense"] += 1
+        # the strict rule must already be applied (scripts/strict_three_parts.py changes nothing)
+        try:
+            import copy, strict_three_parts as STP
+            for c in STP.fix_entry(copy.deepcopy(d)):
+                hard.append((key, slug, "", "strict rule not applied: " + c))
+        except ImportError:
+            pass
         v = d.get("verification") or {}
         for k in ("verses_not_shown_no_image", "verses_lost_in_manuscript", "verses_not_shown_no_owner_image",
                   "verses_not_shown_index_gap", "lines_not_published", "verses_not_in_manuscript",

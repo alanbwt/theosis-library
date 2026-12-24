@@ -51,21 +51,12 @@
         "sinaiticus-folios/acts-19-Q88_3r_B649.jpg",
         "sinaiticus-folios/acts-20-Q88_3v_B650.jpg"
       ],
-      "scan_note": "fol. 311r (Q88_3r_B649), col. 4, lines 8-48 (19:31-36); fol. 311v (Q88_3v_B650), col. 1, lines 1-34 (19:36-40). Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95)."
-    },
-    {
-      "section": "19.41",
-      "original_ref": "Acts 19:41",
-      "original_text": "<em>[Not present in Codex Sinaiticus as transcribed by the Codex Sinaiticus Project. The KJV text is shown for reference; see the folio and the Tischendorf reading under Compare.]</em>",
-      "edition_text": "<sup>41</sup>καὶ ταῦτα εἰπὼν ἀπέλυσεν τὴν ἐκκλησίαν.",
-      "text": "<sup>41</sup>And when he had thus spoken, he dismissed the assembly.",
-      "scan_pages": [
-        "sinaiticus-folios/acts-20-Q88_3v_B650.jpg"
-      ],
-      "scan_note": "These verses are not in the Codex Sinaiticus Project transcription. The page shown, fol. 311v (Q88_3v_B650), is the last page with text of this chapter before them (19:40 ends there, col. 1, line 34); positions from the Codex Sinaiticus Project XML transcription (v1.95)."
+      "scan_note": "fol. 311r (Q88_3r_B649), col. 4, lines 8-48 (19:31-36); fol. 311v (Q88_3v_B650), col. 1, lines 1-34 (19:36-40). Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95). Acts 19:41: not present in Codex Sinaiticus as transcribed by the Codex Sinaiticus Project. These verses are not in the Codex Sinaiticus Project transcription. The page shown, fol. 311v (Q88_3v_B650), is the last page with text of this chapter before them (19:40 ends there, col. 1, line 34); positions from the Codex Sinaiticus Project XML transcription (v1.95)."
     }
   ],
-  "translator_notes": [],
+  "translator_notes": [
+    "Acts 19:41: Not present in Codex Sinaiticus as transcribed by the Codex Sinaiticus Project. These verses are not in the Codex Sinaiticus Project transcription. The page shown, fol. 311v (Q88_3v_B650), is the last page with text of this chapter before them (19:40 ends there, col. 1, line 34); positions from the Codex Sinaiticus Project XML transcription (v1.95)."
+  ],
   "verification": {
     "scan_source": "Codex Sinaiticus Project (codexsinaiticus.org)",
     "scan_license": "CC BY-NC-SA 3.0 (academic/scholarly use)",
@@ -103,6 +94,9 @@
     ],
     "csp_greek_refreshed": true,
     "section_folios_source": "csp_xml_v1.95",
-    "section_folios_checked_date": "2026-11-12"
+    "section_folios_checked_date": "2026-11-12",
+    "sections_removed_not_in_manuscript": [
+      "Acts 19:41"
+    ]
   }
 }

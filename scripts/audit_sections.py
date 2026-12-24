@@ -25,7 +25,9 @@ for f in sorted(glob.glob(os.path.join(ROOT, "translations", "published", "*.jso
         sec = s.get("section")
         if len(o) < 10 and not s.get("scan_note"): hard["empty_original"].append((tid, sec))
         if len(e) < 10: hard["empty_english"].append((tid, sec))
-        if o and e and o[:100] == e[:100]: hard["orig_eq_eng"].append((tid, sec))
+        _mk = re.compile(r"\[[^\[\]]*\b(not in|is lost|are lost|lost with|lost in|broken away)\b[^\[\]]*\]")
+        _o, _e = _mk.sub("", o).strip(), _mk.sub("", e).strip()
+        if _o and _e and _o[:100] == _e[:100]: hard["orig_eq_eng"].append((tid, sec))
         sp = s.get("scan_pages") or []
         if not sp: hard["section_no_scan"].append((tid, sec))
         for p in sp:

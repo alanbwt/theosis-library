@@ -159,7 +159,7 @@ def main():
                         data[(book, c)][wname][v] = (t, s.get("scan_pages") or [], s.get("section"), tid)
                     entries[(book, c)][wname].add(tid)
                 for c, v, t in ev:
-                    if prefix != "verified-lxx-alexandrinus-":  # Brenton, not the KJV
+                    if prefix != "verified-lxx-alexandrinus-" and not t.startswith("["):  # Brenton is not the KJV; a marker is not a verse
                         kjv[(book, c)].setdefault(v, t)
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.html"):

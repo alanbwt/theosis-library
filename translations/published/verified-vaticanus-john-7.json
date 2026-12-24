@@ -72,22 +72,13 @@
       "scan_pages": [
         "vaticanus/vat-b-john-7-f1361.jpg"
       ],
-      "scan_note": "Page from the NTVMR transcription (docID 20003): verses 41-52 on p. 1361, col. 2.",
+      "scan_note": "Page from the NTVMR transcription (docID 20003): verses 41-52 on p. 1361, col. 2. John 7:53: not in Codex Vaticanus. Verse 53 is not in Codex Vaticanus; the NTVMR transcription (docID 20003) shows the text passing over it on p. 1361, col. 3.",
       "edition_text": "<sup>41</sup>ἄλλοι ἔλεγον· οὗτός ἐστιν ὁ Χριστός· ἄλλοι ἔλεγον· μὴ γὰρ ἐκ τῆς Γαλιλαίας ὁ Χριστὸς ἔρχεται; <sup>42</sup>οὐχ ἡ γραφὴ εἶπεν ὅτι ἐκ τοῦ σπέρματος Δαυεὶδ καὶ ἀπὸ Βηθλεὲμ τῆς κώμης ὅπου ἦν Δαυείδ, ὁ Χριστὸς ἔρχεται; <sup>43</sup>σχίσμα οὖν ἐγένετο ἐν τῷ ὄχλῳ δι’ αὐτόν· <sup>44</sup>τινὲς δὲ ἤθελον ἐξ αὐτῶν πιάσαι αὐτόν, ἀλλ’ οὐδεὶς ἔβαλεν ἐπ’ αὐτὸν τὰς χεῖρας. <sup>45</sup>Ἦλθον οὖν οἱ ὑπηρέται πρὸς τοὺς ἀρχιερεῖς καὶ Φαρισαίους, καὶ εἶπον αὐτοῖς ἐκεῖνοι, διατί οὐκ ἠγάγετε αὐτόν; <sup>46</sup>ἀπεκρίθησαν οἱ ὑπηρέται· οὐδέποτε ἐλάλησεν οὕτως ἄνθρωπος, ὡς οὗτος λαλεῖ ὁ ἄνθρωπος. <sup>47</sup>ἀπεκρίθησαν αὐτοῖς οἱ Φαρισαῖοι· μὴ καὶ ὑμεῖς πεπλάνησθε; <sup>48</sup>μή τις ἐκ τῶν ἀρχόντων ἐπίστευσεν εἰς αὐτὸν ἢ ἐκ τῶν Φαρισαίων; <sup>49</sup>ἀλλὰ ὁ ὄχλος οὗτος ὁ μὴ γινώσκων τὸν νόμον ἐπάρατοί εἰσίν. <sup>50</sup>λέγει Νικόδημος πρὸς αὐτούς, εἷς ὢν ἐξ αὐτῶν· <sup>51</sup>μὴ ὁ νόμος ἡμῶν κρίνει τὸν ἄνθρωπον ἐὰν μὴ ἀκούσῃ πρῶτον παρ’ αὐτοῦ καὶ γνῷ τί ποιεῖ; <sup>52</sup>ἀπεκρίθησαν καὶ εἶπαν αὐτῷ· μὴ καὶ σὺ ἐκ τῆς Γαλιλαίας εἶ; ἐραύνησον καὶ ἴδε ὅτι προφήτης ἐκ τῆς Γαλιλαίας οὐκ ἐγείρεται."
-    },
-    {
-      "section": "7.53",
-      "original_ref": "John 7:53",
-      "original_text": "<sup>53</sup><em>[not in Codex Vaticanus]</em>",
-      "text": "<sup>53</sup>And every man went unto his own house.",
-      "scan_pages": [
-        "vaticanus/vat-b-john-7-f1361.jpg"
-      ],
-      "scan_note": "Verse 53 is not in Codex Vaticanus; the NTVMR transcription (docID 20003) shows the text passing over it on p. 1361, col. 3.",
-      "edition_text": "<sup>53</sup>και επορευθησαν εκαστος εις τον οικον αυτου."
     }
   ],
-  "translator_notes": [],
+  "translator_notes": [
+    "John 7:53: Not in Codex Vaticanus. Verse 53 is not in Codex Vaticanus; the NTVMR transcription (docID 20003) shows the text passing over it on p. 1361, col. 3."
+  ],
   "verification": {
     "scan_source": "Vatican Library IIIF via NTVMR mapping",
     "scan_license": "BAV non-commercial scholarly use",
@@ -116,6 +107,9 @@
     ],
     "original_text_note": "Diplomatic transcription of this manuscript. Letters as the first scribe wrote them (corrections by later hands are not shown); no accents or breathings; the scribe's spelling kept; nomina sacra in their contracted form without the overline (e.g. θς, ις, κς); letters the transcribers restored where the page is damaged in square brackets; uncertain letters with a dot below; [...] for text lost to damage.",
     "edition_text_source": "bolls.life (TISCH)",
-    "edition_text_license": "public domain (1869)"
+    "edition_text_license": "public domain (1869)",
+    "sections_removed_not_in_manuscript": [
+      "John 7:53"
+    ]
   }
 }
