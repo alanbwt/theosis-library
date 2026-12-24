@@ -213,3 +213,38 @@ list, sources, mapping method, known gaps and anything uncertain.
 
 When you finish, report: entries and sections built, what is complete vs partial, every gap and why,
 anything you were unsure about, and the exact check_collection result.
+
+## Addendum, 2026-12-24 (owner's instruction; read this as part of the contract)
+
+The owner restated the rule on 2026-12-24: **every piece of content shows all three parts, with no
+exceptions. "If there isn't a picture or scan of the primary source, don't include it."**
+
+11. **Nothing is shown without all three parts.** A verse, line or passage that is not on the photographed
+    object gets no original text and no English. Leave it out. Say what is missing in the introduction, or
+    put the same short bracketed marker in both columns (for example `[verses 9-20 are not in this codex]`).
+    Never print a translation "for reference" beside a missing original.
+12. **The English must translate what the photograph shows.** If the only English available renders a
+    different copy, a longer recension or a restored composite, and most of it is not on the photographed
+    object, do not publish that section. Where a translation of a composite text covers a damaged witness
+    line by line, keep the brackets of the source and say so in `scan_note` (rule 7).
+13. **A work with no photograph of an ancient or early witness is not added.** Report it as a gap with the
+    reason. A gap, honestly listed, is a finished result.
+14. **Keep long source text out of the terminal.** Save downloaded and transcribed text to files under
+    `data/sources/<key>/` and print only short diagnostics (counts, first and last few words). Printing
+    long passages has stopped earlier builds.
+15. **File budget.** The site may hold 20,000 files and is close to it. Use one JPEG per page or face,
+    long side at most 2,000 px, quality about 82. Do not make thumbnails or second sizes. Unless your brief
+    says otherwise keep a collection under 120 image files; if the work needs more, build the most
+    important part completely and report what the rest would need.
+16. **Public domain line (as of 2026):** a translation first published in 1930 or earlier is public domain
+    in the United States. One published 1931-1963 is usable only if you find that its copyright was not
+    renewed (Stanford renewal database, the Online Books Page periodical list); record what you checked in
+    `translation_license`. Anything later needs an explicit open licence.
+17. **Second gate.** As well as `check_collection.py <key>`, run
+    `python3 scripts/audit_three_parts.py --only <key>` and finish with 0 hard failures there too.
+18. **Stay in your lane.** Other builders are working in this repository at the same time on other keys.
+    Write only the files listed above for your own key. Do not edit `data/collections_ready.txt`,
+    `data/atlas.json`, `data/texts.json`, shared scripts, templates, CSS or site pages; do not run
+    `build_all.sh`; do not commit, push or deploy; do not start or stop servers. Put the atlas block you
+    propose (region, place with latitude and longitude if new, note, composed, copy, medium, cover, fit,
+    focus) at the end of `docs/collections/<key>.md` for the integrator.
