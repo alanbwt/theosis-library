@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Psalm 106 (Septuagint) = Psalm 107 (KJV)",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. Psalm 106 (Septuagint) = Psalm 107 (KJV). English translation: King James Version (1611). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "Psalm 106 in the Septuagint numbering (Psalm 107 in the KJV). Both the manuscript page scan AND the Greek text are taken directly from Codex Sinaiticus (4th century AD) via the Codex Sinaiticus Project (codexsinaiticus.org). The Greek transcription preserves the actual uncial forms, lunate sigma, nomina sacra abbreviations, and lectional marks of the manuscript. Library folio: 117. English translation verbatim from the King James Version (1611, public domain) via bible-api.com.",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-ps-106",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,19 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Psalm 106 (Septuagint) = Psalm 107 (KJV)</span>
-        <span class="reading-breadcrumb-pos">208 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-ps-105" rel="prev" aria-label="Previous: Psalm 105 (Septuagint) = Psalm 106 (KJV)">←</a><span>208 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-ps-110" rel="next" aria-label="Next: Psalm 110 (Septuagint) = Psalm 111 (KJV)">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Psalm 106 (Septuagint) = Psalm 107 (KJV)</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -108,15 +105,18 @@
       </nav>
       
 
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library, with the manuscript text drawn directly from the same source as the scan:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, from the Codex Sinaiticus Project (codexsinaiticus.org). Library folio reference: 117.</li><li><strong>Original text:</strong> The verbatim transcription of the Sinaiticus manuscript from the Codex Sinaiticus Project, preserving uncial forms, lunate sigma, nomina sacra as the scribe contracted them (e.g. θϲ = θεός, κϲ = κύριος; the overline is not reproduced), and scribal marks.</li><li><strong>English translation:</strong> The King James Version (1611), retrieved verbatim from the public-domain bible-api.com endpoint.</li></ol><p><strong>Numbering:</strong> Codex Sinaiticus follows the Septuagint Psalter, in which this is Psalm 106. In the Hebrew and King James numbering the same psalm is Psalm 107. Verse numbers align between the Greek and the KJV in this psalm. The Greek and English in each section are the same words of the same psalm.</p>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -126,30 +126,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus) / English (KJV) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus) / English (KJV) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s106-1-10"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -168,29 +164,26 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/ps-106-Q62_6v_B242.jpg"
-                 alt="Manuscript image for §106.1-10"
+            <img src="/assets/scans/sinaiticus-folios/ps-106-Q62_6v_B242.jpg" width="1426" height="1465" style="--ar:0.9734"
+                 alt="Photograph of the source for §106.1-10"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/ps-106-Q62_6v_B242.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 117v (Q62_6v_B242), col. 2, lines 13-45. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>αλληλουιαεξομολογειϲθε τω κω οτι χρηϲτοϲ οτι ειϲ τον αιωνα το ελεοϲ αυτου <sup>2</sup>ειπατωϲαν οι λελυτρωμενοι ϋπο κυ ουϲ ελυτρωϲατο εκ χιροϲ εχθρου <sup>3</sup>εκ των χωρων ϲυνηγαγεν αυτουϲ απο ανατολων και δυϲμων και βορρα και θαλαϲϲηϲ <sup>4</sup>επλανηθηϲαν εν τη ερημω εν ανυδρω οδον πολιν κατοικητηριου ουχ ευρον <sup>5</sup>πινωντεϲ και διψωντεϲ η ψυχη αυτων εν αυτοιϲ εξελιπεν <sup>6</sup>και εκεκραξαν προϲ κν εν τω θλιβεϲθαι αυτουϲ και εκ των αναγκων αυτων ερρυϲατο αυτουϲ <sup>7</sup>και ωδηγηϲεν αυτουϲ ειϲ οδον ευθιαν του πορευθηναι ειϲ πολιν κατοικητηριου <sup>8</sup>εξομολογηϲαϲθωϲαν τω κω τα ελεη αυτου και τα θαυμαϲια αυτου τοιϲ υϊοιϲ των ανθρωπων <sup>9</sup>οτι εχορταϲεν ψυχην καινην και ψυχην πινωϲαν ενεπληϲεν αγαθων <sup>10</sup>καθημενουϲ εν ϲκοτι και ϲκια θανατου πεπεδημενουϲ εν πτωχια και εν ϲιδηρω</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>αλληλουιαεξομολογειϲθε τω κω οτι χρηϲτοϲ οτι ειϲ τον αιωνα το ελεοϲ αυτου <sup>2</sup>ειπατωϲαν οι λελυτρωμενοι ϋπο κυ ουϲ ελυτρωϲατο εκ χιροϲ εχθρου <sup>3</sup>εκ των χωρων ϲυνηγαγεν αυτουϲ απο ανατολων και δυϲμων και βορρα και θαλαϲϲηϲ <sup>4</sup>επλανηθηϲαν εν τη ερημω εν ανυδρω οδον πολιν κατοικητηριου ουχ ευρον <sup>5</sup>πινωντεϲ και διψωντεϲ η ψυχη αυτων εν αυτοιϲ εξελιπεν <sup>6</sup>και εκεκραξαν προϲ κν εν τω θλιβεϲθαι αυτουϲ και εκ των αναγκων αυτων ερρυϲατο αυτουϲ <sup>7</sup>και ωδηγηϲεν αυτουϲ ειϲ οδον ευθιαν του πορευθηναι ειϲ πολιν κατοικητηριου <sup>8</sup>εξομολογηϲαϲθωϲαν τω κω τα ελεη αυτου και τα θαυμαϲια αυτου τοιϲ υϊοιϲ των ανθρωπων <sup>9</sup>οτι εχορταϲεν ψυχην καινην και ψυχην πινωϲαν ενεπληϲεν αγαθων <sup>10</sup>καθημενουϲ εν ϲκοτι και ϲκια θανατου πεπεδημενουϲ εν πτωχια και εν ϲιδηρω</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>1</sup>O give thanks unto the LORD, for
 he is good: for his mercy
 endureth for ever. <sup>2</sup>Let the redeemed of the LORD say so, whom he hath redeemed from the hand of the enemy; <sup>3</sup>And gathered them out of the lands, from the east, and from the west, from the north, and from the south. <sup>4</sup>They wandered in the wilderness in a solitary way; they found no city to dwell in. <sup>5</sup>Hungry and thirsty, their soul fainted in them. <sup>6</sup>Then they cried unto the LORD in their trouble,
@@ -201,7 +194,9 @@ for his wonderful works to the children of men! <sup>9</sup>For he satisfieth th
 being
  bound in affliction and iron;</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s106-11-20"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -220,36 +215,33 @@ being
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photographs (2)</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/ps-106-Q62_6v_B242.jpg"
-                 alt="Manuscript image for §106.11-20"
+            <img src="/assets/scans/sinaiticus-folios/ps-106-Q62_6v_B242.jpg" width="1426" height="1465" style="--ar:0.9734"
+                 alt="Photograph of the source for §106.11-20, 1 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/ps-106-Q62_6v_B242.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
-            <img src="/assets/scans/sinaiticus-folios/ps-106-Q62_7r_B243.jpg"
-                 alt="Manuscript image for §106.11-20"
+            <img src="/assets/scans/sinaiticus-folios/ps-106-Q62_7r_B243.jpg" width="1453" height="1465" style="--ar:0.9918"
+                 alt="Photograph of the source for §106.11-20, 2 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/ps-106-Q62_7r_B243.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 117v (Q62_6v_B242), col. 2, lines 46-48 (106:11); fol. 118r (Q62_7r_B243), col. 1, lines 1-33 (106:12-20). Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>11</sup>οτι παρεπικραναν τα λογια του θυ και την βουλην του ϋψιϲτου παρωξυναν<sup>12</sup>και εταπινωθη εν κοποιϲ η καρδια αυτων ηϲθενηϲαν και ουκ ην ο βοηθων <sup>13</sup>και εκεκραξαν προϲ κν εν τω θλιβεϲθαι αυτουϲ και εκ των αναγκων αυτων εϲωϲεν αυτουϲ <sup>14</sup>και εξηγαγεν αυτουϲ εν ϲκοτουϲ και εκ ϲκιαϲ θανατου και τουϲ δεϲμουϲ αυτων διερρηξε <sup>15</sup>εξομολογηϲαϲθωϲαν τω κω τα ελεη αυτου και τα θαυμαϲια αυτου τοιϲ υιοιϲ των ανθρωπων <sup>16</sup>οτι ϲυνετριψεν πυλαϲ χαλκαϲ και μοχλουϲ ϲιδηρουϲ ϲυνεκλαϲεν <sup>17</sup>αντελαβετο αυτων εξ οδου ανομιαϲ αυτων δια γαρ ταϲ ανομιαϲ αυτων εταπινωθηϲαν <sup>18</sup>παν βρωμα εβδελυξατο η ψυχη αυτων και ηγγιϲαν εωϲ των πυλων του θανατου <sup>19</sup>και εκεκραξαν προϲ κν εν τω θλιβεϲθαι αυτουϲ και εκ των αναγκων αυτων εϲωϲεν αυτουϲ <sup>20</sup>απεϲτιλεν τον λογον αυτου και ιαϲατο αυτουϲ και ερρυϲατο αυτουϲ εκ των διαφθορων αυτων</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>11</sup>οτι παρεπικραναν τα λογια του θυ και την βουλην του ϋψιϲτου παρωξυναν<sup>12</sup>και εταπινωθη εν κοποιϲ η καρδια αυτων ηϲθενηϲαν και ουκ ην ο βοηθων <sup>13</sup>και εκεκραξαν προϲ κν εν τω θλιβεϲθαι αυτουϲ και εκ των αναγκων αυτων εϲωϲεν αυτουϲ <sup>14</sup>και εξηγαγεν αυτουϲ εν ϲκοτουϲ και εκ ϲκιαϲ θανατου και τουϲ δεϲμουϲ αυτων διερρηξε <sup>15</sup>εξομολογηϲαϲθωϲαν τω κω τα ελεη αυτου και τα θαυμαϲια αυτου τοιϲ υιοιϲ των ανθρωπων <sup>16</sup>οτι ϲυνετριψεν πυλαϲ χαλκαϲ και μοχλουϲ ϲιδηρουϲ ϲυνεκλαϲεν <sup>17</sup>αντελαβετο αυτων εξ οδου ανομιαϲ αυτων δια γαρ ταϲ ανομιαϲ αυτων εταπινωθηϲαν <sup>18</sup>παν βρωμα εβδελυξατο η ψυχη αυτων και ηγγιϲαν εωϲ των πυλων του θανατου <sup>19</sup>και εκεκραξαν προϲ κν εν τω θλιβεϲθαι αυτουϲ και εκ των αναγκων αυτων εϲωϲεν αυτουϲ <sup>20</sup>απεϲτιλεν τον λογον αυτου και ιαϲατο αυτουϲ και ερρυϲατο αυτουϲ εκ των διαφθορων αυτων</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>11</sup>Because they rebelled against the words of God, and contemned the counsel of the most High: <sup>12</sup>Therefore he brought down their heart with labour; they fell down, and
 there was none to help. <sup>13</sup>Then they cried unto the LORD in their trouble,
 and he saved them out of their distresses. <sup>14</sup>He brought them out of darkness and the shadow of death, and brake their bands in sunder. <sup>15</sup>Oh that
@@ -259,7 +251,9 @@ for his wonderful works to the children of men! <sup>16</sup>For he hath broken 
 and he saveth them out of their distresses. <sup>20</sup>He sent his word, and healed them, and delivered
 them from their destructions.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s106-21-30"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -278,35 +272,34 @@ them from their destructions.</p>
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/ps-106-Q62_7r_B243.jpg"
-                 alt="Manuscript image for §106.21-30"
+            <img src="/assets/scans/sinaiticus-folios/ps-106-Q62_7r_B243.jpg" width="1453" height="1465" style="--ar:0.9918"
+                 alt="Photograph of the source for §106.21-30"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/ps-106-Q62_7r_B243.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 118r (Q62_7r_B243), col. 1 line 34 to col. 2 line 14. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>21</sup>εξομολογηϲαϲθωϲαν τω κω τα ελεη αυτου και τα θαυμαϲια αυτου τοιϲ υϊοιϲ των ανθρωπων <sup>22</sup>και θυϲατωϲαν θυϲιαν αινεϲεωϲ και εξαγγειλατωϲαν τα εργα αυτου εν αγαλλιαϲει <sup>23</sup>οι καταβαινοντεϲ ειϲ την θαλαϲϲαν εν πλοιοιϲ ποιουντεϲ εργαϲιαν εν υδαϲι πολλοιϲ <sup>24</sup>αυτοι ειδοϲαν τα εργα κυ και τα θαυμαϲια αυτου εν τω βυθω <sup>25</sup>ειπεν και εϲτη πνα καταιγιδοϲ και ϋψωθη τα κυματα αυτηϲ <sup>26</sup>αναβαινουϲιν εωϲ των ουρανων και καταβαινουϲιν εωϲ των αβυϲϲων η ψυχη αυτων εν κακοιϲ ετηκετο <sup>27</sup>εταραχθηϲαν εϲαλευθηϲαν ωϲ ο μεθυων και παϲα η ϲοφια αυτων κατεποθη <sup>28</sup>και εκεκραξαν προϲ κν εν τω θλιβεϲθαι αυτουϲ και εκ των αναγκων αυτων εξηγαγεν αυτουϲ <sup>29</sup>και εϲτηϲεν καταιγιδα αυτηϲ και εϲιγηϲαν τα κυματα αυτηϲ <sup>30</sup>και ευφρανθηϲαν οτι ηϲυχαϲαν και ωδηγηϲεν αυτουϲ επι μελια θεληματοϲ αυτου</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>21</sup>εξομολογηϲαϲθωϲαν τω κω τα ελεη αυτου και τα θαυμαϲια αυτου τοιϲ υϊοιϲ των ανθρωπων <sup>22</sup>και θυϲατωϲαν θυϲιαν αινεϲεωϲ και εξαγγειλατωϲαν τα εργα αυτου εν αγαλλιαϲει <sup>23</sup>οι καταβαινοντεϲ ειϲ την θαλαϲϲαν εν πλοιοιϲ ποιουντεϲ εργαϲιαν εν υδαϲι πολλοιϲ <sup>24</sup>αυτοι ειδοϲαν τα εργα κυ και τα θαυμαϲια αυτου εν τω βυθω <sup>25</sup>ειπεν και εϲτη πνα καταιγιδοϲ και ϋψωθη τα κυματα αυτηϲ <sup>26</sup>αναβαινουϲιν εωϲ των ουρανων και καταβαινουϲιν εωϲ των αβυϲϲων η ψυχη αυτων εν κακοιϲ ετηκετο <sup>27</sup>εταραχθηϲαν εϲαλευθηϲαν ωϲ ο μεθυων και παϲα η ϲοφια αυτων κατεποθη <sup>28</sup>και εκεκραξαν προϲ κν εν τω θλιβεϲθαι αυτουϲ και εκ των αναγκων αυτων εξηγαγεν αυτουϲ <sup>29</sup>και εϲτηϲεν καταιγιδα αυτηϲ και εϲιγηϲαν τα κυματα αυτηϲ <sup>30</sup>και ευφρανθηϲαν οτι ηϲυχαϲαν και ωδηγηϲεν αυτουϲ επι μελια θεληματοϲ αυτου</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>21</sup>Oh that
 men would praise the LORD
 for his goodness, and
 for his wonderful works to the children of men! <sup>22</sup>And let them sacrifice the sacrifices of thanksgiving, and declare his works with rejoicing. <sup>23</sup>They that go down to the sea in ships, that do business in great waters; <sup>24</sup>These see the works of the LORD, and his wonders in the deep. <sup>25</sup>For he commandeth, and raiseth the stormy wind, which lifteth up the waves thereof. <sup>26</sup>They mount up to the heaven, they go down again to the depths: their soul is melted because of trouble. <sup>27</sup>They reel to and fro, and stagger like a drunken man, and are at their wit’s end. <sup>28</sup>Then they cry unto the LORD in their trouble, and he bringeth them out of their distresses. <sup>29</sup>He maketh the storm a calm, so that the waves thereof are still. <sup>30</sup>Then are they glad because they be quiet; so he bringeth them unto their desired haven.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s106-31-40"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -325,36 +318,35 @@ for his wonderful works to the children of men! <sup>22</sup>And let them sacrif
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/ps-106-Q62_7r_B243.jpg"
-                 alt="Manuscript image for §106.31-40"
+            <img src="/assets/scans/sinaiticus-folios/ps-106-Q62_7r_B243.jpg" width="1453" height="1465" style="--ar:0.9918"
+                 alt="Photograph of the source for §106.31-40"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/ps-106-Q62_7r_B243.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 118r (Q62_7r_B243), col. 2, lines 15-41. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>31</sup>εξομολογηϲαϲθωϲαν τω κω τα ελεη αυτου και τα θαυμαϲια αυτου τοιϲ υϊοιϲ των ανθρωπων <sup>32</sup>ϋψωϲατωϲαν αυτον εν εκκληϲιαιϲ λαου και εν καθεδραιϲ πρεϲβυτερων αινεϲατωϲαν αυτον <sup>33</sup>εθετο ποταμουϲ ειϲ ερημον και εξοδουϲ ϋδατων ειϲ διψαν <sup>34</sup>γην καρποφορον ειϲ αλμην απο κακιαϲ των κατοικουντων εν αυτη <sup>35</sup>εθετο ερημον ειϲ λιμεναϲ ϋδατω <sup>36</sup>και κατωκιϲεν εκει πινωνταϲ και ϲυνεϲτηϲαντο πολιν κατοικεϲιαϲ <sup>37</sup>και εϲπειραν αγρουϲ και εφυτευϲαν αμπελωναϲ και εποιηϲαν καρπον γενηματοϲ <sup>38</sup>και ευλογηϲεν αυτουϲ και επληθυνθηϲαν ϲφοδρα και τα κτηνη αυτων ουκ εϲμικρυνεν <sup>39</sup>και ωλιγωθηϲαν και εκακωθηϲαν απο θλιψεωϲ κακων και οδυνηϲ <sup>40</sup>εξεχυθη εξουδενωϲιϲ επ αρχονταϲ και επλανηϲεν αυτουϲ εν αβατω και ουχ οδω</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>31</sup>εξομολογηϲαϲθωϲαν τω κω τα ελεη αυτου και τα θαυμαϲια αυτου τοιϲ υϊοιϲ των ανθρωπων <sup>32</sup>ϋψωϲατωϲαν αυτον εν εκκληϲιαιϲ λαου και εν καθεδραιϲ πρεϲβυτερων αινεϲατωϲαν αυτον <sup>33</sup>εθετο ποταμουϲ ειϲ ερημον και εξοδουϲ ϋδατων ειϲ διψαν <sup>34</sup>γην καρποφορον ειϲ αλμην απο κακιαϲ των κατοικουντων εν αυτη <sup>35</sup>εθετο ερημον ειϲ λιμεναϲ ϋδατω <sup>36</sup>και κατωκιϲεν εκει πινωνταϲ και ϲυνεϲτηϲαντο πολιν κατοικεϲιαϲ <sup>37</sup>και εϲπειραν αγρουϲ και εφυτευϲαν αμπελωναϲ και εποιηϲαν καρπον γενηματοϲ <sup>38</sup>και ευλογηϲεν αυτουϲ και επληθυνθηϲαν ϲφοδρα και τα κτηνη αυτων ουκ εϲμικρυνεν <sup>39</sup>και ωλιγωθηϲαν και εκακωθηϲαν απο θλιψεωϲ κακων και οδυνηϲ <sup>40</sup>εξεχυθη εξουδενωϲιϲ επ αρχονταϲ και επλανηϲεν αυτουϲ εν αβατω και ουχ οδω</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>31</sup>Oh that
 men would praise the LORD
 for his goodness, and
 for his wonderful works to the children of men! <sup>32</sup>Let them exalt him also in the congregation of the people, and praise him in the assembly of the elders. <sup>33</sup>He turneth rivers into a wilderness, and the watersprings into dry ground; <sup>34</sup>A fruitful land into barrenness, for the wickedness of them that dwell therein. <sup>35</sup>He turneth the wilderness into a standing water, and dry ground into watersprings. <sup>36</sup>And there he maketh the hungry to dwell, that they may prepare a city for habitation; <sup>37</sup>And sow the fields, and plant vineyards, which may yield fruits of increase. <sup>38</sup>He blesseth them also, so that they are multiplied greatly; and suffereth not their cattle to decrease. <sup>39</sup>Again, they are minished and brought low through oppression, affliction, and sorrow. <sup>40</sup>He poureth contempt upon princes, and causeth them to wander in the wilderness,
 where there is no way.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s106-41-43"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -373,29 +365,26 @@ where there is no way.</p>
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/ps-106-Q62_7r_B243.jpg"
-                 alt="Manuscript image for §106.41-43"
+            <img src="/assets/scans/sinaiticus-folios/ps-106-Q62_7r_B243.jpg" width="1453" height="1465" style="--ar:0.9918"
+                 alt="Photograph of the source for §106.41-43"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/ps-106-Q62_7r_B243.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 118r (Q62_7r_B243), col. 2, lines 42-48. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>41</sup>και εβοηθηϲεν πενητι εκ πτωχιαϲ και εθετο ωϲ προβατα πατριαϲ <sup>42</sup>οψονται ευθειϲ και ευφρανθηϲονται και παϲα ανομια εμφραξει το ϲτομα αυτηϲ <sup>43</sup>τιϲ ϲοφοϲ και φυλαξει ταυτα και ϲυνηϲουϲιν τα ελεη του κυ</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>41</sup>και εβοηθηϲεν πενητι εκ πτωχιαϲ και εθετο ωϲ προβατα πατριαϲ <sup>42</sup>οψονται ευθειϲ και ευφρανθηϲονται και παϲα ανομια εμφραξει το ϲτομα αυτηϲ <sup>43</sup>τιϲ ϲοφοϲ και φυλαξει ταυτα και ϲυνηϲουϲιν τα ελεη του κυ</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>41</sup>Yet setteth he the poor on high from affliction, and maketh
 him
  families like a flock. <sup>42</sup>The righteous shall see
@@ -403,9 +392,18 @@ it, and rejoice: and all iniquity shall stop her mouth. <sup>43</sup>Whoso
 is wise, and will observe these
 things, even they shall understand the lovingkindness of the LORD.</p>
           </div>
+          </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -421,7 +419,7 @@ things, even they shall understand the lovingkindness of the LORD.</p>
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_ps_106,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Psalm 106 (Septuagint) = Psalm 107 (KJV)},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-ps-106},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_ps_106,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {Psalm 106 (Septuagint) = Psalm 107 (KJV)},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-ps-106},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -456,7 +454,7 @@ things, even they shall understand the lovingkindness of the LORD.</p>
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -474,33 +472,38 @@ things, even they shall understand the lovingkindness of the LORD.</p>
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

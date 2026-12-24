@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Josephus, Jewish Antiquities 18.63-64 (Testimonium Flavianum)",
     "citation": "Flavius Josephus (c. 93/94 AD; Vatican manuscripts 10th-14th c.). Josephus, Jewish Antiquities 18.63-64 (Testimonium Flavianum). English translation: William Whiston (1737). Vatican Library manuscripts Vat. gr. 148, 342, 984 via DigiVatLib IIIF + folio identifications from T. C. Schmidt (OUP 2025) + Niese Greek (Perseus) + Whiston English (Perseus).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "The Testimonium Flavianum, Josephus' paragraph on Jesus (Antiquities 18.63-64, written c. 93/94 AD), shown on three Greek manuscript pages in the Vatican Library, each linked to the exact folio.",
     "url": "https://theosislibrary.com/library/verified-josephus-antiquities-18-63",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--jewish">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--jewish">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Jewish</div>
@@ -75,15 +75,14 @@
         <a href="/collections/josephus">Josephus (Vatican manuscripts)</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Josephus, Jewish Antiquities 18.63-64 (Testimonium Flavianum)</span>
-        <span class="reading-breadcrumb-pos">1 / 1</span>
+        <span class="reading-breadcrumb-pos"><span>1 / 1</span></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Josephus, Jewish Antiquities 18.63-64 (Testimonium Flavianum)</h1>
         
         <div class="author">Flavius Josephus (c. 93/94 AD; Vatican manuscripts 10th-14th c.)</div>
-        <div class="source">Vatican Library manuscripts Vat. gr. 148, 342, 984 via DigiVatLib IIIF + folio identifications from T. C. Schmidt (OUP 2025) + Niese Greek (Perseus) + Whiston English (Perseus) · Niese, Flavii Iosephi opera (1885-1890), via Perseus</div>
         
       </div>
 
@@ -91,6 +90,9 @@
 
       
 
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Vatican Library manuscripts Vat. gr. 148, 342, 984 via DigiVatLib IIIF + folio identifications from T. C. Schmidt (OUP 2025) + Niese Greek (Perseus) + Whiston English (Perseus) · Niese, Flavii Iosephi opera (1885-1890), via Perseus</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>Around 93/94 AD the Jewish historian Flavius Josephus mentioned Jesus in book 18 of his <em>Jewish Antiquities</em>. The paragraph, known as the <strong>Testimonium Flavianum</strong>, is the oldest description of Jesus by a non-Christian writer. Its authenticity has been argued over for centuries: Niese's 1890 edition prints the whole passage in brackets as a suspected Christian insertion.</p>
@@ -101,9 +103,7 @@
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             <div class="provenance-item"><strong>Object:</strong> Vat. gr. 148 (10th/11th c.), Vat. gr. 342 (1087/1088), Vat. gr. 984 (1354)</div>
             <div class="provenance-item"><strong>Images:</strong> Biblioteca Apostolica Vaticana, DigiVatLib IIIF (digi.vatlib.it): Vat. gr. 148 image 226, Vat. gr. 342 image 580, Vat. gr. 984 image 311 (© Biblioteca Apostolica Vaticana; reproduced for non-commercial scholarly use with credit)</div>
             <div class="provenance-item"><strong>Text-to-image mapping:</strong> Folio and line numbers from T. C. Schmidt's manuscript list (josephusandjesus.com, companion to OUP 2025); each page checked by eye for the opening words of 18.63</div>
@@ -113,30 +113,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://digi.vatlib.it/view/MSS_Vat.gr.984" target="_blank" rel="noopener">digi.vatlib.it →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Niese 1890) / English (Whiston 1737) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Niese 1890) / English (Whiston 1737) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s18-63-64-(Vat--gr--148,-fol--214v)"
              data-author="Flavius Josephus (c. 93/94 AD; Vatican manuscripts 10th-14th c.)"
@@ -155,32 +151,31 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/josephus/vatgr148-f214v.jpg"
-                 alt="Manuscript image for §18.63-64 (Vat. gr. 148, fol. 214v)"
+            <img src="/assets/scans/josephus/vatgr148-f214v.jpg" width="1600" height="1526" style="--ar:1.0485"
+                 alt="Photograph of the source for §18.63-64 (Vat. gr. 148, fol. 214v)"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/josephus/vatgr148-f214v.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>DigiVatLib image 226. Black-and-white microfilm scan, the only image the Vatican Library has published of this page. The heading reads ἐκ τοῦ ὀκτωκαιδεκάτου λόγου τῆς Ἰουδαϊκῆς ἀρχαιολογίας περὶ τοῦ Χριστοῦ μαρτυρία. Viewer: https://digi.vatlib.it/view/MSS_Vat.gr.148/0226 ; folio and lines per Schmidt, https://josephusandjesus.com/manuscript-images/ . Greek shown is Niese's critical text; the copyist's wording on this page differs in small details.</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Niese</div>
-                    <p><sup>63</sup>Γίνεται δὲ κατὰ τοῦτον τὸν χρόνον Ἰησοῦς σοφὸς ἀνήρ, εἴγε ἄνδρα αὐτὸν λέγειν χρή· ἦν γὰρ παραδόξων ἔργων ποιητής, διδάσκαλος ἀνθρώπων τῶν ἡδονῇ τἀληθῆ δεχομένων, καὶ πολλοὺς μὲν Ἰουδαίους, πολλοὺς δὲ καὶ τοῦ Ἑλληνικοῦ ἐπηγάγετο· ὁ χριστὸς οὗτος ἦν. <sup>64</sup>καὶ αὐτὸν ἐνδείξει τῶν πρώτων ἀνδρῶν παρʼ ἡμῖν σταυρῷ ἐπιτετιμηκότος Πιλάτου οὐκ ἐπαύσαντο οἱ τὸ πρῶτον ἀγαπήσαντες· ἐφάνη γὰρ αὐτοῖς τρίτην ἔχων ἡμέραν πάλιν ζῶν τῶν θείων προφητῶν ταῦτά τε καὶ ἄλλα μυρία περὶ αὐτοῦ θαυμάσια εἰρηκότων. εἰς ἔτι τε νῦν τῶν Χριστιανῶν ἀπὸ τοῦδε ὠνομασμένον οὐκ ἐπέλιπε τὸ φῦλον.</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Niese</span></div>        <p><sup>63</sup>Γίνεται δὲ κατὰ τοῦτον τὸν χρόνον Ἰησοῦς σοφὸς ἀνήρ, εἴγε ἄνδρα αὐτὸν λέγειν χρή· ἦν γὰρ παραδόξων ἔργων ποιητής, διδάσκαλος ἀνθρώπων τῶν ἡδονῇ τἀληθῆ δεχομένων, καὶ πολλοὺς μὲν Ἰουδαίους, πολλοὺς δὲ καὶ τοῦ Ἑλληνικοῦ ἐπηγάγετο· ὁ χριστὸς οὗτος ἦν. <sup>64</sup>καὶ αὐτὸν ἐνδείξει τῶν πρώτων ἀνδρῶν παρʼ ἡμῖν σταυρῷ ἐπιτετιμηκότος Πιλάτου οὐκ ἐπαύσαντο οἱ τὸ πρῶτον ἀγαπήσαντες· ἐφάνη γὰρ αὐτοῖς τρίτην ἔχων ἡμέραν πάλιν ζῶν τῶν θείων προφητῶν ταῦτά τε καὶ ἄλλα μυρία περὶ αὐτοῦ θαυμάσια εἰρηκότων. εἰς ἔτι τε νῦν τῶν Χριστιανῶν ἀπὸ τοῦδε ὠνομασμένον οὐκ ἐπέλιπε τὸ φῦλον.</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · William Whiston (1737)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · William Whiston (1737)</span></div>
                     <p><sup>63</sup>Now there was about this time Jesus, a wise man, if it be lawful to call him a man; for he was a doer of wonderful works, a teacher of such men as receive the truth with pleasure. He drew over to him both many of the Jews and many of the Gentiles. He was [the] Christ. <sup>64</sup>And when Pilate, at the suggestion of the principal men amongst us, had condemned him to the cross, those that loved him at the first did not forsake him; for he appeared to them alive again the third day; as the divine prophets had foretold these and ten thousand other wonderful things concerning him. And the tribe of Christians, so named from him, are not extinct at this day.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s18-63-64-(Vat--gr--342,-fol--282v)"
              data-author="Flavius Josephus (c. 93/94 AD; Vatican manuscripts 10th-14th c.)"
@@ -199,32 +194,31 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/josephus/vatgr342-f282v.jpg"
-                 alt="Manuscript image for §18.63-64 (Vat. gr. 342, fol. 282v)"
+            <img src="/assets/scans/josephus/vatgr342-f282v.jpg" width="1600" height="2090" style="--ar:0.7656"
+                 alt="Photograph of the source for §18.63-64 (Vat. gr. 342, fol. 282v)"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/josephus/vatgr342-f282v.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>DigiVatLib image 580 (Polonsky Foundation digitization). Viewer: https://digi.vatlib.it/view/MSS_Vat.gr.342/0580 ; folio and lines per Schmidt, https://josephusandjesus.com/manuscript-images/ . Greek shown is Niese's critical text; the copyist's wording on this page differs in small details.</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Niese</div>
-                    <p><sup>63</sup>Γίνεται δὲ κατὰ τοῦτον τὸν χρόνον Ἰησοῦς σοφὸς ἀνήρ, εἴγε ἄνδρα αὐτὸν λέγειν χρή· ἦν γὰρ παραδόξων ἔργων ποιητής, διδάσκαλος ἀνθρώπων τῶν ἡδονῇ τἀληθῆ δεχομένων, καὶ πολλοὺς μὲν Ἰουδαίους, πολλοὺς δὲ καὶ τοῦ Ἑλληνικοῦ ἐπηγάγετο· ὁ χριστὸς οὗτος ἦν. <sup>64</sup>καὶ αὐτὸν ἐνδείξει τῶν πρώτων ἀνδρῶν παρʼ ἡμῖν σταυρῷ ἐπιτετιμηκότος Πιλάτου οὐκ ἐπαύσαντο οἱ τὸ πρῶτον ἀγαπήσαντες· ἐφάνη γὰρ αὐτοῖς τρίτην ἔχων ἡμέραν πάλιν ζῶν τῶν θείων προφητῶν ταῦτά τε καὶ ἄλλα μυρία περὶ αὐτοῦ θαυμάσια εἰρηκότων. εἰς ἔτι τε νῦν τῶν Χριστιανῶν ἀπὸ τοῦδε ὠνομασμένον οὐκ ἐπέλιπε τὸ φῦλον.</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Niese</span></div>        <p><sup>63</sup>Γίνεται δὲ κατὰ τοῦτον τὸν χρόνον Ἰησοῦς σοφὸς ἀνήρ, εἴγε ἄνδρα αὐτὸν λέγειν χρή· ἦν γὰρ παραδόξων ἔργων ποιητής, διδάσκαλος ἀνθρώπων τῶν ἡδονῇ τἀληθῆ δεχομένων, καὶ πολλοὺς μὲν Ἰουδαίους, πολλοὺς δὲ καὶ τοῦ Ἑλληνικοῦ ἐπηγάγετο· ὁ χριστὸς οὗτος ἦν. <sup>64</sup>καὶ αὐτὸν ἐνδείξει τῶν πρώτων ἀνδρῶν παρʼ ἡμῖν σταυρῷ ἐπιτετιμηκότος Πιλάτου οὐκ ἐπαύσαντο οἱ τὸ πρῶτον ἀγαπήσαντες· ἐφάνη γὰρ αὐτοῖς τρίτην ἔχων ἡμέραν πάλιν ζῶν τῶν θείων προφητῶν ταῦτά τε καὶ ἄλλα μυρία περὶ αὐτοῦ θαυμάσια εἰρηκότων. εἰς ἔτι τε νῦν τῶν Χριστιανῶν ἀπὸ τοῦδε ὠνομασμένον οὐκ ἐπέλιπε τὸ φῦλον.</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · William Whiston (1737)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · William Whiston (1737)</span></div>
                     <p><sup>63</sup>Now there was about this time Jesus, a wise man, if it be lawful to call him a man; for he was a doer of wonderful works, a teacher of such men as receive the truth with pleasure. He drew over to him both many of the Jews and many of the Gentiles. He was [the] Christ. <sup>64</sup>And when Pilate, at the suggestion of the principal men amongst us, had condemned him to the cross, those that loved him at the first did not forsake him; for he appeared to them alive again the third day; as the divine prophets had foretold these and ten thousand other wonderful things concerning him. And the tribe of Christians, so named from him, are not extinct at this day.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s18-63-64-(Vat--gr--984,-fol--152v)"
              data-author="Flavius Josephus (c. 93/94 AD; Vatican manuscripts 10th-14th c.)"
@@ -243,34 +237,40 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/josephus/vatgr984-f152v.jpg"
-                 alt="Manuscript image for §18.63-64 (Vat. gr. 984, fol. 152v)"
+            <img src="/assets/scans/josephus/vatgr984-f152v.jpg" width="1600" height="2305" style="--ar:0.6941"
+                 alt="Photograph of the source for §18.63-64 (Vat. gr. 984, fol. 152v)"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/josephus/vatgr984-f152v.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>DigiVatLib image 311 (opening 152v-153r, left page cropped). The passage begins at the red initial Γ; a marginal note beside it reads περὶ τοῦ Χ(ριστο)ῦ. Viewer: https://digi.vatlib.it/view/MSS_Vat.gr.984/0311 ; folio and lines per Schmidt, https://josephusandjesus.com/manuscript-images/ . Greek shown is Niese's critical text; the copyist's wording on this page differs in small details.</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Niese</div>
-                    <p><sup>63</sup>Γίνεται δὲ κατὰ τοῦτον τὸν χρόνον Ἰησοῦς σοφὸς ἀνήρ, εἴγε ἄνδρα αὐτὸν λέγειν χρή· ἦν γὰρ παραδόξων ἔργων ποιητής, διδάσκαλος ἀνθρώπων τῶν ἡδονῇ τἀληθῆ δεχομένων, καὶ πολλοὺς μὲν Ἰουδαίους, πολλοὺς δὲ καὶ τοῦ Ἑλληνικοῦ ἐπηγάγετο· ὁ χριστὸς οὗτος ἦν. <sup>64</sup>καὶ αὐτὸν ἐνδείξει τῶν πρώτων ἀνδρῶν παρʼ ἡμῖν σταυρῷ ἐπιτετιμηκότος Πιλάτου οὐκ ἐπαύσαντο οἱ τὸ πρῶτον ἀγαπήσαντες· ἐφάνη γὰρ αὐτοῖς τρίτην ἔχων ἡμέραν πάλιν ζῶν τῶν θείων προφητῶν ταῦτά τε καὶ ἄλλα μυρία περὶ αὐτοῦ θαυμάσια εἰρηκότων. εἰς ἔτι τε νῦν τῶν Χριστιανῶν ἀπὸ τοῦδε ὠνομασμένον οὐκ ἐπέλιπε τὸ φῦλον.</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Niese</span></div>        <p><sup>63</sup>Γίνεται δὲ κατὰ τοῦτον τὸν χρόνον Ἰησοῦς σοφὸς ἀνήρ, εἴγε ἄνδρα αὐτὸν λέγειν χρή· ἦν γὰρ παραδόξων ἔργων ποιητής, διδάσκαλος ἀνθρώπων τῶν ἡδονῇ τἀληθῆ δεχομένων, καὶ πολλοὺς μὲν Ἰουδαίους, πολλοὺς δὲ καὶ τοῦ Ἑλληνικοῦ ἐπηγάγετο· ὁ χριστὸς οὗτος ἦν. <sup>64</sup>καὶ αὐτὸν ἐνδείξει τῶν πρώτων ἀνδρῶν παρʼ ἡμῖν σταυρῷ ἐπιτετιμηκότος Πιλάτου οὐκ ἐπαύσαντο οἱ τὸ πρῶτον ἀγαπήσαντες· ἐφάνη γὰρ αὐτοῖς τρίτην ἔχων ἡμέραν πάλιν ζῶν τῶν θείων προφητῶν ταῦτά τε καὶ ἄλλα μυρία περὶ αὐτοῦ θαυμάσια εἰρηκότων. εἰς ἔτι τε νῦν τῶν Χριστιανῶν ἀπὸ τοῦδε ὠνομασμένον οὐκ ἐπέλιπε τὸ φῦλον.</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · William Whiston (1737)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · William Whiston (1737)</span></div>
                     <p><sup>63</sup>Now there was about this time Jesus, a wise man, if it be lawful to call him a man; for he was a doer of wonderful works, a teacher of such men as receive the truth with pleasure. He drew over to him both many of the Jews and many of the Gentiles. He was [the] Christ. <sup>64</sup>And when Pilate, at the suggestion of the principal men amongst us, had condemned him to the cross, those that loved him at the first did not forsake him; for he appeared to them alive again the third day; as the divine prophets had foretold these and ten thousand other wonderful things concerning him. And the tribe of Christians, so named from him, are not extinct at this day.</p>
+          </div>
           </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://digi.vatlib.it/view/MSS_Vat.gr.984" target="_blank" rel="noopener">digi.vatlib.it →</a>
+      </div>
+      
+
 
     </div>
     
@@ -327,7 +327,7 @@
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -345,33 +345,38 @@
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

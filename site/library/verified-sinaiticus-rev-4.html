@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Revelation, Chapter 4",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. Revelation, Chapter 4. English translation: King James Version (1611). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "Revelation chapter 4. Manuscript page scan from Codex Sinaiticus (folio 326) hosted by the Codex Sinaiticus Project. Greek text is the verbatim Codex Sinaiticus Project transcription of this very folio (uncial letters, lunate sigma, and nomina sacra abbreviations preserved), with Tischendorf's 8th critical edition (1869) shown beneath it as a comparison reading. English translation verbatim from the King James Version (1611, public domain) via bible-api.com.",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-rev-4",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,23 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Revelation, Chapter 4</span>
-        <span class="reading-breadcrumb-pos">624 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-rev-3" rel="prev" aria-label="Previous: Revelation, Chapter 3">←</a><span>624 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-rev-5" rel="next" aria-label="Next: Revelation, Chapter 5">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Revelation, Chapter 4</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
-      <div class="compare-link-banner">Compare with the other manuscripts, verse by verse:
-        <a href="/compare/rev-4">Revelation 4 (2 manuscripts)</a>
-      </div>
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -112,15 +105,22 @@
       </nav>
       
 
+      
+      <div class="compare-link-banner"><span class="cmp-long">Compare verse by verse with the other manuscripts:</span><span class="cmp-short">Compare:</span>
+        <a href="/compare/rev-4">Revelation 4 (2 manuscripts)</a>
+      </div>
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, from the Codex Sinaiticus Project (codexsinaiticus.org). Library folio reference: 326.</li><li><strong>Original text:</strong> The Codex Sinaiticus Project's verbatim transcription of the folio shown, letter for letter as the scribe wrote it (no accents, lunate sigma ϲ, nomina sacra such as θϲ for θεός and κϲ for κύριος). Beneath it, for comparison, the reading of Tischendorf's 8th critical edition (1869). Where the two differ, the transcription is what the manuscript actually says.</li><li><strong>English translation:</strong> The King James Version (1611), retrieved verbatim from the public-domain bible-api.com endpoint.</li></ol>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -130,30 +130,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus transcription) / English (KJV) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus transcription) / English (KJV) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s4-1-5"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -172,34 +168,30 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-4-Q90_2v_B680.jpg"
-                 alt="Manuscript image for §4.1-5"
+            <img src="/assets/scans/sinaiticus-folios/rev-4-Q90_2v_B680.jpg" width="1401" height="1465" style="--ar:0.9563"
+                 alt="Photograph of the source for §4.1-5"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-4-Q90_2v_B680.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 326v (Q90_2v_B680), col. 3 line 38 to col. 4 line 25. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>μετα ταυτα ϊδον κ(αι) ϊδου θυρα ηνεωγμενη εν τω ουνω και ιδου η φωνη η πρωτη ην ηκουϲα ωϲ ϲαλπιγγοϲ λαλουϲαν μετ εμου λεγων αναβα ωδε και διξω ϲοι α δι γενεϲθαι μετα ταυτα <sup>2</sup>ευθεωϲ εγενομην εν πνι και ϊδου θρονοϲ εκειτο εν τω ουνω και ο επι τον θρονον καθημενοϲ <sup>3</sup>και ο καθημενοϲ ομοιοϲ οραϲει λιθω ϊαϲπιδι και ϲαρδιω και ϊερειϲ κυκλοθεν του θρονου <sup>4</sup>θρονουϲ εικοϲι τεϲϲαρεϲ και πρεϲβυτερουϲ καθημενουϲ περιβεβλημενουϲ εν λευκοιϲ και επι ταϲ κεφαλαϲ αυτων ϲτεφανουϲ χρυϲεουϲ <sup>5</sup>και εκ του θρονου εκπορευονται αϲτραπαι και φωναι και βρονται και επτα λαμπαδεϲ πυροϲ καιομεναι ενωπιον του θρονου</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>μετα ταυτα ϊδον κ(αι) ϊδου θυρα ηνεωγμενη εν τω ουνω και ιδου η φωνη η πρωτη ην ηκουϲα ωϲ ϲαλπιγγοϲ λαλουϲαν μετ εμου λεγων αναβα ωδε και διξω ϲοι α δι γενεϲθαι μετα ταυτα <sup>2</sup>ευθεωϲ εγενομην εν πνι και ϊδου θρονοϲ εκειτο εν τω ουνω και ο επι τον θρονον καθημενοϲ <sup>3</sup>και ο καθημενοϲ ομοιοϲ οραϲει λιθω ϊαϲπιδι και ϲαρδιω και ϊερειϲ κυκλοθεν του θρονου <sup>4</sup>θρονουϲ εικοϲι τεϲϲαρεϲ και πρεϲβυτερουϲ καθημενουϲ περιβεβλημενουϲ εν λευκοιϲ και επι ταϲ κεφαλαϲ αυτων ϲτεφανουϲ χρυϲεουϲ <sup>5</sup>και εκ του θρονου εκπορευονται αϲτραπαι και φωναι και βρονται και επτα λαμπαδεϲ πυροϲ καιομεναι ενωπιον του θρονου</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>1</sup>Μετὰ ταῦτα ἴδον, καὶ ἰδοὺ θύρα ἠνεῳγμένη ἐν τῷ οὐρανῷ, καὶ ἡ φωνὴ ἡ πρώτη ἣν ἤκουσα ὡς σάλπιγγος λαλούσης μετ’ ἐμοῦ, λέγων· ἀνάβα ὧδε, καὶ δείξω σοι ἃ δεῖ γενέσθαι μετὰ ταῦτα. <sup>2</sup>εὐθέως ἐγενόμην ἐν πνεύματι· καὶ ἰδοὺ θρόνος ἔκειτο ἐν τῷ οὐρανῷ, καὶ ἐπὶ τὸν θρόνον καθήμενος, <sup>3</sup>καὶ ὁ καθήμενος ὅμοιος ὁράσει λίθῳ ἰάσπιδι καὶ σαρδίῳ, καὶ ἶρις κυκλόθεν τοῦ θρόνου ὅμοιος ὁράσει σμαραγδίνῳ. <sup>4</sup>καὶ κυκλόθεν τοῦ θρόνου θρόνους εἴκοσι τέσσαρας, καὶ ἐπὶ τοὺς θρόνους εἴκοσι τέσσαρας πρεσβυτέρους καθημένους περιβεβλημένους ἐν ἱματίοις λευκοῖς, καὶ ἐπὶ τὰς κεφαλὰς αὐτῶν στεφάνους χρυσοῦς. <sup>5</sup>καὶ ἐκ τοῦ θρόνου ἐκπορεύονται ἀστραπαὶ καὶ φωναὶ καὶ βρονταί· καὶ ἑπτὰ λαμπάδες πυρὸς καιόμεναι ἐνώπιον τοῦ θρόνου, ἅ εἰσιν τὰ ἑπτὰ πνεύματα τοῦ θεοῦ,</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>1</sup>After this I looked, and, behold, a door
 was opened in heaven: and the first voice which I heard
 was as it were of a trumpet talking with me; which said, Come up hither, and I will shew thee things which must be hereafter. <sup>2</sup>And immediately I was in the spirit: and, behold, a throne was set in heaven, and
@@ -208,7 +200,9 @@ there was a rainbow round about the throne, in sight like unto an emerald. <sup>
 were four and twenty seats: and upon the seats I saw four and twenty elders sitting, clothed in white raiment; and they had on their heads crowns of gold. <sup>5</sup>And out of the throne proceeded lightnings and thunderings and voices: and
 there were seven lamps of fire burning before the throne, which are the seven Spirits of God.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s4-6-10"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -227,41 +221,37 @@ there were seven lamps of fire burning before the throne, which are the seven Sp
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photographs (2)</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-4-Q90_2v_B680.jpg"
-                 alt="Manuscript image for §4.6-10"
+            <img src="/assets/scans/sinaiticus-folios/rev-4-Q90_2v_B680.jpg" width="1401" height="1465" style="--ar:0.9563"
+                 alt="Photograph of the source for §4.6-10, 1 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-4-Q90_2v_B680.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-5-Q90_3r_B681.jpg"
-                 alt="Manuscript image for §4.6-10"
+            <img src="/assets/scans/sinaiticus-folios/rev-5-Q90_3r_B681.jpg" width="1348" height="1465" style="--ar:0.9201"
+                 alt="Photograph of the source for §4.6-10, 2 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-5-Q90_3r_B681.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 326v (Q90_2v_B680), col. 4, lines 25-48 (4:6-8); fol. 327r (Q90_3r_B681), col. 1, lines 1-29 (4:8-10). Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>6</sup>ωϲ θαλαϲϲα ϋαλινη ομοια κρυϲταλλω και εν μεϲω του θρονου και κυκλω του θρονου τεϲϲαρα ζωα γεμοντα οφθαλμων ενπροϲθεν και οπιϲθε <sup>7</sup>και το ζωον το πρωτον ομοιον λεοντι και το δευτερον ζωον ομοιον μοϲχω και το τριτον ζωον εχον το προϲωπον ωϲ ομοιον ανθρωπω και το τεταρτον ζωον ομοιον αετω πετομενω <sup>8</sup>και τα τεϲϲερα ζωα εν εκαϲτο αυτων ειχον ανα πτερυγαϲ εξ κυκλοθεν και εϲοθεν γεμουϲιν οφθαλμω και αναπαυϲιν ουχ εξοϲαν ημεραϲ και νυκτοϲ λεγοντεϲ αγιοϲ · αγιοϲ · αγιοϲ · αγιοϲ · αγιοϲ · αγιοϲ ˙ αγιοϲ αγιοϲ κϲ θϲ παντοκρατωρ · ο ην και ο ων και ο ερχομενοϲ<sup>9</sup>και οταν δωϲωϲιν τα ζωα και τιμην και ευχαριϲτιαν τω καθημενω επι τω θρονω τω ζωντι ειϲ τουϲ αιωναϲ των αιωνων αμην · <sup>10</sup>και πεϲουνται οι εικοϲι τεϲϲαρεϲ πρεϲβυτεροι ενωπιον του καθημενου επι του θρονου και προϲκυνηϲουϲιν τω ζωτι ειϲ τουϲ αιωναϲ των αιωνων · αμη και βαλλουϲιν τουϲ ϲτεφανουϲ αυτω ενωπιον του θρονου εντεϲ</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>6</sup>ωϲ θαλαϲϲα ϋαλινη ομοια κρυϲταλλω και εν μεϲω του θρονου και κυκλω του θρονου τεϲϲαρα ζωα γεμοντα οφθαλμων ενπροϲθεν και οπιϲθε <sup>7</sup>και το ζωον το πρωτον ομοιον λεοντι και το δευτερον ζωον ομοιον μοϲχω και το τριτον ζωον εχον το προϲωπον ωϲ ομοιον ανθρωπω και το τεταρτον ζωον ομοιον αετω πετομενω <sup>8</sup>και τα τεϲϲερα ζωα εν εκαϲτο αυτων ειχον ανα πτερυγαϲ εξ κυκλοθεν και εϲοθεν γεμουϲιν οφθαλμω και αναπαυϲιν ουχ εξοϲαν ημεραϲ και νυκτοϲ λεγοντεϲ αγιοϲ · αγιοϲ · αγιοϲ · αγιοϲ · αγιοϲ · αγιοϲ ˙ αγιοϲ αγιοϲ κϲ θϲ παντοκρατωρ · ο ην και ο ων και ο ερχομενοϲ<sup>9</sup>και οταν δωϲωϲιν τα ζωα και τιμην και ευχαριϲτιαν τω καθημενω επι τω θρονω τω ζωντι ειϲ τουϲ αιωναϲ των αιωνων αμην · <sup>10</sup>και πεϲουνται οι εικοϲι τεϲϲαρεϲ πρεϲβυτεροι ενωπιον του καθημενου επι του θρονου και προϲκυνηϲουϲιν τω ζωτι ειϲ τουϲ αιωναϲ των αιωνων · αμη και βαλλουϲιν τουϲ ϲτεφανουϲ αυτω ενωπιον του θρονου εντεϲ</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>6</sup>καὶ ἐνώπιον τοῦ θρόνου ὡς θάλασσα ὑαλίνη ὁμοία κρυστάλλῳ. καὶ ἐν μέσῳ τοῦ θρόνου καὶ κύκλῳ τοῦ θρόνου τέσσερα ζῷα γέμοντα ὀφθαλμῶν ἔνπροσθεν καὶ ὄπισθεν· <sup>7</sup>καὶ τὸ ζῷον τὸ πρῶτον ὅμοιον λέοντι, καὶ τὸ δεύτερον ζῷον ὅμοιον μόσχῳ, καὶ τὸ τρίτον ζῷον ἔχων τὸ πρόσωπον ὡς ἀνθρώπου, καὶ τὸ τέταρτον ζῷον ὅμοιον ἀετῷ πετομένῳ. <sup>8</sup>καὶ τὰ τέσσερα ζῷα, ἓν καθ’ ἓν αὐτῶν ἔχων ἀνὰ πτέρυγας ἕξ, κυκλόθεν καὶ ἔσωθεν γέμουσιν ὀφθαλμῶν· καὶ ἀνάπαυσιν οὐκ ἔχουσιν ἡμέρας καὶ νυκτὸς λέγοντες, ἅγιος ἅγιος ἅγιος κύριος ὁ θεὸς ὁ παντοκράτωρ ὁ ἦν καὶ ὁ ὢν καὶ ὁ ἐρχόμενος. <sup>9</sup>καὶ ὅταν δώσουσιν τὰ ζῷα δόξαν καὶ τιμὴν καὶ εὐχαριστίαν τῷ καθημένῳ ἐπὶ τῷ θρόνῳ, τῷ ζῶντι εἰς τοὺς αἰῶνας τῶν αἰώνων, <sup>10</sup>πεσοῦνται οἱ εἴκοσι τέσσαρες πρεσβύτεροι ἐνώπιον τοῦ καθημένου ἐπὶ τοῦ θρόνου καὶ προσκυνήσουσιν τῷ ζῶντι εἰς τοὺς αἰῶνας τῶν αἰώνων, καὶ βαλοῦσιν τοὺς στεφάνους αὐτῶν ἐνώπιον τοῦ θρόνου λέγοντες,</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>6</sup>And before the throne
 there was a sea of glass like unto crystal: and in the midst of the throne, and round about the throne,
 were four beasts full of eyes before and behind. <sup>7</sup>And the first beast
@@ -271,7 +261,9 @@ him;
  and
 they were full of eyes within: and they rest not day and night, saying, Holy, holy, holy, Lord God Almighty, which was, and is, and is to come. <sup>9</sup>And when those beasts give glory and honour and thanks to him that sat on the throne, who liveth for ever and ever, <sup>10</sup>The four and twenty elders fall down before him that sat on the throne, and worship him that liveth for ever and ever, and cast their crowns before the throne, saying,</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s4-11"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -290,39 +282,44 @@ they were full of eyes within: and they rest not day and night, saying, Holy, ho
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-5-Q90_3r_B681.jpg"
-                 alt="Manuscript image for §4.11"
+            <img src="/assets/scans/sinaiticus-folios/rev-5-Q90_3r_B681.jpg" width="1348" height="1465" style="--ar:0.9201"
+                 alt="Photograph of the source for §4.11"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-5-Q90_3r_B681.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 327r (Q90_3r_B681), col. 1, lines 29-37. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>11</sup>αξιοϲ ει κε ο κϲ και θϲ ημω λαβειν την δοξα και τιμην και την δυναμιν οτι ϲυ εκτιϲαϲ τα παντα και δια το θελημα ϲου ηϲαν και εκτιϲθηϲαν</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>11</sup>αξιοϲ ει κε ο κϲ και θϲ ημω λαβειν την δοξα και τιμην και την δυναμιν οτι ϲυ εκτιϲαϲ τα παντα και δια το θελημα ϲου ηϲαν και εκτιϲθηϲαν</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>11</sup>ἄξιος εἶ, ὁ κύριος καὶ ὁ θεὸς ἡμῶν, λαβεῖν τὴν δόξαν καὶ τὴν τιμὴν καὶ τὴν δύναμιν, ὅτι σὺ ἔκτισας τὰ πάντα, καὶ διὰ τὸ θέλημά σου ἦσαν καὶ ἐκτίσθησαν.</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>11</sup>Thou art worthy, O Lord, to receive glory and honour and power: for thou hast created all things, and for thy pleasure they are and were created.</p>
+          </div>
           </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -338,7 +335,7 @@ they were full of eyes within: and they rest not day and night, saying, Holy, ho
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_rev_4,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Revelation, Chapter 4},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-rev-4},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_rev_4,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {Revelation, Chapter 4},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-rev-4},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -373,7 +370,7 @@ they were full of eyes within: and they rest not day and night, saying, Holy, ho
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -391,33 +388,38 @@ they were full of eyes within: and they rest not day and night, saying, Holy, ho
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

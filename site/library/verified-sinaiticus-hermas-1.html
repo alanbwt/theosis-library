@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Shepherd of Hermas, Chapter 1",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. Shepherd of Hermas, Chapter 1. English translation: J. B. Lightfoot, The Apostolic Fathers (1891). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + J. B. Lightfoot, The Apostolic Fathers (1891).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "Shepherd of Hermas chapter 1. Manuscript page scan(s) from Codex Sinaiticus hosted by the Codex Sinaiticus Project, with the Project's verbatim transcription of the Greek and the English of J. B. Lightfoot, The Apostolic Fathers (1891).",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-hermas-1",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,19 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Shepherd of Hermas, Chapter 1</span>
-        <span class="reading-breadcrumb-pos">664 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-barnabas-21" rel="prev" aria-label="Previous: Epistle of Barnabas, Chapter 21">←</a><span>664 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-hermas-2" rel="next" aria-label="Next: Shepherd of Hermas, Chapter 2">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Shepherd of Hermas, Chapter 1</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + J. B. Lightfoot, The Apostolic Fathers (1891) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -108,15 +105,18 @@
       </nav>
       
 
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + J. B. Lightfoot, The Apostolic Fathers (1891) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library:</p><ol><li><strong>Manuscript scan:</strong> The actual folio(s) of Codex Sinaiticus containing this chapter, from the Codex Sinaiticus Project (codexsinaiticus.org). Each section links to the specific folio holding its verses.</li><li><strong>Original text:</strong> The Codex Sinaiticus Project's verbatim transcription of the folio shown (uncial letters, lunate sigma, nomina sacra preserved).</li><li><strong>English translation:</strong> J. B. Lightfoot, The Apostolic Fathers (1891), public domain, retrieved verbatim from Lightfoot 1891 via earlychristianwritings.com transcription.</li></ol><p><strong>Numbering:</strong> Chapter 1 in the continuous (Whittaker) numbering used by the Codex Sinaiticus Project is Vision 1, chapter 1 in Lightfoot's traditional division, which the English column follows.</p><p><strong>Why this is here:</strong> Codex Sinaiticus binds this text after Revelation, alongside the canonical books. Reading it on the same parchment as the Gospels is primary evidence for how a 4th-century Christian community treated it.</p>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -126,30 +126,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus) / English (J. B. Lightfoot, The Apostolic Fathers) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus) / English (J. B. Lightfoot, The Apostolic Fathers) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s1-1-5"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -168,32 +164,31 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/hermas-1-Q93_1r_B709.jpg"
-                 alt="Manuscript image for §1.1-5"
+            <img src="/assets/scans/sinaiticus-folios/hermas-1-Q93_1r_B709.jpg" width="1401" height="1465" style="--ar:0.9563"
+                 alt="Photograph of the source for §1.1-5"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/hermas-1-Q93_1r_B709.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 341r (Q93_1r_B709), col. 1 line 1 to col. 2 line 18. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>ο θρεψαϲ με πεπρακεν με ροδη τινι ειϲ ρωμην μετα πολλα ετη ταυτην ανεγνωριϲαμην και ηρξαμην αυτη αγαπαν ωϲ αδελφη <sup>2</sup>μετα χρονον τινα λουομενην ειϲ τον ποταμον το τιβεριν · ειδον και επεδωκα αυτη τη χιρα και εξηγαγον αυτην εκ του ποταμου ταυτηϲ ουν ειδων το καλλοϲ διελογειζομην εν τη καρδια μου λεγων μακαριοϲ ημην ει τοιαυτη γυναικα ειχον κ(αι) τω καλλει και τω τροπω ˙ μονον τουτο εβουλευϲαμη ετερον δε ουδε ε̣ <sup>3</sup>μετα χρονον τινα πορευομενου μου ειϲ κωμαϲ και δοξαζοντοϲ ταϲ κτιϲειϲ του θυ ωϲ μεγαλαι και εκπρεπειϲ και δυνατοι ειϲιν περιπατων αφυπνωϲα και πνα με ελαβε και απηνεγκεν με δι ανοδιαϲ τινοϲ δι ηϲ ανοϲ ουκ εδυνατο · οδευϲαι · η δε ο τοποϲ κρημνωδηϲ · και απερρηγωϲ απο των ϋδατω διαβαϲ ουν τον ποταμον εκινον · ηλθον ειϲ τα ομαλα · και τιθω τα γονατα και ηρξαμη προϲευχεϲθαι · τω θω και εξομολογειϲθαι ταϲ αμαρτιαϲ <sup>4</sup>προϲευχομενου δε μου ηνυγη ο ουρανοϲ και βλεπω την γυναικα εκινην ην επεθυμηϲα αϲπαζομενην με εκ του ουρανου λεγουϲαν ερμα χαιρε <sup>5</sup>βλεψαϲ δε ειϲ αυτην λεγω αυτη κυρια τι ωδε ποιειϲ η δε απεκριθη μοι · ανελημφθην εινα ϲου ταϲ αμαρτιαϲ ελεγξω προϲ τον κν</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>ο θρεψαϲ με πεπρακεν με ροδη τινι ειϲ ρωμην μετα πολλα ετη ταυτην ανεγνωριϲαμην και ηρξαμην αυτη αγαπαν ωϲ αδελφη <sup>2</sup>μετα χρονον τινα λουομενην ειϲ τον ποταμον το τιβεριν · ειδον και επεδωκα αυτη τη χιρα και εξηγαγον αυτην εκ του ποταμου ταυτηϲ ουν ειδων το καλλοϲ διελογειζομην εν τη καρδια μου λεγων μακαριοϲ ημην ει τοιαυτη γυναικα ειχον κ(αι) τω καλλει και τω τροπω ˙ μονον τουτο εβουλευϲαμη ετερον δε ουδε ε̣ <sup>3</sup>μετα χρονον τινα πορευομενου μου ειϲ κωμαϲ και δοξαζοντοϲ ταϲ κτιϲειϲ του θυ ωϲ μεγαλαι και εκπρεπειϲ και δυνατοι ειϲιν περιπατων αφυπνωϲα και πνα με ελαβε και απηνεγκεν με δι ανοδιαϲ τινοϲ δι ηϲ ανοϲ ουκ εδυνατο · οδευϲαι · η δε ο τοποϲ κρημνωδηϲ · και απερρηγωϲ απο των ϋδατω διαβαϲ ουν τον ποταμον εκινον · ηλθον ειϲ τα ομαλα · και τιθω τα γονατα και ηρξαμη προϲευχεϲθαι · τω θω και εξομολογειϲθαι ταϲ αμαρτιαϲ <sup>4</sup>προϲευχομενου δε μου ηνυγη ο ουρανοϲ και βλεπω την γυναικα εκινην ην επεθυμηϲα αϲπαζομενην με εκ του ουρανου λεγουϲαν ερμα χαιρε <sup>5</sup>βλεψαϲ δε ειϲ αυτην λεγω αυτη κυρια τι ωδε ποιειϲ η δε απεκριθη μοι · ανελημφθην εινα ϲου ταϲ αμαρτιαϲ ελεγξω προϲ τον κν</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · J. B. Lightfoot, The Apostolic Fathers (1891)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · J. B. Lightfoot, The Apostolic Fathers (1891)</span></div>
                     <p><sup>1</sup>The master, who reared me, had sold me to one Rhoda in Rome. After many years, I met her again, and began to love her as a sister. <sup>2</sup>After a certain time I saw her bathing in the river Tiber; and I gave her my hand, and led her out of the river. So, seeing her beauty, I reasoned in my heart, saying, "Happy were I, if I had such an one to wife both in beauty and in character." I merely reflected on this and nothing more. <sup>3</sup>After a certain time, as I was journeying to Cumae, and glorifying God's creatures for their greatness and splendor and power, as I walked I fell asleep. And a Spirit took me, and bore me away through a pathless tract, through which no man could pass: for the place was precipitous, and broken into clefts by reason of the waters. When then I had crossed the river, I came into the level country, and knelt down, and began to pray to the Lord and to confess my sins. <sup>4</sup>Now, while I prayed, the heaven was opened, and I see the lady, whom I had desired, greeting me from heaven, saying, "Good morrow, Hermas." <sup>5</sup>And, looking at her, I said to her, "Lady, what doest thou here?" Then she answered me, "I was taken up, that I might convict thee of thy sins before the Lord."</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s1-6-9"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -212,34 +207,40 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/hermas-1-Q93_1r_B709.jpg"
-                 alt="Manuscript image for §1.6-9"
+            <img src="/assets/scans/sinaiticus-folios/hermas-1-Q93_1r_B709.jpg" width="1401" height="1465" style="--ar:0.9563"
+                 alt="Photograph of the source for §1.6-9"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/hermas-1-Q93_1r_B709.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 341r (Q93_1r_B709), col. 2 line 18 to col. 3 line 45. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>6</sup>λεγω αυτη νυν ϲυ μου ελεγχοϲ ει · ου φηϲιν αλλα ακουϲον τα ρηματα α ϲοι μελλω λεγειν ο θϲ ο εν τοιϲ ουρανοιϲ κατοικω και κτιϲαϲ εκ του μη οντοϲ τα οντα · και πληθυναϲ και αυξηϲαϲ ενεκεν τηϲ αγιαϲ εκκληϲιαϲ αυτου οργειζετε ϲοι οτι ημαρτεϲ ειϲ εμε <sup>7</sup>αποκριθειϲ αυτη λεγω ειϲ ϲε ημαρτον ποιω τοπω η ποτε δε ϲοι εϲχρο ρημα ελαληϲα · ου παντοτε ϲε ωϲ θεαν ηγηϲαμην ου παντοτε ϲε ενετραπην ωϲ αδελφη τι μου καταψευδη ω γυναι τα πονηρα ταυτα και ακαθαρτα · <sup>8</sup>γελαϲαϲα ϲοι λεγει επι την καρδια ϲου ανεβη η επιθυμια τηϲ πονηριαϲ η ϲοι δοκει · ϲοι ανδρι δικαιω πονηρον πραγμα ειναι εαν αναβη αυτου επι την καρδιαν η πονηρα επιθυμιαʼ αμαρτια γε εϲτι και μεγαλη φηϲι ο γαρ δικαιοϲ ανηρ δικαια βουλευεται εν τω ουν δικαια βουλευεϲθαι αυτον κατορθουται η δοξα αυτων ε τοιϲ ουνοιϲ και ευκαταλλακτον εχι τον κν εν παντι πραγματι αυτου οι δε πονηρα βουλευομενοι εν τεϲ καρδιαιϲ αυτη θανατον και εχʼμαλωτιϲμον εαυτοιϲ επιϲπωνται · μαλιϲτα οι το αιωνα τουτον επ̣ι̣πιουμενοι και γαυριωντεϲ εν τω πλουτω αυτων και μη αντεχομενοι των αγαθων των μελλοντων · <sup>9</sup>μετανοηϲουϲιν αι ψυχαι αυτων οιτινεϲ ουκ εχουϲιν ελπιδα αλλα εαυτουϲ απεγνωκαϲιν και την ζωη αυτων αλλα ϲυ προϲευχου προϲ τον θν και ϊαϲεται τα αμαρτηματα ϲου και ολου του οικου ϲου και παντω των αγιων ·</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>6</sup>λεγω αυτη νυν ϲυ μου ελεγχοϲ ει · ου φηϲιν αλλα ακουϲον τα ρηματα α ϲοι μελλω λεγειν ο θϲ ο εν τοιϲ ουρανοιϲ κατοικω και κτιϲαϲ εκ του μη οντοϲ τα οντα · και πληθυναϲ και αυξηϲαϲ ενεκεν τηϲ αγιαϲ εκκληϲιαϲ αυτου οργειζετε ϲοι οτι ημαρτεϲ ειϲ εμε <sup>7</sup>αποκριθειϲ αυτη λεγω ειϲ ϲε ημαρτον ποιω τοπω η ποτε δε ϲοι εϲχρο ρημα ελαληϲα · ου παντοτε ϲε ωϲ θεαν ηγηϲαμην ου παντοτε ϲε ενετραπην ωϲ αδελφη τι μου καταψευδη ω γυναι τα πονηρα ταυτα και ακαθαρτα · <sup>8</sup>γελαϲαϲα ϲοι λεγει επι την καρδια ϲου ανεβη η επιθυμια τηϲ πονηριαϲ η ϲοι δοκει · ϲοι ανδρι δικαιω πονηρον πραγμα ειναι εαν αναβη αυτου επι την καρδιαν η πονηρα επιθυμιαʼ αμαρτια γε εϲτι και μεγαλη φηϲι ο γαρ δικαιοϲ ανηρ δικαια βουλευεται εν τω ουν δικαια βουλευεϲθαι αυτον κατορθουται η δοξα αυτων ε τοιϲ ουνοιϲ και ευκαταλλακτον εχι τον κν εν παντι πραγματι αυτου οι δε πονηρα βουλευομενοι εν τεϲ καρδιαιϲ αυτη θανατον και εχʼμαλωτιϲμον εαυτοιϲ επιϲπωνται · μαλιϲτα οι το αιωνα τουτον επ̣ι̣πιουμενοι και γαυριωντεϲ εν τω πλουτω αυτων και μη αντεχομενοι των αγαθων των μελλοντων · <sup>9</sup>μετανοηϲουϲιν αι ψυχαι αυτων οιτινεϲ ουκ εχουϲιν ελπιδα αλλα εαυτουϲ απεγνωκαϲιν και την ζωη αυτων αλλα ϲυ προϲευχου προϲ τον θν και ϊαϲεται τα αμαρτηματα ϲου και ολου του οικου ϲου και παντω των αγιων ·</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · J. B. Lightfoot, The Apostolic Fathers (1891)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · J. B. Lightfoot, The Apostolic Fathers (1891)</span></div>
                     <p><sup>6</sup>I said to her, "Dost thou now convict me?" "Nay, not so," said she, "but hear the words, that I shall say to thee. God, Who dwelleth in the heavens, and created out of nothing the things which are, and increased and multiplied them for His holy Church's sake, is wroth with thee, for that thou didst sin against me." <sup>7</sup>I answered her and said, "Sin against thee? In what way? Did I ever speak an unseemly word unto thee? Did I not always regard thee as a goddess? Did I not always respect thee as a sister? How couldst thou falsely charge me, lady, with such villainy and uncleanness? <sup>8</sup>"Laughing she saith unto me, "The desire after evil entered into thine heart. Nay, thinkest thou not that it is an evil deed for a righteous man, if the evil desire should enter into his heart? It is indeed a sin and a great one too," saith she; "for the righteous man entertaineth righteous purposes. While then his purposes are righteous, his repute stands steadfast in the heavens, and he finds the Lord easily propitiated in all that he does. But they that entertain evil purposes in their hearts, bring upon themselves death an captivity, especially they that claim for themselves this present work and boast in its riches, and cleave not to the good things that are to come. <sup>9</sup>Their souls shall rue it, seeing that they have no hope, but have abandoned themselves and their life. But do thou pray unto God and He shall heal thine own sins, and those of thy whole house, and of all the saints."</p>
+          </div>
           </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -255,7 +256,7 @@
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_hermas_1,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Shepherd of Hermas, Chapter 1},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-hermas-1},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: J. B. Lightfoot, The Apostolic Fathers (1891). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + J. B. Lightfoot, The Apostolic Fathers (1891)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_hermas_1,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {Shepherd of Hermas, Chapter 1},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-hermas-1},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: J. B. Lightfoot, The Apostolic Fathers (1891). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + J. B. Lightfoot, The Apostolic Fathers (1891)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -290,7 +291,7 @@
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -308,33 +309,38 @@
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

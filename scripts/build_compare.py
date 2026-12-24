@@ -177,7 +177,11 @@ def main():
         for w in ws:
             tids = sorted(entries[(book, ch)][w])
             link = f"/library/{tids[0]}"
-            head.append(f'<th><a href="{link}">{e(w)}</a><div class="cmp-date">{e(str(wdate[w]) + " AD" if wdate[w] > 0 else str(-wdate[w]) + " BCE")}</div></th>')
+            first = next((wit[w][v] for v in sorted(wit[w]) if wit[w][v][1]), None)
+            src = f"/assets/scans/{first[1][0]}" if first else ""
+            photo = (f'<button type="button" class="cmp-photo" data-w="{e(w)}" aria-label="Enlarge the photographed page of {e(w)}">'
+                     f'<img src="{e(src)}" alt="Photographed page of {e(w)}" decoding="async"></button>') if src else ""
+            head.append(f'<th><a href="{link}">{e(w)}</a><div class="cmp-date">{e(str(wdate[w]) + " AD" if wdate[w] > 0 else str(-wdate[w]) + " BCE")}</div>{photo}</th>')
         rows = []
         for v in verses:
             cells = []
@@ -187,12 +191,13 @@ def main():
                     t, scans, sec, tid = vv[v]
                     anchor = "#s" + str(sec).replace(".", "-").replace(" ", "-")
                     cls = ' class="cmp-absent"' if t.startswith("[not in") else ""
-                    cells.append(f'<td lang="{lang[w]}"{cls}>{e(t)} <a class="cmp-see" href="/library/{tid}{anchor}" title="See this on the manuscript page">page</a></td>')
+                    ds = f' data-scan="/assets/scans/{e(scans[0])}"' if scans else ""
+                    cells.append(f'<td lang="{lang[w]}"{cls}{ds}>{e(t)} <a class="cmp-see" href="/library/{tid}{anchor}" title="Read this passage beside its photograph">page</a></td>')
                 else:
                     lo, hi = (min(vv), max(vv)) if vv else (0, -1)
                     note = "not in this manuscript" if lo < v < hi else ""
                     cells.append(f'<td class="cmp-gap">{note}</td>')
-            rows.append(f'<tr><th class="cmp-v">{v}</th>{"".join(cells)}<td class="cmp-kjv">{e(kjv[(book, ch)].get(v, ""))}</td></tr>')
+            rows.append(f'<tr data-v="{v}"><th class="cmp-v">{v}</th>{"".join(cells)}<td class="cmp-kjv">{e(kjv[(book, ch)].get(v, ""))}</td></tr>')
         title = f"{NAME[book]} {ch}: {len(ws)} manuscripts compared"
         page = f"""<!DOCTYPE html>
 <html lang="en">
@@ -225,9 +230,9 @@ def main():
     <div class="container container--compare">
       <nav class="reading-breadcrumb" aria-label="Breadcrumb"><a href="/library/">Library</a><span class="reading-breadcrumb-sep">›</span><a href="/compare/">Compare manuscripts</a><span class="reading-breadcrumb-sep">›</span><span class="reading-breadcrumb-current">{e(NAME[book])} {ch}</span></nav>
       <h1>{e(NAME[book])} {ch}</h1>
-      <p class="coll-desc">The same chapter in {len(ws)} manuscripts, oldest first, verse by verse. Each cell is that manuscript's own text of the verse; "page" opens the photographed page that carries it. A blank cell means that part of the manuscript does not survive, is not in the library, or is shown in the library only in a printed edition; "not in this manuscript" marks a verse the manuscript omits; "|" marks a page break inside a verse. English: King James Version.</p>
+      <p class="coll-desc">The same chapter in {len(ws)} manuscripts, oldest first, verse by verse. Each cell is that manuscript's own text of the verse. The photograph above each column is the page that carries the highlighted verse: scroll or tap a verse to change it, tap a photograph to enlarge it, and "page" opens the passage beside its photograph. A blank cell means that part of the manuscript does not survive, is not in the library, or is shown in the library only in a printed edition; "not in this manuscript" marks a verse the manuscript omits; "|" marks a page break inside a verse. English: King James Version.</p>
       <div class="cmp-scroll"><table class="cmp-table">
-        <thead><tr><th class="cmp-v">v.</th>{''.join(head)}<th>English (KJV)</th></tr></thead>
+        <thead><tr><th class="cmp-v"><span class="cmp-now" aria-live="polite">v.</span></th>{''.join(head)}<th class="cmp-kjv-h">English<div class="cmp-date">King James Version</div></th></tr></thead>
         <tbody>
 {chr(10).join(rows)}
         </tbody>
@@ -240,6 +245,8 @@ def main():
       <p class="ng-credit">Built by <a href="https://noblegrowth.co" rel="author">Noble Growth</a></p>
     </div>
   </footer>
+  <script src="/js/scan-viewer.js"></script>
+  <script src="/js/compare.js"></script>
 </body>
 </html>
 """

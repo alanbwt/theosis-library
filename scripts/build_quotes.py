@@ -11,7 +11,8 @@ Each passage links to the full library entry (with manuscript scan).
 """
 
 import json
-from html import escape
+import re
+from html import escape, unescape
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
@@ -49,28 +50,81 @@ def canonical_library_href(link: str | None) -> str:
     return link.replace(".html", "") if link.startswith("/library/") else link
 
 
+PUB = PROJECT_ROOT / "translations" / "published"
+SCANS = PROJECT_ROOT / "site" / "assets" / "scans"
+SUP = re.compile(r"<sup>\s*([0-9]+(?::[0-9]+)?)\s*</sup>")
+LANG_CODE = {"greek": "grc", "old norse": "non", "hebrew": "hbo", "latin": "la", "akkadian": "akk", "sanskrit": "sa"}
+
+
+def _plain(h: str) -> str:
+    return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", h or ""))).strip()
+
+
+def _verse(h: str, v: str):
+    parts = SUP.split(h or "")
+    for i in range(1, len(parts), 2):
+        if parts[i].split(":")[-1] == v:
+            return _plain(parts[i + 1])
+    return None
+
+
+def from_library(q: dict):
+    """The passage as the library itself holds it: the photograph of the page, the manuscript's own words
+    for the verse and the library's English for it. None when any of the three is missing: then the card is
+    not shown (the owner's rule: nothing without photograph + original + English)."""
+    link = q.get("link") or ""
+    if not link.startswith("/library/"):
+        return None
+    slug = link.split("/")[-1].replace(".html", "")
+    f = PUB / f"{slug}.json"
+    m = re.search(r"(\d+)(?::(\d+))?\D*$", (q.get("source") or "").split("(")[0])
+    if not f.exists() or not m:
+        return None
+    v = m.group(2) or m.group(1)
+    d = json.loads(f.read_text(encoding="utf-8"))
+    for s in d.get("translation", []):
+        o, en = _verse(s.get("original_text", ""), v), _verse(s.get("text", ""), v)
+        scans = s.get("scan_pages") or []
+        if o and en and scans and (SCANS / scans[0]).exists() and not o.startswith("["):
+            anchor = "#s" + str(s.get("section")).replace(".", "-").replace(" ", "-")
+            return {"original": o, "english": en, "scan": scans[0], "href": f"/library/{slug}{anchor}",
+                    "translator": (d.get("verification", {}) or {}).get("translator") or ""}
+    return None
+
+
 def render_quote(q: dict) -> str:
-    original = q.get("quote_original") or ""
-    english = q.get("quote_english") or ""
+    lib = from_library(q)
+    if not lib:
+        print(f"  SKIPPED (not all three parts in the library): {q.get('source')}")
+        return ""
+    original = lib["original"]
+    english = lib["english"]
     source = q.get("source") or ""
     author = q.get("author") or ""
     date = q.get("date") or ""
     manuscript = q.get("manuscript") or ""
     significance = q.get("significance") or ""
-    href = canonical_library_href(q.get("link"))
+    href = lib["href"]
+    photo_block = (
+        f'<button type="button" class="passage-photo" onclick="openScan(\'/assets/scans/{escape(lib["scan"])}\')" '
+        f'aria-label="Enlarge the photograph of the page that carries {escape(source)}">'
+        f'<img src="/assets/scans/{escape(lib["scan"])}" alt="Photograph of the {escape(manuscript or "manuscript")} page that carries {escape(source)}" loading="lazy" decoding="async">'
+        f'<span>Photograph · tap to enlarge</span></button>'
+    )
 
     original_block = (
-        f'<blockquote class="passage-original" lang="{escape(q.get("language","").lower()[:3] or "grc")}">{escape(original)}</blockquote>'
-        if original else ""
+        f'<div class="passage-label">{escape(q.get("language") or "Original")} · as written on the page</div>'
+        f'<blockquote class="passage-original" lang="{LANG_CODE.get((q.get("language") or "").lower(), "grc")}">{escape(original)}</blockquote>'
     )
     english_block = (
-        f'<blockquote class="passage-english">“{escape(english)}”</blockquote>'
+        f'<div class="passage-label">English{" · " + escape(lib["translator"]) if lib["translator"] else ""}</div>'
+        f'<blockquote class="passage-english">{escape(english)}</blockquote>'
     )
     significance_block = (
         f'<p class="passage-note">{escape(significance)}</p>' if significance else ""
     )
     link_block = (
-        f'<a class="passage-link" href="{escape(href)}">Read with manuscript scan →</a>'
+        f'<a class="passage-link" href="{escape(href)}">Read the whole passage beside its photograph →</a>'
         if href else ""
     )
     meta_parts = []
@@ -84,7 +138,8 @@ def render_quote(q: dict) -> str:
         f'<div class="passage-meta">{" · ".join(meta_parts)}</div>' if meta_parts else ""
     )
 
-    return f"""        <article class="passage-card" data-position="{escape(q.get("position",""))}">
+    return f"""        <article class="passage-card passage-card--three" data-position="{escape(q.get("position",""))}">
+          {photo_block}
           {original_block}
           {english_block}
           {meta_block}
@@ -102,7 +157,9 @@ def build():
         items = [q for q in quotes if q.get("position") == key]
         if not items:
             continue
-        cards = "\n".join(render_quote(q) for q in items)
+        cards = "\n".join(c for c in (render_quote(q) for q in items) if c)
+        if not cards:
+            continue
         section_html.append(
             f"""      <section class="passages-section">
         <header class="passages-section-header">
@@ -159,7 +216,7 @@ def build():
 
       <div class="passages-header">
         <h1>Key Passages</h1>
-        <p class="passages-subtitle">A compass through the verified library. These are the passages most often invoked in the debate over whether human beings can participate in the divine nature. Arranged by the position each tends to anchor. Every line links to the full chapter with the manuscript scan.</p>
+        <p class="passages-subtitle">A compass through the verified library. These are the passages most often invoked in the debate over whether human beings can participate in the divine nature. Arranged by the position each tends to anchor. Each is shown three ways: the photograph of the page that carries it, the words as the scribe wrote them, and the English.</p>
       </div>
 
 {sections_html}
@@ -178,6 +235,7 @@ def build():
       <p class="ng-credit">Built by <a href="https://noblegrowth.co" rel="author">Noble Growth</a></p>
     </div>
   </footer>
+  <script src="/js/scan-viewer.js"></script>
 
 </body>
 </html>

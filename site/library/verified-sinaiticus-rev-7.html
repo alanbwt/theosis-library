@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Revelation, Chapter 7",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. Revelation, Chapter 7. English translation: King James Version (1611). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "Revelation chapter 7. Manuscript page scan from Codex Sinaiticus (folio 327) hosted by the Codex Sinaiticus Project. Greek text is the verbatim Codex Sinaiticus Project transcription of this very folio (uncial letters, lunate sigma, and nomina sacra abbreviations preserved), with Tischendorf's 8th critical edition (1869) shown beneath it as a comparison reading. English translation verbatim from the King James Version (1611, public domain) via bible-api.com.",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-rev-7",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,23 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Revelation, Chapter 7</span>
-        <span class="reading-breadcrumb-pos">627 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-rev-6" rel="prev" aria-label="Previous: Revelation, Chapter 6">←</a><span>627 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-rev-8" rel="next" aria-label="Next: Revelation, Chapter 8">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Revelation, Chapter 7</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
-      <div class="compare-link-banner">Compare with the other manuscripts, verse by verse:
-        <a href="/compare/rev-7">Revelation 7 (2 manuscripts)</a>
-      </div>
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -112,15 +105,22 @@
       </nav>
       
 
+      
+      <div class="compare-link-banner"><span class="cmp-long">Compare verse by verse with the other manuscripts:</span><span class="cmp-short">Compare:</span>
+        <a href="/compare/rev-7">Revelation 7 (2 manuscripts)</a>
+      </div>
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, from the Codex Sinaiticus Project (codexsinaiticus.org). Library folio reference: 327.</li><li><strong>Original text:</strong> The Codex Sinaiticus Project's verbatim transcription of the folio shown, letter for letter as the scribe wrote it (no accents, lunate sigma ϲ, nomina sacra such as θϲ for θεός and κϲ for κύριος). Beneath it, for comparison, the reading of Tischendorf's 8th critical edition (1869). Where the two differ, the transcription is what the manuscript actually says.</li><li><strong>English translation:</strong> The King James Version (1611), retrieved verbatim from the public-domain bible-api.com endpoint.</li></ol>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -130,30 +130,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus transcription) / English (KJV) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus transcription) / English (KJV) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s7-1-5"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -172,34 +168,30 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-7-Q90_3v_B682.jpg"
-                 alt="Manuscript image for §7.1-5"
+            <img src="/assets/scans/sinaiticus-folios/rev-7-Q90_3v_B682.jpg" width="1401" height="1465" style="--ar:0.9563"
+                 alt="Photograph of the source for §7.1-5"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-7-Q90_3v_B682.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 327v (Q90_3v_B682), col. 3, lines 2-44. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>και μετα τουτο ιδον δ αγγελουϲ εϲτωταϲ επι ταϲ τεϲϲαραϲ γωνιαϲ τηϲ γηϲ κρατουνταϲ τουϲ τεϲϲαραϲ ανεμουϲ τηϲ γηϲ ινα μη πνευϲη ανεμοϲ επι τηϲ γηϲ μητε επι τηϲ θαλαϲϲηϲ μητε επι παν δενδρον <sup>2</sup>και ειδον αλλον αγγελον αναβαινοντα απο ανατοληϲ ηλιου εχοντα ϲφαγιδα θυ ζωντοϲ και εκραξεν φωνη μεγαλη τοιϲ τεϲϲαρεϲ αγγελοιϲ οιϲ εδοθη αυτοιϲ αδικηϲαι την γη και την θαλαϲϲα <sup>3</sup>λεγων μη αδικηϲεται την γην μηδε την θαλαϲϲαν μηδε τα δενδρα αχριϲ ϲφραγιϲωμεν τουϲ δουλουϲ του θυ ημων επι των μετωπων αυτων <sup>4</sup>και ηκουϲαν τον αριθμον των εϲφραγιϲμενων εκατο τεϲϲερακοντα χιλιαδεϲ εϲφραγιϲμενοι εκ παϲηϲ φυληϲ ϋϊων ιϲλ <sup>5</sup>εκ φυληϲ ϊουδα δωδεκα χιλιαδεϲ εϲφραγιϲμενοι εκ φυληϲ ρουβην δωδεκα χιλιαδεϲ</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>και μετα τουτο ιδον δ αγγελουϲ εϲτωταϲ επι ταϲ τεϲϲαραϲ γωνιαϲ τηϲ γηϲ κρατουνταϲ τουϲ τεϲϲαραϲ ανεμουϲ τηϲ γηϲ ινα μη πνευϲη ανεμοϲ επι τηϲ γηϲ μητε επι τηϲ θαλαϲϲηϲ μητε επι παν δενδρον <sup>2</sup>και ειδον αλλον αγγελον αναβαινοντα απο ανατοληϲ ηλιου εχοντα ϲφαγιδα θυ ζωντοϲ και εκραξεν φωνη μεγαλη τοιϲ τεϲϲαρεϲ αγγελοιϲ οιϲ εδοθη αυτοιϲ αδικηϲαι την γη και την θαλαϲϲα <sup>3</sup>λεγων μη αδικηϲεται την γην μηδε την θαλαϲϲαν μηδε τα δενδρα αχριϲ ϲφραγιϲωμεν τουϲ δουλουϲ του θυ ημων επι των μετωπων αυτων <sup>4</sup>και ηκουϲαν τον αριθμον των εϲφραγιϲμενων εκατο τεϲϲερακοντα χιλιαδεϲ εϲφραγιϲμενοι εκ παϲηϲ φυληϲ ϋϊων ιϲλ <sup>5</sup>εκ φυληϲ ϊουδα δωδεκα χιλιαδεϲ εϲφραγιϲμενοι εκ φυληϲ ρουβην δωδεκα χιλιαδεϲ</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>1</sup>Καὶ μετὰ τοῦτο ἴδον τέσσαρας ἀγγέλους ἑστῶτας ἐπὶ τὰς τέσσαρας γωνίας τῆς γῆς, κρατοῦντας τοὺς τέσσαρας ἀνέμους τῆς γῆς, ἵνα μὴ πνέῃ ἄνεμος ἐπὶ τῆς γῆς μήτε ἐπὶ τῆς θαλάσσης μήτε ἐπὶ πᾶν δένδρον. <sup>2</sup>καὶ ἴδον ἄλλον ἄγγελον ἀναβαίνοντα ἀπὸ ἀνατολῆς ἡλίου, ἔχοντα σφραγῖδα θεοῦ ζῶντος, καὶ ἔκραξεν φωνῇ μεγάλῃ τοῖς τέσσαρσιν ἀγγέλοις οἷς ἐδόθη αὐτοῖς ἀδικῆσαι τὴν γῆν καὶ τὴν θάλασσαν, <sup>3</sup>λέγων, μὴ ἀδικήσητε τὴν γῆν μήτε τὴν θάλασσαν μήτε τὰ δένδρα ἄχρι σφραγίσωμεν τοὺς δούλους τοῦ θεοῦ ἡμῶν ἐπὶ τῶν μετώπων αὐτῶν. <sup>4</sup>καὶ ἤκουσα τὸν ἀριθμὸν τῶν ἐσφραγισμένων, ἑκατὸν τεσσεράκοντα τέσσαρες χιλιάδες ἐσφραγισμένοι ἐκ πάσης φυλῆς υἱῶν Ἰσραήλ· <sup>5</sup>ἐκ φυλῆς Ἰούδα δώδεκα χιλιάδες ἐσφραγισμένοι, ἐκ φυλῆς Ῥουβὴν δώδεκα χιλιάδες, ἐκ φυλῆς Γὰδ δώδεκα χιλιάδες,</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>1</sup>And after these things I saw four angels standing on the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, nor on the sea, nor on any tree. <sup>2</sup>And I saw another angel ascending from the east, having the seal of the living God: and he cried with a loud voice to the four angels, to whom it was given to hurt the earth and the sea, <sup>3</sup>Saying, Hurt not the earth, neither the sea, nor the trees, till we have sealed the servants of our God in their foreheads. <sup>4</sup>And I heard the number of them which were sealed:
 and there were
  sealed an hundred
@@ -209,7 +201,9 @@ were sealed twelve thousand. Of the tribe of Reuben
 were sealed twelve thousand. Of the tribe of Gad
 were sealed twelve thousand.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s7-6-10"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -228,34 +222,30 @@ were sealed twelve thousand.</p>
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-7-Q90_3v_B682.jpg"
-                 alt="Manuscript image for §7.6-10"
+            <img src="/assets/scans/sinaiticus-folios/rev-7-Q90_3v_B682.jpg" width="1401" height="1465" style="--ar:0.9563"
+                 alt="Photograph of the source for §7.6-10"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-7-Q90_3v_B682.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 327v (Q90_3v_B682), col. 3 line 44 to col. 4 line 34. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>6</sup>εκ φυληϲ αϲηρ δωδεκα χιλιαδεϲ · εκ φυληϲ νεφθαλι δωδεκα χιλιαδεϲ εκ φυληϲ μαναϲϲη δωδεκα χιλιαδεϲ <sup>7</sup>εκ φυληϲ λευει δωδεκα χειλιαδεϲ εκ φυληϲ ϊϲϲαχαρ δωδεκα χιλιαδεϲ <sup>8</sup>εκ φυληϲ ζαβουλω δωδεκα χιλιαδεϲ εκ φυληϲ βενιαμι δωδεκα χειλιαδεϲ εκ φυληϲ ϊωϲηφ δωδεκα χειλιαδεϲ εϲφραγιϲμενοι <sup>9</sup>μετα ταυτα ιδον και ϊδου οχλοϲ πολυϲ οϲ αριθμηϲαι αυτο ουδιϲ εδυνατο εκ παντοϲ εθνουϲ και φυλων και λαων και γλωϲϲων εϲτωτεϲ ενωπιο του θρονου και ενωπιον του αρνιου περιβεβλημενουϲ ϲτολαϲ λευκαϲ και φοινικαϲ εν ταιϲ χερϲιν αυτω <sup>10</sup>και κραζουϲιν φωνη μεγαλη λεγοντεϲ η ϲωτηρια τω θω ημων επι τω θρονω και τω αρνιω ειϲ τουϲ αιωναϲ των αιωνων αμη</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>6</sup>εκ φυληϲ αϲηρ δωδεκα χιλιαδεϲ · εκ φυληϲ νεφθαλι δωδεκα χιλιαδεϲ εκ φυληϲ μαναϲϲη δωδεκα χιλιαδεϲ <sup>7</sup>εκ φυληϲ λευει δωδεκα χειλιαδεϲ εκ φυληϲ ϊϲϲαχαρ δωδεκα χιλιαδεϲ <sup>8</sup>εκ φυληϲ ζαβουλω δωδεκα χιλιαδεϲ εκ φυληϲ βενιαμι δωδεκα χειλιαδεϲ εκ φυληϲ ϊωϲηφ δωδεκα χειλιαδεϲ εϲφραγιϲμενοι <sup>9</sup>μετα ταυτα ιδον και ϊδου οχλοϲ πολυϲ οϲ αριθμηϲαι αυτο ουδιϲ εδυνατο εκ παντοϲ εθνουϲ και φυλων και λαων και γλωϲϲων εϲτωτεϲ ενωπιο του θρονου και ενωπιον του αρνιου περιβεβλημενουϲ ϲτολαϲ λευκαϲ και φοινικαϲ εν ταιϲ χερϲιν αυτω <sup>10</sup>και κραζουϲιν φωνη μεγαλη λεγοντεϲ η ϲωτηρια τω θω ημων επι τω θρονω και τω αρνιω ειϲ τουϲ αιωναϲ των αιωνων αμη</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>6</sup>ἐκ φυλῆς Ἀσὴρ δώδεκα χιλιάδες, ἐκ φυλῆς Νεφθαλεὶμ δώδεκα χιλιάδες, ἐκ φυλῆς Μανασσῆ δώδεκα χιλιάδες, <sup>7</sup>ἐκ φυλῆς Συμεὼν δώδεκα χιλιάδες, ἐκ φυλῆς Λευεὶ δώδεκα χιλιάδες, ἐκ φυλῆς Ἰσσαχὰρ δώδεκα χιλιάδες, <sup>8</sup>ἐκ φυλῆς Ζαβουλὼν δώδεκα χιλιάδες, ἐκ φυλῆς Ἰωσὴφ δώδεκα χιλιάδες, ἐκ φυλῆς Βενιαμεὶν δώδεκα χιλιάδες ἐσφραγισμένοι. <sup>9</sup>Μετὰ ταῦτα ἴδον, καὶ ἰδοὺ ὄχλος πολύς, ὃν ἀριθμῆσαι αὐτὸν οὐδεὶς ἐδύνατο, ἐκ παντὸς ἔθνους καὶ φυλῶν καὶ λαῶν καὶ γλωσσῶν, ἑστῶτες ἐνώπιον τοῦ θρόνου καὶ ἐνώπιον τοῦ ἀρνίου, περιβεβλημένους στολὰς λευκάς, καὶ φοίνικας ἐν ταῖς χερσὶν αὐτῶν· <sup>10</sup>καὶ κράζουσιν φωνῇ μεγάλῃ λέγοντες, ἡ σωτηρία τῷ θεῷ ἡμῶν τῷ καθημένῳ ἐπὶ τῷ θρόνῳ καὶ τῷ ἀρνίῳ.</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>6</sup>Of the tribe of Aser
 were sealed twelve thousand. Of the tribe of Nepthalim
 were sealed twelve thousand. Of the tribe of Manasses
@@ -267,7 +257,9 @@ were sealed twelve thousand. Of the tribe of Joseph
 were sealed twelve thousand. Of the tribe of Benjamin
 were sealed twelve thousand. <sup>9</sup>After this I beheld, and, lo, a great multitude, which no man could number, of all nations, and kindreds, and people, and tongues, stood before the throne, and before the Lamb, clothed with white robes, and palms in their hands; <sup>10</sup>And cried with a loud voice, saying, Salvation to our God which sitteth upon the throne, and unto the Lamb.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s7-11-15"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -286,47 +278,45 @@ were sealed twelve thousand. <sup>9</sup>After this I beheld, and, lo, a great m
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photographs (2)</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-7-Q90_3v_B682.jpg"
-                 alt="Manuscript image for §7.11-15"
+            <img src="/assets/scans/sinaiticus-folios/rev-7-Q90_3v_B682.jpg" width="1401" height="1465" style="--ar:0.9563"
+                 alt="Photograph of the source for §7.11-15, 1 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-7-Q90_3v_B682.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg"
-                 alt="Manuscript image for §7.11-15"
+            <img src="/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg" width="1348" height="1465" style="--ar:0.9201"
+                 alt="Photograph of the source for §7.11-15, 2 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 327v (Q90_3v_B682), col. 4, lines 35-48 (7:11-12); fol. 328r (Q90_4r_B683), col. 1, lines 1-31 (7:12-15). Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>11</sup>και παντεϲ αγγελοι ιϲτηκιϲαν κυκλω του θρονου και των πρεϲβυτερων και των τεϲϲαρω ζωων και επεϲα ενωπιον του θρονου επι τα προϲωπα αυτων και προϲεκυνηϲαν τω θω <sup>12</sup>λεγοντεϲ αμην η ευλογια και η δοξα και η ϲοφια και ευχαριϲτια και η τιμη και η δυναμιϲ και η ϊϲχυϲ τω θω ημων ειϲ τουϲ αιωναϲ των αιωνων αμην :<sup>13</sup>και απεκριθη ειϲ τω πρεϲβυτερων λεγων μοι ειϲ των πρεϲβυτερων λεγων μοι ουτοι οι περιβεβλημενοι ταϲ τολαϲ ταϲ λευκαϲ τινεϲ ειϲιν και ποθεν ηλθον <sup>14</sup>και ειρηκα αυτω κε μου ϲυ οιδαϲ και ειπεν ουτοι ειϲιν οι ερχομενοι εκ τηϲ θλιψεωϲ τηϲ μεγαληϲ και επλυναν ταϲ ϲτολαϲ αυτων και ελευκαναν αυταϲ ε τω αιματι του αρνιου <sup>15</sup>δια τουτο ειϲιν ενωπιον του θρονου του θυ και λατρευουϲιν αυτω ημεραϲ και νυκτοϲ εν τω ναω αυτου και ο καθημενοϲ επι του θρονου γινωϲκει αυτουϲ</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>11</sup>και παντεϲ αγγελοι ιϲτηκιϲαν κυκλω του θρονου και των πρεϲβυτερων και των τεϲϲαρω ζωων και επεϲα ενωπιον του θρονου επι τα προϲωπα αυτων και προϲεκυνηϲαν τω θω <sup>12</sup>λεγοντεϲ αμην η ευλογια και η δοξα και η ϲοφια και ευχαριϲτια και η τιμη και η δυναμιϲ και η ϊϲχυϲ τω θω ημων ειϲ τουϲ αιωναϲ των αιωνων αμην :<sup>13</sup>και απεκριθη ειϲ τω πρεϲβυτερων λεγων μοι ειϲ των πρεϲβυτερων λεγων μοι ουτοι οι περιβεβλημενοι ταϲ τολαϲ ταϲ λευκαϲ τινεϲ ειϲιν και ποθεν ηλθον <sup>14</sup>και ειρηκα αυτω κε μου ϲυ οιδαϲ και ειπεν ουτοι ειϲιν οι ερχομενοι εκ τηϲ θλιψεωϲ τηϲ μεγαληϲ και επλυναν ταϲ ϲτολαϲ αυτων και ελευκαναν αυταϲ ε τω αιματι του αρνιου <sup>15</sup>δια τουτο ειϲιν ενωπιον του θρονου του θυ και λατρευουϲιν αυτω ημεραϲ και νυκτοϲ εν τω ναω αυτου και ο καθημενοϲ επι του θρονου γινωϲκει αυτουϲ</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>11</sup>καὶ πάντες οἱ ἄγγελοι εἱστήκεισαν κύκλῳ τοῦ θρόνου καὶ τῶν πρεσβυτέρων καὶ τῶν τεσσάρων ζώων, καὶ ἔπεσαν ἐνώπιον τοῦ θρόνου ἐπὶ τὰ πρόσωπα αὐτῶν καὶ προσεκύνησαν τῷ θεῷ, <sup>12</sup>λέγοντες, ἀμήν· ἡ εὐλογία καὶ ἡ δόξα καὶ ἡ σοφία καὶ ἡ εὐχαριστία καὶ ἡ τιμὴ καὶ ἡ δύναμις καὶ ἡ ἰσχὺς τῷ θεῷ ἡμῶν εἰς τοὺς αἰῶνας τῶν αἰώνων· ἀμήν. <sup>13</sup>καὶ ἀπεκρίθη εἷς ἐκ τῶν πρεσβυτέρων λέγων μοι, οὗτοι οἱ περιβεβλημένοι τὰς στολὰς τὰς λευκὰς τίνες εἰσὶν καὶ πόθεν ἦλθον; <sup>14</sup>καὶ εἴρηκα αὐτῷ, κύριέ μου, σὺ οἶδας. καὶ εἶπέν μοι, οὗτοί εἰσιν οἱ ἐρχόμενοι ἐκ τῆς θλίψεως τῆς μεγάλης, καὶ ἔπλυναν τὰς στολὰς αὐτῶν καὶ ἐλεύκαναν αὐτὰς ἐν τῷ αἵματι τοῦ ἀρνίου. <sup>15</sup>διὰ τοῦτό εἰσιν ἐνώπιον τοῦ θρόνου τοῦ θεοῦ, καὶ λατρεύουσιν αὐτῷ ἡμέρας καὶ νυκτὸς ἐν τῷ ναῷ αὐτοῦ, καὶ ὁ καθήμενος ἐπὶ τῷ θρόνῳ σκηνώσει ἐπ’ αὐτούς.</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>11</sup>And all the angels stood round about the throne, and
 about
  the elders and the four beasts, and fell before the throne on their faces, and worshipped God, <sup>12</sup>Saying, Amen: Blessing, and glory, and wisdom, and thanksgiving, and honour, and power, and might,
 be unto our God for ever and ever. Amen. <sup>13</sup>And one of the elders answered, saying unto me, What are these which are arrayed in white robes? and whence came they? <sup>14</sup>And I said unto him, Sir, thou knowest. And he said to me, These are they which came out of great tribulation, and have washed their robes, and made them white in the blood of the Lamb. <sup>15</sup>Therefore are they before the throne of God, and serve him day and night in his temple: and he that sitteth on the throne shall dwell among them.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s7-16-17"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -345,39 +335,44 @@ be unto our God for ever and ever. Amen. <sup>13</sup>And one of the elders answ
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg"
-                 alt="Manuscript image for §7.16-17"
+            <img src="/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg" width="1348" height="1465" style="--ar:0.9201"
+                 alt="Photograph of the source for §7.16-17"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 328r (Q90_4r_B683), col. 1, lines 31-45. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>16</sup>ου πιναϲουϲιν ουδε διψαϲουϲιν ετι ουδε μη πεϲη επ αυτουϲ ο ηλιοϲ ετι ουδε παν καυμα <sup>17</sup>οτι το αρνιον το ανα μεϲον του θρονου ποιμανει αυτουϲ και οδηγηϲει αυτουϲ επι ζωηϲ πηγαϲ ϋδατων και εξαλιψει ο θϲ παν δρακυον απο των οφθαλμων αυτων</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>16</sup>ου πιναϲουϲιν ουδε διψαϲουϲιν ετι ουδε μη πεϲη επ αυτουϲ ο ηλιοϲ ετι ουδε παν καυμα <sup>17</sup>οτι το αρνιον το ανα μεϲον του θρονου ποιμανει αυτουϲ και οδηγηϲει αυτουϲ επι ζωηϲ πηγαϲ ϋδατων και εξαλιψει ο θϲ παν δρακυον απο των οφθαλμων αυτων</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>16</sup>οὐ πεινάσουσιν ἔτι οὐδὲ διψήσουσιν ἔτι, οὐδὲ μὴ πέσῃ ἐπ’ αὐτοὺς ὁ ἥλιος οὐδὲ πᾶν καῦμα, <sup>17</sup>ὅτι τὸ ἀρνίον τὸ ἀνὰ μέσον τοῦ θρόνου ποιμανεῖ αὐτούς, καὶ ὁδηγήσει αὐτοὺς ἐπὶ ζωῆς πηγὰς ὑδάτων· καὶ ἐξαλείψει ὁ θεὸς πᾶν δάκρυον ἐκ τῶν ὀφθαλμῶν αὐτῶν.</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>16</sup>They shall hunger no more, neither thirst any more; neither shall the sun light on them, nor any heat. <sup>17</sup>For the Lamb which is in the midst of the throne shall feed them, and shall lead them unto living fountains of waters: and God shall wipe away all tears from their eyes.</p>
+          </div>
           </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -393,7 +388,7 @@ be unto our God for ever and ever. Amen. <sup>13</sup>And one of the elders answ
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_rev_7,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Revelation, Chapter 7},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-rev-7},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_rev_7,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {Revelation, Chapter 7},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-rev-7},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -428,7 +423,7 @@ be unto our God for ever and ever. Amen. <sup>13</sup>And one of the elders answ
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -446,33 +441,38 @@ be unto our God for ever and ever. Amen. <sup>13</sup>And one of the elders answ
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

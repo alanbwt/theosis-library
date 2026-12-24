@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Proverbs, Chapter 22",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. Proverbs, Chapter 22. English translation: King James Version (1611). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "Proverbs chapter 22. Both the manuscript page scan AND the Greek text are taken directly from Codex Sinaiticus (4th century AD) via the Codex Sinaiticus Project (codexsinaiticus.org). The Greek transcription preserves the actual uncial forms, lunate sigma, nomina sacra abbreviations, and lectional marks of the manuscript. Library folio: 137. English translation verbatim from the King James Version (1611, public domain) via bible-api.com.",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-prov-22",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,19 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Proverbs, Chapter 22</span>
-        <span class="reading-breadcrumb-pos">245 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-prov-21" rel="prev" aria-label="Previous: Proverbs, Chapter 21">←</a><span>245 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-prov-23" rel="next" aria-label="Next: Proverbs, Chapter 23">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Proverbs, Chapter 22</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -108,15 +105,18 @@
       </nav>
       
 
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library, with the manuscript text drawn directly from the same source as the scan:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, from the Codex Sinaiticus Project (codexsinaiticus.org). Library folio reference: 137.</li><li><strong>Original text:</strong> The verbatim transcription of the Sinaiticus manuscript from the Codex Sinaiticus Project, preserving uncial forms, lunate sigma, nomina sacra as the scribe contracted them (e.g. θϲ = θεός, κϲ = κύριος; the overline is not reproduced), and scribal marks.</li><li><strong>English translation:</strong> The King James Version (1611), retrieved verbatim from the public-domain bible-api.com endpoint.</li></ol><p><strong>Numbering:</strong> KJV verse 6 of this chapter has no counterpart in the Septuagint text as it stands in Codex Sinaiticus (the Greek either omits, relocates, or numbers it differently). Compare by content rather than by verse number. Where the Septuagint lacks a verse found in the Hebrew, that is itself a documented textual difference between the two traditions.</p>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -126,30 +126,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus) / English (KJV) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus) / English (KJV) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s22-1-8"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -168,29 +164,26 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/prov-22-Q65_2v_B282.jpg"
-                 alt="Manuscript image for §22.1-8"
+            <img src="/assets/scans/sinaiticus-folios/prov-22-Q65_2v_B282.jpg" width="1453" height="1465" style="--ar:0.9918"
+                 alt="Photograph of the source for §22.1-8"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/prov-22-Q65_2v_B282.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 137v (Q65_2v_B282), col. 2, lines 13-35. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>αιρετωτερον ονομα καλον · η πλουτοϲ πολυϲ ϋπερ δε χρυϲιον και αργυριον · χαριϲ αγαθη <sup>2</sup>πλουϲιοϲ και πτωχοϲ · ϲυνηντηϲαν αλληλοιϲ αμφοτερουϲ δε ο κϲ εποιηϲεν <sup>3</sup>πανουργοϲ ϊδων πονηρον τιμωρουμενον κραταιωϲ αυτοϲ παιδευεται οι δε αφρονεϲ παροελθοντεϲ . εζημιωθηϲαν <sup>4</sup>γενεα ϲοφιαϲ · φοβοϲ κυ και πλουτοϲ και δοξα και ζωη <sup>5</sup>τριβολοι και παγιδεϲ · εν οδοιϲ ϲκολιαιϲ ο δε φυλαϲϲων την εαυτου ψυχην . αφεξεται αυτων <sup>7</sup>πλουϲιοι · πτωχων αρξουϲιν και οικεται · ϊδιοιϲ δεϲποταιϲ δανιουϲι <sup>8</sup>ο ϲπειρων φαυλα · θεριϲει κακα πληγην δε εργων αυτου ϲυντελεϲει ανδρα ϊλαρον και δοτην · ευλογει ο θϲ ματαιοτητα δε εργων αυτου · ϲυντελεϲει</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>αιρετωτερον ονομα καλον · η πλουτοϲ πολυϲ ϋπερ δε χρυϲιον και αργυριον · χαριϲ αγαθη <sup>2</sup>πλουϲιοϲ και πτωχοϲ · ϲυνηντηϲαν αλληλοιϲ αμφοτερουϲ δε ο κϲ εποιηϲεν <sup>3</sup>πανουργοϲ ϊδων πονηρον τιμωρουμενον κραταιωϲ αυτοϲ παιδευεται οι δε αφρονεϲ παροελθοντεϲ . εζημιωθηϲαν <sup>4</sup>γενεα ϲοφιαϲ · φοβοϲ κυ και πλουτοϲ και δοξα και ζωη <sup>5</sup>τριβολοι και παγιδεϲ · εν οδοιϲ ϲκολιαιϲ ο δε φυλαϲϲων την εαυτου ψυχην . αφεξεται αυτων <sup>7</sup>πλουϲιοι · πτωχων αρξουϲιν και οικεται · ϊδιοιϲ δεϲποταιϲ δανιουϲι <sup>8</sup>ο ϲπειρων φαυλα · θεριϲει κακα πληγην δε εργων αυτου ϲυντελεϲει ανδρα ϊλαρον και δοτην · ευλογει ο θϲ ματαιοτητα δε εργων αυτου · ϲυντελεϲει</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>1</sup>A
 good name
 is rather to be chosen than great riches,
@@ -203,7 +196,9 @@ and snares
 are in the way of the froward: he that doth keep his soul shall be far from them. <sup>6</sup>Train up a child in the way he should go: and when he is old, he will not depart from it. <sup>7</sup>The rich ruleth over the poor, and the borrower
 is servant to the lender. <sup>8</sup>He that soweth iniquity shall reap vanity: and the rod of his anger shall fail.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s22-9-16"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -222,36 +217,33 @@ is servant to the lender. <sup>8</sup>He that soweth iniquity shall reap vanity:
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photographs (2)</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/prov-22-Q65_2v_B282.jpg"
-                 alt="Manuscript image for §22.9-16"
+            <img src="/assets/scans/sinaiticus-folios/prov-22-Q65_2v_B282.jpg" width="1453" height="1465" style="--ar:0.9918"
+                 alt="Photograph of the source for §22.9-16, 1 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/prov-22-Q65_2v_B282.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
-            <img src="/assets/scans/sinaiticus-folios/prov-23-Q65_3r_B283.jpg"
-                 alt="Manuscript image for §22.9-16"
+            <img src="/assets/scans/sinaiticus-folios/prov-23-Q65_3r_B283.jpg" width="1438" height="1465" style="--ar:0.9816"
+                 alt="Photograph of the source for §22.9-16, 2 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/prov-23-Q65_3r_B283.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 137v (Q65_2v_B282), col. 2, lines 36-48 (22:9-11); fol. 138r (Q65_3r_B283), col. 1, lines 1-20 (22:11-16). Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>9</sup>ο ελεων πτωχον · αυτοϲ διατραφηϲεται των γαρ εαυτου αρτων . εδωκεν τω πτωχω νικην και τιμην περιποιειται ο δωρα δουϲ την μεντοι ψυχην αφαιρειται των κεκτημενων <sup>10</sup>εκβαλε εκ ϲυνεδριου λοιμον · και ϲυνεξελευϲεται αυτω νικοϲ οταν γαρ καθιϲη εν ϲυνεδριω πανταϲ ατιμαζει <sup>11</sup>αγαπα κϲ οϲιαϲ καρδιαϲ δεκτοι δε αυτω . παντεϲ αμωμοι χειλεϲιν ποιμαινει · βαϲιλευϲ<sup>12</sup>οι δε οφθαλμοι κυ · διατηρουϲιν αιϲθηϲιν φαυλιζει δε λογουϲ · παρανομοϲ <sup>13</sup>προφαϲιζεται οκνηροϲ και λεγει λεων εν ταιϲ οδοιϲ · εν δε ταιϲ πλατιαιϲ φονευται <sup>14</sup>βοθροϲ βαθυϲ · ϲτομα παρανομου ο δε μιϲηθειϲ ϋπο κυ . εμπεϲειται ειϲ αυτον ειϲιν οδοι κακαι . ενωπιον π ανδροϲ και ουκ αγαπα · του αποϲτρεψαι απ αυτων αποϲτρεφειν δε δει · απο οδου ϲκολιαϲ και κακηϲ <sup>15</sup>ανοια εξηπται · καρδια νεου ραβδοϲ δε και παιδια · μακραν απ αυτου <sup>16</sup>ο ϲυκοφαντων πενητα · πολλα ποιει τα εαυτου διδωϲιν δε πλουϲιω . επ ελαϲϲονι</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>9</sup>ο ελεων πτωχον · αυτοϲ διατραφηϲεται των γαρ εαυτου αρτων . εδωκεν τω πτωχω νικην και τιμην περιποιειται ο δωρα δουϲ την μεντοι ψυχην αφαιρειται των κεκτημενων <sup>10</sup>εκβαλε εκ ϲυνεδριου λοιμον · και ϲυνεξελευϲεται αυτω νικοϲ οταν γαρ καθιϲη εν ϲυνεδριω πανταϲ ατιμαζει <sup>11</sup>αγαπα κϲ οϲιαϲ καρδιαϲ δεκτοι δε αυτω . παντεϲ αμωμοι χειλεϲιν ποιμαινει · βαϲιλευϲ<sup>12</sup>οι δε οφθαλμοι κυ · διατηρουϲιν αιϲθηϲιν φαυλιζει δε λογουϲ · παρανομοϲ <sup>13</sup>προφαϲιζεται οκνηροϲ και λεγει λεων εν ταιϲ οδοιϲ · εν δε ταιϲ πλατιαιϲ φονευται <sup>14</sup>βοθροϲ βαθυϲ · ϲτομα παρανομου ο δε μιϲηθειϲ ϋπο κυ . εμπεϲειται ειϲ αυτον ειϲιν οδοι κακαι . ενωπιον π ανδροϲ και ουκ αγαπα · του αποϲτρεψαι απ αυτων αποϲτρεφειν δε δει · απο οδου ϲκολιαϲ και κακηϲ <sup>15</sup>ανοια εξηπται · καρδια νεου ραβδοϲ δε και παιδια · μακραν απ αυτου <sup>16</sup>ο ϲυκοφαντων πενητα · πολλα ποιει τα εαυτου διδωϲιν δε πλουϲιω . επ ελαϲϲονι</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>9</sup>He that hath a bountiful eye shall be blessed; for he giveth of his bread to the poor. <sup>10</sup>Cast out the scorner, and contention shall go out; yea, strife and reproach shall cease. <sup>11</sup>He that loveth pureness of heart,
 for the grace of his lips the king
 shall be his friend. <sup>12</sup>The eyes of the LORD preserve knowledge, and he overthroweth the words of the transgressor. <sup>13</sup>The slothful
@@ -265,7 +257,9 @@ riches, and he that giveth to the rich,
 shall surely
 come to want.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s22-17-24"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -284,34 +278,33 @@ come to want.</p>
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/prov-23-Q65_3r_B283.jpg"
-                 alt="Manuscript image for §22.17-24"
+            <img src="/assets/scans/sinaiticus-folios/prov-23-Q65_3r_B283.jpg" width="1438" height="1465" style="--ar:0.9816"
+                 alt="Photograph of the source for §22.17-24"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/prov-23-Q65_3r_B283.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 138r (Q65_3r_B283), col. 1, lines 21-42. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>17</sup>λογοιϲ ϲοφων · παραβαλλε ϲον ουϲ . και ακουε εμον λογον την δε ϲην καρδιαν επιϲτηϲον . ϊνα γνοιϲ αυτουϲ οτι καλοι ειϲιν <sup>18</sup>και εμβαληϲ αυτουϲ ειϲ την καρδιαν ϲου · ευφρανουϲιν ϲε αμα ˙ επι ϲοιϲ χιλεϲιν <sup>19</sup>ϊνα ϲου γενηται επι κν · η ελπιϲ και γνωρι ϲοι την οδον αυτου <sup>20</sup>και ϲυ δε · απογραψαι αυτα ϲεαυτω τριϲϲωϲ ειϲ βουλην και γνωϲιν . επι το πλατοϲ τηϲ ψυχηϲ ϲου <sup>21</sup>διδαϲκω ουν ϲε αληθη λογον · και γνωϲιν αγαθην ϋπακουει του αποκρινεϲθαι λογον αληθιαν τοιϲ προβαλλομενοιϲ ϲοι <sup>22</sup>μη αποβιαζου πενητα · πτωχοϲ γαρ εϲτι και μη ατιμαϲηϲ αϲθενη εν πυλαιϲ <sup>23</sup>ο γαρ κρινι αυτου την ψυχην και ρυϲη ϲην ψυχην αϲυλον <sup>24</sup>μη ϊϲθι εταιροϲ · ανδρι θυμωδει φιλω δε οργιλω · μη ϲυναυλιζου</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>17</sup>λογοιϲ ϲοφων · παραβαλλε ϲον ουϲ . και ακουε εμον λογον την δε ϲην καρδιαν επιϲτηϲον . ϊνα γνοιϲ αυτουϲ οτι καλοι ειϲιν <sup>18</sup>και εμβαληϲ αυτουϲ ειϲ την καρδιαν ϲου · ευφρανουϲιν ϲε αμα ˙ επι ϲοιϲ χιλεϲιν <sup>19</sup>ϊνα ϲου γενηται επι κν · η ελπιϲ και γνωρι ϲοι την οδον αυτου <sup>20</sup>και ϲυ δε · απογραψαι αυτα ϲεαυτω τριϲϲωϲ ειϲ βουλην και γνωϲιν . επι το πλατοϲ τηϲ ψυχηϲ ϲου <sup>21</sup>διδαϲκω ουν ϲε αληθη λογον · και γνωϲιν αγαθην ϋπακουει του αποκρινεϲθαι λογον αληθιαν τοιϲ προβαλλομενοιϲ ϲοι <sup>22</sup>μη αποβιαζου πενητα · πτωχοϲ γαρ εϲτι και μη ατιμαϲηϲ αϲθενη εν πυλαιϲ <sup>23</sup>ο γαρ κρινι αυτου την ψυχην και ρυϲη ϲην ψυχην αϲυλον <sup>24</sup>μη ϊϲθι εταιροϲ · ανδρι θυμωδει φιλω δε οργιλω · μη ϲυναυλιζου</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>17</sup>Bow down thine ear, and hear the words of the wise, and apply thine heart unto my knowledge. <sup>18</sup>For
 it is a pleasant thing if thou keep them within thee; they shall withal be fitted in thy lips. <sup>19</sup>That thy trust may be in the LORD, I have made known to thee this day, even to thee. <sup>20</sup>Have not I written to thee excellent things in counsels and knowledge, <sup>21</sup>That I might make thee know the certainty of the words of truth; that thou mightest answer the words of truth to them that send unto thee? <sup>22</sup>Rob not the poor, because he
 is poor: neither oppress the afflicted in the gate: <sup>23</sup>For the LORD will plead their cause, and spoil the soul of those that spoiled them. <sup>24</sup>Make no friendship with an angry man; and with a furious man thou shalt not go:</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s22-25-29"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -330,37 +323,43 @@ is poor: neither oppress the afflicted in the gate: <sup>23</sup>For the LORD wi
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/prov-23-Q65_3r_B283.jpg"
-                 alt="Manuscript image for §22.25-29"
+            <img src="/assets/scans/sinaiticus-folios/prov-23-Q65_3r_B283.jpg" width="1438" height="1465" style="--ar:0.9816"
+                 alt="Photograph of the source for §22.25-29"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/prov-23-Q65_3r_B283.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 138r (Q65_3r_B283), col. 1 line 43 to col. 2 line 7. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>25</sup>μηποτε μαθηϲ των οδων αυτου · κ(αι) λαβηϲ βροχουϲ τη ϲη ψυχη <sup>26</sup>μη διδου ϲεαυτον ειϲ εγγυην · αιϲχυνομενοϲ προϲωπον <sup>27</sup>εαν γαρ μη εχη ποθεν αποτειϲη λημψονται το ϲτρωμα το ϋπο ταϲ πλευραϲ ϲου <sup>28</sup>μη μετερε ορια αιωνια · α εθεντο οι πατερεϲ ϲου <sup>29</sup>ορατικον ανδρα και οξυν . εν τοιϲ εργοιϲ αυτου βαϲιλευϲιν δει παρεϲταναι και μη παρεϲταναι · ανδραϲιν νωθροιϲ</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>25</sup>μηποτε μαθηϲ των οδων αυτου · κ(αι) λαβηϲ βροχουϲ τη ϲη ψυχη <sup>26</sup>μη διδου ϲεαυτον ειϲ εγγυην · αιϲχυνομενοϲ προϲωπον <sup>27</sup>εαν γαρ μη εχη ποθεν αποτειϲη λημψονται το ϲτρωμα το ϋπο ταϲ πλευραϲ ϲου <sup>28</sup>μη μετερε ορια αιωνια · α εθεντο οι πατερεϲ ϲου <sup>29</sup>ορατικον ανδρα και οξυν . εν τοιϲ εργοιϲ αυτου βαϲιλευϲιν δει παρεϲταναι και μη παρεϲταναι · ανδραϲιν νωθροιϲ</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>25</sup>Lest thou learn his ways, and get a snare to thy soul. <sup>26</sup>Be not thou
 one of them that strike hands,
 or of them that are sureties for debts. <sup>27</sup>If thou hast nothing to pay, why should he take away thy bed from under thee? <sup>28</sup>Remove not the ancient landmark, which thy fathers have set. <sup>29</sup>Seest thou a man diligent in his business? he shall stand before kings; he shall not stand before mean
 men.</p>
           </div>
+          </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -376,7 +375,7 @@ men.</p>
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_prov_22,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Proverbs, Chapter 22},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-prov-22},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_prov_22,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {Proverbs, Chapter 22},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-prov-22},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -411,7 +410,7 @@ men.</p>
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -429,33 +428,38 @@ men.</p>
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

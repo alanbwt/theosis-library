@@ -56,7 +56,7 @@
   </header>
 
   <main>
-    <div class="tradition-hero tradition-hero--{{ hero_tradition }}">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--{{ hero_tradition }}">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">{{ tradition_label }}</div>
@@ -80,23 +80,16 @@
         <a href="{{ collection_url }}">{{ reading.manuscript_label }}</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">{{ title }}</span>
-        <span class="reading-breadcrumb-pos">{{ reading.position }} / {{ reading.total }}</span>
+        <span class="reading-breadcrumb-pos">{% if reading.prev %}<a class="crumb-step" href="/library/{{ reading.prev.id }}" rel="prev" aria-label="Previous: {{ reading.prev.title }}">←</a>{% endif %}<span>{{ reading.position }} / {{ reading.total }}</span>{% if reading.next %}<a class="crumb-step" href="/library/{{ reading.next.id }}" rel="next" aria-label="Next: {{ reading.next.title }}">→</a>{% endif %}</span>
       </nav>
       {% endif %}
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>{{ title }}</h1>
         {% if original_title and original_title != title %}<div class="original-title">{{ original_title }}</div>{% endif %}
         <div class="author">{{ author_name }}{% if author_dates %}, {{ author_dates }}{% endif %}</div>
-        <div class="source">{{ source }}{% if critical_edition %} · {{ critical_edition }}{% endif %}</div>
         {% if is_first_translation %}<div class="first-translation-badge">First English Translation</div>{% endif %}
       </div>
-
-      {% if compare_slugs %}
-      <div class="compare-link-banner">Compare with the other manuscripts, verse by verse:
-        {% for c in compare_slugs %}<a href="/compare/{{ c.slug }}">{{ c.label }} ({{ c.n }} manuscripts)</a>{% if not loop.last %} · {% endif %}{% endfor %}
-      </div>
-      {% endif %}
 
       {% if reading.prev or reading.next %}
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -117,15 +110,22 @@
       </nav>
       {% endif %}
 
+      {% if compare_slugs %}
+      <div class="compare-link-banner"><span class="cmp-long">Compare verse by verse with the other manuscripts:</span><span class="cmp-short">Compare:</span>
+        {% for c in compare_slugs %}<a href="/compare/{{ c.slug }}">{{ c.label }} ({{ c.n }} manuscripts)</a>{% if not loop.last %} · {% endif %}{% endfor %}
+      </div>
+      {% endif %}
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">{{ source }}{% if critical_edition %} · {{ critical_edition }}{% endif %}</div>
       <section class="introduction">
         <h2>Introduction</h2>
         {{ introduction }}
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             {% if verification.scan_manuscript %}<div class="provenance-item"><strong>Object:</strong> {{ verification.scan_manuscript }}</div>{% endif %}
             <div class="provenance-item"><strong>Images:</strong> {{ verification.scan_source or source }}{% if verification.scan_license %} ({{ verification.scan_license }}){% endif %}</div>
             {% if verification.scan_mapping %}<div class="provenance-item"><strong>Text-to-image mapping:</strong> {{ verification.scan_mapping }}</div>{% endif %}
@@ -135,30 +135,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     {% if has_parallel %}
     <div class="container--parallel">
 
-      {% if source_url %}
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="{{ source_url }}" target="_blank" rel="noopener">{{ source_url_label }} →</a>
-      </div>
-      {% endif %}
-
       <div class="parallel-controls">
-        <span>{{ language }} original and English translation{% if has_scans %}, with manuscript scans{% endif %}.</span>
-        <div class="view-toggle">
-          {% if has_scans %}<button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>{% endif %}
-          <button {% if not has_scans %}class="active"{% endif %} onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">{{ language }} only</button>
+        <span class="parallel-controls-label">Photograph, {{ (original_lang_label or 'original').split(' · ')[0] }} and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">{{ (original_lang_label or 'Original').split(' · ')[0] }}</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
-      <section class="translation-body {% if has_scans %}view-parallel-3{% endif %}" id="translation-body">
+      <section class="translation-body view-parallel-3" id="translation-body">
+        {% set first_section = namespace(v=true) %}
+        {% set lbl_o = (original_lang_label or 'Original').split(' · ') %}
         {% for section in translation %}
         <div class="parallel-section" id="s{{ section.section | replace('.', '-') | replace(' ', '-') }}"
              data-author="{{ author_name }}"
@@ -177,39 +173,46 @@
             </div>
           </div>
 
-          {% if section.scan_pages %}
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
-            {% for scan in section.scan_pages %}
-            <img src="/assets/scans/{{ scan }}"
-                 alt="Manuscript image for §{{ section.section }}"
+            <div class="parallel-col-label">Photograph{% if section.scan_pages | length > 1 %}s ({{ section.scan_pages | length }}){% endif %}</div>
+            <div class="scan-strip">
+            {% for im in section.scan_imgs %}
+            <img src="/assets/scans/{{ im.src }}"{% if im.w %} width="{{ im.w }}" height="{{ im.h }}" style="--ar:{{ im.ar }}"{% endif %}
+                 alt="Photograph of the source for §{{ section.section }}{% if section.scan_imgs | length > 1 %}, {{ loop.index }} of {{ section.scan_imgs | length }}{% endif %}"
                  class="scan-thumb"
-                 loading="lazy"
-                 onclick="openScan('/assets/scans/{{ scan }}')"
-                 title="Click to enlarge">
+                 loading="{% if first_section.v %}eager{% else %}lazy{% endif %}"
+                 onclick="openScan('/assets/scans/{{ im.src }}')"
+                 title="Tap to enlarge">
             {% endfor %}
+            </div>
             {% if section.scan_note %}<details class="scan-note"><summary>Where on the image</summary><p>{{ section.scan_note }}</p></details>{% endif %}
           </div>
-          {% endif %}
 
-          <div class="parallel-original" lang="{{ original_lang_code }}">
-            <div class="parallel-col-label">{{ original_lang_label }}</div>
-            {{ section.original_text }}
-            {% if section.edition_text %}
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="{{ original_lang_code }}"><div class="parallel-col-label">{{ lbl_o[0] }}{% if lbl_o[1:] %}<span class="label-more"> · {{ lbl_o[1:] | join(' · ') }}</span>{% endif %}</div>{{ section.original_text }}
+            {%- if section.edition_text %}
             <details class="edition-reading">
               <summary>Compare: {{ edition_label }}</summary>
               <div class="edition-text" lang="{{ edition_lang }}">{{ section.edition_text }}</div>
             </details>
-            {% endif %}
-          </div>
+            {%- endif %}</div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · {{ translator_name }}{% if section.english_ref %} · {{ section.english_ref }}{% endif %}</div>
+            <div class="parallel-col-label">English<span class="label-more"> · {{ translator_name }}{% if section.english_ref %} · {{ section.english_ref }}{% endif %}</span></div>
             {{ section.text }}
           </div>
+          </div>
         </div>
+        {% set first_section.v = false %}
         {% endfor %}
       </section>
+
+      {% if source_url %}
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="{{ source_url }}" target="_blank" rel="noopener">{{ source_url_label }} →</a>
+      </div>
+      {% endif %}
+
 
     </div>
     {% else %}
@@ -295,7 +298,7 @@
       {% endif %}
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -312,33 +315,38 @@
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

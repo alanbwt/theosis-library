@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Isaiah, Chapter 36",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. Isaiah, Chapter 36. English translation: King James Version (1611). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "Isaiah chapter 36. Both the manuscript page scan AND the Greek text are taken directly from Codex Sinaiticus (4th century AD) via the Codex Sinaiticus Project (codexsinaiticus.org). The Greek transcription preserves the actual uncial forms, lunate sigma, nomina sacra abbreviations, and lectional marks of the manuscript. Library folio: 55. English translation verbatim from the King James Version (1611, public domain) via bible-api.com.",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-isa-36",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,23 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Isaiah, Chapter 36</span>
-        <span class="reading-breadcrumb-pos">100 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-isa-35" rel="prev" aria-label="Previous: Isaiah, Chapter 35">←</a><span>100 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-isa-37" rel="next" aria-label="Next: Isaiah, Chapter 37">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Isaiah, Chapter 36</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
-      <div class="compare-link-banner">Compare with the other manuscripts, verse by verse:
-        <a href="/compare/isa-36">Isaiah 36 (3 manuscripts)</a>
-      </div>
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -112,15 +105,22 @@
       </nav>
       
 
+      
+      <div class="compare-link-banner"><span class="cmp-long">Compare verse by verse with the other manuscripts:</span><span class="cmp-short">Compare:</span>
+        <a href="/compare/isa-36">Isaiah 36 (3 manuscripts)</a>
+      </div>
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library, with the manuscript text drawn directly from the same source as the scan:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, from the Codex Sinaiticus Project (codexsinaiticus.org). Library folio reference: 55.</li><li><strong>Original text:</strong> The verbatim transcription of the Sinaiticus manuscript from the Codex Sinaiticus Project, preserving uncial forms, lunate sigma, nomina sacra as the scribe contracted them (e.g. θϲ = θεός, κϲ = κύριος; the overline is not reproduced), and scribal marks.</li><li><strong>English translation:</strong> The King James Version (1611), retrieved verbatim from the public-domain bible-api.com endpoint.</li></ol>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -130,30 +130,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus) / English (KJV) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus) / English (KJV) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s36-1-8"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -172,29 +168,26 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-36-Q44_6v_B118.jpg"
-                 alt="Manuscript image for §36.1-8"
+            <img src="/assets/scans/sinaiticus-folios/isa-36-Q44_6v_B118.jpg" width="1411" height="1465" style="--ar:0.9631"
+                 alt="Photograph of the source for §36.1-8"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-36-Q44_6v_B118.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 55v (Q44_6v_B118), col. 2 line 23 to col. 3 line 40. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>και εγενετο του τεϲϲαρεϲκαιδεκατου ετουϲ βαϲιλευοντοϲ εζεκιου · ανεβη ϲενναχηρειμʼ βαϲιλευϲ αϲϲυριων . επι ταϲ πολιϲ τηϲ ϊδουμεαϲ ταϲ οχυραϲ · και ελαβεν αυταϲ · <sup>2</sup>και απεϲτιλεν βαϲιλευϲ αϲϲυριων . ραψακην εκ λαχειϲ ειϲ ϊλμ · προϲ τον βαϲιλεα εζεκιαν · μετα δυαμεωϲ πολληϲ · και εϲτη εν τω ϋδραγωγω τηϲ κολυμβηθραϲ τηϲ ανω . εν τη οδω του αγρου του γναφεωϲ · <sup>3</sup>και εξηλθεν προϲ αυτον ελιακειμʼ ο του χελκιου · ο οικονομοϲ ˙ και ϲομναϲ ο γραμματεουϲ και ιωχ · ο του αϲαφʼ ο ϋπομνηματογραφοϲ <sup>4</sup>και ειπεν αυτοιϲ ραψακηϲ · ειπατε εζεκια · ταδε λεγι ο βαϲιλευϲ ο μεγαϲ · βαϲιλευϲ αϲϲυριων · τι πεποιθωϲ ει · <sup>5</sup>μη εν βουλη η λογοιϲ χιλεων παραταξειϲ γεινεται · και νυν επι τινι πεποιθαϲ · οτι απιθειϲ μοι <sup>6</sup>ειδου πεποιθωϲ ει . επι την ραβδον την καλαμεινην τη τεθλαϲμενην ταυτην επ εγυπτον · οϲʼ αν επ αυτην επιϲτηριχθη . ειϲελευϲεται ειϲ την χιραʼ αυτου · ουτωϲ εϲτιν φαραω βαϲιλευϲ εγυπτου · και παντεϲ οι πεποιθοτεϲ επ αυτω : <sup>7</sup>ει δε λεγεται επι κν τον θν ημω πεποιθαμεν · <sup>8</sup>νυ μιχθητε τω κω μου τω βαϲιλει αϲϲυριων · και δωϲω ημιν διϲχιλιαν ϊπʼπον . ει δυνηϲεϲθαι δουνε αναβαταϲ επ αυτουϲ ·</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>και εγενετο του τεϲϲαρεϲκαιδεκατου ετουϲ βαϲιλευοντοϲ εζεκιου · ανεβη ϲενναχηρειμʼ βαϲιλευϲ αϲϲυριων . επι ταϲ πολιϲ τηϲ ϊδουμεαϲ ταϲ οχυραϲ · και ελαβεν αυταϲ · <sup>2</sup>και απεϲτιλεν βαϲιλευϲ αϲϲυριων . ραψακην εκ λαχειϲ ειϲ ϊλμ · προϲ τον βαϲιλεα εζεκιαν · μετα δυαμεωϲ πολληϲ · και εϲτη εν τω ϋδραγωγω τηϲ κολυμβηθραϲ τηϲ ανω . εν τη οδω του αγρου του γναφεωϲ · <sup>3</sup>και εξηλθεν προϲ αυτον ελιακειμʼ ο του χελκιου · ο οικονομοϲ ˙ και ϲομναϲ ο γραμματεουϲ και ιωχ · ο του αϲαφʼ ο ϋπομνηματογραφοϲ <sup>4</sup>και ειπεν αυτοιϲ ραψακηϲ · ειπατε εζεκια · ταδε λεγι ο βαϲιλευϲ ο μεγαϲ · βαϲιλευϲ αϲϲυριων · τι πεποιθωϲ ει · <sup>5</sup>μη εν βουλη η λογοιϲ χιλεων παραταξειϲ γεινεται · και νυν επι τινι πεποιθαϲ · οτι απιθειϲ μοι <sup>6</sup>ειδου πεποιθωϲ ει . επι την ραβδον την καλαμεινην τη τεθλαϲμενην ταυτην επ εγυπτον · οϲʼ αν επ αυτην επιϲτηριχθη . ειϲελευϲεται ειϲ την χιραʼ αυτου · ουτωϲ εϲτιν φαραω βαϲιλευϲ εγυπτου · και παντεϲ οι πεποιθοτεϲ επ αυτω : <sup>7</sup>ει δε λεγεται επι κν τον θν ημω πεποιθαμεν · <sup>8</sup>νυ μιχθητε τω κω μου τω βαϲιλει αϲϲυριων · και δωϲω ημιν διϲχιλιαν ϊπʼπον . ει δυνηϲεϲθαι δουνε αναβαταϲ επ αυτουϲ ·</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>1</sup>Now it came to pass in the fourteenth year of king Hezekiah,
 that
  Sennacherib king of Assyria came up against all the defenced cities of Judah, and took them. <sup>2</sup>And the king of Assyria sent Rabshakeh from Lachish to Jerusalem unto king Hezekiah with a great army. And he stood by the conduit of the upper pool in the highway of the fuller’s field. <sup>3</sup>Then came forth unto him Eliakim, Hilkiah’s son, which was over the house, and Shebna the scribe, and Joah, Asaph’s son, the recorder. <sup>4</sup>And Rabshakeh said unto them, Say ye now to Hezekiah, Thus saith the great king, the king of Assyria, What confidence is this wherein thou trustest? <sup>5</sup>I say,
@@ -205,7 +198,9 @@ is Pharaoh king of Egypt to all that trust in him. <sup>7</sup>But if thou say t
 is it
  not he, whose high places and whose altars Hezekiah hath taken away, and said to Judah and to Jerusalem, Ye shall worship before this altar? <sup>8</sup>Now therefore give pledges, I pray thee, to my master the king of Assyria, and I will give thee two thousand horses, if thou be able on thy part to set riders upon them.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s36-9-16"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -224,36 +219,33 @@ is it
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photographs (2)</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-36-Q44_6v_B118.jpg"
-                 alt="Manuscript image for §36.9-16"
+            <img src="/assets/scans/sinaiticus-folios/isa-36-Q44_6v_B118.jpg" width="1411" height="1465" style="--ar:0.9631"
+                 alt="Photograph of the source for §36.9-16, 1 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-36-Q44_6v_B118.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-37-Q44_7r_B119.jpg"
-                 alt="Manuscript image for §36.9-16"
+            <img src="/assets/scans/sinaiticus-folios/isa-37-Q44_7r_B119.jpg" width="1458" height="1465" style="--ar:0.9952"
+                 alt="Photograph of the source for §36.9-16, 2 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-37-Q44_7r_B119.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 55v (Q44_6v_B118), col. 3 line 41 to col. 4 line 48 (36:9-15); fol. 56r (Q44_7r_B119), col. 1, lines 1-15 (36:15-16). Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>9</sup>και πωϲ δυναϲθε αποϲτρεψε ειϲ προϲωπον των τοπαρχων : οικετε ειϲιν οι πεποιθοτεϲ επ εγυπτον ˙ ειϲ ϊππον και αναβατην · <sup>10</sup>και νυν · μη ανευ κυ ανεβημεν επι την χωρα ταυτην πολεμηϲε αυτην κϲ ειπε προϲ με · αναβηθι και καταφθιρον την γην ταυτην <sup>11</sup>και ειπεν προϲ αυτον ελιακειμʼ οτι ο οικονομοϲ και ϲομναϲ ο γραμματευϲ λαληϲον προϲ τουϲ πεδαϲ ϲου ϲυριϲτι · ακουομεν γαρ ημιϲ · και μη λαλι προϲ ημαϲ ϊουδαιϲτι · και ϊνα τι λαλειϲ ειϲ τα ωτα τω ανων των επι τω τιχι · <sup>12</sup>και ειπεν ραψακηϲ προϲ αυτουϲ · μη προϲ τον κν ϋμω . η προϲ ϋμαϲ απεϲταλκεν με ο κϲ μου λαληϲε τουϲ λογουϲ τουτουϲ · ουχι προϲ τουϲ ανθρωπουϲ τουϲ καθημενουϲ επι τω τιχη · ϊνα φαγωϲιν κοπρον και πιωϲιν ουραν μεθυων αμα : <sup>13</sup>και εϲτη ραψακηϲ και εβοηϲεν φωνη μεγαλη ϊουδαϊϲτι · ακουϲατε τουϲ λογουϲ τουϲ βαϲιλεωϲ αϲϲυριων του μεγαλου · <sup>14</sup>ταδε λεγει ο βαϲιλευϲ μη απατατω ϋμαϲ εζεκιαϲʼ λογοιϲ · οι ου δυνηϲονται ρυϲαϲθαι ϋμαϲ · <sup>15</sup>κ(αι) μη λεγετω ϋμιν εζεκιαϲ · οτι ρυϲε ται ϋμαϲ ο θϲ · και ου μη παραδοθη η πολιϲ αυτη . εν χιρι βαϲιλεωϲ αϲϲυριων ·<sup>16</sup>μη ακουετε εζεκιου : οτι ταδε λεγει ο βαϲιλευϲ αϲϲυριων · η βουλεϲθε ευλογηθηναι · εκπορευεϲθαι προϲ με · και φαγεϲθαι εκαϲτοϲ την αμπελον αυτου και ταϲ ϲυκαϲ · και πιεϲθε υ̇δωρ του λακκου ϋμων ·</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>9</sup>και πωϲ δυναϲθε αποϲτρεψε ειϲ προϲωπον των τοπαρχων : οικετε ειϲιν οι πεποιθοτεϲ επ εγυπτον ˙ ειϲ ϊππον και αναβατην · <sup>10</sup>και νυν · μη ανευ κυ ανεβημεν επι την χωρα ταυτην πολεμηϲε αυτην κϲ ειπε προϲ με · αναβηθι και καταφθιρον την γην ταυτην <sup>11</sup>και ειπεν προϲ αυτον ελιακειμʼ οτι ο οικονομοϲ και ϲομναϲ ο γραμματευϲ λαληϲον προϲ τουϲ πεδαϲ ϲου ϲυριϲτι · ακουομεν γαρ ημιϲ · και μη λαλι προϲ ημαϲ ϊουδαιϲτι · και ϊνα τι λαλειϲ ειϲ τα ωτα τω ανων των επι τω τιχι · <sup>12</sup>και ειπεν ραψακηϲ προϲ αυτουϲ · μη προϲ τον κν ϋμω . η προϲ ϋμαϲ απεϲταλκεν με ο κϲ μου λαληϲε τουϲ λογουϲ τουτουϲ · ουχι προϲ τουϲ ανθρωπουϲ τουϲ καθημενουϲ επι τω τιχη · ϊνα φαγωϲιν κοπρον και πιωϲιν ουραν μεθυων αμα : <sup>13</sup>και εϲτη ραψακηϲ και εβοηϲεν φωνη μεγαλη ϊουδαϊϲτι · ακουϲατε τουϲ λογουϲ τουϲ βαϲιλεωϲ αϲϲυριων του μεγαλου · <sup>14</sup>ταδε λεγει ο βαϲιλευϲ μη απατατω ϋμαϲ εζεκιαϲʼ λογοιϲ · οι ου δυνηϲονται ρυϲαϲθαι ϋμαϲ · <sup>15</sup>κ(αι) μη λεγετω ϋμιν εζεκιαϲ · οτι ρυϲε ται ϋμαϲ ο θϲ · και ου μη παραδοθη η πολιϲ αυτη . εν χιρι βαϲιλεωϲ αϲϲυριων ·<sup>16</sup>μη ακουετε εζεκιου : οτι ταδε λεγει ο βαϲιλευϲ αϲϲυριων · η βουλεϲθε ευλογηθηναι · εκπορευεϲθαι προϲ με · και φαγεϲθαι εκαϲτοϲ την αμπελον αυτου και ταϲ ϲυκαϲ · και πιεϲθε υ̇δωρ του λακκου ϋμων ·</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>9</sup>How then wilt thou turn away the face of one captain of the least of my master’s servants, and put thy trust on Egypt for chariots and for horsemen? <sup>10</sup>And am I now come up without the LORD against this land to destroy it? the LORD said unto me, Go up against this land, and destroy it. <sup>11</sup>Then said Eliakim and Shebna and Joah unto Rabshakeh, Speak, I pray thee, unto thy servants in the Syrian language; for we understand
 it:
  and speak not to us in the Jews’ language, in the ears of the people that
@@ -263,7 +255,9 @@ sent me to the men that sit upon the wall, that they may eat their own dung, and
 an agreement with me
 by a present, and come out to me: and eat ye every one of his vine, and every one of his fig tree, and drink ye every one the waters of his own cistern;</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s36-17-22"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -282,29 +276,26 @@ by a present, and come out to me: and eat ye every one of his vine, and every on
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-37-Q44_7r_B119.jpg"
-                 alt="Manuscript image for §36.17-22"
+            <img src="/assets/scans/sinaiticus-folios/isa-37-Q44_7r_B119.jpg" width="1458" height="1465" style="--ar:0.9952"
+                 alt="Photograph of the source for §36.17-22"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-37-Q44_7r_B119.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 56r (Q44_7r_B119), col. 1 line 16 to col. 2 line 14. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>17</sup>εωϲ αν ελθω και λαβω ϋμαϲ ειϲ γην · ωϲ η γη ϋμων · γη ϲειτου και οινου και αρτων · και αμπελωνων : <sup>18</sup>μη υμαϲ απατατω εζεκιαϲ λεγων ˙ ο θϲ ϋμαϲ ρυϲεται μη ερυϲαντο οι θεοι των εθνων . εκαϲτοϲ την εαυτου χωραν . εκ χιροϲ βαϲιλεωϲ αϲϲυριω : <sup>19</sup>που εϲτιν ο θϲ αμαρʼ και αρφαθʼ που που εϲτιν ο θϲ τηϲ πολεωϲ ϲεπʼφαρινʼ μ εδυναντο ρυϲαϲθαι ϲαμαρια εκ τηϲ χιροϲ μου : <sup>20</sup>τιϲ των θεων τω εθνων τουτων · ερυϲατο την γη αυτου εκ τηϲ χιροϲ μου · οτι ϲε ρυϲεται ο θϲ ιελμ εκ χιροϲ μου · <sup>21</sup>και εϲιωπηϲαν · και ουδιϲ απεκριθη αυτω λογον · δια το προϲταξε τον βαϲιλεα · μηδεν αποκριθηναι : <sup>22</sup>και ειϲελθεν ελιακειμʼ ο του χελκιου ο οικονομοϲ · και ϲομναϲ ο γραμματευϲ τηϲ δυναμεωϲ · και ϊωαχʼ ο του αϲαφʼ ο ϋπομνηματογραφοϲ προϲ εζεκιαν · εϲχιϲμενοι τουϲ κιτωναϲ · και ανηγγειλαν αυτω τουϲ λογουϲ ραψακου :</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>17</sup>εωϲ αν ελθω και λαβω ϋμαϲ ειϲ γην · ωϲ η γη ϋμων · γη ϲειτου και οινου και αρτων · και αμπελωνων : <sup>18</sup>μη υμαϲ απατατω εζεκιαϲ λεγων ˙ ο θϲ ϋμαϲ ρυϲεται μη ερυϲαντο οι θεοι των εθνων . εκαϲτοϲ την εαυτου χωραν . εκ χιροϲ βαϲιλεωϲ αϲϲυριω : <sup>19</sup>που εϲτιν ο θϲ αμαρʼ και αρφαθʼ που που εϲτιν ο θϲ τηϲ πολεωϲ ϲεπʼφαρινʼ μ εδυναντο ρυϲαϲθαι ϲαμαρια εκ τηϲ χιροϲ μου : <sup>20</sup>τιϲ των θεων τω εθνων τουτων · ερυϲατο την γη αυτου εκ τηϲ χιροϲ μου · οτι ϲε ρυϲεται ο θϲ ιελμ εκ χιροϲ μου · <sup>21</sup>και εϲιωπηϲαν · και ουδιϲ απεκριθη αυτω λογον · δια το προϲταξε τον βαϲιλεα · μηδεν αποκριθηναι : <sup>22</sup>και ειϲελθεν ελιακειμʼ ο του χελκιου ο οικονομοϲ · και ϲομναϲ ο γραμματευϲ τηϲ δυναμεωϲ · και ϊωαχʼ ο του αϲαφʼ ο ϋπομνηματογραφοϲ προϲ εζεκιαν · εϲχιϲμενοι τουϲ κιτωναϲ · και ανηγγειλαν αυτω τουϲ λογουϲ ραψακου :</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>17</sup>Until I come and take you away to a land like your own land, a land of corn and wine, a land of bread and vineyards. <sup>18</sup>Beware lest Hezekiah persuade you, saying, The LORD will deliver us. Hath any of the gods of the nations delivered his land out of the hand of the king of Assyria? <sup>19</sup>Where
 are the gods of Hamath and Arphad? where
 are
@@ -313,9 +304,18 @@ are they among all the gods of these lands, that have delivered their land out o
 was over the household, and Shebna the scribe, and Joah, the son of Asaph, the recorder, to Hezekiah with
 their clothes rent, and told him the words of Rabshakeh.</p>
           </div>
+          </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -331,7 +331,7 @@ their clothes rent, and told him the words of Rabshakeh.</p>
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_isa_36,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Isaiah, Chapter 36},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-isa-36},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_isa_36,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {Isaiah, Chapter 36},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-isa-36},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -366,7 +366,7 @@ their clothes rent, and told him the words of Rabshakeh.</p>
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -384,33 +384,38 @@ their clothes rent, and told him the words of Rabshakeh.</p>
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

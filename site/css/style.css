@@ -3335,3 +3335,209 @@ main li, main dd { overflow-wrap: break-word; }
   .tl-nav a { font-size: 0.7rem; letter-spacing: 0.11em; padding: 0.4rem 0; min-height: 24px; }
 }
 @media (min-width: 561px) and (max-width: 860px) { .tl-nav { grid-template-columns: repeat(8, auto); } }
+
+/* ============================================================
+   Three parts always in view (2026-12-24)
+   Reading pages open on the passages: photograph, original, English.
+   The buttons change emphasis; none of the three can be hidden.
+   ============================================================ */
+
+/* Introduction and provenance fold away under the title. */
+.about-text { margin: 0.6rem 0 1rem; border: 1px solid #d4c9b8; border-radius: 3px; background: #fbf8f2; }
+.about-text > summary {
+  cursor: pointer; padding: 0.55rem 0.9rem; color: #6b1d2a; font-weight: 600; font-size: 0.8rem; letter-spacing: 0.02em;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+.about-text > summary:hover { background: #fff; }
+.about-text[open] > summary { border-bottom: 1px solid #d4c9b8; }
+.about-text .introduction { padding: 1rem 0.9rem 0; margin: 0; }
+.about-text .provenance-chain { padding: 0 0.9rem 0.6rem; margin-top: 1rem; }
+.about-text .provenance-body--open { display: block; }
+
+/* Previous and next, on one slim line above the passages. */
+.reading-nav--top { margin: 0.6rem 0 0.5rem; gap: 0.5rem; grid-template-columns: 1fr 1fr; }
+.reading-nav--top .reading-nav-link { flex-direction: row; align-items: center; gap: 0.5rem; padding: 0.4rem 0.7rem; min-height: 0; min-width: 0; }
+.reading-nav--top .reading-nav-link--next { justify-content: flex-end; text-align: right; align-items: center; }
+.reading-nav--top .reading-nav-meta { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.reading-nav--top .reading-nav-title { margin-top: 0; font-size: 0.85rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.reading-nav--top .reading-nav-arrow { margin: 0; flex: none; }
+.compare-link-banner { margin: 0.5rem 0 0; }
+
+/* The emphasis bar. */
+.parallel-controls { margin-bottom: 1rem; padding: 0.5rem 0.75rem; }
+.parallel-controls .view-toggle { flex-wrap: wrap; }
+
+/* Photograph beside the two text columns. */
+.view-parallel-3 .parallel-section { grid-template-columns: minmax(220px, 0.82fr) 2.4fr; gap: 0.9rem 2rem; }
+.parallel-texts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2rem; min-width: 0; align-items: start; }
+.parallel-original, .parallel-translation { min-width: 0; overflow-wrap: anywhere; }
+.scan-strip { display: flex; flex-direction: column; gap: 0.5rem; }
+.scan-note { margin-top: 0.35rem; }
+
+@media (min-width: 1101px) {
+  .focus-scan.view-parallel-3 .parallel-section { grid-template-columns: minmax(320px, 1.45fr) 1.6fr; }
+  .focus-scan .parallel-original, .focus-scan .parallel-translation { font-size: 0.9rem; line-height: 1.65; }
+  .focus-original.view-parallel-3 .parallel-section,
+  .focus-translation.view-parallel-3 .parallel-section { grid-template-columns: minmax(170px, 0.5fr) 2.8fr; }
+  .focus-original .parallel-texts { grid-template-columns: 1.7fr 1fr; }
+  .focus-original .parallel-original { font-size: 1.16rem; }
+  .focus-original .parallel-translation { font-size: 0.9rem; line-height: 1.65; }
+  .focus-translation .parallel-texts { grid-template-columns: 1fr 1.7fr; }
+  .focus-translation .parallel-translation { font-size: 1.12rem; }
+  .focus-translation .parallel-original { font-size: 0.9rem; line-height: 1.65; }
+}
+
+/* Tablets and phones: the photograph stays at the top of the screen while its passage scrolls beneath it,
+   original on the left and English on the right. */
+@media (max-width: 1100px) {
+  .view-parallel-3 .parallel-section { display: block; }
+  .view-parallel-3 .parallel-scan {
+    display: block; position: sticky; top: 0; z-index: 4; overflow: visible;
+    background: #f4ede4; padding: 0.35rem 0 0.4rem; margin: 0 0 0.6rem; border-bottom: 1px solid #d4c9b8;
+  }
+  .view-parallel-3 .parallel-scan:has(.scan-note[open]) { position: static; }
+  .view-parallel-3 .parallel-scan .parallel-col-label { margin-bottom: 0.25rem; }
+  .scan-strip { flex-direction: row; overflow-x: auto; justify-content: safe center; -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; }
+  .view-parallel-3 .scan-thumb {
+    width: auto; max-width: 100%; height: 30vh; max-height: 360px; min-height: 150px; flex: 0 0 auto;
+    object-fit: contain; scroll-snap-align: center; background: #1c1814;
+  }
+  .scan-strip .scan-thumb:not(:only-child) { max-width: 82%; }
+  .parallel-texts { gap: 0 0.9rem; }
+  .parallel-original { padding: 0 0.9rem 0 0; border-bottom: 0; border-right: 1px solid #e0d6c5; font-size: 0.92rem; line-height: 1.62; }
+  .parallel-translation { font-size: 0.9rem; line-height: 1.6; }
+  .focus-scan.view-parallel-3 .scan-thumb { height: 58vh; max-height: none; }
+  .focus-scan .parallel-original, .focus-scan .parallel-translation { font-size: 0.84rem; line-height: 1.55; }
+  .focus-original.view-parallel-3 .scan-thumb, .focus-translation.view-parallel-3 .scan-thumb { height: 19vh; min-height: 110px; }
+  .focus-original .parallel-texts { grid-template-columns: 1.75fr 1fr; }
+  .focus-original .parallel-original { font-size: 1.03rem; line-height: 1.7; }
+  .focus-original .parallel-translation { font-size: 0.8rem; line-height: 1.5; }
+  .focus-translation .parallel-texts { grid-template-columns: 1fr 1.75fr; }
+  .focus-translation .parallel-translation { font-size: 1.02rem; line-height: 1.68; }
+  .focus-translation .parallel-original { font-size: 0.8rem; line-height: 1.5; }
+}
+
+@media (max-width: 720px) {
+  .tradition-hero { height: 34px; }
+  .tradition-hero-overlay { padding: 0.45rem 1rem; }
+  .parallel-controls { flex-direction: row; align-items: center; padding: 0.4rem 0.5rem; }
+  .parallel-controls-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .parallel-controls .view-toggle { width: 100%; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.3rem; }
+  .parallel-controls button { font-size: 0.68rem; padding: 0.5em 0.2em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .reading-nav--top .reading-nav-link--next { align-items: center; text-align: right; }
+}
+
+@media print {
+  .view-parallel-3 .parallel-scan { position: static; }
+  .about-text > summary, .parallel-controls { display: none; }
+}
+
+/* Reading pages: a tighter top so the passages open the page. */
+.tradition-hero--slim { height: 52px; }
+.tradition-hero--slim .tradition-hero-overlay { align-items: center; padding: 0 2rem; }
+.translation-header--tight { margin-bottom: 0.6rem; padding-bottom: 0.7rem; }
+.translation-header--tight h1 { font-size: 2rem; line-height: 1.15; }
+.reading-breadcrumb { margin: 0.5rem 0 0.7rem; }
+.about-source { padding: 0.7rem 0.9rem 0; color: #8a7e6f; font-size: 0.8rem; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+@media (max-width: 720px) {
+  .tradition-hero--slim { height: 30px; }
+  .tradition-hero--slim .tradition-hero-overlay { padding: 0 1rem; }
+  .translation-header--tight h1 { font-size: 1.5rem; }
+  .translation-header--tight .author { font-size: 0.92rem; }
+  .translation-header--tight { margin-bottom: 0.45rem; padding-bottom: 0.5rem; }
+  .compare-link-banner { font-size: 0.8rem; margin-top: 0.35rem; }
+  .reading-nav--top { margin: 0.45rem 0 0.4rem; }
+  .about-text { margin: 0.4rem 0 0.6rem; }
+  .about-text > summary { padding: 0.45rem 0.7rem; }
+  .parallel-controls { margin-bottom: 0.6rem; }
+  .view-parallel-3 .section-header { flex-direction: row; align-items: center; justify-content: space-between; margin-bottom: 0; }
+  .view-parallel-3 .section-header .section-ref { margin-bottom: 0; }
+  .view-parallel-3 .scan-thumb { height: 27vh; }
+}
+@media (max-width: 720px) {
+  .parallel-col-label .label-more { display: none; }
+  .view-parallel-3 .scan-thumb { height: 24vh; min-height: 140px; }
+  .compare-link-banner { font-size: 0.76rem; }
+}
+.crumb-step, .cmp-short { display: none; }
+@media (max-width: 720px) {
+  /* Phones: every pixel above the passage is spent sparingly. */
+  .tradition-hero--slim { display: none; }
+  .reading-breadcrumb { margin: 0.45rem 0 0.4rem; flex-wrap: nowrap; }
+  .reading-breadcrumb > a { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+  .reading-breadcrumb > a:first-child { flex: none; }
+  .reading-breadcrumb-current, .reading-breadcrumb-sep:nth-of-type(2) { display: none; }
+  .reading-breadcrumb-pos { flex: none; display: inline-flex; align-items: center; gap: 0.15rem; padding: 0; border: 0; margin-left: auto; }
+  .reading-breadcrumb-pos > span { padding: 0 0.35rem; }
+  .crumb-step { display: inline-flex; align-items: center; justify-content: center; width: 2.2rem; height: 2rem; border: 1px solid #d4c9b8; border-radius: 3px; background: #fbf8f2; color: #6b1d2a; text-decoration: none; font-size: 1rem; }
+  .reading-breadcrumb ~ .reading-nav--top { display: none; }
+  .translation-header--tight h1 { font-size: 1.4rem; }
+  .cmp-long, .about-long { display: none; }
+  .cmp-short { display: inline; }
+  .compare-link-banner { display: inline-block; vertical-align: top; margin: 0.1rem 0.4rem 0.5rem 0; padding: 0.42rem 0.6rem; border: 1px solid #d4c9b8; border-radius: 3px; background: #fbf8f2; font-size: 0.76rem; line-height: 1.35; }
+  .about-text:not([open]) { display: inline-block; vertical-align: top; margin: 0.1rem 0 0.5rem; }
+  .about-text > summary { padding: 0.42rem 0.6rem; font-size: 0.76rem; line-height: 1.35; }
+  .view-parallel-3 .section-header .section-ref { font-size: 0.66rem; }
+}
+
+/* Photographs keep their own proportions; the place is reserved before the image loads. */
+.scan-thumb { --ar: 0.75; height: auto; }
+@media (max-width: 1100px) {
+  .view-parallel-3 .scan-thumb {
+    --box: 30vh;
+    width: auto; max-width: none; min-height: 0; max-height: none; background: none;
+    height: min(var(--box), calc((100vw - 2rem) / var(--ar)));
+  }
+  .scan-strip .scan-thumb:not(:only-child) { max-width: none; height: min(var(--box), calc((82vw - 2rem) / var(--ar))); }
+  .focus-scan.view-parallel-3 .scan-thumb { --box: 58vh; }
+  .focus-original.view-parallel-3 .scan-thumb, .focus-translation.view-parallel-3 .scan-thumb { --box: 19vh; min-height: 0; }
+}
+@media (max-width: 720px) {
+  .view-parallel-3 .scan-thumb { --box: 24vh; height: min(var(--box), calc((100vw - 2rem) / var(--ar))); min-height: 0; }
+  .focus-scan.view-parallel-3 .scan-thumb { --box: 56vh; }
+  .focus-original.view-parallel-3 .scan-thumb, .focus-translation.view-parallel-3 .scan-thumb { --box: 18vh; }
+}
+
+/* ============================================================
+   Compare: the photographed page above each manuscript's column
+   ============================================================ */
+.cmp-scroll { overflow: auto; max-height: calc(100vh - 1.5rem); max-height: calc(100dvh - 1.5rem); overscroll-behavior: auto; scroll-padding-top: 12rem; }
+.cmp-table thead th { z-index: 3; vertical-align: bottom; box-shadow: 0 1px 0 rgba(184,150,12,0.35); }
+.cmp-table th.cmp-v { position: sticky; left: 0; z-index: 2; background: #f4ede4; }
+.cmp-table thead th.cmp-v { z-index: 4; background: #f3e9d2; white-space: nowrap; }
+.cmp-now { color: #6b1d2a; font-weight: 700; }
+.cmp-photo { display: block; margin: 0.4rem 0 0; padding: 0; border: 1px solid #d4c9b8; border-radius: 2px; background: #1c1814; cursor: zoom-in; width: 100%; height: 132px; overflow: hidden; }
+.cmp-photo img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.cmp-photo:hover, .cmp-photo:focus-visible { border-color: #6b1d2a; outline: none; }
+.cmp-photo--none img { opacity: 0.28; }
+.cmp-table td[lang] { min-width: 9.5rem; }
+.cmp-table tbody tr { cursor: pointer; }
+.cmp-table tr.cmp-active > td, .cmp-table tr.cmp-active > th { background: #fbf3de; }
+.cmp-table tr.cmp-active > th.cmp-v { color: #6b1d2a; font-weight: 700; box-shadow: inset 3px 0 0 #b8960c; }
+.cmp-en-row > td { padding-bottom: 0.1rem; border-bottom: 0; }
+.cmp-en-row > th { border-bottom: 0; }
+.cmp-en-inline { position: sticky; left: 2.6rem; width: calc(100vw - 5.2rem); max-width: 34rem; font-style: italic; color: #4a4034; font-size: 0.88rem; line-height: 1.5; }
+.cmp-inline-en .cmp-en-row + tr > th.cmp-v { color: transparent; }
+.cmp-inline-en .cmp-kjv, .cmp-inline-en .cmp-kjv-h { display: none; }
+@media (max-width: 900px) {
+  .cmp-scroll { margin: 1rem -0.5rem 1.5rem; max-height: calc(100vh - 0.5rem); max-height: calc(100dvh - 0.5rem); }
+  .cmp-table { min-width: 0; width: max-content; font-size: 0.86rem; }
+  .cmp-table td[lang] { min-width: 0; width: 9.2rem; max-width: 9.2rem; }
+  .cmp-table thead th { padding: 0.4rem 0.5rem; font-size: 0.7rem; }
+  .cmp-photo { height: 104px; }
+  .cmp-table th, .cmp-table td { padding: 0.4rem 0.5rem; }
+}
+@media (min-width: 901px) {
+  /* English stays in view while the manuscripts scroll sideways beneath it. */
+  .cmp-table td.cmp-kjv, .cmp-table th.cmp-kjv-h { position: sticky; right: 0; background: #f4ede4; box-shadow: -1px 0 0 rgba(184,150,12,0.3); }
+  .cmp-table thead th.cmp-kjv-h { z-index: 4; background: #f3e9d2; }
+  .cmp-kjv { min-width: 14rem; max-width: 18rem; }
+}
+
+/* Key Passages: photograph, the scribe's words, English. */
+.passage-photo { position: relative; display: block; width: calc(100% + 2.5rem); margin: -1.25rem -1.25rem 0.3rem; padding: 0; border: 0; border-bottom: 1px solid #e0d5c1; border-radius: 4px 4px 0 0; overflow: hidden; background: #1c1814; cursor: zoom-in; height: 190px; }
+.passage-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; transition: transform 0.3s; }
+.passage-photo:hover img, .passage-photo:focus-visible img { transform: scale(1.03); }
+.passage-photo span { position: absolute; left: 0.6rem; bottom: 0.5rem; padding: 0.18rem 0.5rem; border-radius: 2px; background: rgba(20,16,12,0.72); color: #f1e6cf; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 0.62rem; letter-spacing: 0.08em; text-transform: uppercase; }
+.passage-label { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; color: #b8960c; margin-bottom: -0.3rem; }
+.passage-card--three .passage-english { font-weight: 400; }

@@ -18,6 +18,20 @@ from collections_lib import find_for_id, load_all  # noqa: E402
 
 REGISTRY = {}
 
+_DIMS = {}
+
+
+def scan_dims(name):
+    """Pixel size of a photograph, so the page can reserve its place before it loads."""
+    if name not in _DIMS:
+        try:
+            from PIL import Image
+            with Image.open(ROOT / "site" / "assets" / "scans" / name) as im:
+                _DIMS[name] = im.size
+        except Exception:
+            _DIMS[name] = (0, 0)
+    return _DIMS[name]
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "texts.json"
 PUB = ROOT / "translations" / "published"
@@ -168,6 +182,10 @@ def main():
                 has_scans = True
             else:
                 s["scan_pages"] = []
+            s["scan_imgs"] = []
+            for name in s["scan_pages"]:
+                w, h = scan_dims(name)
+                s["scan_imgs"].append({"src": name, "w": w, "h": h, "ar": round(w / h, 4) if w and h else 0})
 
         tradition = meta.get("tradition", "")
         slug = meta.get("slug", tid)

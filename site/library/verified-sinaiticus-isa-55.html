@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Isaiah, Chapter 55",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. Isaiah, Chapter 55. English translation: King James Version (1611). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "Isaiah chapter 55. Both the manuscript page scan AND the Greek text are taken directly from Codex Sinaiticus (4th century AD) via the Codex Sinaiticus Project (codexsinaiticus.org). The Greek transcription preserves the actual uncial forms, lunate sigma, nomina sacra abbreviations, and lectional marks of the manuscript. Library folio: 63. English translation verbatim from the King James Version (1611, public domain) via bible-api.com.",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-isa-55",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,23 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Isaiah, Chapter 55</span>
-        <span class="reading-breadcrumb-pos">119 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-isa-54" rel="prev" aria-label="Previous: Isaiah, Chapter 54">←</a><span>119 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-isa-56" rel="next" aria-label="Next: Isaiah, Chapter 56">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Isaiah, Chapter 55</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
-      <div class="compare-link-banner">Compare with the other manuscripts, verse by verse:
-        <a href="/compare/isa-55">Isaiah 55 (3 manuscripts)</a>
-      </div>
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -112,15 +105,22 @@
       </nav>
       
 
+      
+      <div class="compare-link-banner"><span class="cmp-long">Compare verse by verse with the other manuscripts:</span><span class="cmp-short">Compare:</span>
+        <a href="/compare/isa-55">Isaiah 55 (3 manuscripts)</a>
+      </div>
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library, with the manuscript text drawn directly from the same source as the scan:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, from the Codex Sinaiticus Project (codexsinaiticus.org). Library folio reference: 63.</li><li><strong>Original text:</strong> The verbatim transcription of the Sinaiticus manuscript from the Codex Sinaiticus Project, preserving uncial forms, lunate sigma, nomina sacra as the scribe contracted them (e.g. θϲ = θεός, κϲ = κύριος; the overline is not reproduced), and scribal marks.</li><li><strong>English translation:</strong> The King James Version (1611), retrieved verbatim from the public-domain bible-api.com endpoint.</li></ol>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -130,30 +130,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus) / English (KJV) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus) / English (KJV) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s55-1-5"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -172,29 +168,26 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-55-Q45_6v_B134.jpg"
-                 alt="Manuscript image for §55.1-5"
+            <img src="/assets/scans/sinaiticus-folios/isa-55-Q45_6v_B134.jpg" width="1431" height="1465" style="--ar:0.9768"
+                 alt="Photograph of the source for §55.1-5"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-55-Q45_6v_B134.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 63v (Q45_6v_B134), col. 3 line 22 to col. 4 line 16. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>οι διψωτεϲ πορευεϲθαι εφ ϋδωρ · και οϲοι μη εχετε αργυριον · βαϲδιϲατεϲ · αγοραϲατε και πιετε ανευ αργυριου και τιμηϲ · οινου και ϲτεαρ · <sup>2</sup>ϊνα τι τιμαϲθε αργυριω · και τον μοχθον ϋμων . ουκ ειϲ πληϲμονην · ακουϲαϲθε μου · και φαγεϲθε αγαθα · και εντρυφηϲι εν αγαθοιϲ η ψυχη ϋμων · <sup>3</sup>προϲεχετε τοιϲ ωϲιν ϋμων · και επακολουθηϲατε ταιϲ οδοιϲ μου · ειϲακουϲατε μου · και ζηϲετε εν αγαθοιϲ η ψυχη ϋμων · κ(αι) διαθηϲομε ϋμι διαθηκην αιωνιον · τα οϲια δαδ τα πιϲτα : <sup>4</sup>ειδου μαρτυριον αυτον εν εθνεϲιν δεδωκαʼ αρχοντα και προϲταϲϲοντα εθνεϲιν · <sup>5</sup>εθνη · α ουκ οιδαϲιν ϲε · επικαιλεϲοντε ϲε · και λαοι · οι ουκ επιϲταντε ϲε · επι ϲε καταφευξοτε ενεκεν κυ του θυ ϲου του αγιου ιηλ · οτι εδοξαϲεν ϲε :</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>οι διψωτεϲ πορευεϲθαι εφ ϋδωρ · και οϲοι μη εχετε αργυριον · βαϲδιϲατεϲ · αγοραϲατε και πιετε ανευ αργυριου και τιμηϲ · οινου και ϲτεαρ · <sup>2</sup>ϊνα τι τιμαϲθε αργυριω · και τον μοχθον ϋμων . ουκ ειϲ πληϲμονην · ακουϲαϲθε μου · και φαγεϲθε αγαθα · και εντρυφηϲι εν αγαθοιϲ η ψυχη ϋμων · <sup>3</sup>προϲεχετε τοιϲ ωϲιν ϋμων · και επακολουθηϲατε ταιϲ οδοιϲ μου · ειϲακουϲατε μου · και ζηϲετε εν αγαθοιϲ η ψυχη ϋμων · κ(αι) διαθηϲομε ϋμι διαθηκην αιωνιον · τα οϲια δαδ τα πιϲτα : <sup>4</sup>ειδου μαρτυριον αυτον εν εθνεϲιν δεδωκαʼ αρχοντα και προϲταϲϲοντα εθνεϲιν · <sup>5</sup>εθνη · α ουκ οιδαϲιν ϲε · επικαιλεϲοντε ϲε · και λαοι · οι ουκ επιϲταντε ϲε · επι ϲε καταφευξοτε ενεκεν κυ του θυ ϲου του αγιου ιηλ · οτι εδοξαϲεν ϲε :</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>1</sup>Ho, every one that thirsteth, come ye to the waters, and he that hath no money; come ye, buy, and eat; yea, come, buy wine and milk without money and without price. <sup>2</sup>Wherefore do ye spend money for
 that which is not bread? and your labour for
 that which satisfieth not? hearken diligently unto me, and eat ye
@@ -204,7 +197,9 @@ for a witness to the people, a leader and commander to the people. <sup>5</sup>B
 that thou knowest not, and nations
 that knew not thee shall run unto thee because of the LORD thy God, and for the Holy One of Israel; for he hath glorified thee.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s55-6-10"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -223,43 +218,42 @@ that knew not thee shall run unto thee because of the LORD thy God, and for the 
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photographs (2)</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-55-Q45_6v_B134.jpg"
-                 alt="Manuscript image for §55.6-10"
+            <img src="/assets/scans/sinaiticus-folios/isa-55-Q45_6v_B134.jpg" width="1431" height="1465" style="--ar:0.9768"
+                 alt="Photograph of the source for §55.6-10, 1 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-55-Q45_6v_B134.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-57-Q45_7r_B135.jpg"
-                 alt="Manuscript image for §55.6-10"
+            <img src="/assets/scans/sinaiticus-folios/isa-57-Q45_7r_B135.jpg" width="1465" height="1462" style="--ar:1.0021"
+                 alt="Photograph of the source for §55.6-10, 2 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-57-Q45_7r_B135.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 63v (Q45_6v_B134), col. 4, lines 17-48 (55:6-10); fol. 64r (Q45_7r_B135), col. 1, lines 1-7 (55:10). Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>6</sup>ζητηϲατε τον κν · και εν τω ευριϲκει αυτον επικαλεϲαϲθε ηνικα δ αν εγγιζη ϋμιν <sup>7</sup>απολιπετω ο αϲεβηϲ ταϲ οδουϲ αυτου · και ανηρ ανομοϲ · ταϲ βουλαϲ αυτου · και επιϲτραφητω επι κν · και ελεηθηϲεται ˙ οτι επι πολυ αφηϲει ταϲ αμαρτιαϲ ϋμω · <sup>8</sup>ου γαρ ειϲιν αι βουλε μου · ωϲπερ αι βουλαι ϋμων ˙ ουδε ωϲπερʼ ε οδοι ϋμων · αι οδοι μου λεγει κϲ · <sup>9</sup>αλλ ωϲ απεχι ο ουρανοϲ απο τηϲ γηϲ · ουτωϲ απεχι η οδοϲ μου απο τη οδων ϋμων · κ(αι) τα διανοηματα ϋμων · απο τηϲ διανοιαϲ μου . <sup>10</sup>ωϲ γαρʼ αν καταβη ϋετοϲ η χιων εκ του ουρανου · και ουκ αποϲτρα φηϲεται . εωϲ αν μεθυϲη την γην · και εκτεκη και εκβλαϲτηϲη · και δω ϲπερμα τω ϲπιροτι · και αρτον ειϲ βρωϲιν ·</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>6</sup>ζητηϲατε τον κν · και εν τω ευριϲκει αυτον επικαλεϲαϲθε ηνικα δ αν εγγιζη ϋμιν <sup>7</sup>απολιπετω ο αϲεβηϲ ταϲ οδουϲ αυτου · και ανηρ ανομοϲ · ταϲ βουλαϲ αυτου · και επιϲτραφητω επι κν · και ελεηθηϲεται ˙ οτι επι πολυ αφηϲει ταϲ αμαρτιαϲ ϋμω · <sup>8</sup>ου γαρ ειϲιν αι βουλε μου · ωϲπερ αι βουλαι ϋμων ˙ ουδε ωϲπερʼ ε οδοι ϋμων · αι οδοι μου λεγει κϲ · <sup>9</sup>αλλ ωϲ απεχι ο ουρανοϲ απο τηϲ γηϲ · ουτωϲ απεχι η οδοϲ μου απο τη οδων ϋμων · κ(αι) τα διανοηματα ϋμων · απο τηϲ διανοιαϲ μου . <sup>10</sup>ωϲ γαρʼ αν καταβη ϋετοϲ η χιων εκ του ουρανου · και ουκ αποϲτρα φηϲεται . εωϲ αν μεθυϲη την γην · και εκτεκη και εκβλαϲτηϲη · και δω ϲπερμα τω ϲπιροτι · και αρτον ειϲ βρωϲιν ·</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>6</sup>Seek ye the LORD while he may be found, call ye upon him while he is near: <sup>7</sup>Let the wicked forsake his way, and the unrighteous man his thoughts: and let him return unto the LORD, and he will have mercy upon him; and to our God, for he will abundantly pardon. <sup>8</sup>For my thoughts
 are not your thoughts, neither
 are
  your ways my ways, saith the LORD. <sup>9</sup>For
 as the heavens are higher than the earth, so are my ways higher than your ways, and my thoughts than your thoughts. <sup>10</sup>For as the rain cometh down, and the snow from heaven, and returneth not thither, but watereth the earth, and maketh it bring forth and bud, that it may give seed to the sower, and bread to the eater:</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s55-11-13"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -278,37 +272,43 @@ as the heavens are higher than the earth, so are my ways higher than your ways, 
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-57-Q45_7r_B135.jpg"
-                 alt="Manuscript image for §55.11-13"
+            <img src="/assets/scans/sinaiticus-folios/isa-57-Q45_7r_B135.jpg" width="1465" height="1462" style="--ar:1.0021"
+                 alt="Photograph of the source for §55.11-13"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-57-Q45_7r_B135.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 64r (Q45_7r_B135), col. 1, lines 7-35. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>11</sup>ουτωϲ εϲτε το ρημα μου · ο εαν εξελθη εκ του ϲτοματοϲ μου · ου μη αποϲτραφη · εωϲ αν ϲυντελεϲθη · οϲα ηθεληϲα · και ευοδωϲω ταϲ οδουϲ · και τα ενταλματα μου · <sup>12</sup>εν γαρ ευφροϲυνη εξελευϲεϲθαι · και εν χαρα διδαχθηϲεϲθε · τα γαρ ορη και οι βουνοι εξαλουνται · προϲδεχομενοι ϋμαϲ εν χαρα ˙ και παντα τα ξυλα του αγρου · επικροτηϲι τοιϲ κλαδοιϲ · <sup>13</sup>και αντι τηϲ ϲτοιβηϲ αναβηϲεται κυπαριϲϲοϲ · αντι δε τηϲ κονυζηϲ · αναβηϲεται μυρϲινη · και εϲτε κϲ ειϲ ονομα ˙ και ειϲ ϲημιο αιωνιον · και ουκ εκλιψει ·</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>11</sup>ουτωϲ εϲτε το ρημα μου · ο εαν εξελθη εκ του ϲτοματοϲ μου · ου μη αποϲτραφη · εωϲ αν ϲυντελεϲθη · οϲα ηθεληϲα · και ευοδωϲω ταϲ οδουϲ · και τα ενταλματα μου · <sup>12</sup>εν γαρ ευφροϲυνη εξελευϲεϲθαι · και εν χαρα διδαχθηϲεϲθε · τα γαρ ορη και οι βουνοι εξαλουνται · προϲδεχομενοι ϋμαϲ εν χαρα ˙ και παντα τα ξυλα του αγρου · επικροτηϲι τοιϲ κλαδοιϲ · <sup>13</sup>και αντι τηϲ ϲτοιβηϲ αναβηϲεται κυπαριϲϲοϲ · αντι δε τηϲ κονυζηϲ · αναβηϲεται μυρϲινη · και εϲτε κϲ ειϲ ονομα ˙ και ειϲ ϲημιο αιωνιον · και ουκ εκλιψει ·</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>11</sup>So shall my word be that goeth forth out of my mouth: it shall not return unto me void, but it shall accomplish that which I please, and it shall prosper
 in the thing whereto I sent it. <sup>12</sup>For ye shall go out with joy, and be led forth with peace: the mountains and the hills shall break forth before you into singing, and all the trees of the field shall clap
 their hands. <sup>13</sup>Instead of the thorn shall come up the fir tree, and instead of the brier shall come up the myrtle tree: and it shall be to the LORD for a name, for an everlasting sign
 that shall not be cut off.</p>
           </div>
+          </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -324,7 +324,7 @@ that shall not be cut off.</p>
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_isa_55,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Isaiah, Chapter 55},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-isa-55},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_isa_55,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {Isaiah, Chapter 55},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-isa-55},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -359,7 +359,7 @@ that shall not be cut off.</p>
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -377,33 +377,38 @@ that shall not be cut off.</p>
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

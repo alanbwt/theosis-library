@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Isaiah, Chapter 22",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. Isaiah, Chapter 22. English translation: King James Version (1611). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "Isaiah chapter 22. Both the manuscript page scan AND the Greek text are taken directly from Codex Sinaiticus (4th century AD) via the Codex Sinaiticus Project (codexsinaiticus.org). The Greek transcription preserves the actual uncial forms, lunate sigma, nomina sacra abbreviations, and lectional marks of the manuscript. Library folio: 50. English translation verbatim from the King James Version (1611, public domain) via bible-api.com.",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-isa-22",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,23 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Isaiah, Chapter 22</span>
-        <span class="reading-breadcrumb-pos">86 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-isa-21" rel="prev" aria-label="Previous: Isaiah, Chapter 21">←</a><span>86 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-isa-23" rel="next" aria-label="Next: Isaiah, Chapter 23">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Isaiah, Chapter 22</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
-      <div class="compare-link-banner">Compare with the other manuscripts, verse by verse:
-        <a href="/compare/isa-22">Isaiah 22 (3 manuscripts)</a>
-      </div>
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -112,15 +105,22 @@
       </nav>
       
 
+      
+      <div class="compare-link-banner"><span class="cmp-long">Compare verse by verse with the other manuscripts:</span><span class="cmp-short">Compare:</span>
+        <a href="/compare/isa-22">Isaiah 22 (3 manuscripts)</a>
+      </div>
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library, with the manuscript text drawn directly from the same source as the scan:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, from the Codex Sinaiticus Project (codexsinaiticus.org). Library folio reference: 50.</li><li><strong>Original text:</strong> The verbatim transcription of the Sinaiticus manuscript from the Codex Sinaiticus Project, preserving uncial forms, lunate sigma, nomina sacra as the scribe contracted them (e.g. θϲ = θεός, κϲ = κύριος; the overline is not reproduced), and scribal marks.</li><li><strong>English translation:</strong> The King James Version (1611), retrieved verbatim from the public-domain bible-api.com endpoint.</li></ol>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -130,30 +130,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus) / English (KJV) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus) / English (KJV) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s22-1-8"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -172,29 +168,26 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-22-Q44_1r_B107.jpg"
-                 alt="Manuscript image for §22.1-8"
+            <img src="/assets/scans/sinaiticus-folios/isa-22-Q44_1r_B107.jpg" width="1458" height="1465" style="--ar:0.9952"
+                 alt="Photograph of the source for §22.1-8"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-22-Q44_1r_B107.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 50r (Q44_1r_B107), col. 1 line 31 to col. 2 line 37. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>το ρημα τηϲ φαραγγοϲ ϲειων τι εγενετο ϲοι οτι νυν ανεβητε παντεϲ ειϲ δωματα <sup>2</sup>ματεα ˙ ενεπληϲθη η πολιϲ βοωντων ˙ αι τραυματιαι ϲου ˙ ου τραυματιαι μαχεραϲ · ουδε οι νεκροι ϲου νεκροι πολεμου · <sup>3</sup>παντεϲ οι αρχονταιϲ ϲου · πεφευγαϲιν · και οι λαλωνταιϲ · ϲκληρωϲ δεδεμενοι ειϲιν · και οι ϊϲχυονταιϲ εν ϲοι · πορω πεφευαϲιν · <sup>4</sup>δια τουτο ειπα · αφετε με πικρωϲ κλαυϲομαι · και μη κατιϲχυϲωητε παραλειν με . επι το ϲυντριμμα τηϲ θυγατροϲ του γενουϲ μο <sup>5</sup>οτι ημερα ταραχουϲ και απωλιαϲ · και καταπατηματοϲ · παρα κυ ϲαβαωθ εν φαραγγει ων πλανωνται · απο μικου εωϲ μεγαλου · πλανωνται επι τα ορη · <sup>6</sup>οι δε ελαμιται . ελαβο φαρετραϲ · αναβατε ανθρωποι εφ ιππουϲ · και ϲυναγωγη παραταξεωϲ · <sup>7</sup>και εϲονται εκλεκται φαραγγεϲ ϲου πληϲθηϲονται αρματων ˙ οι δε ιππιϲ · ενφραξωϲιν ταϲ πυλαϲ ϲου · <sup>8</sup>και ανακαλυψουϲιν ταϲ πυλαϲ ϊουδα ˙ και εμβλεψοντε τη ημερα εκινη · ειϲ τουϲ εκλεκτουϲ οικουϲ τηϲ πολεωϲ ·</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>το ρημα τηϲ φαραγγοϲ ϲειων τι εγενετο ϲοι οτι νυν ανεβητε παντεϲ ειϲ δωματα <sup>2</sup>ματεα ˙ ενεπληϲθη η πολιϲ βοωντων ˙ αι τραυματιαι ϲου ˙ ου τραυματιαι μαχεραϲ · ουδε οι νεκροι ϲου νεκροι πολεμου · <sup>3</sup>παντεϲ οι αρχονταιϲ ϲου · πεφευγαϲιν · και οι λαλωνταιϲ · ϲκληρωϲ δεδεμενοι ειϲιν · και οι ϊϲχυονταιϲ εν ϲοι · πορω πεφευαϲιν · <sup>4</sup>δια τουτο ειπα · αφετε με πικρωϲ κλαυϲομαι · και μη κατιϲχυϲωητε παραλειν με . επι το ϲυντριμμα τηϲ θυγατροϲ του γενουϲ μο <sup>5</sup>οτι ημερα ταραχουϲ και απωλιαϲ · και καταπατηματοϲ · παρα κυ ϲαβαωθ εν φαραγγει ων πλανωνται · απο μικου εωϲ μεγαλου · πλανωνται επι τα ορη · <sup>6</sup>οι δε ελαμιται . ελαβο φαρετραϲ · αναβατε ανθρωποι εφ ιππουϲ · και ϲυναγωγη παραταξεωϲ · <sup>7</sup>και εϲονται εκλεκται φαραγγεϲ ϲου πληϲθηϲονται αρματων ˙ οι δε ιππιϲ · ενφραξωϲιν ταϲ πυλαϲ ϲου · <sup>8</sup>και ανακαλυψουϲιν ταϲ πυλαϲ ϊουδα ˙ και εμβλεψοντε τη ημερα εκινη · ειϲ τουϲ εκλεκτουϲ οικουϲ τηϲ πολεωϲ ·</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>1</sup>The burden of the valley of vision. What aileth thee now, that thou art wholly gone up to the housetops? <sup>2</sup>Thou that art full of stirs, a tumultuous city, a joyous city: thy slain
 men are not slain with the sword, nor dead in battle. <sup>3</sup>All thy rulers are fled together, they are bound by the archers: all that are found in thee are bound together,
 which have fled from far. <sup>4</sup>Therefore said I, Look away from me; I will weep bitterly, labour not to comfort me, because of the spoiling of the daughter of my people. <sup>5</sup>For
@@ -202,7 +195,9 @@ it is a day of trouble, and of treading down, and of perplexity by the Lord GOD 
 and horsemen, and Kir uncovered the shield. <sup>7</sup>And it shall come to pass,
 that thy choicest valleys shall be full of chariots, and the horsemen shall set themselves in array at the gate. <sup>8</sup>And he discovered the covering of Judah, and thou didst look in that day to the armour of the house of the forest.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s22-9-16"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -221,29 +216,26 @@ that thy choicest valleys shall be full of chariots, and the horsemen shall set 
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-22-Q44_1r_B107.jpg"
-                 alt="Manuscript image for §22.9-16"
+            <img src="/assets/scans/sinaiticus-folios/isa-22-Q44_1r_B107.jpg" width="1458" height="1465" style="--ar:0.9952"
+                 alt="Photograph of the source for §22.9-16"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-22-Q44_1r_B107.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 50r (Q44_1r_B107), col. 2 line 37 to col. 4 line 3. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>9</sup>και ανακαλυψουϲιν τα κρυπτα των οικων τηϲ ακραϲ δαδ ˙ και ϊδοϲαν ˙ οτι πλιουϲ ειϲιν · και οτι απεϲτρεψαν το ϋδωρ τηϲ αρχεαϲ κολυμβηθραϲ ειϲ την πολιν · <sup>10</sup>και οτι καθιλοϲαν τουϲ οικουϲ ιε̣λμʼ ειϲ οχυρωμα του τιχουϲ τη πολι · <sup>11</sup>και εποιηϲατε εαυτοιϲ ϋδωρʼ ανα μεϲον δυο τιχεων · εϲωτερον τηϲ κολυμβηθραϲ τηϲ αρχεαϲ · και ουκ ενεβλεψατε ειϲ τον απ αρχη ποιηϲαντα αυτην · και τον κτιϲαντα αυτην . ουκ ϊδετε <sup>12</sup>και εκαλεϲν κϲ ϲαβαωθʼ εν τη ημερα εκινη · κλαυθμον και κοπετον και ξυρηϲιν · και ζωϲιν ϲακκω <sup>13</sup>αυτοι δε εποιηϲατο ευφροϲυνην και αγαλλιαμα · ϲφαζωνταιϲ μοϲχουϲ · και θυονταιϲ προβατα ˙ ωϲτε φαγειν κδεα · και πιν οινον ˙ λεγοντεϲ · φαγωμεν και πιωμε · αυριον γαρ αποθνηϲκομεν · <sup>14</sup>κ(αι) ανακεκαλυμμενα ταυτα εϲτιν ωϲιν κυʼ ϲαβαωθʼ οτι ουκ αφεθηϲεται υμιν αυτη η αμαρτια υ εωϲ αν αποθανηται <sup>15</sup>ταδε λεγει κϲ ϲαβαωθʼ πορευου ειϲ το πανϲτοφοριον προϲ ϲομνα τον ταμιαν · και ειπον αυτω <sup>16</sup>τι ωδε ϲυ · και τι ϲοι εϲτιν ωδε · οτι ελατομηϲαϲ ϲεαυτω ωδε μνημιον · και εποιηϲαϲ και εγραψαϲ ϲεαυτω εν πετρα ϲκηνην ˙</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>9</sup>και ανακαλυψουϲιν τα κρυπτα των οικων τηϲ ακραϲ δαδ ˙ και ϊδοϲαν ˙ οτι πλιουϲ ειϲιν · και οτι απεϲτρεψαν το ϋδωρ τηϲ αρχεαϲ κολυμβηθραϲ ειϲ την πολιν · <sup>10</sup>και οτι καθιλοϲαν τουϲ οικουϲ ιε̣λμʼ ειϲ οχυρωμα του τιχουϲ τη πολι · <sup>11</sup>και εποιηϲατε εαυτοιϲ ϋδωρʼ ανα μεϲον δυο τιχεων · εϲωτερον τηϲ κολυμβηθραϲ τηϲ αρχεαϲ · και ουκ ενεβλεψατε ειϲ τον απ αρχη ποιηϲαντα αυτην · και τον κτιϲαντα αυτην . ουκ ϊδετε <sup>12</sup>και εκαλεϲν κϲ ϲαβαωθʼ εν τη ημερα εκινη · κλαυθμον και κοπετον και ξυρηϲιν · και ζωϲιν ϲακκω <sup>13</sup>αυτοι δε εποιηϲατο ευφροϲυνην και αγαλλιαμα · ϲφαζωνταιϲ μοϲχουϲ · και θυονταιϲ προβατα ˙ ωϲτε φαγειν κδεα · και πιν οινον ˙ λεγοντεϲ · φαγωμεν και πιωμε · αυριον γαρ αποθνηϲκομεν · <sup>14</sup>κ(αι) ανακεκαλυμμενα ταυτα εϲτιν ωϲιν κυʼ ϲαβαωθʼ οτι ουκ αφεθηϲεται υμιν αυτη η αμαρτια υ εωϲ αν αποθανηται <sup>15</sup>ταδε λεγει κϲ ϲαβαωθʼ πορευου ειϲ το πανϲτοφοριον προϲ ϲομνα τον ταμιαν · και ειπον αυτω <sup>16</sup>τι ωδε ϲυ · και τι ϲοι εϲτιν ωδε · οτι ελατομηϲαϲ ϲεαυτω ωδε μνημιον · και εποιηϲαϲ και εγραψαϲ ϲεαυτω εν πετρα ϲκηνην ˙</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>9</sup>Ye have seen also the breaches of the city of David, that they are many: and ye gathered together the waters of the lower pool. <sup>10</sup>And ye have numbered the houses of Jerusalem, and the houses have ye broken down to fortify the wall. <sup>11</sup>Ye made also a ditch between the two walls for the water of the old pool: but ye have not looked unto the maker thereof, neither had respect unto him that fashioned it long ago. <sup>12</sup>And in that day did the Lord GOD of hosts call to weeping, and to mourning, and to baldness, and to girding with sackcloth: <sup>13</sup>And behold joy and gladness, slaying oxen, and killing sheep, eating flesh, and drinking wine: let us eat and drink; for to morrow we shall die. <sup>14</sup>And it was revealed in mine ears by the LORD of hosts, Surely this iniquity shall not be purged from you till ye die, saith the Lord GOD of hosts. <sup>15</sup>Thus saith the Lord GOD of hosts, Go, get thee unto this treasurer,
 even unto Shebna, which
 is over the house,
@@ -251,7 +243,9 @@ and say, <sup>16</sup>What hast thou here? and whom hast thou here, that thou ha
 as he that heweth him out a sepulchre on high,
 and that graveth an habitation for himself in a rock?</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s22-17-24"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -270,41 +264,40 @@ and that graveth an habitation for himself in a rock?</p>
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photographs (2)</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-22-Q44_1r_B107.jpg"
-                 alt="Manuscript image for §22.17-24"
+            <img src="/assets/scans/sinaiticus-folios/isa-22-Q44_1r_B107.jpg" width="1458" height="1465" style="--ar:0.9952"
+                 alt="Photograph of the source for §22.17-24, 1 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-22-Q44_1r_B107.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-24-Q44_1v_B108.jpg"
-                 alt="Manuscript image for §22.17-24"
+            <img src="/assets/scans/sinaiticus-folios/isa-24-Q44_1v_B108.jpg" width="1433" height="1465" style="--ar:0.9782"
+                 alt="Photograph of the source for §22.17-24, 2 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-24-Q44_1v_B108.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 50r (Q44_1r_B107), col. 4, lines 4-48 (22:17-23); fol. 50v (Q44_1v_B108), col. 1, lines 1-16 (22:23-24). Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>17</sup>ϊδου δη κϲ ϲαβαωθʼ εκβαλλει · και εκτριψι ανδρα · και αφελι την ϲτολην ϲου · <sup>18</sup>και τον ϲτεφανον ϲου τον ενδοξον · και ρηψει ϲε ειϲ χωραν μεγαλην και αμετρητον · και εκι αποθανη · και θηϲι το αρμα ϲου το καλον ειϲ ατιμιαν . και τον οικον του αρχοντοϲ ειϲ καταπατημα · <sup>19</sup>και αφρεθηϲη εκ τηϲ οικονομιαϲ ϲου και εκ τηϲ ϲταϲεωϲ ϲου : <sup>20</sup>και εϲτε εν τη ημερα εκινη καλεϲω τον πεδα μου ελιακιμʼ τον του χελκιου · <sup>21</sup>και ενδυϲω αυτον την ϲτολην ϲου · και τον ϲτεφανον ϲου δωϲω αυτω . και το κρατοϲ και την οικονομιαν ϲου · δωϲω ειϲ ταϲ χιραϲ αυτου · και εϲτε ωϲ πατηρ τοιϲ ενοικουϲιν εν ιλεμ · και τοιϲ ενοικουϲιν εν ϊουδα · <sup>22</sup>και δωϲω και αυτω την κλιδαν οικου δαδ επι τω ωμω αυτου και ανοιξει · και ουκ εϲτε ο αποκλινων · και κλιϲει και ουκ εϲται ο αντιλεγω <sup>23</sup>και ϲτηϲω αυτοιϲ αρχοντα εν τοπω πιϲτω · και εϲται ειϲ θρονον δοξηϲ του οικου του πατροϲ αυτου ·<sup>24</sup>και εϲτε πεποιθωϲ επ αυτο παϲ ενδοξοϲ εν τω οικω του πρϲ αυτου : και εϲτε πεποιωϲ επ αυτον παϲ ενδοξοϲ εν τω οικω του πρϲ αυτου απο μικρου εωϲ μεγαλου · κε εϲονται επικρεμαμενοι αυτω ·</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>17</sup>ϊδου δη κϲ ϲαβαωθʼ εκβαλλει · και εκτριψι ανδρα · και αφελι την ϲτολην ϲου · <sup>18</sup>και τον ϲτεφανον ϲου τον ενδοξον · και ρηψει ϲε ειϲ χωραν μεγαλην και αμετρητον · και εκι αποθανη · και θηϲι το αρμα ϲου το καλον ειϲ ατιμιαν . και τον οικον του αρχοντοϲ ειϲ καταπατημα · <sup>19</sup>και αφρεθηϲη εκ τηϲ οικονομιαϲ ϲου και εκ τηϲ ϲταϲεωϲ ϲου : <sup>20</sup>και εϲτε εν τη ημερα εκινη καλεϲω τον πεδα μου ελιακιμʼ τον του χελκιου · <sup>21</sup>και ενδυϲω αυτον την ϲτολην ϲου · και τον ϲτεφανον ϲου δωϲω αυτω . και το κρατοϲ και την οικονομιαν ϲου · δωϲω ειϲ ταϲ χιραϲ αυτου · και εϲτε ωϲ πατηρ τοιϲ ενοικουϲιν εν ιλεμ · και τοιϲ ενοικουϲιν εν ϊουδα · <sup>22</sup>και δωϲω και αυτω την κλιδαν οικου δαδ επι τω ωμω αυτου και ανοιξει · και ουκ εϲτε ο αποκλινων · και κλιϲει και ουκ εϲται ο αντιλεγω <sup>23</sup>και ϲτηϲω αυτοιϲ αρχοντα εν τοπω πιϲτω · και εϲται ειϲ θρονον δοξηϲ του οικου του πατροϲ αυτου ·<sup>24</sup>και εϲτε πεποιθωϲ επ αυτο παϲ ενδοξοϲ εν τω οικω του πρϲ αυτου : και εϲτε πεποιωϲ επ αυτον παϲ ενδοξοϲ εν τω οικω του πρϲ αυτου απο μικρου εωϲ μεγαλου · κε εϲονται επικρεμαμενοι αυτω ·</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>17</sup>Behold, the LORD will carry thee away with a mighty captivity, and will surely cover thee. <sup>18</sup>He will surely violently turn and toss thee
 like a ball into a large country: there shalt thou die, and there the chariots of thy glory
 shall be the shame of thy lord’s house. <sup>19</sup>And I will drive thee from thy station, and from thy state shall he pull thee down. <sup>20</sup>And it shall come to pass in that day, that I will call my servant Eliakim the son of Hilkiah: <sup>21</sup>And I will clothe him with thy robe, and strengthen him with thy girdle, and I will commit thy government into his hand: and he shall be a father to the inhabitants of Jerusalem, and to the house of Judah. <sup>22</sup>And the key of the house of David will I lay upon his shoulder; so he shall open, and none shall shut; and he shall shut, and none shall open. <sup>23</sup>And I will fasten him as a nail in a sure place; and he shall be for a glorious throne to his father’s house. <sup>24</sup>And they shall hang upon him all the glory of his father’s house, the offspring and the issue, all vessels of small quantity, from the vessels of cups, even to all the vessels of flagons.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s22-25"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -323,36 +316,42 @@ shall be the shame of thy lord’s house. <sup>19</sup>And I will drive thee fro
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-24-Q44_1v_B108.jpg"
-                 alt="Manuscript image for §22.25"
+            <img src="/assets/scans/sinaiticus-folios/isa-24-Q44_1v_B108.jpg" width="1433" height="1465" style="--ar:0.9782"
+                 alt="Photograph of the source for §22.25"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-24-Q44_1v_B108.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 50v (Q44_1v_B108), col. 1, lines 17-27. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>25</sup>εν τη ημερα εκινη · ταδε λεγει κϲ ϲαβαωθʼ κεινηθηϲεται ο ανοϲ ο εϲτηριγμενοϲ ε τω πιϲτω · και πεϲειται και αφερεθηϲεται η δοξα η επ αυτον · οτι κϲ ελαληϲεν</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>25</sup>εν τη ημερα εκινη · ταδε λεγει κϲ ϲαβαωθʼ κεινηθηϲεται ο ανοϲ ο εϲτηριγμενοϲ ε τω πιϲτω · και πεϲειται και αφερεθηϲεται η δοξα η επ αυτον · οτι κϲ ελαληϲεν</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>25</sup>In that day, saith the LORD of hosts, shall the nail that is fastened in the sure place be removed, and be cut down, and fall; and the burden that
 was upon it shall be cut off: for the LORD hath spoken
 it.</p>
           </div>
+          </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -368,7 +367,7 @@ it.</p>
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_isa_22,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Isaiah, Chapter 22},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-isa-22},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_isa_22,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {Isaiah, Chapter 22},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-isa-22},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -403,7 +402,7 @@ it.</p>
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -421,33 +420,38 @@ it.</p>
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

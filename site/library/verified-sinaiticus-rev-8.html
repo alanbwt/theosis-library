@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Revelation, Chapter 8",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. Revelation, Chapter 8. English translation: King James Version (1611). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "Revelation chapter 8. Manuscript page scan from Codex Sinaiticus (folio 328) hosted by the Codex Sinaiticus Project. Greek text is the verbatim Codex Sinaiticus Project transcription of this very folio (uncial letters, lunate sigma, and nomina sacra abbreviations preserved), with Tischendorf's 8th critical edition (1869) shown beneath it as a comparison reading. English translation verbatim from the King James Version (1611, public domain) via bible-api.com.",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-rev-8",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,23 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Revelation, Chapter 8</span>
-        <span class="reading-breadcrumb-pos">628 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-rev-7" rel="prev" aria-label="Previous: Revelation, Chapter 7">←</a><span>628 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-rev-9" rel="next" aria-label="Next: Revelation, Chapter 9">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Revelation, Chapter 8</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
-      <div class="compare-link-banner">Compare with the other manuscripts, verse by verse:
-        <a href="/compare/rev-8">Revelation 8 (2 manuscripts)</a>
-      </div>
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -112,15 +105,22 @@
       </nav>
       
 
+      
+      <div class="compare-link-banner"><span class="cmp-long">Compare verse by verse with the other manuscripts:</span><span class="cmp-short">Compare:</span>
+        <a href="/compare/rev-8">Revelation 8 (2 manuscripts)</a>
+      </div>
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, from the Codex Sinaiticus Project (codexsinaiticus.org). Library folio reference: 328.</li><li><strong>Original text:</strong> The Codex Sinaiticus Project's verbatim transcription of the folio shown, letter for letter as the scribe wrote it (no accents, lunate sigma ϲ, nomina sacra such as θϲ for θεός and κϲ for κύριος). Beneath it, for comparison, the reading of Tischendorf's 8th critical edition (1869). Where the two differ, the transcription is what the manuscript actually says.</li><li><strong>English translation:</strong> The King James Version (1611), retrieved verbatim from the public-domain bible-api.com endpoint.</li></ol>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -130,30 +130,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus transcription) / English (KJV) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus transcription) / English (KJV) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s8-1-5"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -172,41 +168,39 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg"
-                 alt="Manuscript image for §8.1-5"
+            <img src="/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg" width="1348" height="1465" style="--ar:0.9201"
+                 alt="Photograph of the source for §8.1-5"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 328r (Q90_4r_B683), col. 1 line 45 to col. 2 line 36. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>και οτε ηνοιξεν την ϲφραγιδα την εβδομην εγενετο ϲιγη εν τω ουνω ωϲ ειμιωριον <sup>2</sup>και ϊδον τουϲ επτα αγγελουϲ οι ενωπιον του θυ εϲτηκαϲιν και εδοθηϲα αυτοιϲ επτα ϲαλπιγγεϲ <sup>3</sup>και αλλοϲ αγγελοϲ ηλθεν και εϲταθη επι του θυϲιαϲτηριου εχων λιβανωτον χρυϲου και εδοθη αυτω θυμιαματα πολλα ϊνα δωϲει ταιϲ προϲευχαιϲ των αγιω παντων επι το θυϲιαϲτηριον το χρυϲουν ενωπιον του θρονου <sup>4</sup>και αναβη καπνοϲ των θυμιαματων ταιϲ προϲευχαιϲ των αγιων εκ χιροϲ του αγγελου ενωπιον του θυ <sup>5</sup>και ειληφεν ο αγγελοϲ το λιβανωτον και εγεμιϲεν αυτον εκ του πυροϲ του θυϲιαϲτηριου και εβαλεν ειϲ την γη και εγενοντο βροται και φωναι και αϲτραπαι και ϲειϲμοϲ</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>και οτε ηνοιξεν την ϲφραγιδα την εβδομην εγενετο ϲιγη εν τω ουνω ωϲ ειμιωριον <sup>2</sup>και ϊδον τουϲ επτα αγγελουϲ οι ενωπιον του θυ εϲτηκαϲιν και εδοθηϲα αυτοιϲ επτα ϲαλπιγγεϲ <sup>3</sup>και αλλοϲ αγγελοϲ ηλθεν και εϲταθη επι του θυϲιαϲτηριου εχων λιβανωτον χρυϲου και εδοθη αυτω θυμιαματα πολλα ϊνα δωϲει ταιϲ προϲευχαιϲ των αγιω παντων επι το θυϲιαϲτηριον το χρυϲουν ενωπιον του θρονου <sup>4</sup>και αναβη καπνοϲ των θυμιαματων ταιϲ προϲευχαιϲ των αγιων εκ χιροϲ του αγγελου ενωπιον του θυ <sup>5</sup>και ειληφεν ο αγγελοϲ το λιβανωτον και εγεμιϲεν αυτον εκ του πυροϲ του θυϲιαϲτηριου και εβαλεν ειϲ την γη και εγενοντο βροται και φωναι και αϲτραπαι και ϲειϲμοϲ</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>1</sup>Καὶ ὅταν ἤνοιξεν τὴν σφραγῖδα τὴν ἑβδόμην, ἐγένετο σιγὴ ἐν τῷ οὐρανῷ ὡς ἡμιώριον. <sup>2</sup>καὶ ἴδον τοὺς ἑπτὰ ἀγγέλους οἳ ἐνώπιον τοῦ θεοῦ ἑστήκασιν, καὶ ἐδόθησαν αὐτοῖς ἑπτὰ σάλπιγγες. <sup>3</sup>καὶ ἄλλος ἄγγελος ἦλθεν καὶ ἐστάθη ἐπὶ τοῦ θυσιαστηρίου ἔχων λιβανωτὸν χρυσοῦν, καὶ ἐδόθη αὐτῷ θυμιάματα πολλὰ ἵνα δώσει ταῖς προσευχαῖς τῶν ἁγίων πάντων ἐπὶ τὸ θυσιαστήριον τὸ χρυσοῦν τὸ ἐνώπιον τοῦ θρόνου. <sup>4</sup>καὶ ἀνέβη ὁ καπνὸς τῶν θυμιαμάτων ταῖς προσευχαῖς τῶν ἁγίων ἐκ χειρὸς τοῦ ἀγγέλου ἐνώπιον τοῦ θεοῦ. <sup>5</sup>καὶ εἴληφεν ὁ ἄγγελος τὸν λιβανωτόν, καὶ ἐγέμισεν αὐτὸν ἐκ τοῦ πυρὸς τοῦ θυσιαστηρίου καὶ ἔβαλεν εἰς τὴν γῆν· καὶ ἐγένοντο βρονταὶ καὶ φωναὶ καὶ ἀστραπαὶ καὶ σεισμός.</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>1</sup>And when he had opened the seventh seal, there was silence in heaven about the space of half an hour. <sup>2</sup>And I saw the seven angels which stood before God; and to them were given seven trumpets. <sup>3</sup>And another angel came and stood at the altar, having a golden censer; and there was given unto him much incense, that he should offer
 it
  with the prayers of all saints upon the golden altar which was before the throne. <sup>4</sup>And the smoke of the incense,
 which came with the prayers of the saints, ascended up before God out of the angel’s hand. <sup>5</sup>And the angel took the censer, and filled it with fire of the altar, and cast
 it into the earth: and there were voices, and thunderings, and lightnings, and an earthquake.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s8-6-10"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -225,37 +219,35 @@ it into the earth: and there were voices, and thunderings, and lightnings, and a
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg"
-                 alt="Manuscript image for §8.6-10"
+            <img src="/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg" width="1348" height="1465" style="--ar:0.9201"
+                 alt="Photograph of the source for §8.6-10"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 328r (Q90_4r_B683), col. 2 line 36 to col. 3 line 28. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>6</sup>και οι επτα αγγελοι εχοντεϲ ταϲ επτα ϲαλπιγγαϲ ητοιμαϲαν αυτουϲ ϊνα ϲαλπιϲωϲιν <sup>7</sup>και ο πρωτοϲ εϲαλπιϲεν και εγενετο χαλαζα και πυρ μεμιγμενον εν αιματι και εβληθη ειϲ τη γην και το τριτον τηϲ γηϲ κατεκαη και το τριτον των δενδρων κατεκαη και παϲ χορτοϲ χλωροϲ κατεκαη · <sup>8</sup>και ο δευτεροϲ εϲαλπιϲεν και ωϲ οροϲ μεγα πυρι καιομενον εβληθη ειϲ την θαλαϲϲαν και εγενηθη το τριτον τηϲ θαλαϲϲηϲ αιμα <sup>9</sup>και απεθανε το τριτο μεροϲ των κτιϲματων των εν τη θαλαϲϲη τα εχοντα ψυχην και το τριτον των πλοιων διεφθαρηϲαν · <sup>10</sup>και ο τριτοϲ αγγελοϲ εϲαλπιϲεν και επεϲεν εκ του ουνου αϲτηρ μεγαϲ καιομενοϲ ωϲ λαμπαϲ και επεϲεν επι το τριτον των ποταμων και επι ταϲ πηγαϲ των ϋδατων</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>6</sup>και οι επτα αγγελοι εχοντεϲ ταϲ επτα ϲαλπιγγαϲ ητοιμαϲαν αυτουϲ ϊνα ϲαλπιϲωϲιν <sup>7</sup>και ο πρωτοϲ εϲαλπιϲεν και εγενετο χαλαζα και πυρ μεμιγμενον εν αιματι και εβληθη ειϲ τη γην και το τριτον τηϲ γηϲ κατεκαη και το τριτον των δενδρων κατεκαη και παϲ χορτοϲ χλωροϲ κατεκαη · <sup>8</sup>και ο δευτεροϲ εϲαλπιϲεν και ωϲ οροϲ μεγα πυρι καιομενον εβληθη ειϲ την θαλαϲϲαν και εγενηθη το τριτον τηϲ θαλαϲϲηϲ αιμα <sup>9</sup>και απεθανε το τριτο μεροϲ των κτιϲματων των εν τη θαλαϲϲη τα εχοντα ψυχην και το τριτον των πλοιων διεφθαρηϲαν · <sup>10</sup>και ο τριτοϲ αγγελοϲ εϲαλπιϲεν και επεϲεν εκ του ουνου αϲτηρ μεγαϲ καιομενοϲ ωϲ λαμπαϲ και επεϲεν επι το τριτον των ποταμων και επι ταϲ πηγαϲ των ϋδατων</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>6</sup>Καὶ οἱ ἑπτὰ ἄγγελοι οἱ ἔχοντες τὰς ἑπτὰ σάλπιγγας ἡτοίμασαν αὐτοὺς ἵνα σαλπίσωσιν. <sup>7</sup>καὶ ὁ πρῶτος ἐσάλπισεν· καὶ ἐγένετο χάλαζα καὶ πῦρ μεμιγμένον ἐν αἵματι, καὶ ἐβλήθη εἰς τὴν γῆν· καὶ τὸ τρίτον τῆς γῆς κατεκάη, καὶ τὸ τρίτον τῶν δένδρων κατεκάη, καὶ πᾶς χόρτος χλωρὸς κατεκάη. <sup>8</sup>Καὶ ὁ δεύτερος ἄγγελος ἐσάλπισεν· καὶ ὡς ὄρος μέγα πυρὶ καιόμενον ἐβλήθη εἰς τὴν θάλασσαν· καὶ ἐγένετο τὸ τρίτον τῆς θαλάσσης αἷμα, <sup>9</sup>καὶ ἀπέθανεν τὸ τρίτον τῶν κτισμάτων τῶν ἐν τῇ θαλάσσῃ, τὰ ἔχοντα ψυχάς, καὶ τὸ τρίτον τῶν πλοίων διεφθάρησαν. <sup>10</sup>Καὶ ὁ τρίτος ἄγγελος ἐσάλπισεν· καὶ ἔπεσεν ἐκ τοῦ οὐρανοῦ ἀστὴρ μέγας καιόμενος ὡς λαμπάς, καὶ ἔπεσεν ἐπὶ τὸ τρίτον τῶν ποταμῶν καὶ ἐπὶ τὰς πηγὰς τῶν ὑδάτων.</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>6</sup>And the seven angels which had the seven trumpets prepared themselves to sound. <sup>7</sup>The first angel sounded, and there followed hail and fire mingled with blood, and they were cast upon the earth: and the third part of trees was burnt up, and all green grass was burnt up. <sup>8</sup>And the second angel sounded, and as it were a great mountain burning with fire was cast into the sea: and the third part of the sea became blood; <sup>9</sup>And the third part of the creatures which were in the sea, and had life, died; and the third part of the ships were destroyed. <sup>10</sup>And the third angel sounded, and there fell a great star from heaven, burning as it were a lamp, and it fell upon the third part of the rivers, and upon the fountains of waters;</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s8-11-13"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -274,39 +266,44 @@ it into the earth: and there were voices, and thunderings, and lightnings, and a
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg"
-                 alt="Manuscript image for §8.11-13"
+            <img src="/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg" width="1348" height="1465" style="--ar:0.9201"
+                 alt="Photograph of the source for §8.11-13"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-8-Q90_4r_B683.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 328r (Q90_4r_B683), col. 3 line 28 to col. 4 line 14. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>11</sup>και το ονομα του αϲτεροϲ λεγεται αψινθιον και λεγεται και εγενετο το τριτον των ϋδατων ειϲ αψινθιον και πολλοι των ανων απεθανον εκ των υδατων οτι επικρανθηϲαν <sup>12</sup>και ο τεταρτοϲ αγγελοϲ εϲαλπιϲεν και επληγη το τριτον του ηλιου και το τριτον τηϲ ϲεληνηϲ και το τριτον των αϲτερων ϊνα ϲκοτιϲθη το τριτον αυτων και η ημερα μη φανη το τριτον αυτηϲ και η νυξ ομοιωϲ <sup>13</sup>και ειδο και ηκουϲα αετου πετομενου μεϲουρανηματι λεγοντοϲ φωνη μεγαλη · ουαι ουαι · ουαι · τουϲ κατοικουνταϲ επι τηϲ γηϲ εκ των λοιπων φωνων τηϲ ϲαλπιγγοϲ των τριων αγγελων των μελλοντων ϲαλπιζειν</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>11</sup>και το ονομα του αϲτεροϲ λεγεται αψινθιον και λεγεται και εγενετο το τριτον των ϋδατων ειϲ αψινθιον και πολλοι των ανων απεθανον εκ των υδατων οτι επικρανθηϲαν <sup>12</sup>και ο τεταρτοϲ αγγελοϲ εϲαλπιϲεν και επληγη το τριτον του ηλιου και το τριτον τηϲ ϲεληνηϲ και το τριτον των αϲτερων ϊνα ϲκοτιϲθη το τριτον αυτων και η ημερα μη φανη το τριτον αυτηϲ και η νυξ ομοιωϲ <sup>13</sup>και ειδο και ηκουϲα αετου πετομενου μεϲουρανηματι λεγοντοϲ φωνη μεγαλη · ουαι ουαι · ουαι · τουϲ κατοικουνταϲ επι τηϲ γηϲ εκ των λοιπων φωνων τηϲ ϲαλπιγγοϲ των τριων αγγελων των μελλοντων ϲαλπιζειν</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>11</sup>καὶ τὸ ὄνομα τοῦ ἀστέρος λέγεται ὁ ἄψινθος. καὶ ἐγένετο τὸ τρίτον τῶν ὑδάτων εἰς ἄψινθον, καὶ πολλοὶ τῶν ἀνθρώπων ἀπέθανον ἐκ τῶν ὑδάτων, ὅτι ἐπικράνθησαν. <sup>12</sup>Καὶ ὁ τέταρτος ἄγγελος ἐσάλπισεν· καὶ ἐπλήγη τὸ τρίτον τοῦ ἡλίου καὶ τὸ τρίτον τῆς σελήνης καὶ τὸ τρίτον τῶν ἀστέρων, ἵνα σκοτισθῇ τὸ τρίτον αὐτῶν καὶ ἡ ἡμέρα μὴ φάνῃ τὸ τρίτον αὐτῆς, καὶ ἡ νὺξ ὁμοίως. <sup>13</sup>καὶ ἴδον, καὶ ἤκουσα ἑνὸς ἀετοῦ πετομένου ἐν μεσουρανήματι λέγοντος φωνῇ μεγάλῃ, οὐαὶ οὐαὶ οὐαὶ τοὺς κατοικοῦντας ἐπὶ τῆς γῆς ἐκ τῶν λοιπῶν φωνῶν τῆς σάλπιγγος τῶν τριῶν ἀγγέλων τῶν μελλόντων σαλπίζειν.</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>11</sup>And the name of the star is called Wormwood: and the third part of the waters became wormwood; and many men died of the waters, because they were made bitter. <sup>12</sup>And the fourth angel sounded, and the third part of the sun was smitten, and the third part of the moon, and the third part of the stars; so as the third part of them was darkened, and the day shone not for a third part of it, and the night likewise. <sup>13</sup>And I beheld, and heard an angel flying through the midst of heaven, saying with a loud voice, Woe, woe, woe, to the inhabiters of the earth by reason of the other voices of the trumpet of the three angels, which are yet to sound!</p>
+          </div>
           </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -322,7 +319,7 @@ it into the earth: and there were voices, and thunderings, and lightnings, and a
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_rev_8,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Revelation, Chapter 8},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-rev-8},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_rev_8,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {Revelation, Chapter 8},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-rev-8},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -357,7 +354,7 @@ it into the earth: and there were voices, and thunderings, and lightnings, and a
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -375,33 +372,38 @@ it into the earth: and there were voices, and thunderings, and lightnings, and a
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

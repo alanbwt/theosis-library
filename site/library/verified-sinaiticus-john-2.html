@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "John, Chapter 2",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. John, Chapter 2. English translation: King James Version (1611). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "John chapter 2. Manuscript page scan from Codex Sinaiticus (folio 247) hosted by the Codex Sinaiticus Project. Greek text is the verbatim Codex Sinaiticus Project transcription of this very folio (uncial letters, lunate sigma, and nomina sacra abbreviations preserved), with Tischendorf's 8th critical edition (1869) shown beneath it as a comparison reading. English translation verbatim from the King James Version (1611, public domain) via bible-api.com.",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-john-2",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,23 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">John, Chapter 2</span>
-        <span class="reading-breadcrumb-pos">452 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-john-1" rel="prev" aria-label="Previous: John, Chapter 1">←</a><span>452 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-john-3" rel="next" aria-label="Next: John, Chapter 3">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>John, Chapter 2</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
-      <div class="compare-link-banner">Compare with the other manuscripts, verse by verse:
-        <a href="/compare/john-2">John 2 (6 manuscripts)</a>
-      </div>
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -112,15 +105,22 @@
       </nav>
       
 
+      
+      <div class="compare-link-banner"><span class="cmp-long">Compare verse by verse with the other manuscripts:</span><span class="cmp-short">Compare:</span>
+        <a href="/compare/john-2">John 2 (6 manuscripts)</a>
+      </div>
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, from the Codex Sinaiticus Project (codexsinaiticus.org). Library folio reference: 247.</li><li><strong>Original text:</strong> The Codex Sinaiticus Project's verbatim transcription of the folio shown, letter for letter as the scribe wrote it (no accents, lunate sigma ϲ, nomina sacra such as θϲ for θεός and κϲ for κύριος). Beneath it, for comparison, the reading of Tischendorf's 8th critical edition (1869). Where the two differ, the transcription is what the manuscript actually says.</li><li><strong>English translation:</strong> The King James Version (1611), retrieved verbatim from the public-domain bible-api.com endpoint.</li></ol>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -130,30 +130,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus transcription) / English (KJV) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus transcription) / English (KJV) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s2-1-8"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -172,34 +168,30 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/john-2-Q80_1v_B522.jpg"
-                 alt="Manuscript image for §2.1-8"
+            <img src="/assets/scans/sinaiticus-folios/john-2-Q80_1v_B522.jpg" width="1458" height="1465" style="--ar:0.9952"
+                 alt="Photograph of the source for §2.1-8"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/john-2-Q80_1v_B522.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 247v (Q80_1v_B522), col. 2 line 44 to col. 3 line 33. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>και τη ημερα τη τριτη · γαμοϲ εγενετο εν κανα τηϲ γαλιλαιαϲ · και ηνʼ η μητηρ του ιυ εκει · <sup>2</sup>εκληθη δε και ο ιϲ και οι μαθηται αυτου ειϲ τον γαμον · <sup>3</sup>και ϋϲτερηϲαντοϲ οινου ελεϲθη ο οινοϲ του γαμου ειτα λεγει η μητηρ του ιυ προϲ αυτον οινοϲ ουκ εϲτιν <sup>4</sup>λεγει αυτη ο ιϲ · τι εμοι και ϲοι γυναι · ουπω ηκει η ωρα μου <sup>5</sup>λεγει η μητηρʼ αυτου τοιϲ διακονοιϲ · οτι ο αν λεγη ϋμι ποιηϲατε ˙ <sup>6</sup>ηϲαν δε εκει · λιθιναι ϋδριαι εξʼ κατα τον καθαριϲμον των ϊουδαιων χωρουϲαι ανα μετρηταϲ δυο · η τρειϲ · <sup>7</sup>και λεγει αυτοιϲ ο ιϲ · γεμιϲατε ταϲ ϋδριαϲ ϋδατοϲ · και εγεμιϲαν αυταϲ εωϲ ανω · <sup>8</sup>και λεγει αυτοιϲ αντληϲατε νυν · και φερετε τω αρχιτρικλινω · οι δε ηνεγκαν</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>και τη ημερα τη τριτη · γαμοϲ εγενετο εν κανα τηϲ γαλιλαιαϲ · και ηνʼ η μητηρ του ιυ εκει · <sup>2</sup>εκληθη δε και ο ιϲ και οι μαθηται αυτου ειϲ τον γαμον · <sup>3</sup>και ϋϲτερηϲαντοϲ οινου ελεϲθη ο οινοϲ του γαμου ειτα λεγει η μητηρ του ιυ προϲ αυτον οινοϲ ουκ εϲτιν <sup>4</sup>λεγει αυτη ο ιϲ · τι εμοι και ϲοι γυναι · ουπω ηκει η ωρα μου <sup>5</sup>λεγει η μητηρʼ αυτου τοιϲ διακονοιϲ · οτι ο αν λεγη ϋμι ποιηϲατε ˙ <sup>6</sup>ηϲαν δε εκει · λιθιναι ϋδριαι εξʼ κατα τον καθαριϲμον των ϊουδαιων χωρουϲαι ανα μετρηταϲ δυο · η τρειϲ · <sup>7</sup>και λεγει αυτοιϲ ο ιϲ · γεμιϲατε ταϲ ϋδριαϲ ϋδατοϲ · και εγεμιϲαν αυταϲ εωϲ ανω · <sup>8</sup>και λεγει αυτοιϲ αντληϲατε νυν · και φερετε τω αρχιτρικλινω · οι δε ηνεγκαν</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>1</sup>Καὶ τῇ ἡμέρᾳ τῇ τρίτῃ γάμος ἐγένετο ἐν Κανὰ τῆς Γαλιλαίας, καὶ ἦν ἡ μήτηρ τοῦ Ἰησοῦ ἐκεῖ· <sup>2</sup>ἐκλήθη δὲ καὶ ὁ Ἰησοῦς καὶ οἱ μαθηταὶ αὐτοῦ εἰς τὸν γάμον. <sup>3</sup>καὶ οἶνον οὐκ εἶχον, ὅτι συνετελέσθη ὁ οἶνος τοῦ γάμου. εἶτα λέγει ἡ μήτηρ τοῦ Ἰησοῦ πρὸς αὐτόν· οἶνος οὐκ ἔστιν. <sup>4</sup>λέγει αὐτῇ ὁ Ἰησοῦς· τί ἐμοὶ καὶ σοί, γύναι; οὔπω ἥκει ἡ ὥρα μου. <sup>5</sup>λέγει ἡ μήτηρ αὐτοῦ τοῖς διακόνοις· ὅ τι ἂν λέγῃ ὑμῖν, ποιήσατε. <sup>6</sup>ἦσαν δὲ ἐκεῖ λίθιναι ὑδρίαι ἓξ κατὰ τὸν καθαρισμὸν τῶν Ἰουδαίων κείμεναι, χωροῦσαι ἀνὰ μετρητὰς δύο ἢ τρεῖς. <sup>7</sup>λέγει αὐτοῖς ὁ Ἰησοῦς· γεμίσατε τὰς ὑδρίας ὕδατος. καὶ ἐγέμισαν αὐτὰς ἕως ἄνω. <sup>8</sup>καὶ λέγει αὐτοῖς· ἀντλήσατε νῦν καὶ φέρετε τῷ ἀρχιτρικλίνῳ. οἱ δὲ ἤνεγκαν.</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>1</sup>And the third day there was a marriage in Cana of Galilee; and the mother of Jesus was there: <sup>2</sup>And both Jesus was called, and his disciples, to the marriage. <sup>3</sup>And when they wanted wine, the mother of Jesus saith unto him, They have no wine. <sup>4</sup>Jesus saith unto her,
 Woman, what have I to do with thee? mine hour is not yet come. <sup>5</sup>His mother saith unto the servants, Whatsoever he saith unto you, do
 it. <sup>6</sup>And there were set there six waterpots of stone, after the manner of the purifying of the Jews, containing two or three firkins apiece. <sup>7</sup>Jesus saith unto them,
@@ -207,7 +199,9 @@ Fill the waterpots with water. And they filled them up to the brim. <sup>8</sup>
 Draw out now, and bear unto the governor of the feast. And they bare
 it.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s2-9-16"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -226,39 +220,37 @@ it.</p>
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/john-2-Q80_1v_B522.jpg"
-                 alt="Manuscript image for §2.9-16"
+            <img src="/assets/scans/sinaiticus-folios/john-2-Q80_1v_B522.jpg" width="1458" height="1465" style="--ar:0.9952"
+                 alt="Photograph of the source for §2.9-16"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/john-2-Q80_1v_B522.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 247v (Q80_1v_B522), col. 3 line 33 to col. 4 line 46. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>9</sup>ωϲ δε εγευϲατο ο αρχιτλικινοϲ το υδωρ οινον γεγενημενον · και ουκ ηδει ποθεν εϲτιν · οι δε διακονοι ηδειϲαν · οι ηντληκοτεϲ το ϋδωρ · φωνει τον νυμφιον ο αρχιτρικλινοϲ <sup>10</sup>και λεγει · παϲ ανθρωποϲ πρωτον τον καλον οινον τιθηϲιν · και οταν μεθυϲθωϲι τον ελαϲϲω · ϲυ δε τετηρηκαϲ τον καλον οινον εωϲ αρτι · <sup>11</sup>ταυτην εποιηϲεν την αρχην των ϲημιων ο ιϲ εν κανα τηϲ γαλιλαιαϲ πρωτην και εφανερωϲεν τη δοξαν και επιϲτευϲαν οι μαθηται αυτου ειϲ αυτον <sup>12</sup>μετα τουτο κατεβη ειϲ καφαρναουμ αυτοϲ · και η μητηρ αυτου · και οι αδελφοι αυτου · και εκει εμιναν · ου πολλαϲ ημεραϲ : <sup>13</sup>εγγυϲ δε ην το παϲχα των ιουδαιων και ανεβη ϊϲ ϊεροϲολυμα ο ιϲ <sup>14</sup>και ευρε εν τω ϊερω τουϲ πωλουνταϲ και τα προβατα και βοαϲ · και περιϲτεραϲ · και τουϲ κερματιϲταϲ καθημενουϲ <sup>15</sup>εποιηϲεν φραγελλιον εκ ϲχοινιων και πανταϲ εξεβαλεν εκ του ϊερου τα προβατα και τουϲ βοαϲ · και τω κολλυβιϲτων εξεχεεν το κερμα · και ταϲ τραπεζαϲ κατεϲτρεψεν · <sup>16</sup>και τοιϲ ταϲ περιϲτεραϲ πωλουϲιν ειπεν · αρατε ταυτα εντευθεν · μη ποιειται τον οικον του πατροϲ μου οικον εμποριου ·</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>9</sup>ωϲ δε εγευϲατο ο αρχιτλικινοϲ το υδωρ οινον γεγενημενον · και ουκ ηδει ποθεν εϲτιν · οι δε διακονοι ηδειϲαν · οι ηντληκοτεϲ το ϋδωρ · φωνει τον νυμφιον ο αρχιτρικλινοϲ <sup>10</sup>και λεγει · παϲ ανθρωποϲ πρωτον τον καλον οινον τιθηϲιν · και οταν μεθυϲθωϲι τον ελαϲϲω · ϲυ δε τετηρηκαϲ τον καλον οινον εωϲ αρτι · <sup>11</sup>ταυτην εποιηϲεν την αρχην των ϲημιων ο ιϲ εν κανα τηϲ γαλιλαιαϲ πρωτην και εφανερωϲεν τη δοξαν και επιϲτευϲαν οι μαθηται αυτου ειϲ αυτον <sup>12</sup>μετα τουτο κατεβη ειϲ καφαρναουμ αυτοϲ · και η μητηρ αυτου · και οι αδελφοι αυτου · και εκει εμιναν · ου πολλαϲ ημεραϲ : <sup>13</sup>εγγυϲ δε ην το παϲχα των ιουδαιων και ανεβη ϊϲ ϊεροϲολυμα ο ιϲ <sup>14</sup>και ευρε εν τω ϊερω τουϲ πωλουνταϲ και τα προβατα και βοαϲ · και περιϲτεραϲ · και τουϲ κερματιϲταϲ καθημενουϲ <sup>15</sup>εποιηϲεν φραγελλιον εκ ϲχοινιων και πανταϲ εξεβαλεν εκ του ϊερου τα προβατα και τουϲ βοαϲ · και τω κολλυβιϲτων εξεχεεν το κερμα · και ταϲ τραπεζαϲ κατεϲτρεψεν · <sup>16</sup>και τοιϲ ταϲ περιϲτεραϲ πωλουϲιν ειπεν · αρατε ταυτα εντευθεν · μη ποιειται τον οικον του πατροϲ μου οικον εμποριου ·</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>9</sup>ὡς δὲ ἐγεύσατο ὁ ἀρχιτρίκλινος τὸ ὕδωρ οἶνον γεγενημένον, καὶ οὐκ ᾔδει πόθεν ἐστίν, οἱ δὲ διάκονοι ᾔδεισαν οἱ ἠντληκότες τὸ ὕδωρ, φωνεῖ τὸν νυμφίον ὁ ἀρχιτρίκλινος <sup>10</sup>καὶ λέγει αὐτῷ· πᾶς ἄνθρωπος πρῶτον τὸν καλὸν οἶνον τίθησιν, καὶ ὅταν μεθυσθῶσιν τὸν ἐλάσσω· σὺ τετήρηκας τὸν καλὸν οἶνον ἕως ἄρτι. <sup>11</sup>ταύτην ἐποίησεν ἀρχὴν τῶν σημείων ὁ Ἰησοῦς ἐν Κανὰ τῆς Γαλιλαίας καὶ ἐφανέρωσεν τὴν δόξαν αὐτοῦ, καὶ ἐπίστευσαν εἰς αὐτὸν οἱ μαθηταὶ αὐτοῦ. <sup>12</sup>Μετὰ τοῦτο κατέβη εἰς Καφαρναοὺμ αὐτὸς καὶ ἡ μήτηρ αὐτοῦ καὶ οἱ ἀδελφοὶ αὐτοῦ καὶ οἱ μαθηταὶ αὐτοῦ, καὶ ἐκεῖ ἔμειναν οὐ πολλὰς ἡμέρας. <sup>13</sup>Καὶ ἐγγὺς ἦν τὸ πάσχα τῶν Ἰουδαίων, καὶ ἀνέβη εἰς Ἱεροσόλυμα ὁ Ἰησοῦς. <sup>14</sup>καὶ εὗρεν ἐν τῷ ἱερῷ τοὺς πωλοῦντας βόας καὶ πρόβατα καὶ περιστερὰς καὶ τοὺς κερματιστὰς καθημένους, <sup>15</sup>καὶ ποιήσας φραγέλλιον ἐκ σχοινίων πάντας ἐξέβαλεν ἐκ τοῦ ἱεροῦ, τά τε πρόβατα καὶ τοὺς βόας, καὶ τῶν κολλυβιστῶν ἐξέχεεν τὸ κέρμα καὶ τὰς τραπέζας ἀνέστρεψεν, <sup>16</sup>καὶ τοῖς τὰς περιστερὰς πωλοῦσιν εἶπεν· ἄρατε ταῦτα ἐντεῦθεν, μὴ ποιεῖτε τὸν οἶκον τοῦ πατρός μου οἶκον ἐμπορίου.</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>9</sup>When the ruler of the feast had tasted the water that was made wine, and knew not whence it was: (but the servants which drew the water knew;) the governor of the feast called the bridegroom, <sup>10</sup>And saith unto him, Every man at the beginning doth set forth good wine; and when men have well drunk, then that which is worse:
 but thou hast kept the good wine until now. <sup>11</sup>This beginning of miracles did Jesus in Cana of Galilee, and manifested forth his glory; and his disciples believed on him. <sup>12</sup>After this he went down to Capernaum, he, and his mother, and his brethren, and his disciples: and they continued there not many days. <sup>13</sup>And the Jews’ passover was at hand, and Jesus went up to Jerusalem, <sup>14</sup>And found in the temple those that sold oxen and sheep and doves, and the changers of money sitting: <sup>15</sup>And when he had made a scourge of small cords, he drove them all out of the temple, and the sheep, and the oxen; and poured out the changers’ money, and overthrew the tables; <sup>16</sup>And said unto them that sold doves,
 Take these things hence; make not my Father’s house an house of merchandise.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s2-17-24"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -277,48 +269,46 @@ Take these things hence; make not my Father’s house an house of merchandise.</
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photographs (2)</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/john-2-Q80_1v_B522.jpg"
-                 alt="Manuscript image for §2.17-24"
+            <img src="/assets/scans/sinaiticus-folios/john-2-Q80_1v_B522.jpg" width="1458" height="1465" style="--ar:0.9952"
+                 alt="Photograph of the source for §2.17-24, 1 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/john-2-Q80_1v_B522.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
-            <img src="/assets/scans/sinaiticus-folios/john-3-Q80_2r_B523.jpg"
-                 alt="Manuscript image for §2.17-24"
+            <img src="/assets/scans/sinaiticus-folios/john-3-Q80_2r_B523.jpg" width="1409" height="1465" style="--ar:0.9618"
+                 alt="Photograph of the source for §2.17-24, 2 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/john-3-Q80_2r_B523.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 247v (Q80_1v_B522), col. 4, lines 47-48 (2:17); fol. 248r (Q80_2r_B523), col. 1, lines 1-43 (2:17-24). Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>17</sup>εμνηϲθηϲαν οι μαθηται αυτου ο τι γεγραμμενον εϲτιν · ο ζηλοϲ του οικου ϲου καταφαγεται με ·<sup>18</sup>απεκριθηϲαν ου οι ϊουδαιοι και ειπον αυτω · τι ϲημιον δικνυειϲ ημι · οτι ταυτα ποιειϲ : <sup>19</sup>απεκριθη ο ιϲ και ειπεν αυτοιϲ λυϲατε τον ναον τουτον και εν τριϲιν ημεραιϲ εγερω αυτον · <sup>20</sup>ειπον ουν οι ιουδαιοι τεϲϲερακοντα και εξʼ ετεϲι · οικοδομηθη ο ναοϲ ουτοϲ · και ϲυ τριϲιν ημεραιϲ εγερειϲ αυτον · <sup>21</sup>εκεινοϲ δε ελεγεν περι του ναου του ϲωματοϲ · <sup>22</sup>οτε ουν ηγερθη εκ νεκρων · εμνηϲθηϲαν οι μαθηται αυτου οτι τουτο ελεγεν · και επιϲτευϲαν τη γραφη · και τω λογω ον ειπεν ο ιϲ · <sup>23</sup>ωϲ δε ην εν τοιϲ ϊεροϲολυμοιϲ · εν τω παϲχα εν τη εορτη · πολλοι επιϲτευϲαν ειϲ το ονομα αυτου · θεωρουντεϲ αυτου τα ϲημια · α εποιει · <sup>24</sup>αυτοϲ δε ο ϊϲ ουκ επιϲτευεν αυτον αυτοιϲ · δια το γιγνωϲκιν πανταϲ ·</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>17</sup>εμνηϲθηϲαν οι μαθηται αυτου ο τι γεγραμμενον εϲτιν · ο ζηλοϲ του οικου ϲου καταφαγεται με ·<sup>18</sup>απεκριθηϲαν ου οι ϊουδαιοι και ειπον αυτω · τι ϲημιον δικνυειϲ ημι · οτι ταυτα ποιειϲ : <sup>19</sup>απεκριθη ο ιϲ και ειπεν αυτοιϲ λυϲατε τον ναον τουτον και εν τριϲιν ημεραιϲ εγερω αυτον · <sup>20</sup>ειπον ουν οι ιουδαιοι τεϲϲερακοντα και εξʼ ετεϲι · οικοδομηθη ο ναοϲ ουτοϲ · και ϲυ τριϲιν ημεραιϲ εγερειϲ αυτον · <sup>21</sup>εκεινοϲ δε ελεγεν περι του ναου του ϲωματοϲ · <sup>22</sup>οτε ουν ηγερθη εκ νεκρων · εμνηϲθηϲαν οι μαθηται αυτου οτι τουτο ελεγεν · και επιϲτευϲαν τη γραφη · και τω λογω ον ειπεν ο ιϲ · <sup>23</sup>ωϲ δε ην εν τοιϲ ϊεροϲολυμοιϲ · εν τω παϲχα εν τη εορτη · πολλοι επιϲτευϲαν ειϲ το ονομα αυτου · θεωρουντεϲ αυτου τα ϲημια · α εποιει · <sup>24</sup>αυτοϲ δε ο ϊϲ ουκ επιϲτευεν αυτον αυτοιϲ · δια το γιγνωϲκιν πανταϲ ·</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>17</sup>ἐμνήσθησαν οἱ μαθηταὶ αὐτοῦ ὅτι γεγραμμένον ἐστίν· ὁ ζῆλος τοῦ οἴκου σου καταφάγεταί με. <sup>18</sup>ἀπεκρίθησαν οὖν οἱ Ἰουδαῖοι καὶ εἶπαν αὐτῷ· τί σημεῖον δεικνύεις ἡμῖν, ὅτι ταῦτα ποιεῖς; <sup>19</sup>ἀπεκρίθη Ἰησοῦς καὶ εἶπεν αὐτοῖς· λύσατε τὸν ναὸν τοῦτον, καὶ ἐν τρισὶν ἡμέραις ἐγερῶ αὐτόν. <sup>20</sup>εἶπαν οὖν οἱ Ἰουδαῖοι· τεσσεράκοντα καὶ ἓξ ἔτεσιν οἰκοδομήθη ὁ ναὸς οὗτος, καὶ σὺ ἐν τρισὶν ἡμέραις ἐγερεῖς αὐτόν; <sup>21</sup>ἐκεῖνος δὲ ἔλεγεν περὶ τοῦ ναοῦ τοῦ σώματος αὐτοῦ. <sup>22</sup>ὅτε οὖν ἠγέρθη ἐκ νεκρῶν, ἐμνήσθησαν οἱ μαθηταὶ αὐτοῦ ὅτι τοῦτο ἔλεγεν, καὶ ἐπίστευσαν τῇ γραφῇ καὶ τῷ λόγῳ ὃν εἶπεν ὁ Ἰησοῦς. <sup>23</sup>Ὡς δὲ ἦν ἐν τοῖς Ἱεροσολύμοις ἐν τῷ πάσχα ἐν τῇ ἑορτῇ, πολλοὶ ἐπίστευσαν εἰς τὸ ὄνομα αὐτοῦ, θεωροῦντες αὐτοῦ τὰ σημεῖα ἃ ἐποίει· <sup>24</sup>αὐτὸς δὲ Ἰησοῦς οὐκ ἐπίστευεν αὐτὸν αὐτοῖς διὰ τὸ αὐτὸν γινώσκειν πάντας,</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>17</sup>And his disciples remembered that it was written, The zeal of thine house hath eaten me up. <sup>18</sup>Then answered the Jews and said unto him, What sign shewest thou unto us, seeing that thou doest these things? <sup>19</sup>Jesus answered and said unto them,
 Destroy this temple, and in three days I will raise it up. <sup>20</sup>Then said the Jews, Forty and six years was this temple in building, and wilt thou rear it up in three days? <sup>21</sup>But he spake of the temple of his body. <sup>22</sup>When therefore he was risen from the dead, his disciples remembered that he had said this unto them; and they believed the scripture, and the word which Jesus had said. <sup>23</sup>Now when he was in Jerusalem at the passover, in the feast
 day,
  many believed in his name, when they saw the miracles which he did. <sup>24</sup>But Jesus did not commit himself unto them, because he knew all
 men,</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s2-25"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -337,39 +327,44 @@ men,</p>
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/john-3-Q80_2r_B523.jpg"
-                 alt="Manuscript image for §2.25"
+            <img src="/assets/scans/sinaiticus-folios/john-3-Q80_2r_B523.jpg" width="1409" height="1465" style="--ar:0.9618"
+                 alt="Photograph of the source for §2.25"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/john-3-Q80_2r_B523.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 248r (Q80_2r_B523), col. 1 line 43 to col. 2 line 2. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>25</sup>και οτι χριαν ουκ ειχε · ϊνα τιϲ μαρτυρηϲη περι του ανθρωπου · αυτοϲ γαρ εγινωϲκεν τι ην εν τι ην εν τω ανθρω πω ·</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>25</sup>και οτι χριαν ουκ ειχε · ϊνα τιϲ μαρτυρηϲη περι του ανθρωπου · αυτοϲ γαρ εγινωϲκεν τι ην εν τι ην εν τω ανθρω πω ·</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>25</sup>καὶ ὅτι οὐ χρείαν εἶχεν ἵνα τις μαρτυρήσῃ περὶ τοῦ ἀνθρώπου· αὐτὸς γὰρ ἐγίνωσκεν τί ἦν ἐν τῷ ἀνθρώπῳ.</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>25</sup>And needed not that any should testify of man: for he knew what was in man.</p>
+          </div>
           </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -385,7 +380,7 @@ men,</p>
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_john_2,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {John, Chapter 2},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-john-2},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_john_2,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {John, Chapter 2},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-john-2},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -420,7 +415,7 @@ men,</p>
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -438,33 +433,38 @@ men,</p>
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

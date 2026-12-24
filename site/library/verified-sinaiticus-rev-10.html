@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Revelation, Chapter 10",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. Revelation, Chapter 10. English translation: King James Version (1611). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "Revelation chapter 10. Manuscript page scan from Codex Sinaiticus (folio 328) hosted by the Codex Sinaiticus Project. Greek text is the verbatim Codex Sinaiticus Project transcription of this very folio (uncial letters, lunate sigma, and nomina sacra abbreviations preserved), with Tischendorf's 8th critical edition (1869) shown beneath it as a comparison reading. English translation verbatim from the King James Version (1611, public domain) via bible-api.com.",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-rev-10",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,23 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Revelation, Chapter 10</span>
-        <span class="reading-breadcrumb-pos">630 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-rev-9" rel="prev" aria-label="Previous: Revelation, Chapter 9">←</a><span>630 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-rev-11" rel="next" aria-label="Next: Revelation, Chapter 11">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Revelation, Chapter 10</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
-      <div class="compare-link-banner">Compare with the other manuscripts, verse by verse:
-        <a href="/compare/rev-10">Revelation 10 (2 manuscripts)</a>
-      </div>
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -112,15 +105,22 @@
       </nav>
       
 
+      
+      <div class="compare-link-banner"><span class="cmp-long">Compare verse by verse with the other manuscripts:</span><span class="cmp-short">Compare:</span>
+        <a href="/compare/rev-10">Revelation 10 (2 manuscripts)</a>
+      </div>
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, from the Codex Sinaiticus Project (codexsinaiticus.org). Library folio reference: 328.</li><li><strong>Original text:</strong> The Codex Sinaiticus Project's verbatim transcription of the folio shown, letter for letter as the scribe wrote it (no accents, lunate sigma ϲ, nomina sacra such as θϲ for θεός and κϲ for κύριος). Beneath it, for comparison, the reading of Tischendorf's 8th critical edition (1869). Where the two differ, the transcription is what the manuscript actually says.</li><li><strong>English translation:</strong> The King James Version (1611), retrieved verbatim from the public-domain bible-api.com endpoint.</li></ol>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -130,30 +130,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus transcription) / English (KJV) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus transcription) / English (KJV) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s10-1-5"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -172,34 +168,30 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-10-Q90_4v_B684.jpg"
-                 alt="Manuscript image for §10.1-5"
+            <img src="/assets/scans/sinaiticus-folios/rev-10-Q90_4v_B684.jpg" width="1401" height="1465" style="--ar:0.9563"
+                 alt="Photograph of the source for §10.1-5"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-10-Q90_4v_B684.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 328v (Q90_4v_B684), col. 3 line 38 to col. 4 line 31. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>και ειδον αλλον αγγελο ϊϲχυρον καταβαινοντα εκ του ουνου περιβεβλημενο νεφελην και η θριξ επι τηϲ κεφαληϲ αυτου και το προϲωπον αυτου ωϲ ο ηλιοϲ και οι ποδεϲ αυτου ωϲ ϲτυλοι πυροϲ <sup>2</sup>και εχων εν τη χειρι αυτου βιβλαριδιον ηνεωγμενον και εθηκε τον ποδα αυτου το δεξιον επι τηϲ θαλαϲϲηϲ τον δε ευωνυμον επι τηϲ γηϲ <sup>3</sup>και εκραξεν φωνη μεγαλη ωϲπερ λεων μυκατε και οτε εκραξεν ωϲ ελαληϲαν επτα φωναι ταιϲ εαυτων φωναιϲ <sup>4</sup>και οϲα ελαληϲαν αι επτα βρονται εμελλον γραφει και ηκουϲα φωνη εκ του ουνου λεγουϲαν ϲφραγιϲον οϲα ελαληϲαν αι επτα βρονται και μη αυτα γραψηϲ <sup>5</sup>και ο αγγελοϲ ον ειδον εϲτωτα επι τηϲ θαλαϲϲηϲ και επι τηϲ γηϲ ηρεν την χειρα αυτου την δεξιαν ειϲ τον ουρανον</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>και ειδον αλλον αγγελο ϊϲχυρον καταβαινοντα εκ του ουνου περιβεβλημενο νεφελην και η θριξ επι τηϲ κεφαληϲ αυτου και το προϲωπον αυτου ωϲ ο ηλιοϲ και οι ποδεϲ αυτου ωϲ ϲτυλοι πυροϲ <sup>2</sup>και εχων εν τη χειρι αυτου βιβλαριδιον ηνεωγμενον και εθηκε τον ποδα αυτου το δεξιον επι τηϲ θαλαϲϲηϲ τον δε ευωνυμον επι τηϲ γηϲ <sup>3</sup>και εκραξεν φωνη μεγαλη ωϲπερ λεων μυκατε και οτε εκραξεν ωϲ ελαληϲαν επτα φωναι ταιϲ εαυτων φωναιϲ <sup>4</sup>και οϲα ελαληϲαν αι επτα βρονται εμελλον γραφει και ηκουϲα φωνη εκ του ουνου λεγουϲαν ϲφραγιϲον οϲα ελαληϲαν αι επτα βρονται και μη αυτα γραψηϲ <sup>5</sup>και ο αγγελοϲ ον ειδον εϲτωτα επι τηϲ θαλαϲϲηϲ και επι τηϲ γηϲ ηρεν την χειρα αυτου την δεξιαν ειϲ τον ουρανον</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>1</sup>Καὶ εἶδον ἄλλον ἄγγελον ἰσχυρὸν καταβαίνοντα ἐκ τοῦ οὐρανοῦ, περιβεβλημένον νεφέλην, καὶ ἡ ἶρις ἐπὶ τὴν κεφαλὴν αὐτοῦ, καὶ τὸ πρόσωπον αὐτοῦ ὡς ὁ ἥλιος, καὶ οἱ πόδες αὐτοῦ ὡς στῦλοι πυρός, <sup>2</sup>καὶ ἔχων ἐν τῇ χειρὶ αὐτοῦ βιβλαρίδιον ἠνεῳγμένον. καὶ ἔθηκεν τὸν πόδα αὐτοῦ τὸν δεξιὸν ἐπὶ τῆς θαλάσσης, τὸν δὲ εὐώνυμον ἐπὶ τῆς γῆς, <sup>3</sup>καὶ ἔκραξεν φωνῇ μεγάλῃ ὥσπερ λέων μυκᾶται. καὶ ὅτε ἔκραξεν, ἐλάλησαν αἱ ἑπτὰ βρονταὶ τὰς ἑαυτῶν φωνάς. <sup>4</sup>καὶ ὅτε ἐλάλησαν αἱ ἑπτὰ βρονταί, ἔμελλον γράφειν· καὶ ἤκουσα φωνὴν ἐκ τοῦ οὐρανοῦ λέγουσαν, σφράγισον ἃ ἐλάλησαν αἱ ἑπτὰ βρονταί, καὶ μὴ αὐτὰ γράψῃς. <sup>5</sup>καὶ ὁ ἄγγελος ὃν εἶδον ἑστῶτα ἐπὶ τῆς θαλάσσης καὶ ἐπὶ τῆς γῆς ἦρεν τὴν χεῖρα αὐτοῦ τὴν δεξιὰν εἰς τὸν οὐρανὸν</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>1</sup>And I saw another mighty angel come down from heaven, clothed with a cloud: and a rainbow
 was upon his head, and his face
 was
@@ -208,7 +200,9 @@ his left
 foot on the earth, <sup>3</sup>And cried with a loud voice, as
 when a lion roareth: and when he had cried, seven thunders uttered their voices. <sup>4</sup>And when the seven thunders had uttered their voices, I was about to write: and I heard a voice from heaven saying unto me, Seal up those things which the seven thunders uttered, and write them not. <sup>5</sup>And the angel which I saw stand upon the sea and upon the earth lifted up his hand to heaven,</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s10-6-10"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -227,46 +221,44 @@ when a lion roareth: and when he had cried, seven thunders uttered their voices.
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photographs (2)</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-10-Q90_4v_B684.jpg"
-                 alt="Manuscript image for §10.6-10"
+            <img src="/assets/scans/sinaiticus-folios/rev-10-Q90_4v_B684.jpg" width="1401" height="1465" style="--ar:0.9563"
+                 alt="Photograph of the source for §10.6-10, 1 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-10-Q90_4v_B684.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-11-Q90_5r_B685.jpg"
-                 alt="Manuscript image for §10.6-10"
+            <img src="/assets/scans/sinaiticus-folios/rev-11-Q90_5r_B685.jpg" width="1348" height="1465" style="--ar:0.9201"
+                 alt="Photograph of the source for §10.6-10, 2 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-11-Q90_5r_B685.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 328v (Q90_4v_B684), col. 4, lines 31-48 (10:6-8); fol. 329r (Q90_5r_B685), col. 1, lines 1-27 (10:8-10). Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>6</sup>και ωμοϲε τω ζωντι ειϲ τουϲ αιωναϲ των αιωνω οϲ εκτιϲεν τον ουνον και τα εν αυτω και την γην και τα εν αυτη οτι χρονοϲ ουκετι εϲτιν <sup>7</sup>αλλ εν ταιϲ ημεραιϲ τηϲ φωνηϲ του αγγελου του εβδομου οταν μελλη ϲαλπιζειν και ετελεϲθη το μυϲτηριον του θυ ωϲ ευηγγελιϲεν τουϲ εαυτου δουλουϲ και τουϲ προφηταϲ <sup>8</sup>και η φωνη ην ηκουϲα εκ του ουνου παλι λαλουϲαν μετ εμου και λεγουϲαν υπαγε λαβε το βιβλαριδιον το ηνεωγμενον εν τη χειρι του αγγελου του εϲτωτοϲ επι τηϲ γηϲ<sup>9</sup>και απηλθον προϲ το αγγελον λεγων αυτω δουναι μοι το βιβλιον και λεγει μοι λαβε αυτο και καταφαγε και πικρανι ϲου την κοιλιαν αλλα εν τω ϲτοματι ϲου εϲται γλυκυ ωϲ μελι <sup>10</sup>και ελαβον το βιβλιον εκ τηϲ χειροϲ του αγγελου και κατεφαγον αυτο και ην εν τω ϲτοματι μου ωϲ μελει γλυκυ και οτε εφαγον αυτο εγεμιϲθη η κοιλια μου</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>6</sup>και ωμοϲε τω ζωντι ειϲ τουϲ αιωναϲ των αιωνω οϲ εκτιϲεν τον ουνον και τα εν αυτω και την γην και τα εν αυτη οτι χρονοϲ ουκετι εϲτιν <sup>7</sup>αλλ εν ταιϲ ημεραιϲ τηϲ φωνηϲ του αγγελου του εβδομου οταν μελλη ϲαλπιζειν και ετελεϲθη το μυϲτηριον του θυ ωϲ ευηγγελιϲεν τουϲ εαυτου δουλουϲ και τουϲ προφηταϲ <sup>8</sup>και η φωνη ην ηκουϲα εκ του ουνου παλι λαλουϲαν μετ εμου και λεγουϲαν υπαγε λαβε το βιβλαριδιον το ηνεωγμενον εν τη χειρι του αγγελου του εϲτωτοϲ επι τηϲ γηϲ<sup>9</sup>και απηλθον προϲ το αγγελον λεγων αυτω δουναι μοι το βιβλιον και λεγει μοι λαβε αυτο και καταφαγε και πικρανι ϲου την κοιλιαν αλλα εν τω ϲτοματι ϲου εϲται γλυκυ ωϲ μελι <sup>10</sup>και ελαβον το βιβλιον εκ τηϲ χειροϲ του αγγελου και κατεφαγον αυτο και ην εν τω ϲτοματι μου ωϲ μελει γλυκυ και οτε εφαγον αυτο εγεμιϲθη η κοιλια μου</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>6</sup>καὶ ὤμοσεν ἐν τῷ ζῶντι εἰς τοὺς αἰῶνας τῶν αἰώνων, ὃς ἔκτισεν τὸν οὐρανὸν καὶ τὰ ἐν αὐτῷ καὶ τὴν γῆν καὶ τὰ ἐν αὐτῇ καὶ τὴν θάλασσαν καὶ τὰ ἐν αὐτῇ, ὅτι χρόνος οὐκέτι ἔσται, <sup>7</sup>ἀλλ’ ἐν ταῖς ἡμέραις τῆς φωνῆς τοῦ ἑβδόμου ἀγγέλου, ὅταν μέλλῃ σαλπίζειν, καὶ ἐτελέσθη τὸ μυστήριον τοῦ θεοῦ, ὡς εὐηγγέλισεν τοὺς ἑαυτοῦ δούλους τοὺς προφήτας. <sup>8</sup>καὶ ἡ φωνὴ ἣν ἤκουσα ἐκ τοῦ οὐρανοῦ, πάλιν λαλοῦσαν μετ’ ἐμοῦ καὶ λέγουσαν, ὕπαγε λάβε τὸ βιβλαρίδιον τὸ ἠνεῳγμένον ἐν τῇ χειρὶ τοῦ ἀγγέλου τοῦ ἑστῶτος ἐπὶ τῆς θαλάσσης καὶ ἐπὶ τῆς γῆς. <sup>9</sup>καὶ ἀπῆλθα πρὸς τὸν ἄγγελον λέγων αὐτῷ δοῦναί μοι τὸ βιβλαρίδιον. καὶ λέγει μοι, λάβε καὶ κατάφαγε αὐτό, καὶ πικρανεῖ σου τὴν κοιλίαν, ἀλλ’ ἐν τῷ στόματί σου ἔσται γλυκὺ ὡς μέλι. <sup>10</sup>καὶ ἔλαβον τὸ βιβλαρίδιον ἐκ τῆς χειρὸς τοῦ ἀγγέλου καὶ κατέφαγον αὐτό, καὶ ἦν ἐν τῷ στόματί μου ὡς μέλι γλυκύ· καὶ ὅτε ἔφαγον αὐτό, ἐπικράνθη ἡ κοιλία μου.</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>6</sup>And sware by him that liveth for ever and ever, who created heaven, and the things that therein are, and the earth, and the things that therein are, and the sea, and the things which are therein, that there should be time no longer: <sup>7</sup>But in the days of the voice of the seventh angel, when he shall begin to sound, the mystery of God should be finished, as he hath declared to his servants the prophets. <sup>8</sup>And the voice which I heard from heaven spake unto me again, and said, Go
 and take the little book which is open in the hand of the angel which standeth upon the sea and upon the earth. <sup>9</sup>And I went unto the angel, and said unto him, Give me the little book. And he said unto me, Take
 it, and eat it up; and it shall make thy belly bitter, but it shall be in thy mouth sweet as honey. <sup>10</sup>And I took the little book out of the angel’s hand, and ate it up; and it was in my mouth sweet as honey: and as soon as I had eaten it, my belly was bitter.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s10-11"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -285,39 +277,44 @@ it, and eat it up; and it shall make thy belly bitter, but it shall be in thy mo
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/rev-11-Q90_5r_B685.jpg"
-                 alt="Manuscript image for §10.11"
+            <img src="/assets/scans/sinaiticus-folios/rev-11-Q90_5r_B685.jpg" width="1348" height="1465" style="--ar:0.9201"
+                 alt="Photograph of the source for §10.11"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/rev-11-Q90_5r_B685.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 329r (Q90_5r_B685), col. 1, lines 27-32. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>11</sup>και λεγουϲιν μοι δι ϲε παλιν προφητευϲαι επι λαοιϲ και εθνεϲιν και γλωϲϲαιϲ και βαϲιλευϲιν πολλοιϲ</p>
-            
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>11</sup>και λεγουϲιν μοι δι ϲε παλιν προφητευϲαι επι λαοιϲ και εθνεϲιν και γλωϲϲαιϲ και βαϲιλευϲιν πολλοιϲ</p>
             <details class="edition-reading">
               <summary>Compare: Tischendorf 8th edition (1869)</summary>
               <div class="edition-text" lang="grc">        <p><sup>11</sup>καὶ λέγουσίν μοι· δεῖ σε πάλιν προφητεῦσαι ἐπὶ λαοῖς καὶ ἐπὶ ἔθνεσιν καὶ γλώσσαις καὶ βασιλεῦσιν πολλοῖς.</p></div>
-            </details>
-            
-          </div>
+            </details></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>11</sup>And he said unto me, Thou must prophesy again before many peoples, and nations, and tongues, and kings.</p>
+          </div>
           </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -333,7 +330,7 @@ it, and eat it up; and it shall make thy belly bitter, but it shall be in thy mo
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_rev_10,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Revelation, Chapter 10},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-rev-10},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_rev_10,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {Revelation, Chapter 10},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-rev-10},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Tischendorf 8th edition (bolls.life) + KJV (bible-api.com)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -368,7 +365,7 @@ it, and eat it up; and it shall make thy belly bitter, but it shall be in thy mo
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -386,33 +383,38 @@ it, and eat it up; and it shall make thy belly bitter, but it shall be in thy mo
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Zechariah, Chapter 5",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. Zechariah, Chapter 5. English translation: King James Version (1611). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "Zechariah chapter 5. Both the manuscript page scan AND the Greek text are taken directly from Codex Sinaiticus (4th century AD) via the Codex Sinaiticus Project (codexsinaiticus.org). The Greek transcription preserves the actual uncial forms, lunate sigma, nomina sacra abbreviations, and lectional marks of the manuscript. Library folio: 82. English translation verbatim from the King James Version (1611, public domain) via bible-api.com.",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-zech-5",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,23 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Zechariah, Chapter 5</span>
-        <span class="reading-breadcrumb-pos">161 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-zech-4" rel="prev" aria-label="Previous: Zechariah, Chapter 4">←</a><span>161 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-zech-6" rel="next" aria-label="Next: Zechariah, Chapter 6">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Zechariah, Chapter 5</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
-      <div class="compare-link-banner">Compare with the other manuscripts, verse by verse:
-        <a href="/compare/zech-5">Zechariah 5 (2 manuscripts)</a>
-      </div>
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -112,15 +105,22 @@
       </nav>
       
 
+      
+      <div class="compare-link-banner"><span class="cmp-long">Compare verse by verse with the other manuscripts:</span><span class="cmp-short">Compare:</span>
+        <a href="/compare/zech-5">Zechariah 5 (2 manuscripts)</a>
+      </div>
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library, with the manuscript text drawn directly from the same source as the scan:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, from the Codex Sinaiticus Project (codexsinaiticus.org). Library folio reference: 82.</li><li><strong>Original text:</strong> The verbatim transcription of the Sinaiticus manuscript from the Codex Sinaiticus Project, preserving uncial forms, lunate sigma, nomina sacra as the scribe contracted them (e.g. θϲ = θεός, κϲ = κύριος; the overline is not reproduced), and scribal marks.</li><li><strong>English translation:</strong> The King James Version (1611), retrieved verbatim from the public-domain bible-api.com endpoint.</li></ol>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -130,30 +130,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus) / English (KJV) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus) / English (KJV) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s5-1-5"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -172,29 +168,26 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/zech-5-Q58_1v_B172.jpg"
-                 alt="Manuscript image for §5.1-5"
+            <img src="/assets/scans/sinaiticus-folios/zech-5-Q58_1v_B172.jpg" width="1465" height="1450" style="--ar:1.0103"
+                 alt="Photograph of the source for §5.1-5"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/zech-5-Q58_1v_B172.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 82v (Q58_1v_B172), col. 2 line 40 to col. 3 line 37. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>και επεϲτρεψα και ηρα τουϲ οφθαλμουϲ μου και ειδον · κ(αι) ειδου δρεπανο πετομενον · <sup>2</sup>και ειπεν κϲ προϲ με · τι ϲυ βλεπειϲ ˙ και ειπα ˙ εγω ορω δρεπανον πετομενον · μηκουϲ πηχεων εικοϲι · και πλατουϲ πηχεων δεκα · <sup>3</sup>και ειπε προϲ με · αυτη η αρα · η εκπορευομενη επι προϲωπο παϲηϲ τηϲ γηϲ · διοτι παϲ ο κλεπτηϲ · εκ τουτου εωϲ θανατου εκδικηθηϲεται · και παϲ ο επιορκοϲ · εκ τουτου εωϲ θανατου εκδικηθηϲεται · <sup>4</sup>και εκξοιϲω αυτο λεγει κϲ παντοκρατωρʼ · και ειϲελευϲεται ειϲ τον οικον του γλεπου · και ειϲ το οικον του ομνυοντοϲ τω ονοματι μου επι ψευδει · και καταλυϲη εν μεϲω του οικου αυτου · και ϲυντελεϲει αυτον · και τα ξυλα αυτου και τουϲ λιθουϲ αυτου : <sup>5</sup>και εξηλθεν ο αγγελοϲ ο λαλων εν εμοι · και ειπεν προϲ με · αναβλεψον τοιϲ οφθαλμοιϲ ου και ειδε · το εκπορευομενον τουτο</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>και επεϲτρεψα και ηρα τουϲ οφθαλμουϲ μου και ειδον · κ(αι) ειδου δρεπανο πετομενον · <sup>2</sup>και ειπεν κϲ προϲ με · τι ϲυ βλεπειϲ ˙ και ειπα ˙ εγω ορω δρεπανον πετομενον · μηκουϲ πηχεων εικοϲι · και πλατουϲ πηχεων δεκα · <sup>3</sup>και ειπε προϲ με · αυτη η αρα · η εκπορευομενη επι προϲωπο παϲηϲ τηϲ γηϲ · διοτι παϲ ο κλεπτηϲ · εκ τουτου εωϲ θανατου εκδικηθηϲεται · και παϲ ο επιορκοϲ · εκ τουτου εωϲ θανατου εκδικηθηϲεται · <sup>4</sup>και εκξοιϲω αυτο λεγει κϲ παντοκρατωρʼ · και ειϲελευϲεται ειϲ τον οικον του γλεπου · και ειϲ το οικον του ομνυοντοϲ τω ονοματι μου επι ψευδει · και καταλυϲη εν μεϲω του οικου αυτου · και ϲυντελεϲει αυτον · και τα ξυλα αυτου και τουϲ λιθουϲ αυτου : <sup>5</sup>και εξηλθεν ο αγγελοϲ ο λαλων εν εμοι · και ειπεν προϲ με · αναβλεψον τοιϲ οφθαλμοιϲ ου και ειδε · το εκπορευομενον τουτο</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>1</sup>Then I turned, and lifted up mine eyes, and looked, and behold a flying roll. <sup>2</sup>And he said unto me, What seest thou? And I answered, I see a flying roll; the length thereof
 is twenty cubits, and the breadth thereof ten cubits. <sup>3</sup>Then said he unto me, This
 is the curse that goeth forth over the face of the whole earth: for every one that stealeth shall be cut off
@@ -202,7 +195,9 @@ as on this side according to it; and every one that sweareth shall be cut off
 as on that side according to it. <sup>4</sup>I will bring it forth, saith the LORD of hosts, and it shall enter into the house of the thief, and into the house of him that sweareth falsely by my name: and it shall remain in the midst of his house, and shall consume it with the timber thereof and the stones thereof. <sup>5</sup>Then the angel that talked with me went forth, and said unto me, Lift up now thine eyes, and see what
 is this that goeth forth.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s5-6-10"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -221,29 +216,26 @@ is this that goeth forth.</p>
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/zech-5-Q58_1v_B172.jpg"
-                 alt="Manuscript image for §5.6-10"
+            <img src="/assets/scans/sinaiticus-folios/zech-5-Q58_1v_B172.jpg" width="1465" height="1450" style="--ar:1.0103"
+                 alt="Photograph of the source for §5.6-10"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/zech-5-Q58_1v_B172.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 82v (Q58_1v_B172), col. 3 line 38 to col. 4 line 26. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>6</sup>και ειπα τι εϲτιν · κ(αι) ειπεν · τουτο το μετρον το εκπορευομενον · και ειπε αυτη η αδικια αυτου εν παϲη τη γη ˙ <sup>7</sup>και ειδου ταλαντον μολυβου εξερομενον · και ϊδου μια γυνη εκαθητο εν μεϲω του μετρου · <sup>8</sup>και ειπεν · αυτη εϲτιν η ανομια · και εριψεν αυτη εν μεϲω του μετρου · αι ερειψεν το λιθον του μολιβου · ειϲ το ϲτομα αυτηϲ · <sup>9</sup>και ηρα τουϲ οφθαλμουϲ μου και ϊδον · και ειδου δυο γυνεκαιϲ εκπορευομεναι · κ(αι) πνα εν ταιϲ πτερυξειν αυτων ˙ και αυτε ειχον πτερυγαϲ ωϲ πτερυγαϲ εποποϲ · κ(αι) ανελαβον το μετρον ανα μεϲον τηϲ γηϲ · και ανα μεϲον του ουρανου · <sup>10</sup>και ειπα προϲ το αγγελον τον λαλουντα εν εμοι ˙ που αυτε αποφερουϲιν το μετρο ·</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>6</sup>και ειπα τι εϲτιν · κ(αι) ειπεν · τουτο το μετρον το εκπορευομενον · και ειπε αυτη η αδικια αυτου εν παϲη τη γη ˙ <sup>7</sup>και ειδου ταλαντον μολυβου εξερομενον · και ϊδου μια γυνη εκαθητο εν μεϲω του μετρου · <sup>8</sup>και ειπεν · αυτη εϲτιν η ανομια · και εριψεν αυτη εν μεϲω του μετρου · αι ερειψεν το λιθον του μολιβου · ειϲ το ϲτομα αυτηϲ · <sup>9</sup>και ηρα τουϲ οφθαλμουϲ μου και ϊδον · και ειδου δυο γυνεκαιϲ εκπορευομεναι · κ(αι) πνα εν ταιϲ πτερυξειν αυτων ˙ και αυτε ειχον πτερυγαϲ ωϲ πτερυγαϲ εποποϲ · κ(αι) ανελαβον το μετρον ανα μεϲον τηϲ γηϲ · και ανα μεϲον του ουρανου · <sup>10</sup>και ειπα προϲ το αγγελον τον λαλουντα εν εμοι ˙ που αυτε αποφερουϲιν το μετρο ·</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>6</sup>And I said, What
 is it? And he said, This
 is an ephah that goeth forth. He said moreover, This
@@ -253,7 +245,9 @@ is
 is wickedness. And he cast it into the midst of the ephah; and he cast the weight of lead upon the mouth thereof. <sup>9</sup>Then lifted I up mine eyes, and looked, and, behold, there came out two women, and the wind
 was in their wings; for they had wings like the wings of a stork: and they lifted up the ephah between the earth and the heaven. <sup>10</sup>Then said I to the angel that talked with me, Whither do these bear the ephah?</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s5-11"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -272,34 +266,40 @@ was in their wings; for they had wings like the wings of a stork: and they lifte
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/zech-5-Q58_1v_B172.jpg"
-                 alt="Manuscript image for §5.11"
+            <img src="/assets/scans/sinaiticus-folios/zech-5-Q58_1v_B172.jpg" width="1465" height="1450" style="--ar:1.0103"
+                 alt="Photograph of the source for §5.11"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/zech-5-Q58_1v_B172.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 82v (Q58_1v_B172), col. 4, lines 27-34. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>11</sup>και ειπεν προϲ με · οικοδομηϲε αυτω οικιαν εν γη βαβυλωνοϲ · και ετοιμαϲε και θηϲουϲιν αυτο εκι επι την ετοιμαϲιαν αυτου ·</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>11</sup>και ειπεν προϲ με · οικοδομηϲε αυτω οικιαν εν γη βαβυλωνοϲ · και ετοιμαϲε και θηϲουϲιν αυτο εκι επι την ετοιμαϲιαν αυτου ·</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>11</sup>And he said unto me, To build it an house in the land of Shinar: and it shall be established, and set there upon her own base.</p>
+          </div>
           </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -315,7 +315,7 @@ was in their wings; for they had wings like the wings of a stork: and they lifte
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_zech_5,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Zechariah, Chapter 5},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-zech-5},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_zech_5,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {Zechariah, Chapter 5},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-zech-5},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -350,7 +350,7 @@ was in their wings; for they had wings like the wings of a stork: and they lifte
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -368,33 +368,38 @@ was in their wings; for they had wings like the wings of a stork: and they lifte
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.

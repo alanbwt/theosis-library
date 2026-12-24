@@ -24,7 +24,7 @@
     "@type": "DigitalDocument",
     "name": "Isaiah, Chapter 33",
     "citation": "Codex Sinaiticus (4th c.) — biblical authors. Isaiah, Chapter 33. English translation: King James Version (1611). Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com).",
-    "datePublished": "2026-11-13",
+    "datePublished": "2026-12-24",
     "publisher": {"@type": "Organization", "name": "Theosis Library"},
     "description": "Isaiah chapter 33. Both the manuscript page scan AND the Greek text are taken directly from Codex Sinaiticus (4th century AD) via the Codex Sinaiticus Project (codexsinaiticus.org). The Greek transcription preserves the actual uncial forms, lunate sigma, nomina sacra abbreviations, and lectional marks of the manuscript. Library folio: 54. English translation verbatim from the King James Version (1611, public domain) via bible-api.com.",
     "url": "https://theosislibrary.com/library/verified-sinaiticus-isa-33",
@@ -51,7 +51,7 @@
   </header>
 
   <main id="main">
-    <div class="tradition-hero tradition-hero--orthodox">
+    <div class="tradition-hero tradition-hero--slim tradition-hero--orthodox">
       <pre class="tradition-hero-art" id="tradition-art"></pre>
       <div class="tradition-hero-overlay">
         <div class="tradition-hero-label">Christian</div>
@@ -75,23 +75,16 @@
         <a href="/collections/sinaiticus">Codex Sinaiticus</a>
         <span class="reading-breadcrumb-sep">›</span>
         <span class="reading-breadcrumb-current">Isaiah, Chapter 33</span>
-        <span class="reading-breadcrumb-pos">97 / 699</span>
+        <span class="reading-breadcrumb-pos"><a class="crumb-step" href="/library/verified-sinaiticus-isa-32" rel="prev" aria-label="Previous: Isaiah, Chapter 32">←</a><span>97 / 699</span><a class="crumb-step" href="/library/verified-sinaiticus-isa-34" rel="next" aria-label="Next: Isaiah, Chapter 34">→</a></span>
       </nav>
       
 
-      <div class="translation-header">
+      <div class="translation-header translation-header--tight">
         <h1>Isaiah, Chapter 33</h1>
         
         <div class="author">Codex Sinaiticus (4th c.) — biblical authors</div>
-        <div class="source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
         
       </div>
-
-      
-      <div class="compare-link-banner">Compare with the other manuscripts, verse by verse:
-        <a href="/compare/isa-33">Isaiah 33 (3 manuscripts)</a>
-      </div>
-      
 
       
       <nav class="reading-nav reading-nav--top" aria-label="Chapter navigation">
@@ -112,15 +105,22 @@
       </nav>
       
 
+      
+      <div class="compare-link-banner"><span class="cmp-long">Compare verse by verse with the other manuscripts:</span><span class="cmp-short">Compare:</span>
+        <a href="/compare/isa-33">Isaiah 33 (3 manuscripts)</a>
+      </div>
+      
+
+      <details class="about-text" id="about">
+        <summary>About this text<span class="about-long"> and how it was verified</span></summary>
+        <div class="about-source">Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com) · Tischendorf 8th edition (1869) / Codex Sinaiticus transcription</div>
       <section class="introduction">
         <h2>Introduction</h2>
         <p>This entry meets the strict three-criteria standard of the Theosis Library, with the manuscript text drawn directly from the same source as the scan:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, from the Codex Sinaiticus Project (codexsinaiticus.org). Library folio reference: 54.</li><li><strong>Original text:</strong> The verbatim transcription of the Sinaiticus manuscript from the Codex Sinaiticus Project, preserving uncial forms, lunate sigma, nomina sacra as the scribe contracted them (e.g. θϲ = θεός, κϲ = κύριος; the overline is not reproduced), and scribal marks.</li><li><strong>English translation:</strong> The King James Version (1611), retrieved verbatim from the public-domain bible-api.com endpoint.</li></ol>
       </section>
 
       <div class="provenance-chain">
-        <details>
-          <summary>How was this verified? (Provenance)</summary>
-          <div class="provenance-body">
+          <div class="provenance-body provenance-body--open">
             
             <div class="provenance-item"><strong>Images:</strong> Codex Sinaiticus Project (codexsinaiticus.org) (CC BY-NC-SA 3.0 (academic/scholarly use))</div>
             
@@ -130,30 +130,26 @@
             <div class="provenance-item"><strong>Verify:</strong> The image is the physical evidence. The original-language text can be checked against the image, and the English against the original. Each section names the part of the image that carries it.</div>
             <div class="provenance-item"><strong>Challenge:</strong> Submit a correction to <a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a>.</div>
           </div>
-        </details>
       </div>
+      </details>
     </div>
 
     
     <div class="container--parallel">
 
-      
-      <div class="source-link-banner">
-        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
-      </div>
-      
-
       <div class="parallel-controls">
-        <span>Greek (Codex Sinaiticus) / English (KJV) original and English translation, with manuscript scans.</span>
-        <div class="view-toggle">
-          <button class="active" onclick="setView('parallel-3', this)">Scan + Original + English</button>
-          <button  onclick="setView('parallel', this)">Original + English</button>
-          <button onclick="setView('translation-only', this)">English only</button>
-          <button onclick="setView('original-only', this)">Greek (Codex Sinaiticus) / English (KJV) only</button>
+        <span class="parallel-controls-label">Photograph, Greek and English, side by side. Make one larger:</span>
+        <div class="view-toggle" role="group" aria-label="Make one of the three larger">
+          <button class="active" aria-pressed="true" onclick="setFocus('', this)">All three</button>
+          <button aria-pressed="false" onclick="setFocus('scan', this)">Photograph</button>
+          <button aria-pressed="false" onclick="setFocus('original', this)">Greek</button>
+          <button aria-pressed="false" onclick="setFocus('translation', this)">English</button>
         </div>
       </div>
 
       <section class="translation-body view-parallel-3" id="translation-body">
+        
+        
         
         <div class="parallel-section" id="s33-1-8"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -172,29 +168,26 @@
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-33-Q44_5v_B116.jpg"
-                 alt="Manuscript image for §33.1-8"
+            <img src="/assets/scans/sinaiticus-folios/isa-33-Q44_5v_B116.jpg" width="1433" height="1465" style="--ar:0.9782"
+                 alt="Photograph of the source for §33.1-8"
                  class="scan-thumb"
-                 loading="lazy"
+                 loading="eager"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-33-Q44_5v_B116.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 54v (Q44_5v_B116), col. 2 line 14 to col. 3 line 29. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>1</sup>ουαι τοιϲ ταλεπωρουϲιν ϋμαϲ · ϋμαϲ δε γαρ · ουδειϲ ποιει ταλεπωρουϲ · και ο αθετων . ϋμαϲ ουκ αθετει ˙ αλωϲονται οι αθετουταιϲ · και παραδοθηϲονται · και ωϲ ϲηϲ εφ ηματιω · ουτωϲ ητʼτηθηϲονται · <sup>2</sup>κε ελεηϲον ημαϲ · επει ϲοι γαρ πεποιθαμεν ˙ εγενηθη το ϲπερμα των απιθουντων ειϲ απωλιαν · η δε ϲωτηρια ημων εν καιρω θλιψεωϲ <sup>3</sup>δια φωνην του φοβου ϲου ˙ εξεϲτηϲαν λαοι · απο του φοβου ϲου · και διεϲπαρηϲαν τα εθνη · <sup>4</sup>νυν δε ϲυναχθηϲεται τα ϲκυλα ημων · μικρου και μεγαλου · ον τροπον εαν τιϲ ϲυναγαγη ακριδαϲ · ουτωϲ εμπεξουϲιν ϋμιν · <sup>5</sup>αγιοϲ ο θϲ · ο κατοικων εν υ̇ψηλοιϲ · ενεπληϲθη ϲιω κριϲεωϲ και δικαιοϲυνηϲ · <sup>6</sup>εν νομω παραδοθηϲονται · εν θηϲαυροιϲ η ϲωτηρια ημων · εκι ϲοφια και επιϲτημη και ευϲεβια προϲ τον θν ουτοι ειϲιν θηϲαυροι δικαιοϲυνηϲ : <sup>7</sup>ϊδου δη εν τω φοβω ϋμων · αυτοι φοβηθηϲονται · ουϲʼ εφοβιϲθαι βοηϲονται αφ ϋμω · αγγελοι γαρ αποϲταληϲονται πικρωϲ κλεονταιϲ · παρακαλουντεϲ ϊρηνην ˙ <sup>8</sup>ερημωθηϲονται γαρ αι τουτων οδοι · πεπαυτε ο φοβοϲ των εθνων · και η προϲ τουτουϲ διαθηκη ερεται · και ου μη λογειϲηϲθε αυτουϲ ανουϲ ·</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>1</sup>ουαι τοιϲ ταλεπωρουϲιν ϋμαϲ · ϋμαϲ δε γαρ · ουδειϲ ποιει ταλεπωρουϲ · και ο αθετων . ϋμαϲ ουκ αθετει ˙ αλωϲονται οι αθετουταιϲ · και παραδοθηϲονται · και ωϲ ϲηϲ εφ ηματιω · ουτωϲ ητʼτηθηϲονται · <sup>2</sup>κε ελεηϲον ημαϲ · επει ϲοι γαρ πεποιθαμεν ˙ εγενηθη το ϲπερμα των απιθουντων ειϲ απωλιαν · η δε ϲωτηρια ημων εν καιρω θλιψεωϲ <sup>3</sup>δια φωνην του φοβου ϲου ˙ εξεϲτηϲαν λαοι · απο του φοβου ϲου · και διεϲπαρηϲαν τα εθνη · <sup>4</sup>νυν δε ϲυναχθηϲεται τα ϲκυλα ημων · μικρου και μεγαλου · ον τροπον εαν τιϲ ϲυναγαγη ακριδαϲ · ουτωϲ εμπεξουϲιν ϋμιν · <sup>5</sup>αγιοϲ ο θϲ · ο κατοικων εν υ̇ψηλοιϲ · ενεπληϲθη ϲιω κριϲεωϲ και δικαιοϲυνηϲ · <sup>6</sup>εν νομω παραδοθηϲονται · εν θηϲαυροιϲ η ϲωτηρια ημων · εκι ϲοφια και επιϲτημη και ευϲεβια προϲ τον θν ουτοι ειϲιν θηϲαυροι δικαιοϲυνηϲ : <sup>7</sup>ϊδου δη εν τω φοβω ϋμων · αυτοι φοβηθηϲονται · ουϲʼ εφοβιϲθαι βοηϲονται αφ ϋμω · αγγελοι γαρ αποϲταληϲονται πικρωϲ κλεονταιϲ · παρακαλουντεϲ ϊρηνην ˙ <sup>8</sup>ερημωθηϲονται γαρ αι τουτων οδοι · πεπαυτε ο φοβοϲ των εθνων · και η προϲ τουτουϲ διαθηκη ερεται · και ου μη λογειϲηϲθε αυτουϲ ανουϲ ·</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>1</sup>Woe to thee that spoilest, and thou
 wast not spoiled; and dealest treacherously, and they dealt not treacherously with thee! when thou shalt cease to spoil, thou shalt be spoiled;
 and when thou shalt make an end to deal treacherously, they shall deal treacherously with thee. <sup>2</sup>O LORD, be gracious unto us; we have waited for thee: be thou their arm every morning, our salvation also in the time of trouble. <sup>3</sup>At the noise of the tumult the people fled; at the lifting up of thyself the nations were scattered. <sup>4</sup>And your spoil shall be gathered
@@ -203,7 +196,9 @@ and
  strength of salvation: the fear of the LORD
 is his treasure. <sup>7</sup>Behold, their valiant ones shall cry without: the ambassadors of peace shall weep bitterly. <sup>8</sup>The highways lie waste, the wayfaring man ceaseth: he hath broken the covenant, he hath despised the cities, he regardeth no man.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s33-9-16"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -222,29 +217,26 @@ is his treasure. <sup>7</sup>Behold, their valiant ones shall cry without: the a
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photograph</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-33-Q44_5v_B116.jpg"
-                 alt="Manuscript image for §33.9-16"
+            <img src="/assets/scans/sinaiticus-folios/isa-33-Q44_5v_B116.jpg" width="1433" height="1465" style="--ar:0.9782"
+                 alt="Photograph of the source for §33.9-16"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-33-Q44_5v_B116.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 54v (Q44_5v_B116), col. 3 line 30 to col. 4 line 34. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>9</sup>επενθηϲεν η γη · ηϲχυνθη ο λιβανοϲ · ελη εγενετο αϲαρωνʼ φανερα εϲτε · η γαλιλαια · και ο καρμηλοϲ : <sup>10</sup>νυν αναϲτηϲομε λεγει κϲ · νυν δοξαϲθηϲομαι · νυ ϋψωθηϲομαι · <sup>11</sup>νυν οψεϲθαι · νυν εϲθηθηϲεϲθαι · ματεα δε εϲται η ϊϲχυϲ του πνϲ ϋμων · πυρ ϋμαϲ κατεδεται · <sup>12</sup>και εϲοντε εθνη κατακεκαυμενα ˙ ωϲ ακανθα εν αγρω εριϲμενη κ(αι) <sup>13</sup>ακουϲονται οι πορρωθεν · α εποιηϲα γνωϲονται οι εγγειζονταιϲ την ϊϲχυν μου · <sup>14</sup>απεϲτηϲαν . οι εν ϲιων ανομοι ˙ λημψονται τρομοϲ τουϲ αϲεβειϲ · τιϲ αναγγελι ϋμιν . οτι πυρ και εϲτε · τιϲ αναγγελι ϋμιν τον τοπον τον αιωνιο . <sup>15</sup>πορευομενοϲ αμωμοϲ εν δικ(αι)οϲυνη · λαλων ευθιαν οδον · μιϲων ανομιαν κ(αι) αδικιαν · και ταϲ χιραϲ αποϲιομενοϲ και απο δωρων · βαρυνων τα ωτα ˙ εινα μη ακουϲη κριϲιν αιματοϲ · καμμυων τουϲ οφθαλμουϲ · ϊνα μη ϊδη αδικιαν · <sup>16</sup>ουτοϲ · οικηϲη ε υ̇ψηλω ϲπηλεω · πετραϲ ϊϲχυραϲ · αρτοϲ αυτω δοθηϲεται · και το ϋδωρ αυτου πιϲτον ·</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>9</sup>επενθηϲεν η γη · ηϲχυνθη ο λιβανοϲ · ελη εγενετο αϲαρωνʼ φανερα εϲτε · η γαλιλαια · και ο καρμηλοϲ : <sup>10</sup>νυν αναϲτηϲομε λεγει κϲ · νυν δοξαϲθηϲομαι · νυ ϋψωθηϲομαι · <sup>11</sup>νυν οψεϲθαι · νυν εϲθηθηϲεϲθαι · ματεα δε εϲται η ϊϲχυϲ του πνϲ ϋμων · πυρ ϋμαϲ κατεδεται · <sup>12</sup>και εϲοντε εθνη κατακεκαυμενα ˙ ωϲ ακανθα εν αγρω εριϲμενη κ(αι) <sup>13</sup>ακουϲονται οι πορρωθεν · α εποιηϲα γνωϲονται οι εγγειζονταιϲ την ϊϲχυν μου · <sup>14</sup>απεϲτηϲαν . οι εν ϲιων ανομοι ˙ λημψονται τρομοϲ τουϲ αϲεβειϲ · τιϲ αναγγελι ϋμιν . οτι πυρ και εϲτε · τιϲ αναγγελι ϋμιν τον τοπον τον αιωνιο . <sup>15</sup>πορευομενοϲ αμωμοϲ εν δικ(αι)οϲυνη · λαλων ευθιαν οδον · μιϲων ανομιαν κ(αι) αδικιαν · και ταϲ χιραϲ αποϲιομενοϲ και απο δωρων · βαρυνων τα ωτα ˙ εινα μη ακουϲη κριϲιν αιματοϲ · καμμυων τουϲ οφθαλμουϲ · ϊνα μη ϊδη αδικιαν · <sup>16</sup>ουτοϲ · οικηϲη ε υ̇ψηλω ϲπηλεω · πετραϲ ϊϲχυραϲ · αρτοϲ αυτω δοθηϲεται · και το ϋδωρ αυτου πιϲτον ·</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>9</sup>The earth mourneth
 and languisheth: Lebanon is ashamed
 and hewn down: Sharon is like a wilderness; and Bashan and Carmel shake off
@@ -257,7 +249,9 @@ shall be the munitions of rocks: bread shall be given him; his waters
 shall be
  sure.</p>
           </div>
+          </div>
         </div>
+        
         
         <div class="parallel-section" id="s33-17-24"
              data-author="Codex Sinaiticus (4th c.) — biblical authors"
@@ -276,36 +270,33 @@ shall be
             </div>
           </div>
 
-          
           <div class="parallel-scan">
-            <div class="parallel-col-label">Manuscript</div>
+            <div class="parallel-col-label">Photographs (2)</div>
+            <div class="scan-strip">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-33-Q44_5v_B116.jpg"
-                 alt="Manuscript image for §33.17-24"
+            <img src="/assets/scans/sinaiticus-folios/isa-33-Q44_5v_B116.jpg" width="1433" height="1465" style="--ar:0.9782"
+                 alt="Photograph of the source for §33.17-24, 1 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-33-Q44_5v_B116.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
-            <img src="/assets/scans/sinaiticus-folios/isa-34-Q44_6r_B117.jpg"
-                 alt="Manuscript image for §33.17-24"
+            <img src="/assets/scans/sinaiticus-folios/isa-34-Q44_6r_B117.jpg" width="1458" height="1465" style="--ar:0.9952"
+                 alt="Photograph of the source for §33.17-24, 2 of 2"
                  class="scan-thumb"
                  loading="lazy"
                  onclick="openScan('/assets/scans/sinaiticus-folios/isa-34-Q44_6r_B117.jpg')"
-                 title="Click to enlarge">
+                 title="Tap to enlarge">
             
+            </div>
             <details class="scan-note"><summary>Where on the image</summary><p>fol. 54v (Q44_5v_B116), col. 4, lines 34-48 (33:17-19); fol. 55r (Q44_6r_B117), col. 1 line 1 to col. 2 line 5 (33:19-24). Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95).</p></details>
           </div>
-          
 
-          <div class="parallel-original" lang="grc">
-            <div class="parallel-col-label">Greek · Codex Sinaiticus transcription</div>
-                    <p><sup>17</sup>βαϲιλεα μετα δοξηϲ οψεϲθε · οι οφθαλμοι ϋμων οψοντε γην πορωθεν ˙ <sup>18</sup>η ψυχη ημων μελετηϲι φοβον : που ειϲιν οι γραμματικοι ˙ που ειϲιν οι ϲυμβουλευονταιϲ · που εϲτι ο αριθμων τουϲ ϲυϲτρεφομενουϲ ˙ <sup>19</sup>μικρον και μεγα λαον ˙ ω ου ϲυνε βουλευϲαντο · ουδε ηδι βαθυφωνον . ωϲτε μη ακουϲαι λοϲ πεφαυλιϲμενοϲ · και ουκ εϲτιν τω ακουοντι ϲυνεϲιϲ :<sup>20</sup>ϊδου ϲιων η πολιϲ · το ϲωτηριον ημω · οι οφθαλμοι ϲου οψονται ιελμ · πολιϲ πλουϲια ˙ ϲκηναι · αι ου μη ϲιϲθωϲιν · ουδε μη κεινηθωϲιν οι παϲϲαλοι τηϲ ϲκηνηϲ αυτηϲ ειϲ τον αιωνα · χρονον : ουδε τα ϲχοινια αυτηϲ · ου μη διαραγωϲιν ˙ <sup>21</sup>οτι το ονομα κυ μεγα υ̇μι · τοποϲ ϋμιν εϲτε ˙ ποταμοι και διωρυγεϲ πλατιϲ και ευρυχωροι . ου πορευϲη ταυτην τη οδον · ουδε πορευϲεται πλοιον ελαυνον ˙ <sup>22</sup>ο γαρ θϲ μου · μεγαρ εϲτιν ου παρελευϲεται με · κϲ κριτηϲ ημων ˙ κϲ αρχων ημων ˙ κϲ βαϲιλευϲ ημω · κϲ ουτοϲ ημαϲ ϲωϲει · <sup>23</sup>ερʼραγηϲα τα ϲχοινια ϲου · οτι ουκ ενϊϲχυϲεν ο ϊϲτοϲʼ ϲου · εκλινεν . ου χαλαϲει τα ϊϲτια · ουκ αρι ϲημιον . εωϲ ου παραδοθη ειϲ προνομην · τοινυν · πολʼλοι χωλοι προνομην ποιηϲουϲιν · <sup>24</sup>και ου μη ειπη ο λαοϲ ο ενοικων εν αυτοιϲ · κοπιω ˙ αφεθη γαρ αυτοιϲ η αμαρτια ·</p>
-            
-          </div>
+          <div class="parallel-texts">
+          <div class="parallel-original" lang="grc"><div class="parallel-col-label">Greek<span class="label-more"> · Codex Sinaiticus transcription</span></div>        <p><sup>17</sup>βαϲιλεα μετα δοξηϲ οψεϲθε · οι οφθαλμοι ϋμων οψοντε γην πορωθεν ˙ <sup>18</sup>η ψυχη ημων μελετηϲι φοβον : που ειϲιν οι γραμματικοι ˙ που ειϲιν οι ϲυμβουλευονταιϲ · που εϲτι ο αριθμων τουϲ ϲυϲτρεφομενουϲ ˙ <sup>19</sup>μικρον και μεγα λαον ˙ ω ου ϲυνε βουλευϲαντο · ουδε ηδι βαθυφωνον . ωϲτε μη ακουϲαι λοϲ πεφαυλιϲμενοϲ · και ουκ εϲτιν τω ακουοντι ϲυνεϲιϲ :<sup>20</sup>ϊδου ϲιων η πολιϲ · το ϲωτηριον ημω · οι οφθαλμοι ϲου οψονται ιελμ · πολιϲ πλουϲια ˙ ϲκηναι · αι ου μη ϲιϲθωϲιν · ουδε μη κεινηθωϲιν οι παϲϲαλοι τηϲ ϲκηνηϲ αυτηϲ ειϲ τον αιωνα · χρονον : ουδε τα ϲχοινια αυτηϲ · ου μη διαραγωϲιν ˙ <sup>21</sup>οτι το ονομα κυ μεγα υ̇μι · τοποϲ ϋμιν εϲτε ˙ ποταμοι και διωρυγεϲ πλατιϲ και ευρυχωροι . ου πορευϲη ταυτην τη οδον · ουδε πορευϲεται πλοιον ελαυνον ˙ <sup>22</sup>ο γαρ θϲ μου · μεγαρ εϲτιν ου παρελευϲεται με · κϲ κριτηϲ ημων ˙ κϲ αρχων ημων ˙ κϲ βαϲιλευϲ ημω · κϲ ουτοϲ ημαϲ ϲωϲει · <sup>23</sup>ερʼραγηϲα τα ϲχοινια ϲου · οτι ουκ ενϊϲχυϲεν ο ϊϲτοϲʼ ϲου · εκλινεν . ου χαλαϲει τα ϊϲτια · ουκ αρι ϲημιον . εωϲ ου παραδοθη ειϲ προνομην · τοινυν · πολʼλοι χωλοι προνομην ποιηϲουϲιν · <sup>24</sup>και ου μη ειπη ο λαοϲ ο ενοικων εν αυτοιϲ · κοπιω ˙ αφεθη γαρ αυτοιϲ η αμαρτια ·</p></div>
 
           <div class="parallel-translation" lang="en">
-            <div class="parallel-col-label">English · King James Version (1611)</div>
+            <div class="parallel-col-label">English<span class="label-more"> · King James Version (1611)</span></div>
                     <p><sup>17</sup>Thine eyes shall see the king in his beauty: they shall behold the land that is very far off. <sup>18</sup>Thine heart shall meditate terror. Where
 is the scribe? where
 is the receiver? where
@@ -320,9 +311,18 @@ is our king; he will save us. <sup>23</sup>Thy tacklings are loosed; they could 
 shall be forgiven
 their iniquity.</p>
           </div>
+          </div>
         </div>
         
+        
       </section>
+
+      
+      <div class="source-link-banner">
+        See the original at its holding institution: <a href="https://codexsinaiticus.org/" target="_blank" rel="noopener">codexsinaiticus.org →</a>
+      </div>
+      
+
 
     </div>
     
@@ -338,7 +338,7 @@ their iniquity.</p>
         </div>
         <script>
         function copyBibtex() {
-          var bib = "@misc{theosis_verified_sinaiticus_isa_33,\n  author = {Codex Sinaiticus (4th c.) — biblical authors},\n  title = {Isaiah, Chapter 33},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-isa-33},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
+          var bib = "@misc{theosis_verified_sinaiticus_isa_33,\n  author = {Codex Sinaiticus (4th c.) \u2014 biblical authors},\n  title = {Isaiah, Chapter 33},\n  year = {2026},\n  publisher = {Theosis Library},\n  url = {https://theosislibrary.com/library/verified-sinaiticus-isa-33},\n  note = {Original-language text: Tischendorf 8th edition (1869) / Codex Sinaiticus transcription. English translation: King James Version (1611). Source: Codex Sinaiticus folio + transcription (codexsinaiticus.org) + KJV (bible-api.com)}\n}";
           navigator.clipboard.writeText(bib).then(function() { showToast('BibTeX copied'); });
         }
         </script>
@@ -373,7 +373,7 @@ their iniquity.</p>
       
 
       <p class="reading-keyboard-hint">
-        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> cycle view · <kbd>l</kbd> back to library
+        <kbd>←</kbd> previous · <kbd>→</kbd> next · <kbd>v</kbd> change emphasis · <kbd>l</kbd> back to library
       </p>
     </div>
   </main>
@@ -391,33 +391,38 @@ their iniquity.</p>
   <div class="toast" id="toast"></div>
 
   <script>
-  function setView(mode, btn) {
+  // Emphasis: make the photograph, the original or the English larger. All three always stay on screen.
+  function setFocus(mode, btn) {
     var body = document.getElementById('translation-body');
     if (!body) return;
-    body.className = 'translation-body';
-    if (mode !== 'parallel') body.classList.add('view-' + mode);
+    body.classList.remove('focus-scan', 'focus-original', 'focus-translation');
+    if (mode) body.classList.add('focus-' + mode);
     if (btn) {
       var btns = btn.parentElement.querySelectorAll('button');
-      for (var i = 0; i < btns.length; i++) btns[i].classList.remove('active');
-      btn.classList.add('active');
+      for (var i = 0; i < btns.length; i++) { btns[i].classList.remove('active'); btns[i].setAttribute('aria-pressed', 'false'); }
+      btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true');
     }
-    try { localStorage.setItem('tl.view', mode); } catch (e) {}
+    try { localStorage.setItem('tl.focus', mode || 'all'); } catch (e) {}
   }
+  function setView() {}  // older links and saved settings: the three parts are always shown now
 
-  // Restore the reader's last-chosen view mode.
+  // Restore the reader's last-chosen emphasis.
   (function(){
     try {
-      var saved = localStorage.getItem('tl.view');
-      if (!saved) return;
+      var saved = localStorage.getItem('tl.focus');
+      if (!saved || saved === 'all') return;
       var buttons = document.querySelectorAll('.parallel-controls button');
       for (var i = 0; i < buttons.length; i++) {
         var txt = buttons[i].getAttribute('onclick') || '';
-        if (txt.indexOf("'" + saved + "'") !== -1) {
-          setView(saved, buttons[i]);
-          return;
-        }
+        if (txt.indexOf("'" + saved + "'") !== -1) { setFocus(saved, buttons[i]); return; }
       }
     } catch (e) {}
+  })();
+
+  // A link to #about opens the block it points at.
+  (function(){
+    function openAbout(){ if (location.hash === '#about') { var d = document.getElementById('about'); if (d) d.open = true; } }
+    window.addEventListener('hashchange', openAbout); openAbout();
   })();
 
   // Keyboard: ← / → to paginate, v to cycle views, l to return to library.
