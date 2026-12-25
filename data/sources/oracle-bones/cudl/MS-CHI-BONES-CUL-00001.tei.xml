@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/tei-for-special-collections/consolidated-schema/refs/heads/main/releases/rng/cdcp.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/tei-for-special-collections/consolidated-schema/refs/heads/main/releases/rng/cdcp.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="manuscript_1">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>CUL1</title>
+            <funder>Digitized with the generous support of the Avery-Tsui Foundation</funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Cambridge University Library</publisher>
+                    <idno type="ARKCAM" subtype="cudl" resp="#CUDLPIDWorkflow">ark:/12090/cula/xtjvr5rpg</idno>
+                    <idno type="ARKCAM" subtype="tei" resp="#CUDLPIDWorkflow">ark:/12090/cula/g2b3453d0</idno>
+                    <idno type="ARKCAM" subtype="iiif" resp="#CUDLPIDWorkflow">ark:/12090/cula/hrsvtbzf5</idno>
+            <pubPlace>Cambridge</pubPlace>
+            <availability status="restricted" xml:id="displayImageRights">
+               <p>Cambridge University Library</p>
+            </availability>
+            <availability status="restricted" xml:id="downloadImageRights">
+               <licence target="http://creativecommons.org/licenses/by-nc/4.0/">Images made
+                        available for download are licensed under a Creative Commons
+                        Attribution-NonCommercial 4.0 Unported License (CC BY-NC 4.0)</licence>
+            </availability>
+            <availability status="restricted" xml:id="metadataRights">
+               <licence target="http://creativecommons.org/licenses/by-nc/4.0/">This metadata
+                        is licensed under a Creative Commons Attribution-NonCommercial 3.0 Unported
+                        License.</licence>
+            </availability>
+            <availability status="restricted" xml:id="watermark">
+               <licence>Cambridge University Library (CC BY-NC 4.0)</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <country>United Kingdom</country>
+                  <region type="county">Cambridgeshire</region>
+                  <settlement>Cambridge</settlement>
+                  <institution>Cambridge University</institution>
+                  <repository>Cambridge University Library</repository>
+                  <idno>CUL1</idno>
+               </msIdentifier>
+               <msContents>
+                  <summary>
+                     <seg type="para">Over three thousand years old, the Chinese Inscribed
+                                Oracle Bones in the <ref target="https://www.lib.cam.ac.uk/collections/departments/chinese-collections/chinese-collections-physical-format/finding-list-1">Hopkins Collection</ref> are by far the oldest written
+                                materials in Cambridge University Library.</seg>
+                     <seg type="para">The oracle bone texts are the oldest extant documents
+                                written in the Chinese language. Inscribed on ox shoulder-blades and
+                                the flat under-part of turtle shells, they record questions to which
+                                answers were sought by divination at the court of the royal house of
+                                Shang 商, which ruled central China between the 16th and 11th
+                                centuries B.C.E.</seg>
+                     <seg type="para">3D High Resolution Oracle Bone CUL1</seg>
+                     <seg type="para"><figure>
+                         <head>Cambridge UL Oracle Bone CUL1</head>
+                         <media url="https://sketchfab.com/models/79a9892f71774e90add2f94f0fc6c234" width="600px" height="480px" mimeType="text/html"/>
+                     </figure> <ref target="https://sketchfab.com/models/79a9892f71774e90add2f94f0fc6c234?utm_medium=embed&amp;utm_source=website&amp;utm_campain=share-popup">Cambridge UL Oracle Bone CUL1</ref> on <ref target="https://sketchfab.com?utm_medium=embed&amp;utm_source=website&amp;utm_campain=share-popup">Sketchfab</ref>
+                     </seg>
+                     <seg type="para">In 1982 Mme. Qi Wenxin 齐文心, an oracle bone specialist
+                                from the Chinese Academy of Social Sciences in Peking, came to
+                                Britain to make rubbings of all the oracle bones in public and
+                                private collections in the UK, which are the best in Europe. These
+                                have been published in five large volumes and include the whole of
+                                the Hopkins Collection. During her stay in Cambridge a video of Mme
+                                Qi was made in which she demonstrates the process of making rubbings
+                                of the oracle bones and talks about them.</seg>
+                     <seg type="para">
+                        <figure>
+                           <head>Making rubbings of Chinese Oracle Bones</head>
+                           <media url="https://youtu.be/8fP3TVpdGMo?feature=shared" width="560px" height="315px" mimeType="text/html"/>
+                        </figure>
+                     </seg>
+                     <seg type="para">Divination by examining animal scapulae and the cracks
+                                produced in them by heating is known from many different cultures
+                                and historical periods. In Shang China, a bone or shell, having been
+                                carefully sawn to shape, was burnished on the obverse and had
+                                hollows chiselled out on the reverse. An example of the upper
+                                portion of an ox scapula prepared in this way is shown above. The
+                                application of heat to the hollows on the reverse produced
+                                characteristic ├ shaped cracks on the obverse; this is the origin of
+                                the Chinese character bu 卜 ('to make divination'). The diviner
+                                interpreted the cracks as the answer to his questions, which were
+                                engraved on the polished surface alongside the cracks. Some
+                                inscriptions were also coloured in with red pigment; traces of this
+                                can be seen in the first example shown <locus from="4" to="4">here
+                                    (CUL1)</locus>.</seg>
+                     <seg type="para">The attribution to dead ancestors of power to influence
+                                the living and the consequent need for propitiatory sacrifice
+                                expressed as ancestor worship are deep-rooted in Chinese culture.
+                                The ancestors of the Shang royal family were believed to have
+                                foreknowledge of future events and the ability to influence their
+                                outcome. Success in punitive wars against neighbouring tribes, in
+                                hunting expeditions and bringing in the harvest all depended on the
+                                benevolence of the royal ancestors, while sickness and natural
+                                disaster were punishments inflicted for impiety to the departed.
+                                Divination by making cracks in bone and shell was a method of
+                                predicting the future and ensuring a favourable outcome for the
+                                enquirer by identifying the correct target for appeasement.</seg>
+                     <seg type="para">It is a remarkable fact that the existence of the
+                                oracle bones, the most important source of primary information about
+                                Bronze Age China, only became known as late as 1899. It was in that
+                                year that the antiquarian and philologist Wang Yirong 王懿荣
+                                (1845-1900) first recognised the significance of fragments of bone
+                                and shell engraved with ancient script, which he is said to have
+                                found on sale in Peking as ‘dragon bones’ to be ground into a powder
+                                and used as a styptic agent. By 1903 the first book of rubbings of
+                                oracle bone inscriptions had appeared, and interest in them among
+                                collectors grew rapidly, enabling unscrupulous dealers, who were
+                                careful to conceal the ultimate source of the bones, to profit from
+                                the ignorance of enthusiasts by selling egregious fakes. Eventually
+                                the origin of the finds was revealed as a site, near the village of
+                                Xiaotun 小屯 near Anyang 安阳 in Henan Province, which had long been
+                                known as the location of the capital city of the later Shang
+                                dynasty, and where many Shang bronze vessels had also been
+                                found.</seg>
+                     <seg type="para">The discovery of the oracle bones, at a time when the
+                                veracity of China’s early historical records was being questioned by
+                                many scholars, caused immediate controversy. They confirmed the
+                                accounts given in the traditional histories about the Shang dynasty,
+                                whose very existence had been doubted, even validating the names and
+                                order of succession of the Shang kings. Some regarded the bones as a
+                                hoax, and it is certain that many of the early collectors fell
+                                victim to forgers. However, scientific excavations at Xiaotun, which
+                                were begun in 1928 by the Chinese Academy of Sciences, established
+                                beyond doubt that the oracle bones were part of the Shang royal
+                                archive, dating from the period between 1400 and 1200 B.C.
+                                Favourable soil conditions have preserved the bones well, though in
+                                most cases they have broken into fragments. To date about 200,000
+                                fragments have been excavated, some 50,000 of which bear
+                                inscriptions.</seg>
+                     <seg type="para">A new scientific discipline, ‘Oracle Bone Studies’
+                                (jiaguxue 甲骨学) has developed, devoted to deciphering the
+                                inscriptions and analysing their contents in order to reconstruct as
+                                far as possible the society which created them. As the earliest
+                                known specimens of the Chinese script, the oracle bone inscriptions
+                                are of fundamental importance for Chinese palaeography. The script
+                                is highly advanced and fully mature, indicating a long period,
+                                perhaps millennia, of previous development. Underneath superficial
+                                changes caused by stylistic evolution and the use of different
+                                writing materials, the structural principles of the oracle bone
+                                script are identical with those of the Chinese script in use today.
+                                About six thousand different characters have been recorded from the
+                                inscriptions, of which some two thousand can be identified with
+                                modern versions; the remainder are mostly proper names. Though
+                                constricted by the formulaic nature of their composition, the texts
+                                yield a mass of varied information which gives a vivid insight into
+                                the lives of the Shang people. In addition to the topics mentioned
+                                above, they contain also genealogical, calendrical, meteorological
+                                and astronomical data, including the earliest records of a solar
+                                eclipse and a comet. The society which produced the oracle bone
+                                inscriptions shared many of the characteristics which are recognised
+                                today as typically Chinese.</seg>
+                     <seg type="para">The oracle bones were discovered at one of the most
+                                tumultuous times in China’s history. The Manchu Qing Dynasty was
+                                tottering towards its final collapse in the revolution of 1911,
+                                hemmed in by hostile foreign powers and riven by internal rebellion.
+                                Wang Yirong, the discoverer of the oracle bones, himself committed
+                                suicide in 1900 when the court fled Peking before foreign invaders.
+                                Foreigners resident in China at this time were well-placed to
+                                assemble collections of cultural objects, and it is not surprising
+                                that several of them were among the earliest collectors of oracle
+                                bones. One such was Lionel Charles Hopkins (1854-1952) in whom, as a
+                                biographer of his posthumously celebrated eldest brother the poet
+                                Gerard Manley Hopkins remarks, ‘the Hopkins streak of mental
+                                acquisitiveness and scientific curiosity found outlet in the
+                                collecting of ancient incised bones and research into the subject of
+                                early Chinese written characters’. Hopkins went to China as a
+                                student interpreter at the British Legation in Peking in 1874; in
+                                1901 he was appointed Consul General in Tientsin, and retired to
+                                England for reasons of ill health in 1908. He devoted his forty-four
+                                years of retirement, until his death at the age of 98, to the study
+                                of Chinese palaeography, using as source material for over forty
+                                articles, mainly published in the Journal of the Royal Asiatic
+                                Society, his collection of nearly 900 oracle bones, purchased piece
+                                by piece from the American Presbyterian missionary Frank Herring
+                                Chalfant (1862-1914), another early enthusiast. Hopkins was a
+                                pioneer in oracle bone studies, and his published work has
+                                inevitably been superseded by subsequent research; in common with
+                                other early collectors, he was sometimes deceived by what now appear
+                                obvious fakes. He did however perform a lasting service to
+                                scholarship by bequeathing his collection, acknowledged as the
+                                finest of its kind in Europe, to the University, whose Library
+                                Syndicate, after some initial reluctance, eventually agreed to
+                                accept it.</seg>
+                     <seg type="para">The Hopkins Collection is well known to oracle bone
+                                specialists all over the world through the published volume of
+                                drawings of the inscriptions made by Chalfant. As scholarship
+                                advanced, these drawings were increasingly felt to be an inadequate
+                                record of the collection. Between 1955 and 1960 the oracle bone
+                                scholar Mr Lee Yim 李棪, then working at London University, rearranged
+                                the collection into a chronological sequence and prepared new, more
+                                accurate drawings. At the same time, the bones were removed from the
+                                cardboard boxes in which they had previously been stored and laid
+                                out in specially constructed wooden trays. Mr Lee’s drawings were,
+                                however, never published.</seg>
+                     <seg type="para">Since the end of the ‘Cultural Revolution’, oracle bone
+                                studies in China have made great advances, a notable instance of
+                                which is the publication of a series of sumptuous volumes containing
+                                rubbings of all known oracle bone inscriptions. In 1982 Mme. Qi
+                                Wenxin 齐文心, an oracle bone specialist from the Chinese Academy of
+                                Social Sciences in Peking, came to this country to make rubbings of
+                                all the oracle bones in public and private collections in Britain,
+                                which are the best in Europe. These have been published in five
+                                large volumes and include the whole of the Hopkins Collection. One
+                                of the possibilities opened up by the publication of these rubbings
+                                is the rejoining of broken fragments scattered in different
+                                collections around the world; computer technology may be useful in
+                                this work.</seg>
+                  </summary>
+                  <msItem>
+                     <title>剑桥大学金璋甲骨收藏</title>
+                     <title type="alt">Hopkins Oracle Bone Collection CUL1</title>
+                     <textLang mainLang="chi">Chinese</textLang>
+                     <note>
+                        <ref target="https://www.lib.cam.ac.uk/collections/departments/chinese-collections/chinese-collections-physical-format/finding-list-1">Full list of contents</ref>
+                     </note>
+                     <editor key="person_v89501310" ref="http://viaf.org/viaf/89501310" role="fmo">Hopkins, Lionel Charles, 1854-1952</editor>
+                     <note>The inscription on the verso has been identified as the lunar
+                                eclipse of <ref target="http://eclipse.gsfc.nasa.gov/5MCLEmap/-1199--1100/LE-1191-12-27T.gif">27-28 December 1192 BC</ref> (Dubs 1951, Chou 1965). Other
+                                possibilities include the eclipses of <ref target="http://eclipse.gsfc.nasa.gov/5MCLEmap/-1399--1300/LE-1310-11-24T.gif">24 November 1311 BC</ref> (董作宾 1950, Pang 1989) and <ref target="http://eclipse.gsfc.nasa.gov/5MCLEmap/-1299--1200/LE-1217-11-16P.gif">16 November 1218 BC</ref>. See especially 张培瑜 1999:3
+                                p.60.</note>
+                     <listBibl>
+                        <bibl>董作宾　殷代月食考　中央研究院历史语言研究所集刊 22 (1950:7) 139-160</bibl>
+                        <bibl>董作宾　殷代月食考　中央研究院历史语言研究所集刊 22 (1950:7) 139-160</bibl>
+                        <bibl>H. Dubs 'The date of the Shang period' <hi rend="italic">Toung
+                                        Pao</hi> 40 (1951) 322-335</bibl>
+                        <bibl>Chou Fa-kao 'On the dating of a lunar eclipse in the Shang
+                                    period' <hi rend="italic">Harvard Journal of Asiatic
+                                        Studies</hi> 25 (1965) 243-247</bibl>
+                        <bibl>R. Newton <hi rend="italic">A canon of lunar eclipses for the
+                                        years -1500 to -1000</hi> Maryland 1977</bibl>
+                        <bibl>K.D. Pang et al. 'Shang Dynasty oracle bone eclipse records
+                                    and the earth's rotation rate in 1302 BC' <hi rend="italic">Bulletin of the American Astronomical Society</hi> 21
+                                    (1989) 753</bibl>
+                        <bibl>Xu Zhentao et al. 'Astronomical records on the Shang dynasty
+                                    oracle bones' <hi rend="italic">Archaeoastronomy</hi> 14 (1989)
+                                    S61-71</bibl>
+                        <bibl>Xu Zhentao et al. 'Astronomy on oracle bone inscriptions' <hi rend="italic">Quarterly Journal of the Royal Astronomical
+                                        Society</hi> 36 (1995) 397-406</bibl>
+                        <bibl>刘学顺　殷墟卜辞所记月食的年代　殷都学刊 67 (1998:1) 21-23,72</bibl>
+                        <bibl>张培瑜　甲骨文日月食与商王武丁的年代　文物 514 (1999:3) 172-198</bibl>
+                        <bibl>张培瑜　日月食卜辞的证认与殷商年代　中国社会科学 119 (1999:5) 56-63</bibl>
+                        <bibl>王宇信等　甲骨文月食刻辞的考辨　甲骨学一百年　北京 1999.9 636-647</bibl>
+                        <bibl>彭裕商　宾组卜辞五次月食的先后次序　中原文物 (2003:3) 111 44-47,84</bibl>
+                        <bibl>Espenak &amp; Meeus <ref target="http://eclipse.gsfc.nasa.gov/LEcat5/LEcatalog.html">
+                              <hi rend="italic">Five millennium canon of lunar
+                                            eclipses</hi>
+                           </ref> NASA 2009</bibl>
+                     </listBibl>
+                     <note>This bone bears an inscription which has been identified as the
+                                lunar eclipse of 27-28 December 1192 BCE.</note>
+                     <note>
+                        <p>
+                           <hi rend="bold">Theme: </hi>
+                           <ref target="/search?page=1&amp;facets=Collection%3A%3AWongAvery%7C%7CSubject%3A%3AAstronomy%20and%20Calendar" type="cudl_link">Astronomy and Calendar</ref>
+                           <lb/>
+                           <hi rend="bold">Physical description: </hi>Inscriptions on obverse partially
+                                damaged.</p>
+                     </note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc>
+                     <supportDesc material="bone"><support><material type="bone" subtype="oxScapula">Ox scapula</material></support>
+                        
+                        <extent>
+                           <dimensions unit="mm">
+                              <height quantity="115">115</height>
+                              <width quantity="23">23</width>
+                              <depth quantity="9.5">9.5</depth>
+                           </dimensions> Weight: 14.7 g </extent>
+                     </supportDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote>甲骨文 Jiaguwen</handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <origDate calendar="Gregorian" from="-1400" to="-1200">1400-1200
+                                BCE</origDate>
+                     <origPlace key="place_g1000111" ref="1000111">Yinxu 殷墟, Anyang 安阳
+                                (China)</origPlace>
+                  </origin>
+                  <provenance>Bequeathed to the University Library by Lionel Charles Hopkins (1854-1952) in 1952. Purchased by Hopkins from Frank Herring Chalfant (1862-1914).</provenance>
+               </history>
+               <additional>
+                  <adminInfo>
+                     <recordHist>
+                        <source>F.H. Chalfant: <hi rend="italic">The Hopkins Collection of
+                                        Inscribed Oracle Bone</hi>, New York, 1939</source>
+                     </recordHist>
+                     <availability status="restricted">
+                        <p>Entry to read in the Library is permitted only on presentation of
+                                    a valid reader's card for admissions procedures contact <ref target="http://www.lib.cam.ac.uk/cgi-bin/eligibility.cgi/">Cambridge University Library Admissions</ref>). Contact the
+                                    Manuscripts Department for further information on the
+                                    availability of this manuscript</p>
+                     </availability>
+                  </adminInfo>
+                  <listBibl>
+                     <bibl>
+                        <ref target="https://www.lib.cam.ac.uk/collections/departments/chinese-collections/chinese-collections-physical-format/finding-list-1">See notes</ref>
+                     </bibl>
+                  </listBibl>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <classDecl>
+            <taxonomy xml:id="LCSH">
+               <bibl>
+                  <ref target="http://id.loc.gov/authorities/about.html#lcsh">Library of
+                            Congress Subject Headings</ref>
+               </bibl>
+            </taxonomy>
+            <taxonomy xml:id="BONECLASSIFICATIONS">
+               <bibl>Wong Avery Bone Classifications</bibl>
+            </taxonomy>
+            <taxonomy xml:id="COLLECTIONCATEGORIES">
+               <bibl>Wong Avery Collection Categories</bibl>
+            </taxonomy>
+         </classDecl>
+                <appInfo>
+                    <application xml:id="CUDLPIDWorkflow" ident="CUDLPIDWorkflow" version="1.0.0">
+                        <label>ARK minting pipeline</label>
+                    </application>
+                </appInfo>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords scheme="#LCSH">
+               <list>
+                  <item>
+                     <term key="subject_sh85066583">Inscriptions, Chinese</term>
+                  </item>
+                  <item>
+                     <term key="subject_sh85023992">China -- Civilization</term>
+                  </item>
+               </list>
+            </keywords>
+            <keywords scheme="#BONECLASSIFICATIONS">
+               <list>
+                  <item>
+                     <term>Astronomy and Calendar</term>
+                  </item>
+               </list>
+            </keywords>
+            <keywords scheme="#COLLECTIONCATEGORIES">
+               <list>
+                  <item>
+                     <term>Oracle Bone Collection</term>
+                  </item>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-03-30" status="released">Item released</change>
+                <change when="2026-05-21">ARKCAM persistent identifier added by <name ref="#CUDLPIDWorkflow">CUDL PID Workflow</name></change>
+      </revisionDesc>
+   </teiHeader>
+   <facsimile>
+      <graphic decls="#document-thumbnail" url="MS-CHI-BONES-CUL-00001-000-00001"/>
+      <surface n="1" xml:id="page-surface-1">
+         <graphic decls="#downloadImageRights #download" height="8056px" rend="portrait" url="MS-CHI-BONES-CUL-00001-000-00001" width="4480px"/>
+      </surface>
+      <surface n="2" xml:id="page-surface-2">
+         <graphic decls="#downloadImageRights #download" height="8056px" rend="portrait" url="MS-CHI-BONES-CUL-00001-000-00002" width="4480px"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body>
+         <div>
+            <pb facs="#page-surface-1" n="1" xml:id="page-pb-1"/>
+            <p>癸亥<lb/> 癸未　十三月<lb/> 癸巳卜贞旬亡祸<lb/> 癸卯卜贞旬亡祸<lb/> [癸巳卜贞]旬亡祸<lb/>
+            </p>
+            <pb facs="#page-surface-2" n="2" xml:id="page-pb-2"/>
+            <p>己未夕皿庚申月ㄓ[食]</p>
+         </div>
+      </body>
+   </text>
+</TEI>

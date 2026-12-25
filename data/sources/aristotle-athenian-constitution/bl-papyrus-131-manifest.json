@@ -1,0 +1,1205 @@
+{
+  "@context": "http://iiif.io/api/presentation/3/context.json",
+  "id": "https://bl.digirati.io/iiif/ark:/81055/vdc_100058765650.0x000001",
+  "type": "Manifest",
+  "label": {
+    "en": [
+      "Papyrus 131"
+    ]
+  },
+  "thumbnail": [
+    {
+      "id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000001/full/200,82/0/default.jpg",
+      "type": "Image",
+      "format": "image/jpeg",
+      "service": [
+        {
+          "@context": "http://iiif.io/api/image/2/context.json",
+          "@id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000001",
+          "@type": "ImageService2",
+          "profile": "http://iiif.io/api/image/2/level0.json",
+          "sizes": [
+            {
+              "width": 1024,
+              "height": 418
+            },
+            {
+              "width": 400,
+              "height": 164
+            },
+            {
+              "width": 200,
+              "height": 82
+            },
+            {
+              "width": 100,
+              "height": 41
+            }
+          ]
+        },
+        {
+          "@context": "http://iiif.io/api/image/3/context.json",
+          "id": "https://dlcs.bl.digirati.io/thumbs/v3/2/3/81055___vdc_100058765652.0x000001",
+          "type": "ImageService3",
+          "profile": "level0",
+          "sizes": [
+            {
+              "width": 1024,
+              "height": 418
+            },
+            {
+              "width": 400,
+              "height": 164
+            },
+            {
+              "width": 200,
+              "height": 82
+            },
+            {
+              "width": 100,
+              "height": 41
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": [
+    {
+      "label": {
+        "en": [
+          "Title"
+        ]
+      },
+      "value": {
+        "en": [
+          "The Aristotelian Constitution of Athens (P.Lond.Lit. 108) and Other Texts: Scholia on Callimachus\u2019 Aetia (P.Lond. Lit. 181), Farm Accounts (SB VIII 9699, P.Lond. I 131*), Commentary on Demosthenes\u2019 In Midiam (P. Lond. Lit. 179)"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Usage terms"
+        ]
+      },
+      "value": {
+        "en": [
+          "Public Domain"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Digitisation funded by"
+        ]
+      },
+      "value": {
+        "en": [
+          "The Stavros Niarchos Foundation and other generous supporters"
+        ]
+      }
+    },
+    {
+      "label": {
+        "en": [
+          "Digitised by"
+        ]
+      },
+      "value": {
+        "en": [
+          "The British Library"
+        ]
+      }
+    }
+  ],
+  "items": [
+    {
+      "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000001/canvas/c/1",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "f.1r"
+        ]
+      },
+      "width": 15057,
+      "height": 6150,
+      "thumbnail": [
+        {
+          "id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000001/full/200,82/0/default.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "service": [
+            {
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "@id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000001",
+              "@type": "ImageService2",
+              "profile": "http://iiif.io/api/image/2/level0.json",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 418
+                },
+                {
+                  "width": 400,
+                  "height": 164
+                },
+                {
+                  "width": 200,
+                  "height": 82
+                },
+                {
+                  "width": 100,
+                  "height": 41
+                }
+              ]
+            },
+            {
+              "@context": "http://iiif.io/api/image/3/context.json",
+              "id": "https://dlcs.bl.digirati.io/thumbs/v3/2/3/81055___vdc_100058765652.0x000001",
+              "type": "ImageService3",
+              "profile": "level0",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 418
+                },
+                {
+                  "width": 400,
+                  "height": 164
+                },
+                {
+                  "width": 200,
+                  "height": 82
+                },
+                {
+                  "width": 100,
+                  "height": 41
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "metadata": [],
+      "items": [
+        {
+          "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000001/canvas/c/1/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000001/canvas/c/1/page/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000001/full/1024,418/0/default.jpg",
+                "type": "Image",
+                "width": 1024,
+                "height": 418,
+                "format": "image/jpeg",
+                "service": [
+                  {
+                    "@context": "http://iiif.io/api/image/2/context.json",
+                    "@id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000001",
+                    "@type": "ImageService2",
+                    "profile": "http://iiif.io/api/image/2/level2.json",
+                    "width": 15057,
+                    "height": 6150
+                  },
+                  {
+                    "@context": "http://iiif.io/api/image/3/context.json",
+                    "id": "https://dlcs.bl.digirati.io/iiif-img/v3/2/3/81055___vdc_100058765652.0x000001",
+                    "type": "ImageService3",
+                    "profile": "level2",
+                    "width": 15057,
+                    "height": 6150
+                  }
+                ]
+              },
+              "target": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000001/canvas/c/1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000002/canvas/c/2",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "f.2r"
+        ]
+      },
+      "width": 15975,
+      "height": 5522,
+      "thumbnail": [
+        {
+          "id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000002/full/200,70/0/default.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "service": [
+            {
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "@id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000002",
+              "@type": "ImageService2",
+              "profile": "http://iiif.io/api/image/2/level0.json",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 355
+                },
+                {
+                  "width": 400,
+                  "height": 138
+                },
+                {
+                  "width": 200,
+                  "height": 70
+                },
+                {
+                  "width": 100,
+                  "height": 35
+                }
+              ]
+            },
+            {
+              "@context": "http://iiif.io/api/image/3/context.json",
+              "id": "https://dlcs.bl.digirati.io/thumbs/v3/2/3/81055___vdc_100058765652.0x000002",
+              "type": "ImageService3",
+              "profile": "level0",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 355
+                },
+                {
+                  "width": 400,
+                  "height": 138
+                },
+                {
+                  "width": 200,
+                  "height": 70
+                },
+                {
+                  "width": 100,
+                  "height": 35
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "metadata": [],
+      "items": [
+        {
+          "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000002/canvas/c/2/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000002/canvas/c/2/page/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000002/full/1024,355/0/default.jpg",
+                "type": "Image",
+                "width": 1024,
+                "height": 355,
+                "format": "image/jpeg",
+                "service": [
+                  {
+                    "@context": "http://iiif.io/api/image/2/context.json",
+                    "@id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000002",
+                    "@type": "ImageService2",
+                    "profile": "http://iiif.io/api/image/2/level2.json",
+                    "width": 15975,
+                    "height": 5522
+                  },
+                  {
+                    "@context": "http://iiif.io/api/image/3/context.json",
+                    "id": "https://dlcs.bl.digirati.io/iiif-img/v3/2/3/81055___vdc_100058765652.0x000002",
+                    "type": "ImageService3",
+                    "profile": "level2",
+                    "width": 15975,
+                    "height": 5522
+                  }
+                ]
+              },
+              "target": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000002/canvas/c/2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000003/canvas/c/3",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "f.3r"
+        ]
+      },
+      "width": 16000,
+      "height": 4630,
+      "thumbnail": [
+        {
+          "id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000003/full/200,59/0/default.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "service": [
+            {
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "@id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000003",
+              "@type": "ImageService2",
+              "profile": "http://iiif.io/api/image/2/level0.json",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 297
+                },
+                {
+                  "width": 400,
+                  "height": 116
+                },
+                {
+                  "width": 200,
+                  "height": 59
+                },
+                {
+                  "width": 100,
+                  "height": 30
+                }
+              ]
+            },
+            {
+              "@context": "http://iiif.io/api/image/3/context.json",
+              "id": "https://dlcs.bl.digirati.io/thumbs/v3/2/3/81055___vdc_100058765652.0x000003",
+              "type": "ImageService3",
+              "profile": "level0",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 297
+                },
+                {
+                  "width": 400,
+                  "height": 116
+                },
+                {
+                  "width": 200,
+                  "height": 59
+                },
+                {
+                  "width": 100,
+                  "height": 30
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "metadata": [],
+      "items": [
+        {
+          "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000003/canvas/c/3/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000003/canvas/c/3/page/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000003/full/1024,297/0/default.jpg",
+                "type": "Image",
+                "width": 1024,
+                "height": 297,
+                "format": "image/jpeg",
+                "service": [
+                  {
+                    "@context": "http://iiif.io/api/image/2/context.json",
+                    "@id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000003",
+                    "@type": "ImageService2",
+                    "profile": "http://iiif.io/api/image/2/level2.json",
+                    "width": 16000,
+                    "height": 4630
+                  },
+                  {
+                    "@context": "http://iiif.io/api/image/3/context.json",
+                    "id": "https://dlcs.bl.digirati.io/iiif-img/v3/2/3/81055___vdc_100058765652.0x000003",
+                    "type": "ImageService3",
+                    "profile": "level2",
+                    "width": 16000,
+                    "height": 4630
+                  }
+                ]
+              },
+              "target": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000003/canvas/c/3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000004/canvas/c/4",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "f.4r"
+        ]
+      },
+      "width": 15896,
+      "height": 7551,
+      "thumbnail": [
+        {
+          "id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000004/full/200,95/0/default.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "service": [
+            {
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "@id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000004",
+              "@type": "ImageService2",
+              "profile": "http://iiif.io/api/image/2/level0.json",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 487
+                },
+                {
+                  "width": 400,
+                  "height": 190
+                },
+                {
+                  "width": 200,
+                  "height": 95
+                },
+                {
+                  "width": 100,
+                  "height": 48
+                }
+              ]
+            },
+            {
+              "@context": "http://iiif.io/api/image/3/context.json",
+              "id": "https://dlcs.bl.digirati.io/thumbs/v3/2/3/81055___vdc_100058765652.0x000004",
+              "type": "ImageService3",
+              "profile": "level0",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 487
+                },
+                {
+                  "width": 400,
+                  "height": 190
+                },
+                {
+                  "width": 200,
+                  "height": 95
+                },
+                {
+                  "width": 100,
+                  "height": 48
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "metadata": [],
+      "items": [
+        {
+          "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000004/canvas/c/4/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000004/canvas/c/4/page/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000004/full/1024,487/0/default.jpg",
+                "type": "Image",
+                "width": 1024,
+                "height": 487,
+                "format": "image/jpeg",
+                "service": [
+                  {
+                    "@context": "http://iiif.io/api/image/2/context.json",
+                    "@id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000004",
+                    "@type": "ImageService2",
+                    "profile": "http://iiif.io/api/image/2/level2.json",
+                    "width": 15896,
+                    "height": 7551
+                  },
+                  {
+                    "@context": "http://iiif.io/api/image/3/context.json",
+                    "id": "https://dlcs.bl.digirati.io/iiif-img/v3/2/3/81055___vdc_100058765652.0x000004",
+                    "type": "ImageService3",
+                    "profile": "level2",
+                    "width": 15896,
+                    "height": 7551
+                  }
+                ]
+              },
+              "target": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000004/canvas/c/4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000005/canvas/c/5",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "f.5r"
+        ]
+      },
+      "width": 14373,
+      "height": 6962,
+      "thumbnail": [
+        {
+          "id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000005/full/200,97/0/default.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "service": [
+            {
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "@id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000005",
+              "@type": "ImageService2",
+              "profile": "http://iiif.io/api/image/2/level0.json",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 497
+                },
+                {
+                  "width": 400,
+                  "height": 194
+                },
+                {
+                  "width": 200,
+                  "height": 97
+                },
+                {
+                  "width": 100,
+                  "height": 49
+                }
+              ]
+            },
+            {
+              "@context": "http://iiif.io/api/image/3/context.json",
+              "id": "https://dlcs.bl.digirati.io/thumbs/v3/2/3/81055___vdc_100058765652.0x000005",
+              "type": "ImageService3",
+              "profile": "level0",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 497
+                },
+                {
+                  "width": 400,
+                  "height": 194
+                },
+                {
+                  "width": 200,
+                  "height": 97
+                },
+                {
+                  "width": 100,
+                  "height": 49
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "metadata": [],
+      "items": [
+        {
+          "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000005/canvas/c/5/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000005/canvas/c/5/page/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000005/full/1024,497/0/default.jpg",
+                "type": "Image",
+                "width": 1024,
+                "height": 497,
+                "format": "image/jpeg",
+                "service": [
+                  {
+                    "@context": "http://iiif.io/api/image/2/context.json",
+                    "@id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000005",
+                    "@type": "ImageService2",
+                    "profile": "http://iiif.io/api/image/2/level2.json",
+                    "width": 14373,
+                    "height": 6962
+                  },
+                  {
+                    "@context": "http://iiif.io/api/image/3/context.json",
+                    "id": "https://dlcs.bl.digirati.io/iiif-img/v3/2/3/81055___vdc_100058765652.0x000005",
+                    "type": "ImageService3",
+                    "profile": "level2",
+                    "width": 14373,
+                    "height": 6962
+                  }
+                ]
+              },
+              "target": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000005/canvas/c/5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000006/canvas/c/6",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "f.6v"
+        ]
+      },
+      "width": 15909,
+      "height": 5561,
+      "thumbnail": [
+        {
+          "id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000006/full/200,70/0/default.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "service": [
+            {
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "@id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000006",
+              "@type": "ImageService2",
+              "profile": "http://iiif.io/api/image/2/level0.json",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 359
+                },
+                {
+                  "width": 400,
+                  "height": 140
+                },
+                {
+                  "width": 200,
+                  "height": 70
+                },
+                {
+                  "width": 100,
+                  "height": 35
+                }
+              ]
+            },
+            {
+              "@context": "http://iiif.io/api/image/3/context.json",
+              "id": "https://dlcs.bl.digirati.io/thumbs/v3/2/3/81055___vdc_100058765652.0x000006",
+              "type": "ImageService3",
+              "profile": "level0",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 359
+                },
+                {
+                  "width": 400,
+                  "height": 140
+                },
+                {
+                  "width": 200,
+                  "height": 70
+                },
+                {
+                  "width": 100,
+                  "height": 35
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "metadata": [],
+      "items": [
+        {
+          "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000006/canvas/c/6/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000006/canvas/c/6/page/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000006/full/1024,359/0/default.jpg",
+                "type": "Image",
+                "width": 1024,
+                "height": 359,
+                "format": "image/jpeg",
+                "service": [
+                  {
+                    "@context": "http://iiif.io/api/image/2/context.json",
+                    "@id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000006",
+                    "@type": "ImageService2",
+                    "profile": "http://iiif.io/api/image/2/level2.json",
+                    "width": 15909,
+                    "height": 5561
+                  },
+                  {
+                    "@context": "http://iiif.io/api/image/3/context.json",
+                    "id": "https://dlcs.bl.digirati.io/iiif-img/v3/2/3/81055___vdc_100058765652.0x000006",
+                    "type": "ImageService3",
+                    "profile": "level2",
+                    "width": 15909,
+                    "height": 5561
+                  }
+                ]
+              },
+              "target": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000006/canvas/c/6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000007/canvas/c/7",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "f.7v"
+        ]
+      },
+      "width": 14889,
+      "height": 6111,
+      "thumbnail": [
+        {
+          "id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000007/full/200,83/0/default.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "service": [
+            {
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "@id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000007",
+              "@type": "ImageService2",
+              "profile": "http://iiif.io/api/image/2/level0.json",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 420
+                },
+                {
+                  "width": 400,
+                  "height": 164
+                },
+                {
+                  "width": 200,
+                  "height": 83
+                },
+                {
+                  "width": 100,
+                  "height": 42
+                }
+              ]
+            },
+            {
+              "@context": "http://iiif.io/api/image/3/context.json",
+              "id": "https://dlcs.bl.digirati.io/thumbs/v3/2/3/81055___vdc_100058765652.0x000007",
+              "type": "ImageService3",
+              "profile": "level0",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 420
+                },
+                {
+                  "width": 400,
+                  "height": 164
+                },
+                {
+                  "width": 200,
+                  "height": 83
+                },
+                {
+                  "width": 100,
+                  "height": 42
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "metadata": [],
+      "items": [
+        {
+          "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000007/canvas/c/7/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000007/canvas/c/7/page/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000007/full/1024,420/0/default.jpg",
+                "type": "Image",
+                "width": 1024,
+                "height": 420,
+                "format": "image/jpeg",
+                "service": [
+                  {
+                    "@context": "http://iiif.io/api/image/2/context.json",
+                    "@id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000007",
+                    "@type": "ImageService2",
+                    "profile": "http://iiif.io/api/image/2/level2.json",
+                    "width": 14889,
+                    "height": 6111
+                  },
+                  {
+                    "@context": "http://iiif.io/api/image/3/context.json",
+                    "id": "https://dlcs.bl.digirati.io/iiif-img/v3/2/3/81055___vdc_100058765652.0x000007",
+                    "type": "ImageService3",
+                    "profile": "level2",
+                    "width": 14889,
+                    "height": 6111
+                  }
+                ]
+              },
+              "target": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000007/canvas/c/7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000008/canvas/c/8",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "f.8v"
+        ]
+      },
+      "width": 15988,
+      "height": 4593,
+      "thumbnail": [
+        {
+          "id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000008/full/200,58/0/default.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "service": [
+            {
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "@id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000008",
+              "@type": "ImageService2",
+              "profile": "http://iiif.io/api/image/2/level0.json",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 294
+                },
+                {
+                  "width": 400,
+                  "height": 115
+                },
+                {
+                  "width": 200,
+                  "height": 58
+                },
+                {
+                  "width": 100,
+                  "height": 29
+                }
+              ]
+            },
+            {
+              "@context": "http://iiif.io/api/image/3/context.json",
+              "id": "https://dlcs.bl.digirati.io/thumbs/v3/2/3/81055___vdc_100058765652.0x000008",
+              "type": "ImageService3",
+              "profile": "level0",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 294
+                },
+                {
+                  "width": 400,
+                  "height": 115
+                },
+                {
+                  "width": 200,
+                  "height": 58
+                },
+                {
+                  "width": 100,
+                  "height": 29
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "metadata": [],
+      "items": [
+        {
+          "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000008/canvas/c/8/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000008/canvas/c/8/page/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000008/full/1024,294/0/default.jpg",
+                "type": "Image",
+                "width": 1024,
+                "height": 294,
+                "format": "image/jpeg",
+                "service": [
+                  {
+                    "@context": "http://iiif.io/api/image/2/context.json",
+                    "@id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000008",
+                    "@type": "ImageService2",
+                    "profile": "http://iiif.io/api/image/2/level2.json",
+                    "width": 15988,
+                    "height": 4593
+                  },
+                  {
+                    "@context": "http://iiif.io/api/image/3/context.json",
+                    "id": "https://dlcs.bl.digirati.io/iiif-img/v3/2/3/81055___vdc_100058765652.0x000008",
+                    "type": "ImageService3",
+                    "profile": "level2",
+                    "width": 15988,
+                    "height": 4593
+                  }
+                ]
+              },
+              "target": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000008/canvas/c/8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000009/canvas/c/9",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "f.9v"
+        ]
+      },
+      "width": 15910,
+      "height": 7590,
+      "thumbnail": [
+        {
+          "id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000009/full/200,96/0/default.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "service": [
+            {
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "@id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x000009",
+              "@type": "ImageService2",
+              "profile": "http://iiif.io/api/image/2/level0.json",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 489
+                },
+                {
+                  "width": 400,
+                  "height": 191
+                },
+                {
+                  "width": 200,
+                  "height": 96
+                },
+                {
+                  "width": 100,
+                  "height": 48
+                }
+              ]
+            },
+            {
+              "@context": "http://iiif.io/api/image/3/context.json",
+              "id": "https://dlcs.bl.digirati.io/thumbs/v3/2/3/81055___vdc_100058765652.0x000009",
+              "type": "ImageService3",
+              "profile": "level0",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 489
+                },
+                {
+                  "width": 400,
+                  "height": 191
+                },
+                {
+                  "width": 200,
+                  "height": 96
+                },
+                {
+                  "width": 100,
+                  "height": 48
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "metadata": [],
+      "items": [
+        {
+          "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000009/canvas/c/9/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000009/canvas/c/9/page/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000009/full/1024,489/0/default.jpg",
+                "type": "Image",
+                "width": 1024,
+                "height": 489,
+                "format": "image/jpeg",
+                "service": [
+                  {
+                    "@context": "http://iiif.io/api/image/2/context.json",
+                    "@id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000009",
+                    "@type": "ImageService2",
+                    "profile": "http://iiif.io/api/image/2/level2.json",
+                    "width": 15910,
+                    "height": 7590
+                  },
+                  {
+                    "@context": "http://iiif.io/api/image/3/context.json",
+                    "id": "https://dlcs.bl.digirati.io/iiif-img/v3/2/3/81055___vdc_100058765652.0x000009",
+                    "type": "ImageService3",
+                    "profile": "level2",
+                    "width": 15910,
+                    "height": 7590
+                  }
+                ]
+              },
+              "target": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x000009/canvas/c/9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x00000a/canvas/c/10",
+      "type": "Canvas",
+      "label": {
+        "en": [
+          "f.10v"
+        ]
+      },
+      "width": 14282,
+      "height": 6962,
+      "thumbnail": [
+        {
+          "id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x00000a/full/200,97/0/default.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "service": [
+            {
+              "@context": "http://iiif.io/api/image/2/context.json",
+              "@id": "https://bl.digirati.io/thumbs/ark:/81055/vdc_100058765652.0x00000a",
+              "@type": "ImageService2",
+              "profile": "http://iiif.io/api/image/2/level0.json",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 499
+                },
+                {
+                  "width": 400,
+                  "height": 195
+                },
+                {
+                  "width": 200,
+                  "height": 97
+                },
+                {
+                  "width": 100,
+                  "height": 49
+                }
+              ]
+            },
+            {
+              "@context": "http://iiif.io/api/image/3/context.json",
+              "id": "https://dlcs.bl.digirati.io/thumbs/v3/2/3/81055___vdc_100058765652.0x00000a",
+              "type": "ImageService3",
+              "profile": "level0",
+              "sizes": [
+                {
+                  "width": 1024,
+                  "height": 499
+                },
+                {
+                  "width": 400,
+                  "height": 195
+                },
+                {
+                  "width": 200,
+                  "height": 97
+                },
+                {
+                  "width": 100,
+                  "height": 49
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "metadata": [],
+      "items": [
+        {
+          "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x00000a/canvas/c/10/page",
+          "type": "AnnotationPage",
+          "items": [
+            {
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x00000a/canvas/c/10/page/image",
+              "type": "Annotation",
+              "motivation": "painting",
+              "body": {
+                "id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x00000a/full/1024,499/0/default.jpg",
+                "type": "Image",
+                "width": 1024,
+                "height": 499,
+                "format": "image/jpeg",
+                "service": [
+                  {
+                    "@context": "http://iiif.io/api/image/2/context.json",
+                    "@id": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x00000a",
+                    "@type": "ImageService2",
+                    "profile": "http://iiif.io/api/image/2/level2.json",
+                    "width": 14282,
+                    "height": 6962
+                  },
+                  {
+                    "@context": "http://iiif.io/api/image/3/context.json",
+                    "id": "https://dlcs.bl.digirati.io/iiif-img/v3/2/3/81055___vdc_100058765652.0x00000a",
+                    "type": "ImageService3",
+                    "profile": "level2",
+                    "width": 14282,
+                    "height": 6962
+                  }
+                ]
+              },
+              "target": "https://bl.digirati.io/images/ark:/81055/vdc_100058765652.0x00000a/canvas/c/10"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "en": [
+      "The Aristotelian Constitution of Athens (P.Lond.Lit. 108) and Other Texts: Scholia on Callimachus\u2019 Aetia (P.Lond. Lit. 181), Farm Accounts (SB VIII 9699, P.Lond. I 131*), Commentary on Demosthenes\u2019 In Midiam (P. Lond. Lit. 179)"
+    ]
+  },
+  "rights": "Public Domain"
+}

@@ -1,0 +1,67 @@
+{
+  "collection": {
+    "key": "hippocratic-oath",
+    "prefix": "verified-hippocratic-oath-",
+    "label": "Hippocrates: The Oath",
+    "group": "Greece",
+    "date_sort": -400,
+    "author_name": "Hippocratic writings (5th-4th c. BCE); Bodleian MS. Barocci 204, early 14th c.",
+    "source_url": "https://digital.bodleian.ox.ac.uk/objects/9a09027b-4dff-4150-b03b-8bc28fc90b85/",
+    "critical_edition": "W. H. S. Jones, Hippocrates vol. 1 (Loeb, 1923), via Perseus",
+    "translator_name": "W. H. S. Jones (1923)",
+    "original_lang_label": "Greek · Jones",
+    "original_lang_code": "grc",
+    "edition_label": "",
+    "search_terms": "hippocrates hippocratic oath horkos physician doctor medicine medical ethics apollo asclepius hygieia panacea do no harm barocci 204 jones",
+    "description": "The Hippocratic Oath complete, shown on the single page of an early 14th-century manuscript of Hippocrates that carries all of it (Bodleian MS. Barocci 204, fol. 9r)."
+  },
+  "texts": [
+    {
+      "id": "verified-hippocratic-oath-the-oath",
+      "slug": "verified-hippocratic-oath-the-oath",
+      "order": 1,
+      "title": "The Hippocratic Oath",
+      "author_id": "hippocrates",
+      "language": "Greek",
+      "era": "Classical",
+      "tradition": "greek",
+      "category": "philosophy",
+      "date_approx": "late 5th or 4th century BCE (composition); manuscript early 14th century",
+      "century": -4,
+      "source": "Oxford, Bodleian Library, MS. Barocci 204, fol. 9r (Bodleian Libraries, University of Oxford, Digital Bodleian (IIIF)) + W. H. S. Jones Greek and English, Loeb 1923 (Perseus)",
+      "description": "The physician's oath handed down under the name of Hippocrates, complete, on the page of an early 14th-century manuscript of his works (Oxford, Bodleian Library, MS. Barocci 204, fol. 9r), with Jones's Greek and English.",
+      "themes": [
+        "hippocrates",
+        "oath",
+        "medicine",
+        "ethics",
+        "physician",
+        "asclepius",
+        "greek",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "hippocratic-oath/barocci204-f009r.jpg",
+            "caption": "Barocci 204 fol. 9r: the Oath, between the Life of Hippocrates and the Law"
+          }
+        ]
+      }
+    }
+  ],
+  "authors": [
+    {
+      "id": "hippocrates",
+      "name": "Hippocrates",
+      "dates": "c. 460-370 BCE",
+      "century": -5,
+      "era": "Classical",
+      "tradition": "greek",
+      "language": "Greek",
+      "bio": "Physician of the island of Cos, under whose name some sixty Greek medical writings of the fifth and fourth centuries BCE were collected, among them the Oath."
+    }
+  ]
+}

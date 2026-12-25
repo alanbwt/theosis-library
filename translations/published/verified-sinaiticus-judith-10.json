@@ -70,6 +70,7 @@
     "verified_date": "2026-09-05",
     "section_folios_source": "csp_xml_v1.95",
     "section_folios_note": "Each section links every folio side that carries any of its verses, in codex order. Page, column and line of every verse are taken from the Codex Sinaiticus Project transcription in TEI XML (version 1.95, ITSEE, University of Birmingham, github.com/itsee-birmingham/codex-sinaiticus), which marks each page, column and line break of the manuscript; a verse counts on a page only if some of its letters are on that page.",
-    "section_folios_checked_date": "2026-11-12"
+    "section_folios_checked_date": "2026-11-12",
+    "english_pairing": "scripts/sinaiticus_lxx_english.py: each Greek verse beside the verse(s) of the named translation that render it; verses of the translation without Greek in the codex left out"
   }
 }

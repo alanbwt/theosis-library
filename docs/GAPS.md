@@ -1,5 +1,10 @@
 # What is not in the library yet, and why (2026-11-12)
 
+> **2026-12-24: the live list is now `data/canon.json`.** It lists about 190 important ancient texts by shelf, each
+> marked in, in part, being added, not built yet or cannot be shown (with the missing part named), and it builds the
+> public page `/coverage/` (`scripts/build_coverage.py`). When a builder closes or finds a gap, change it there.
+> This file is kept for the per-source research notes below, which that list does not carry.
+
 A text enters the library only when every section has a photograph of the original document that
 carries it, the verbatim original-language text, and a public-domain or openly licensed English
 translation of the same passage. These important texts do not yet meet that bar.

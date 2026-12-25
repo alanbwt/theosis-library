@@ -1,0 +1,1874 @@
+{
+ "about": "Result of finding the first and last words of every page (brihad_readings.json) in the edition text, written by scripts/import_upanishads.py. start and end are [adhyaya, brahmana, kandika]; start_at_letter counts letters of the reduced text from the beginning of that kandika; letters_differing_* is the edit distance between the reading and the edition at the place found.",
+ "1": [
+  {
+   "page": "f01v",
+   "item": "994",
+   "first_words": "uṣā vā aśvasya medhyasya śiraḥ sūryaś cakṣur vātaḥ prāṇo vyāttam agnir vaiśvānaraḥ",
+   "last_words": "tad evārkasyārkatvaṃ kaṃ ha vā asmai bhavati ya evam etad arkasyārkatvaṃ",
+   "start": [
+    1,
+    1,
+    1
+   ],
+   "start_at_letter": 0,
+   "end": [
+    1,
+    2,
+    1
+   ],
+   "end_complete": false,
+   "letters": 870,
+   "letters_differing_first": "0 of 66",
+   "letters_differing_last": "2 of 61",
+   "note": "Above the text the scribe writes an invocation (śrīgaṇeśāya namaḥ, the verse pūrṇam adaḥ, oṃ śāntiḥ, hariḥ oṃ), which is not part of the edition text shown"
+  },
+  {
+   "page": "f02r",
+   "item": "994",
+   "first_words": "veda āpo vā arkas tad yad apāṃ śara āsīt tat samahanyata sā pṛthivy abhavat",
+   "last_words": "so 'kāmayata medhyaṃ ma idaṃ syād ātmanvy anena syām iti tato 'śvaḥ samabhavad yad aśvat tan medhyam abhū",
+   "start": [
+    1,
+    2,
+    1
+   ],
+   "start_at_letter": 204,
+   "end": [
+    1,
+    2,
+    7
+   ],
+   "end_complete": false,
+   "letters": 1151,
+   "letters_differing_first": "2 of 58",
+   "letters_differing_last": "1 of 82"
+  },
+  {
+   "page": "f02v",
+   "item": "994",
+   "first_words": "d iti tad evāśvamedhasyāśvamedhatvam eṣa ha vā aśvamedhaṃ veda ya enam evaṃ veda",
+   "last_words": "yaś cakṣuṣi bhogas taṃ devebhya āgāyad yat kalyāṇaṃ paśyati tad ātmane te vidur anena vai na udgātrātyeṣyantīti tam abhidrutya pāpmanāvidhyan sa",
+   "start": [
+    1,
+    2,
+    7
+   ],
+   "start_at_letter": 82,
+   "end": [
+    1,
+    3,
+    4
+   ],
+   "end_complete": false,
+   "letters": 1166,
+   "letters_differing_first": "0 of 67",
+   "letters_differing_last": "1 of 123"
+  },
+  {
+   "page": "f03r",
+   "item": "994",
+   "first_words": "yaḥ sa pāpmā yad evedam apratirūpaṃ paśyati sa eva sa pāpmā atha ha śrotram ūcus tvaṃ na udgāyeti",
+   "last_words": "tad āsāṃ pāpmano vinyadadhāt tasmān na janam iyān nāntam iyān net pāpmā",
+   "start": [
+    1,
+    3,
+    4
+   ],
+   "start_at_letter": 180,
+   "end": [
+    1,
+    3,
+    10
+   ],
+   "end_complete": false,
+   "letters": 1121,
+   "letters_differing_first": "1 of 77",
+   "letters_differing_last": "0 of 56"
+  },
+  {
+   "page": "f03v",
+   "item": "994",
+   "first_words": "naṃ mṛtyum anvavāyānīti sā vā eṣā devataitāsāṃ devatānāṃ pāpmānaṃ mṛtyum apahatyāthaināṃ mṛtyum atyavahat",
+   "last_words": "kasmāc cāṅgāt prāṇa utkrāmati tad eva tac chuṣyaty eṣa hi vā aṅgānāṃ rasaḥ eṣa u eva bṛhaspatir vāg vai bṛha",
+   "start": [
+    1,
+    3,
+    10
+   ],
+   "start_at_letter": 139,
+   "end": [
+    1,
+    3,
+    20
+   ],
+   "end_complete": false,
+   "letters": 1217,
+   "letters_differing_first": "0 of 90",
+   "letters_differing_last": "2 of 85",
+   "note": "Words of 1.3.15-16 that the scribe passed over ('… tā diśo 'bhavaṃs tā imā diśaḥ pareṇa mṛtyum atikrāntāḥ ||15|| atha mano 'tyavahat tad yadā mṛtyum atyamucyata') are added in the upper margin of fol. 3v"
+  },
+  {
+   "page": "f04r",
+   "item": "994",
+   "first_words": "tī tasyā eṣa patis tasmād u bṛhaspatiḥ eṣa u eva brahmaṇaspatir vāg vai brahma tasyā eṣa patis",
+   "last_words": "sa yatra prastuyāt tad etāni japed asato mā sad gamaya tamaso mā jyotir gamaya mṛtyor māmṛtaṃ",
+   "start": [
+    1,
+    3,
+    20
+   ],
+   "start_at_letter": 26,
+   "end": [
+    1,
+    3,
+    28
+   ],
+   "end_complete": false,
+   "letters": 1119,
+   "letters_differing_first": "1 of 77",
+   "letters_differing_last": "1 of 77"
+  },
+  {
+   "page": "f04v",
+   "item": "994",
+   "first_words": "gamayeti sa yad āhāsato mā sad gamayeti mṛtyur vā asat sad amṛtaṃ mṛtyor māmṛtaṃ gamayāmṛtaṃ mā kurv ity evaitad āha",
+   "last_words": "tasmād idam ardhabṛgalam iva sva iti ha smāha yājñavalkyas tasmād ayam ākāśaḥ striyā pūryata eva tāṃ samabhavat tato",
+   "start": [
+    1,
+    3,
+    28
+   ],
+   "start_at_letter": 136,
+   "end": [
+    1,
+    4,
+    3
+   ],
+   "end_complete": false,
+   "letters": 1067,
+   "letters_differing_first": "0 of 94",
+   "letters_differing_last": "1 of 97"
+  },
+  {
+   "page": "f05r",
+   "item": "994",
+   "first_words": "manuṣyā ajāyanta so heyam īkṣāṃ cakre kathaṃ nu mātmana eva janayitvā saṃbhavati hanta tiro 'sānīti",
+   "last_words": "yathā kṣuraḥ kṣuradhāne 'vahitaḥ syād viśvaṃbharo vā viśvaṃbharakulāye taṃ na paśyanty akṛtsno hi sa prāṇann eva prāṇo nāma bhava",
+   "start": [
+    1,
+    4,
+    3
+   ],
+   "start_at_letter": 242,
+   "end": [
+    1,
+    4,
+    7
+   ],
+   "end_complete": false,
+   "letters": 1129,
+   "letters_differing_first": "0 of 82",
+   "letters_differing_last": "1 of 106"
+  },
+  {
+   "page": "f05v",
+   "item": "994",
+   "first_words": "ti vadan vāk paśyaṃś cakṣuḥ śṛṇvañ śrotraṃ manvāno manas tāny asyaitāni karmanāmāny eva",
+   "last_words": "ekasminn eva paśāv ādīyamāne 'priyaṃ bhavati kim u bahuṣu tasmād eṣāṃ tan na priyaṃ yad etan manuṣyā vidyuḥ",
+   "start": [
+    1,
+    4,
+    7
+   ],
+   "start_at_letter": 271,
+   "end": [
+    1,
+    4,
+    10
+   ],
+   "end_complete": true,
+   "letters": 1126,
+   "letters_differing_first": "3 of 73",
+   "letters_differing_last": "0 of 85"
+  },
+  {
+   "page": "f06r",
+   "item": "994",
+   "first_words": "brahma vā idam agra āsīd ekam eva tad ekaṃ san na vyabhavat tac chreyo rūpam atyasṛjata kṣatraṃ",
+   "last_words": "mahat puṇyaṃ karma karoti tad dhāsyāntataḥ kṣīyata evātmānam eva lokam upāsīta sa ya ātmānam eva lokam",
+   "start": [
+    1,
+    4,
+    11
+   ],
+   "start_at_letter": 0,
+   "end": [
+    1,
+    4,
+    15
+   ],
+   "end_complete": false,
+   "letters": 1255,
+   "letters_differing_first": "0 of 75",
+   "letters_differing_last": "0 of 84"
+  },
+  {
+   "page": "f06v",
+   "item": "994",
+   "first_words": "upāste na hāsya karma kṣīyate asmād dhy evātmano yad yat kāmayate tat tat sṛjate atho ayaṃ vā ātmā sarveṣāṃ bhūtānāṃ lokaḥ",
+   "last_words": "tasmin sarvaṃ pratiṣṭhitaṃ yac ca prāṇiti yac ca na kasmāt tāni na kṣīyante 'dyamānāni sarvadā yo vai tām akṣitiṃ veda so 'nna",
+   "start": [
+    1,
+    4,
+    15
+   ],
+   "start_at_letter": 398,
+   "end": [
+    1,
+    5,
+    1
+   ],
+   "end_complete": false,
+   "letters": 1178,
+   "letters_differing_first": "0 of 98",
+   "letters_differing_last": "1 of 99"
+  },
+  {
+   "page": "f07r",
+   "item": "994",
+   "first_words": "m atti pratīkena sa devān apigacchati sa ūrjam upajīvatīti ślokāḥ yat saptānnāni medhayā tapasājanayat piteti",
+   "last_words": "hrīr dhīr bhīr ity etat sarvaṃ mana eva tasmād api pṛṣṭhata upaspṛṣṭo manasā vijānāti yaḥ kaś ca śabdo",
+   "start": [
+    1,
+    5,
+    1
+   ],
+   "start_at_letter": 207,
+   "end": [
+    1,
+    5,
+    3
+   ],
+   "end_complete": false,
+   "letters": 1272,
+   "letters_differing_first": "0 of 91",
+   "letters_differing_last": "0 of 83"
+  },
+  {
+   "page": "f07v",
+   "item": "994",
+   "first_words": "vāg eva saiṣā hy antam āyattaiṣā hi na prāṇo 'pāno vyāna udānaḥ samāno 'na ity etat sarvaṃ prāṇa eva",
+   "last_words": "sa yo haitān antavata upāste 'ntavantaṃ sa lokaṃ jayaty atha yo haitān anantān upāste 'nantaṃ sa lokaṃ jayati sa e",
+   "start": [
+    1,
+    5,
+    3
+   ],
+   "start_at_letter": 260,
+   "end": [
+    1,
+    5,
+    14
+   ],
+   "end_complete": false,
+   "letters": 1040,
+   "letters_differing_first": "1 of 78",
+   "letters_differing_last": "1 of 93"
+  },
+  {
+   "page": "f08r",
+   "item": "994",
+   "first_words": "ṣa saṃvatsaraḥ prajāpatiḥ ṣoḍaśakalas tasya rātraya eva pañcadaśa kalā dhruvaivāsya ṣoḍaśī kalā",
+   "last_words": "etāvad vā idaṃ sarvam etan mā sarvaṃ sann ayam ito bhunajad iti tasmāt putram anuśiṣṭaṃ lokya",
+   "start": [
+    1,
+    5,
+    14
+   ],
+   "start_at_letter": 3,
+   "end": [
+    1,
+    5,
+    17
+   ],
+   "end_complete": false,
+   "letters": 997,
+   "letters_differing_first": "1 of 82",
+   "letters_differing_last": "0 of 76"
+  },
+  {
+   "page": "f08v",
+   "item": "994",
+   "first_words": "m āhus tasmād enam anuśāsati sa yadaivaṃvid asmāl lokāt praity athaibhir eva prāṇaiḥ saha putram āviśati",
+   "last_words": "tāni mṛtyuḥ śramo bhūtvopayeme tāny āpnot tāny āptvā mṛtyur avārundha tasmāc chrāmyaty eva vāk śrāmyati cakṣuḥ",
+   "start": [
+    1,
+    5,
+    17
+   ],
+   "start_at_letter": 316,
+   "end": [
+    1,
+    5,
+    21
+   ],
+   "end_complete": false,
+   "letters": 972,
+   "letters_differing_first": "1 of 87",
+   "letters_differing_last": "0 of 91"
+  },
+  {
+   "page": "f09r",
+   "item": "994",
+   "first_words": "śrāmyati śrotram athemam eva nāpnod yo 'yaṃ madhyamaḥ prāṇas tāni jñātuṃ dadhrire",
+   "last_words": "etad eṣāṃ brahmaitad dhi sarvāṇi nāmāni bibharti atha rūpāṇāṃ cakṣur ity etad eṣām uktham ato hi sarvā",
+   "start": [
+    1,
+    5,
+    21
+   ],
+   "start_at_letter": 262,
+   "end": [
+    1,
+    6,
+    2
+   ],
+   "end_complete": false,
+   "letters": 1060,
+   "letters_differing_first": "2 of 67",
+   "letters_differing_last": "1 of 85"
+  },
+  {
+   "page": "f09v",
+   "item": "994",
+   "first_words": "ṇi rūpāṇy uttiṣṭhanty etad eṣāṃ sāmaitad dhi sarvai rūpaiḥ samam etad eṣāṃ brahmaitad dhi sarvāṇi rūpāṇi bibharti atha karmaṇām ā",
+   "last_words": "tad etad amṛtaṃ satyena channaṃ prāṇo vā amṛtaṃ nāmarūpe satyaṃ tābhyām ayaṃ prāṇaś channaḥ",
+   "start": [
+    1,
+    6,
+    2
+   ],
+   "start_at_letter": 44,
+   "end": [
+    1,
+    6,
+    3
+   ],
+   "end_complete": true,
+   "letters": 351,
+   "letters_differing_first": "3 of 106",
+   "letters_differing_last": "0 of 73",
+   "note": "After the last words the scribe writes the colophon 'iti ṣaṣṭhaṃ brāhmaṇam || iti bṛhadāraṇyake tṛtīyo 'dhyāyaḥ || 3 || bhāṣyamate prathamo 'dhyāyaḥ || 1 ||': the third adhyaya of the Aranyaka, the first by the commentary's count"
+  }
+ ],
+ "2": [
+  {
+   "page": "f01v",
+   "item": "995",
+   "first_words": "dṛptabālākir hānūcāno gārgya āsa sa hovācājātaśatruṃ kāśyaṃ brahma te bravāṇīti sa hovācājāta",
+   "last_words": "jiṣṇur hāparājiṣṇur bhavaty anyatastyajāyī sa hovāca gārgyo ya evāyam agnau puru",
+   "start": [
+    2,
+    1,
+    1
+   ],
+   "start_at_letter": 0,
+   "end": [
+    2,
+    1,
+    7
+   ],
+   "end_complete": false,
+   "letters": 1148,
+   "letters_differing_first": "0 of 81",
+   "letters_differing_last": "1 of 70",
+   "note": "Before the text the scribe writes 'śrīgaṇeśāya namaḥ || hariḥ oṃ', which is not part of the edition text shown"
+  },
+  {
+   "page": "f02r",
+   "item": "995",
+   "first_words": "ṣa etam evāhaṃ brahmopāsa iti sa hovācājātaśatrur mā maitasmin saṃvadiṣṭhā viṣāsahir iti vā aham etam upāsa iti",
+   "last_words": "nāsmād gaṇaś chidyate sa hovāca gārgyo ya evāyaṃ chāyāmayaḥ puruṣa etam evāhaṃ brahmopāsa iti sa hovācājātaśatrur mā maitasmin saṃva",
+   "start": [
+    2,
+    1,
+    7
+   ],
+   "start_at_letter": 31,
+   "end": [
+    2,
+    1,
+    12
+   ],
+   "end_complete": false,
+   "letters": 1055,
+   "letters_differing_first": "1 of 94",
+   "letters_differing_last": "2 of 113",
+   "note": "In 2.1.11 the scribe passed over Ajatasatru's reply ('sa hovācājātaśatrur mā maitasmin saṃvadiṣṭhā dvitīyo 'napaga iti vā aham etam upāsa iti'); it is added in red in the lower margin of fol. 2r"
+  },
+  {
+   "page": "f02v",
+   "item": "995",
+   "first_words": "diṣṭhā mṛtyur iti vā aham etam upāsa iti sa ya etam evam upāste sarvaṃ haivāsmiṃl loka āyur eti nainaṃ purā kālān mṛtyur āgaccha",
+   "last_words": "ya eṣo 'ntar hṛdaya ākāśas tasmiñ chete tāni yadā gṛhṇāty atha haitat puruṣaḥ svapiti nāma tad gṛhīta eva prāṇo bhavati gṛhītā vāg gṛhītaṃ cakṣur gṛhītaṃ",
+   "start": [
+    2,
+    1,
+    12
+   ],
+   "start_at_letter": 93,
+   "end": [
+    2,
+    1,
+    17
+   ],
+   "end_complete": false,
+   "letters": 974,
+   "letters_differing_first": "0 of 101",
+   "letters_differing_last": "1 of 125"
+  },
+  {
+   "page": "f03r",
+   "item": "995",
+   "first_words": "śrotraṃ gṛhītaṃ manaḥ sa yatraitat svapnyayā carati te hāsya lokās tad uteva mahārājo bhavaty uteva mahābrāhmaṇa",
+   "last_words": "tad yā imā akṣan lohinyo rājayas tābhir enaṃ rudro 'nvāyatto 'tha yā akṣann āpas tābhiḥ parjanyo yā kanīnakā tayādityo yat kṛṣṇaṃ tenāgnir ya",
+   "start": [
+    2,
+    1,
+    17
+   ],
+   "start_at_letter": 223,
+   "end": [
+    2,
+    2,
+    2
+   ],
+   "end_complete": false,
+   "letters": 953,
+   "letters_differing_first": "1 of 95",
+   "letters_differing_last": "3 of 112"
+  },
+  {
+   "page": "f03v",
+   "item": "995",
+   "first_words": "c chuklaṃ tenendro 'dharayainaṃ vartanyā pṛthivy anvāyattā dyaur uttarayā nāsyānnaṃ kṣīyate ya evaṃ veda tad eṣa śloko bhavaty arvāgbilaś camasa ū",
+   "last_words": "tasyaitasyāmūrtasyaitasyāmṛtasyaitasya yata etasya tyasyaiṣa raso ya eṣa etasmin maṇḍale puruṣas tasya hy eṣa rasa ity adhidaivatam",
+   "start": [
+    2,
+    2,
+    2
+   ],
+   "start_at_letter": 142,
+   "end": [
+    2,
+    3,
+    3
+   ],
+   "end_complete": true,
+   "letters": 1108,
+   "letters_differing_first": "2 of 121",
+   "letters_differing_last": "2 of 115"
+  },
+  {
+   "page": "f04r",
+   "item": "995",
+   "first_words": "athādhyātmam idam eva mūrtaṃ yad anyat prāṇāc ca yaś cāyam antar ātmann ākāśa etan martyam etat sthitam etat sat",
+   "last_words": "sa hovāca na vā are patyuḥ kāmāya patiḥ priyo bhavaty ātmanas tu kāmāya patiḥ priyo bhavati na vā are jāyāyai kāmāya jāyā",
+   "start": [
+    2,
+    3,
+    4
+   ],
+   "start_at_letter": 0,
+   "end": [
+    2,
+    4,
+    5
+   ],
+   "end_complete": false,
+   "letters": 1158,
+   "letters_differing_first": "0 of 91",
+   "letters_differing_last": "0 of 95"
+  },
+  {
+   "page": "f04v",
+   "item": "995",
+   "first_words": "priyā bhavati na vā are putrāṇāṃ kāmāya putrāḥ priyā bhavanty ātmanas tu kāmāya putrāḥ priyā bhavanti na vā are vittasya kāmāya vittaṃ pri",
+   "last_words": "sa yathā śaṅkhasya dhmāyamānasya na bāhyāñ chabdāñ chaknuyād grahaṇāya śaṅkhasya tu grahaṇena śaṅkhadhmasya vā śabdo gṛhītaḥ",
+   "start": [
+    2,
+    4,
+    5
+   ],
+   "start_at_letter": 126,
+   "end": [
+    2,
+    4,
+    8
+   ],
+   "end_complete": true,
+   "letters": 1223,
+   "letters_differing_first": "0 of 110",
+   "letters_differing_last": "0 of 108",
+   "gap_before": 31,
+   "gap_note": "At the turn from fol. 4r to 4v the scribe's eye passed from the first 'jāyā' of 2.4.5 to the second: the words 'priyā bhavaty ātmanas tu kāmāya jāyā' are not in the manuscript"
+  },
+  {
+   "page": "f05r",
+   "item": "995",
+   "first_words": "sa yathā vīṇāyai vādyamānāyai na bāhyāñ chabdāñ chaknuyād grahaṇāya vīṇāyai tu grahaṇena vīṇāvādasya vā śabdo gṛhītaḥ sa yathā",
+   "last_words": "sā hovāca maitreyy atraiva mā bhagavān amūmuhan na pretya saṃjñāstīti sa hovāca na vā are 'haṃ mohaṃ bravīmy alaṃ vā ara idaṃ vijñānāya",
+   "start": [
+    2,
+    4,
+    9
+   ],
+   "start_at_letter": 0,
+   "end": [
+    2,
+    4,
+    13
+   ],
+   "end_complete": true,
+   "letters": 1104,
+   "letters_differing_first": "0 of 108",
+   "letters_differing_last": "2 of 107"
+  },
+  {
+   "page": "f05v",
+   "item": "995",
+   "first_words": "yatra hi dvaitam iva bhavati tad itara itaraṃ jighrati tad itara itaraṃ paśyati tad itara itaraṃ śṛṇoti tad itara itaram abhivadati",
+   "last_words": "yaś cāyam adhyātmaṃ prāṇas tejomayo 'mṛtamayaḥ puruṣo 'yam eva sa yo 'yam ātmedam amṛtam idaṃ brahmedaṃ sarvam ayam ādityaḥ sarveṣāṃ bhūtānāṃ madhv asyādityasya sarvāṇi bhūtāni madhu yaś cā",
+   "start": [
+    2,
+    4,
+    14
+   ],
+   "start_at_letter": 0,
+   "end": [
+    2,
+    5,
+    5
+   ],
+   "end_complete": false,
+   "letters": 1202,
+   "letters_differing_first": "6 of 111",
+   "letters_differing_last": "3 of 156"
+  },
+  {
+   "page": "f06r",
+   "item": "995",
+   "first_words": "yam asminn āditye tejomayo 'mṛtamayaḥ puruṣo yaś cāyam adhyātmaṃ cākṣuṣas tejomayo 'mṛtamayaḥ puruṣo 'yam eva sa yo 'yam ātmedam amṛta",
+   "last_words": "ayam ākāśaḥ sarveṣāṃ bhūtānāṃ madhv asyākāśasya sarvāṇi bhūtāni madhu yaś cāyam asminn ākāśe tejomayo 'mṛtamayaḥ puruṣo yaś cāyam adhyātmaṃ hṛdy ākāśas tejomayo 'mṛtamayaḥ puruṣo 'yam eva sa yo 'yam ātmedam amṛtam idaṃ brahmedaṃ sarvam",
+   "start": [
+    2,
+    5,
+    5
+   ],
+   "start_at_letter": 66,
+   "end": [
+    2,
+    5,
+    10
+   ],
+   "end_complete": true,
+   "letters": 1120,
+   "letters_differing_first": "2 of 108",
+   "letters_differing_last": "3 of 193"
+  },
+  {
+   "page": "f06v",
+   "item": "995",
+   "first_words": "ayaṃ dharmaḥ sarveṣāṃ bhūtānāṃ madhv asya dharmasya sarvāṇi bhūtāni madhu yaś cāyam asmin dharme tejomayo 'mṛtamayaḥ puruṣo yaś cāyam adhyā",
+   "last_words": "sarva eta ātmānaḥ samarpitāḥ idaṃ vai tan madhu dadhyaṅṅ ātharvaṇo 'śvibhyām uvāca tad etad ṛṣiḥ paśyann avocat tad vāṃ narā sanaye daṃsa ugram āviṣ kṛṇomi tanyatur na vṛṣṭim dadhyaṅ ha yan madhv ā",
+   "start": [
+    2,
+    5,
+    11
+   ],
+   "start_at_letter": 0,
+   "end": [
+    2,
+    5,
+    16
+   ],
+   "end_complete": false,
+   "letters": 1066,
+   "letters_differing_first": "1 of 116",
+   "letters_differing_last": "0 of 154"
+  },
+  {
+   "page": "f07r",
+   "item": "995",
+   "first_words": "tharvaṇo vām aśvasya śīrṣṇā pra yad īm uvāceti idaṃ vai tan madhu dadhyaṅṅ ātharvaṇo 'śvibhyām uvāca tad etad ṛṣiḥ paśyann avocat ātharvaṇāyāśvinā dadhīce 'śvyaṃ śiraḥ praty airayatam",
+   "last_words": "vaijavāpāyanaḥ kauśikāyaneḥ kauśikāyaniḥ ghṛtakauśikād ghṛtakauśikaḥ pārāśaryāyaṇāt pārāśaryāyaṇaḥ pārāśaryāt pārā",
+   "start": [
+    2,
+    5,
+    16
+   ],
+   "start_at_letter": 132,
+   "end": [
+    2,
+    6,
+    3
+   ],
+   "end_complete": false,
+   "letters": 1249,
+   "letters_differing_first": "2 of 149",
+   "letters_differing_last": "2 of 101",
+   "note": "Names of the line of teachers in 2.6.2 that the scribe passed over ('bhāradvājād bhāradvājo bhāradvājāc ca gautamāc ca gautamo bhāradvājād bhāradvājaḥ pārāśaryāt pārāśaryo') are added in the lower margin of fol. 7r"
+  },
+  {
+   "page": "f07v",
+   "item": "995",
+   "first_words": "śaryo jātūkarṇyāj jātūkarṇya āsurāyaṇāc ca yāskāc cāsurāyaṇas traivaṇes traivaṇir aupajandhaner aupajandhanir āsurer āsurir",
+   "last_words": "sanāroḥ sanāruḥ sanātanāt sanātanaḥ sanagāt sanagaḥ parameṣṭhinaḥ parameṣṭhī brahmaṇo brahma svayaṃbhu brahmaṇe namaḥ",
+   "start": [
+    2,
+    6,
+    3
+   ],
+   "start_at_letter": 65,
+   "end": [
+    2,
+    6,
+    3
+   ],
+   "end_complete": true,
+   "letters": 727,
+   "letters_differing_first": "4 of 107",
+   "letters_differing_last": "1 of 99",
+   "note": "After the last words the scribe writes the colophon 'iti ṣaṣṭhaṃ brāhmaṇam || iti bṛhadāraṇyake caturtho 'dhyāyaḥ || 4 || bhāṣyānumate dvitīyo 'dhyāyaḥ || 2 || śrīviśveśāya namaḥ': the fourth adhyaya of the Aranyaka, the second by the commentary's count"
+  }
+ ],
+ "3": [
+  {
+   "page": "f01v",
+   "item": "996",
+   "first_words": "janako ha vaideho bahudakṣiṇena yajñeneje tatra ha kurupañcālānāṃ brāhmaṇā abhisametā babhūvus tasya ha janakasya vaidehasya vijijñāsā babhūva",
+   "last_words": "tad yeyaṃ vāk so 'yam agniḥ sa hotā sa muktiḥ sātimuktiḥ yājñavalkyeti hovāca yad idaṃ",
+   "start": [
+    3,
+    1,
+    1
+   ],
+   "start_at_letter": 0,
+   "end": [
+    3,
+    1,
+    4
+   ],
+   "end_complete": false,
+   "letters": 822,
+   "letters_differing_first": "1 of 125",
+   "letters_differing_last": "0 of 68",
+   "note": "Above the text the scribe writes an invocation (śrīgaṇeśāya namaḥ, the verse pūrṇam adaḥ, oṃ śāntiḥ, hariḥ oṃ), which is not part of the edition text shown"
+  },
+  {
+   "page": "f02r",
+   "item": "996",
+   "first_words": "sarvam ahorātrābhyām āptaṃ sarvam ahorātrābhyām abhipannaṃ kena yajamāno 'horātrayor āptim atimucyata ity adhvaryuṇartvijā cakṣu",
+   "last_words": "yā hutā atinedante pitṛlokam eva tābhir jayaty atīva hi pitṛloko yā hutā adhiśerate manuṣyalokam eva tābhir jayaty adha iva hi",
+   "start": [
+    3,
+    1,
+    4
+   ],
+   "start_at_letter": 26,
+   "end": [
+    3,
+    1,
+    8
+   ],
+   "end_complete": false,
+   "letters": 1134,
+   "letters_differing_first": "1 of 113",
+   "letters_differing_last": "3 of 105"
+  },
+  {
+   "page": "f02v",
+   "item": "996",
+   "first_words": "manuṣyalokaḥ yājñavalkyeti hovāca katibhir ayam adya brahmā yajñaṃ dakṣiṇato devatābhir gopāyatīty ekayeti kata",
+   "last_words": "hastau vai grahaḥ sa karmaṇātigrāheṇa gṛhīto hastābhyāṃ hi karma karoti tvag vai grahaḥ sa sparśenātigrāheṇa gṛ",
+   "start": [
+    3,
+    1,
+    8
+   ],
+   "start_at_letter": 316,
+   "end": [
+    3,
+    2,
+    9
+   ],
+   "end_complete": false,
+   "letters": 1047,
+   "letters_differing_first": "1 of 98",
+   "letters_differing_last": "1 of 94"
+  },
+  {
+   "page": "f03r",
+   "item": "996",
+   "first_words": "hītas tvacā hi sparśān vedayata ity ete 'ṣṭau grahā aṣṭāv atigrahāḥ yājñavalkyeti hovāca yad idaṃ sarvaṃ mṛtyor annaṃ kā",
+   "last_words": "yal lokānām antān apṛcchāmāthainam abrūma kva pārikṣitā abhavann iti kva pārikṣitā abhavan sa tvā pṛcchāmi yājñava",
+   "start": [
+    3,
+    2,
+    9
+   ],
+   "start_at_letter": 33,
+   "end": [
+    3,
+    3,
+    1
+   ],
+   "end_complete": false,
+   "letters": 1152,
+   "letters_differing_first": "4 of 97",
+   "letters_differing_last": "1 of 93",
+   "note": "Words of 3.2.11 that the scribe passed over ('ud asmāt prāṇāḥ krāmanty āho3 neti neti hovāca yājñavalkyo 'traiva samavanīyante') are added in red in the upper margin of fol. 3r"
+  },
+  {
+   "page": "f03v",
+   "item": "996",
+   "first_words": "lkya kva pārikṣitā abhavann iti sa hovācovāca vai so 'gacchan vai te tad yatrāśvamedhayājino gacchantīti kva nv aśvamedhayājino gacchantīti dvā",
+   "last_words": "ato 'nyad ārtaṃ tato hoṣastaś cākrāyaṇa upararāma atha hainaṃ kaholaḥ kauṣītakeyaḥ papraccha",
+   "start": [
+    3,
+    3,
+    1
+   ],
+   "start_at_letter": 278,
+   "end": [
+    3,
+    5,
+    1
+   ],
+   "end_complete": false,
+   "letters": 1159,
+   "letters_differing_first": "3 of 118",
+   "letters_differing_last": "1 of 76"
+  },
+  {
+   "page": "f04r",
+   "item": "996",
+   "first_words": "yājñavalkyeti hovāca yad eva sākṣād aparokṣād brahma ya ātmā sarvāntaras taṃ me vyācakṣvety eṣa ta ātmā sarvāntaraḥ katamo yājñavalkya sarvāntaro yo 'śanāyāpipāse śokaṃ mohaṃ jarāṃ mṛtyum atyeti",
+   "last_words": "kasmin nu khalv indralokā otāś ca protāś ceti prajāpatilokeṣu gārgīti kasmin nu khalu prajāpatilokā",
+   "start": [
+    3,
+    5,
+    1
+   ],
+   "start_at_letter": 35,
+   "end": [
+    3,
+    6,
+    1
+   ],
+   "end_complete": false,
+   "letters": 1145,
+   "letters_differing_first": "2 of 161",
+   "letters_differing_last": "0 of 84"
+  },
+  {
+   "page": "f04v",
+   "item": "996",
+   "first_words": "otāś ca protāś ceti brahmalokeṣu gārgīti kasmin nu khalu brahmalokā otāś ca protāś ceti sa hovāca gārgi mātiprākṣīr mā te mūrdhā vyapapta",
+   "last_words": "vāyunā hi gautama sūtreṇa saṃdṛbdhāni bhavantīty evam evaitad yājñavalkyāntaryāmiṇaṃ brūhīti yaḥ pṛ",
+   "start": [
+    3,
+    6,
+    1
+   ],
+   "start_at_letter": 613,
+   "end": [
+    3,
+    7,
+    3
+   ],
+   "end_complete": false,
+   "letters": 1295,
+   "letters_differing_first": "1 of 115",
+   "letters_differing_last": "1 of 87"
+  },
+  {
+   "page": "f05r",
+   "item": "996",
+   "first_words": "thivyāṃ tiṣṭhan pṛthivyā antaro yaṃ pṛthivī na veda yasya pṛthivī śarīraṃ yaḥ pṛthivīm antaro yamayaty eṣa ta ātmāntaryāmy amṛtaḥ yo 'psu ti",
+   "last_words": "yas tejo 'ntaro yamayaty eṣa ta ātmāntaryāmy amṛta ity adhidaivatam athādhibhūtam yaḥ sarveṣu bhūteṣu tiṣṭhan sarvebhyo bhūtebhyo 'ntaro",
+   "start": [
+    3,
+    7,
+    3
+   ],
+   "start_at_letter": 4,
+   "end": [
+    3,
+    7,
+    15
+   ],
+   "end_complete": false,
+   "letters": 1286,
+   "letters_differing_first": "0 of 114",
+   "letters_differing_last": "15 of 115"
+  },
+  {
+   "page": "f05v",
+   "item": "996",
+   "first_words": "yaṃ sarvāṇi bhūtāni na vidur yasya sarvāṇi bhūtāni śarīraṃ yaḥ sarvāṇi bhūtāny antaro yamayaty eṣa ta ātmāntaryāmy amṛta ity adhibhūtam athādhyātmam",
+   "last_words": "sā hovācāhaṃ vai tvā yājñavalkya yathā kāśyo vā vaideho vograputra ujjyaṃ dhanur adhijyaṃ kṛtvā",
+   "start": [
+    3,
+    7,
+    15
+   ],
+   "start_at_letter": 59,
+   "end": [
+    3,
+    8,
+    2
+   ],
+   "end_complete": false,
+   "letters": 1313,
+   "letters_differing_first": "0 of 126",
+   "letters_differing_last": "0 of 81"
+  },
+  {
+   "page": "f06r",
+   "item": "996",
+   "first_words": "dvau bāṇavantau sapatnātivyādhinau haste kṛtvopottiṣṭhed evam evāhaṃ tvā dvābhyāṃ praśnābhyām upodasthāṃ tau me brūhīti pṛccha gārgīti",
+   "last_words": "etasya vā akṣarasya praśāsane gārgi dyāvāpṛthivyau vidhṛte tiṣṭhata etasya vā akṣarasya praśāsane gārgi nimeṣā muhūrtā ahorā",
+   "start": [
+    3,
+    8,
+    2
+   ],
+   "start_at_letter": 81,
+   "end": [
+    3,
+    8,
+    9
+   ],
+   "end_complete": false,
+   "letters": 1163,
+   "letters_differing_first": "0 of 117",
+   "letters_differing_last": "0 of 106"
+  },
+  {
+   "page": "f06v",
+   "item": "996",
+   "first_words": "trāṇy ardhamāsā māsā ṛtavaḥ saṃvatsarā iti vidhṛtās tiṣṭhanty etasya vā akṣarasya praśāsane gārgi prācyo 'nyā nadyaḥ syandante śvetebhyaḥ parvate",
+   "last_words": "katy eva devā yājñavalkyeti dvāv ity om iti hovāca katy eva devā yājñavalkyety adhyardha ity om iti hovāca katy eva devā yājñavalkyety eka ity om iti ho",
+   "start": [
+    3,
+    8,
+    9
+   ],
+   "start_at_letter": 168,
+   "end": [
+    3,
+    9,
+    1
+   ],
+   "end_complete": false,
+   "letters": 1197,
+   "letters_differing_first": "1 of 122",
+   "letters_differing_last": "5 of 126"
+  },
+  {
+   "page": "f07r",
+   "item": "996",
+   "first_words": "vāca katame te trayaś ca trī ca śatā trayaś ca trī ca sahasreti sa hovāca mahimāna evaiṣām ete trayastriṃśat tv eva devā iti katame",
+   "last_words": "pṛthivy eva yasyāyatanam agnir loko mano jyotir yo vai taṃ puruṣaṃ vidyāt sarvasyātmanaḥ parāyaṇaṃ sa vai veditā syād yājñavalkya veda vā ahaṃ taṃ puruṣaṃ sarvasyātmanaḥ parāyaṇaṃ yam āttha",
+   "start": [
+    3,
+    9,
+    1
+   ],
+   "start_at_letter": 425,
+   "end": [
+    3,
+    9,
+    10
+   ],
+   "end_complete": false,
+   "letters": 1211,
+   "letters_differing_first": "0 of 107",
+   "letters_differing_last": "1 of 158"
+  },
+  {
+   "page": "f07v",
+   "item": "996",
+   "first_words": "ya evāyaṃ śārīraḥ puruṣaḥ sa eṣa vadaiva śākalya tasya kā devatety amṛtam iti hovāca kāma eva yasyāyatanaṃ hṛdayaṃ loko",
+   "last_words": "ya evāyaṃ chāyāmayaḥ puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti mṛtyur iti hovāca rūpāṇy eva yasyāyatanaṃ cakṣur loko mano jyotir yo vai taṃ puruṣaṃ vidyāt sarvasyātmanaḥ parāyaṇaṃ sa vai veditā syād yājñavalkya veda vā ahaṃ taṃ puruṣaṃ sarva",
+   "start": [
+    3,
+    9,
+    10
+   ],
+   "start_at_letter": 158,
+   "end": [
+    3,
+    9,
+    15
+   ],
+   "end_complete": false,
+   "letters": 1124,
+   "letters_differing_first": "1 of 99",
+   "letters_differing_last": "8 of 206"
+  },
+  {
+   "page": "f08r",
+   "item": "996",
+   "first_words": "syātmanaḥ parāyaṇaṃ yam āttha ya evāyam ādarśe puruṣaḥ sa eṣa vadaiva śākalya tasya kā devatety asur iti hovāca āpa eva yasyāyatana",
+   "last_words": "kiṃdevato 'syāṃ dakṣiṇāyāṃ diśy asīti yamadevata iti sa yamaḥ kasmin pratiṣṭhita iti yajña iti kasmin nu yajñaḥ pratiṣṭhita iti dakṣiṇāyām iti kasmi",
+   "start": [
+    3,
+    9,
+    15
+   ],
+   "start_at_letter": 135,
+   "end": [
+    3,
+    9,
+    21
+   ],
+   "end_complete": false,
+   "letters": 1144,
+   "letters_differing_first": "7 of 107",
+   "letters_differing_last": "0 of 123"
+  },
+  {
+   "page": "f08v",
+   "item": "996",
+   "first_words": "n nu dakṣiṇā pratiṣṭhiteti śraddhāyām iti yadā hy eva śraddhatte 'tha dakṣiṇāṃ dadāti śraddhāyāṃ hy eva dakṣiṇā pratiṣṭhiteti kasmin nu śraddhā pratiṣṭhiteti hṛdaya iti hovāca",
+   "last_words": "kasmin nu tvaṃ cātmā ca pratiṣṭhitau stha iti prāṇa iti kasmin nu prāṇaḥ pratiṣṭhita ity apāna iti kasmin nv apānaḥ pratiṣṭhita iti vyāna iti kasmi",
+   "start": [
+    3,
+    9,
+    21
+   ],
+   "start_at_letter": 123,
+   "end": [
+    3,
+    9,
+    26
+   ],
+   "end_complete": false,
+   "letters": 1159,
+   "letters_differing_first": "0 of 143",
+   "letters_differing_last": "1 of 118"
+  },
+  {
+   "page": "f09r",
+   "item": "996",
+   "first_words": "n nu vyānaḥ pratiṣṭhita ity udāna iti kasmin nūdānaḥ pratiṣṭhita iti samāna iti sa eṣa neti nety ātmāgṛhyo na hi gṛhyate 'śīryo na hi śīryate",
+   "last_words": "kasmān mūlāt prarohati jāta eva na jāyate ko nv enaṃ janayet punaḥ vijñānam ānandaṃ brahma rātir dātuḥ parāya",
+   "start": [
+    3,
+    9,
+    26
+   ],
+   "start_at_letter": 118,
+   "end": [
+    3,
+    9,
+    28
+   ],
+   "end_complete": false,
+   "letters": 1072,
+   "letters_differing_first": "2 of 112",
+   "letters_differing_last": "0 of 89"
+  },
+  {
+   "page": "f09v",
+   "item": "996",
+   "first_words": "ṇaṃ tiṣṭhamānasya tadvida iti",
+   "last_words": "ṇaṃ tiṣṭhamānasya tadvida iti",
+   "start": [
+    3,
+    9,
+    28
+   ],
+   "start_at_letter": 550,
+   "end": [
+    3,
+    9,
+    28
+   ],
+   "end_complete": true,
+   "letters": 26,
+   "letters_differing_first": "0 of 26",
+   "letters_differing_last": "0 of 26",
+   "note": "Fol. 9v carries only the last words of 3.9.28, then the colophon 'iti navamaṃ brāhmaṇam || iti śrībṛhadāraṇyake bhāṣyānukrame tṛtīyo 'dhyāyaḥ || prathamād ārabhya pañcamo 'dhyāyaḥ' (the third adhyaya by the commentary's count, the fifth of the Aranyaka), the verse pūrṇam adaḥ, and three verses added in another hand (beginning 'ko devo yo manaḥsākṣī') that are not part of the Upanishad and are not shown"
+  }
+ ],
+ "4": [
+  {
+   "page": "f01v",
+   "item": "997",
+   "first_words": "janako ha vaideha āsāṃ cakre 'tha ha yājñavalkya āvavrāja taṃ hovāca yājñavalkya kim artham acārīḥ paśūn icchann aṇvantān ity ubhayam eva samrāḍ iti hovāca",
+   "last_words": "vāg vai samrāṭ paramaṃ brahma nainaṃ vāg jahāti sarvāṇy enaṃ bhūtāny abhikṣaranti devo bhūtvā devān apy eti ya evaṃ vidvān etad upāste hastyṛṣabhaṃ sahasraṃ dadāmīti hovāca janako vaidehaḥ sa hovāca yājñavalkyaḥ pitā me 'manyata",
+   "start": [
+    4,
+    1,
+    1
+   ],
+   "start_at_letter": 0,
+   "end": [
+    4,
+    1,
+    2
+   ],
+   "end_complete": false,
+   "letters": 860,
+   "letters_differing_first": "2 of 126",
+   "letters_differing_last": "0 of 192",
+   "note": "Above the text the scribe writes an invocation (śrīgaṇeśāya namaḥ, the verse pūrṇam adaḥ, oṃ śāntiḥ, hariḥ oṃ), which is not part of the edition text shown"
+  },
+  {
+   "page": "f02r",
+   "item": "997",
+   "first_words": "nānanuśiṣya hareteti yad eva te kaścid abravīt tac chṛṇavāmety abravīn ma udaṅkaḥ śaulbāyanaḥ prāṇo vai brahmeti yathā mātṛmān pitṛ",
+   "last_words": "cakṣur vai samrāṭ paramaṃ brahma nainaṃ cakṣur jahāti sarvāṇy enaṃ bhūtāny abhikṣaranti devo bhūtvā devān apy eti ya evaṃ vidvān etad upāste hastyṛṣabhaṃ sahasraṃ dadāmīti hovāca janako vaidehaḥ sa hovāca",
+   "start": [
+    4,
+    1,
+    2
+   ],
+   "start_at_letter": 733,
+   "end": [
+    4,
+    1,
+    4
+   ],
+   "end_complete": false,
+   "letters": 1288,
+   "letters_differing_first": "1 of 108",
+   "letters_differing_last": "0 of 174"
+  },
+  {
+   "page": "f02v",
+   "item": "997",
+   "first_words": "yājñavalkyaḥ pitā me 'manyata nānanuśiṣya hareteti yad eva te kaścid abravīt tac chṛṇavāmety abravīn me gardabhīvipīto bhāradvājaḥ śrotraṃ vai bra",
+   "last_words": "manasā vai samrāṭ striyam abhihāryate tasyāṃ pratirūpaḥ putro jāyate sa ānando mano vai samrāṭ paramaṃ brahma nainaṃ mano jahāti sarvāṇy enaṃ bhūtāny abhikṣaranti devo bhūtvā devān apye",
+   "start": [
+    4,
+    1,
+    4
+   ],
+   "start_at_letter": 585,
+   "end": [
+    4,
+    1,
+    6
+   ],
+   "end_complete": false,
+   "letters": 1199,
+   "letters_differing_first": "1 of 121",
+   "letters_differing_last": "2 of 156"
+  },
+  {
+   "page": "f03r",
+   "item": "997",
+   "first_words": "ti ya evaṃ vidvān etad upāste hastyṛṣabhaṃ sahasraṃ dadāmīti hovāca janako vaidehaḥ sa hovāca yājñavalkyaḥ pitā me 'manyata nānanuśiṣya hareteti yad eva te kaścid abravīt tac chṛṇavāmety abravīn me vidagdhaḥ śākalyo hṛdayaṃ vai brahmeti",
+   "last_words": "uktopaniṣatka ito vimucyamānaḥ kva gamiṣyasīti nāhaṃ tad bhagavan veda yatra gamiṣyāmīty atha vai te 'haṃ tad vakṣyāmi",
+   "start": [
+    4,
+    1,
+    6
+   ],
+   "start_at_letter": 489,
+   "end": [
+    4,
+    2,
+    1
+   ],
+   "end_complete": false,
+   "letters": 1132,
+   "letters_differing_first": "2 of 196",
+   "letters_differing_last": "1 of 100"
+  },
+  {
+   "page": "f03v",
+   "item": "997",
+   "first_words": "yatra gamiṣyasīti bravītu bhagavān iti indho ha vai nāmaiṣa yo 'yaṃ dakṣiṇe 'kṣan puruṣas taṃ vā etam indhaṃ santam indra ity ācakṣate parokṣe",
+   "last_words": "tasmai ha yājñavalkyo varaṃ dadau sa ha kāmapraśnam eva vavre taṃ hāsmai dadau taṃ ha samrāḍ eva pūrvaḥ papraccha yājñavalkya kiṃjyotir ayaṃ puruṣa",
+   "start": [
+    4,
+    2,
+    1
+   ],
+   "start_at_letter": 304,
+   "end": [
+    4,
+    3,
+    2
+   ],
+   "end_complete": false,
+   "letters": 1160,
+   "letters_differing_first": "2 of 117",
+   "letters_differing_last": "0 of 123"
+  },
+  {
+   "page": "f04r",
+   "item": "997",
+   "first_words": "ity ādityajyotiḥ samrāḍ iti hovācādityenaivāyaṃ jyotiṣāste palyayate karma kurute vipalyetīty evam evaitad yājñavalkya",
+   "last_words": "katama ātmeti yo 'yaṃ vijñānamayaḥ prāṇeṣu hṛdy antarjyotiḥ puruṣaḥ sa samānaḥ sann ubhau lokāv anusaṃcarati dhyāyatīva lelāyatīva sa hi svapno bhūtvemaṃ lokam atikrāmati mṛtyo rūpāṇi",
+   "start": [
+    4,
+    3,
+    2
+   ],
+   "start_at_letter": 30,
+   "end": [
+    4,
+    3,
+    7
+   ],
+   "end_complete": true,
+   "letters": 993,
+   "letters_differing_first": "2 of 105",
+   "letters_differing_last": "0 of 152"
+  },
+  {
+   "page": "f04v",
+   "item": "997",
+   "first_words": "sa vā ayaṃ puruṣo jāyamānaḥ śarīram abhisaṃpadyamānaḥ pāpmabhiḥ saṃsṛjyate sa utkrāman mriyamāṇaḥ pāpmano vijahāti tasya vā etasya puruṣasya dve eva sthāne bhavata",
+   "last_words": "uteva strībhiḥ saha modamāno jakṣad utevāpi bhayāni paśyan ārāmam asya paśyanti na taṃ paśyati kaścaneti taṃ nāyataṃ bodhayed ity āhur durbhiṣajyaṃ",
+   "start": [
+    4,
+    3,
+    8
+   ],
+   "start_at_letter": 0,
+   "end": [
+    4,
+    3,
+    14
+   ],
+   "end_complete": false,
+   "letters": 1069,
+   "letters_differing_first": "0 of 135",
+   "letters_differing_last": "1 of 125"
+  },
+  {
+   "page": "f05r",
+   "item": "997",
+   "first_words": "hāsmai bhavati yam eṣa na pratipadyate 'tho khalv āhur jāgaritadeśa evāsyaiṣa iti yāni hy eva jāgrat paśyati tāni supta ity atrāyaṃ puruṣaḥ svayaṃjyoti",
+   "last_words": "atha yatrainaṃ ghnantīva jinantīva hastīva vicchāyayati gartam iva patati yad eva jāgrad bhayaṃ paśyati tad atrāvidyayā manyate 'tha yatra deva iva rājevāha",
+   "start": [
+    4,
+    3,
+    14
+   ],
+   "start_at_letter": 74,
+   "end": [
+    4,
+    3,
+    20
+   ],
+   "end_complete": false,
+   "letters": 1324,
+   "letters_differing_first": "2 of 127",
+   "letters_differing_last": "1 of 133"
+  },
+  {
+   "page": "f05v",
+   "item": "997",
+   "first_words": "m evedaṃ sarvo 'smīti manyate so 'sya paramo lokaḥ tad vā asyaitad aticchando 'pahatapāpmābhayaṃ rūpaṃ tad yathā priyayā striyā saṃpariṣvakto na bāhyaṃ kiṃcana veda nāntaram",
+   "last_words": "yad vai tan na manute manvāno vai tan na manute na hi mantur mater viparilopo vidyate 'vināśitvān na tu tad dvitīya",
+   "start": [
+    4,
+    3,
+    20
+   ],
+   "start_at_letter": 248,
+   "end": [
+    4,
+    3,
+    28
+   ],
+   "end_complete": false,
+   "letters": 1199,
+   "letters_differing_first": "0 of 143",
+   "letters_differing_last": "1 of 90"
+  },
+  {
+   "page": "f06r",
+   "item": "997",
+   "first_words": "m asti tato 'nyad vibhaktaṃ yan manvīta yad vai tan na spṛśati spṛśan vai tan na spṛśati na hi spraṣṭuḥ spṛṣṭer viparilopo vidyate 'vināśitvān na",
+   "last_words": "eṣa brahmalokaḥ samrāḍ iti hovāca yājñavalkyaḥ so 'haṃ bhagavate sahasraṃ dadāmy ata ūrdhvaṃ vimokṣāyaiva brūhīty atra ha yājñavalkyo",
+   "start": [
+    4,
+    3,
+    28
+   ],
+   "start_at_letter": 91,
+   "end": [
+    4,
+    3,
+    33
+   ],
+   "end_complete": false,
+   "letters": 1279,
+   "letters_differing_first": "1 of 114",
+   "letters_differing_last": "3 of 113"
+  },
+  {
+   "page": "f06v",
+   "item": "997",
+   "first_words": "bibhayāṃ cakāra medhāvī rājā sarvebhyo māntebhya udarautsīd iti sa vā eṣa etasmin svapnānte ratvā caritvā dṛṣṭvaiva puṇyaṃ ca pāpaṃ ca punaḥ pratinyāyaṃ pratiyony ādravati buddhāntāyaiva",
+   "last_words": "ekībhavati na vijānātīty āhus tasya haitasya hṛdayasyāgraṃ pradyotate tena pradyotenaiṣa ātmā niṣkrāmati cakṣuṣo vā mūrdhno vānyebhyo vā śarīrade",
+   "start": [
+    4,
+    3,
+    33
+   ],
+   "start_at_letter": 664,
+   "end": [
+    4,
+    4,
+    2
+   ],
+   "end_complete": false,
+   "letters": 1244,
+   "letters_differing_first": "0 of 160",
+   "letters_differing_last": "2 of 127"
+  },
+  {
+   "page": "f07r",
+   "item": "997",
+   "first_words": "śebhyas tam utkrāmantaṃ prāṇo 'nūtkrāmati prāṇam anūtkrāmantaṃ sarve prāṇā anūtkrāmanti savijñāno bhavati savijñānam evānvavakrāmati taṃ vidyākarmaṇī samanvārabhete pūrvaprajñā ca",
+   "last_words": "athākāmayamāno yo 'kāmo niṣkāma āptakāma ātmakāmo na tasya prāṇā utkrāmanti brahmaiva san brahmāpyeti",
+   "start": [
+    4,
+    4,
+    2
+   ],
+   "start_at_letter": 295,
+   "end": [
+    4,
+    4,
+    6
+   ],
+   "end_complete": true,
+   "letters": 1211,
+   "letters_differing_first": "4 of 159",
+   "letters_differing_last": "0 of 86"
+  },
+  {
+   "page": "f07v",
+   "item": "997",
+   "first_words": "tad eṣa śloko bhavati yadā sarve pramucyante kāmā ye 'sya hṛdi śritāḥ atha martyo 'mṛto bhavaty atra brahma samaśnuta iti tad yathāhinirlvayanī valmīke mṛtā pratyastā śayīta",
+   "last_words": "tam eva manya ātmānaṃ vidvān brahmāmṛto 'mṛtam prāṇasya prāṇam uta cakṣuṣaś cakṣur uta śrotrasya śrotraṃ manaso ye mano",
+   "start": [
+    4,
+    4,
+    7
+   ],
+   "start_at_letter": 0,
+   "end": [
+    4,
+    4,
+    18
+   ],
+   "end_complete": false,
+   "letters": 1170,
+   "letters_differing_first": "0 of 144",
+   "letters_differing_last": "0 of 99"
+  },
+  {
+   "page": "f08r",
+   "item": "997",
+   "first_words": "viduḥ te nicikyur brahma purāṇam agryam manasaivānudraṣṭavyaṃ neha nānāsti kiṃcana mṛtyoḥ sa mṛtyum āpnoti ya iha nāneva paśyati",
+   "last_words": "tad etad ṛcābhyuktam eṣa nityo mahimā brāhmaṇasya na vardhate karmaṇā no kanīyān tasyaiva syāt padavit taṃ viditvā na lipyate karmaṇā pāpa",
+   "start": [
+    4,
+    4,
+    18
+   ],
+   "start_at_letter": 61,
+   "end": [
+    4,
+    4,
+    23
+   ],
+   "end_complete": false,
+   "letters": 1179,
+   "letters_differing_first": "1 of 107",
+   "letters_differing_last": "10 of 117",
+   "note": "Fol. 8r lines 6-10 carry the second half of 4.4.22, from 'etad dha sma vai tat pūrve vidvāṃsaḥ prajāṃ na kāmayante' to 'nainaṃ kṛtākṛte tapataḥ' (read on the image). The GRETIL e-text breaks off before these words; they are shown from the Nirnaya Sagar edition of 1925, p. 107"
+  },
+  {
+   "page": "f08v",
+   "item": "997",
+   "first_words": "keneti tasmād evaṃvic chānto dānta uparatas titikṣuḥ samāhito bhūtvātmany evātmānaṃ paśyati sarvam ātmānaṃ paśyati nainaṃ pāpmā tarati sarvaṃ pāpmānaṃ tarati",
+   "last_words": "priyā vai khalu no bhavatī satī priyam avṛdhad dhanta tarhi bhavaty etad vyākhyāsyāmi te vyācakṣāṇasya tu me nididhyāsasveti sa hovāca na vā are patyuḥ kāmāya",
+   "start": [
+    4,
+    4,
+    23
+   ],
+   "start_at_letter": 117,
+   "end": [
+    4,
+    5,
+    6
+   ],
+   "end_complete": false,
+   "letters": 1114,
+   "letters_differing_first": "0 of 136",
+   "letters_differing_last": "1 of 131"
+  },
+  {
+   "page": "f09r",
+   "item": "997",
+   "first_words": "patiḥ priyo bhavaty ātmanas tu kāmāya patiḥ priyo bhavati na vā are jāyāyai kāmāya jāyā priyā bhavaty ātmanas tu kāmāya jāyā priyā bhavati",
+   "last_words": "vedās taṃ parādur yo 'nyatrātmano vedān veda bhūtāni taṃ parādur yo 'nyatrātmano bhūtāni veda sarvaṃ taṃ parādād yo 'nyatrātmanaḥ sarvaṃ",
+   "start": [
+    4,
+    5,
+    6
+   ],
+   "start_at_letter": 25,
+   "end": [
+    4,
+    5,
+    7
+   ],
+   "end_complete": false,
+   "letters": 1205,
+   "letters_differing_first": "0 of 113",
+   "letters_differing_last": "0 of 113"
+  },
+  {
+   "page": "f09v",
+   "item": "997",
+   "first_words": "vededaṃ brahmedaṃ kṣatram ime lokā ime devā ime vedā imāni bhūtānīdaṃ sarvaṃ yad ayam ātmā sa yathā dundubher hanyamānasya na bāhyā",
+   "last_words": "sarveṣām adhvanāṃ pādāv ekāyanam evaṃ sarveṣāṃ vedānāṃ vāg ekāyanam sa yathā saindhavaghano 'nantaro 'bāhyaḥ kṛtsno",
+   "start": [
+    4,
+    5,
+    7
+   ],
+   "start_at_letter": 266,
+   "end": [
+    4,
+    5,
+    13
+   ],
+   "end_complete": false,
+   "letters": 1159,
+   "letters_differing_first": "2 of 111",
+   "letters_differing_last": "0 of 98"
+  },
+  {
+   "page": "f10r",
+   "item": "997",
+   "first_words": "rasaghana evaivaṃ vā are 'yam ātmānantaro 'bāhyaḥ kṛtsnaḥ prajñānaghana evaitebhyo bhūtebhyaḥ samutthāya tāny evānuvinaśyati na pretya saṃjñā",
+   "last_words": "kauśikāc ca gautamāc ca gautamaḥ āgniveśyād āgniveśyo gārgyād gārgyo gārgyād gārgyo gautamād gautamaḥ saitavāt saitavaḥ pārāśaryāyaṇāt pārāśaryāyaṇo gārgyā",
+   "start": [
+    4,
+    5,
+    13
+   ],
+   "start_at_letter": 39,
+   "end": [
+    4,
+    6,
+    2
+   ],
+   "end_complete": false,
+   "letters": 1124,
+   "letters_differing_first": "3 of 118",
+   "letters_differing_last": "5 of 132"
+  },
+  {
+   "page": "f10v",
+   "item": "997",
+   "first_words": "yaṇād gārgyāyaṇa uddālakāyanād uddālakāyano jābālāyanāj jābālāyano mādhyandināyanān mādhyandināyanaḥ saukarāyaṇāt saukarāyaṇaḥ kāṣāyaṇāt",
+   "last_words": "sanāroḥ sanāruḥ sanātanāt sanātanaḥ sanagāt sanagaḥ parameṣṭhinaḥ parameṣṭhī brahmaṇo brahma svayaṃbhu brahmaṇe namaḥ",
+   "start": [
+    4,
+    6,
+    2
+   ],
+   "start_at_letter": 108,
+   "end": [
+    4,
+    6,
+    3
+   ],
+   "end_complete": true,
+   "letters": 969,
+   "letters_differing_first": "4 of 120",
+   "letters_differing_last": "3 of 99",
+   "note": "After the last words the scribe writes the colophon 'ṣaṣṭhaṃ brāhmaṇam || bhāṣyānusāreṇa caturtho 'dhyāyaḥ samāptaḥ', the verse pūrṇam adaḥ, 'iti śrībṛhadāraṇyake ṣaṣṭho 'dhyāyaḥ samāptaḥ' (the fourth adhyaya by the commentary's count, the sixth of the Aranyaka) and a verse of homage to the gods and holy places of Kashi (Varanasi)"
+  }
+ ],
+ "5": [
+  {
+   "page": "f01r",
+   "item": "998",
+   "first_words": "pūrṇam adaḥ pūrṇam idaṃ pūrṇāt pūrṇam udacyate pūrṇasya pūrṇam ādāya pūrṇam evāvaśiṣyate oṃ khaṃ brahma khaṃ purāṇaṃ vāyuraṃ kham iti ha smāha kauravyāyaṇīputro",
+   "last_words": "sa yo haitaṃ mahad yakṣaṃ prathamajaṃ veda satyaṃ brahmeti satyaṃ hy eva brahma āpa eve",
+   "start": [
+    5,
+    1,
+    1
+   ],
+   "start_at_letter": 0,
+   "end": [
+    5,
+    5,
+    1
+   ],
+   "end_complete": false,
+   "letters": 1161,
+   "letters_differing_first": "3 of 137",
+   "letters_differing_last": "7 of 71",
+   "note": "Before the text the scribe writes 'śrīgaṇeśāya namaḥ || hariḥ oṃ'. Words of 5.4.1 that the scribe passed over ('jayatīmāṃl lokāñ jita in nv asāv asad ya evam etan mahad yakṣaṃ prathamajaṃ veda satyaṃ brahmeti') are added in the lower margin of fol. 1r"
+  },
+  {
+   "page": "f01v",
+   "item": "998",
+   "first_words": "dam agra āsus tā āpaḥ satyam asṛjanta satyaṃ brahma brahma prajāpatiṃ prajāpatir devāṃs te devāḥ satyam evopāsate tad etat tryakṣaraṃ satyam iti",
+   "last_words": "vidyud brahmety āhur vidānād vidyud vidyaty enaṃ pāpmano ya evaṃ veda vidyud brahmeti vidyud dhy eva brahma vācaṃ dhenum upāsīta tasyāś catvāraḥ stanāḥ svāhākāro vaṣaṭkāro hantakāraḥ sva",
+   "start": [
+    5,
+    5,
+    1
+   ],
+   "start_at_letter": 6,
+   "end": [
+    5,
+    8,
+    1
+   ],
+   "end_complete": false,
+   "letters": 1160,
+   "letters_differing_first": "3 of 118",
+   "letters_differing_last": "2 of 156"
+  },
+  {
+   "page": "f02r",
+   "item": "998",
+   "first_words": "dhākāras tasyai dvau stanau devā upajīvanti svāhākāraṃ ca vaṣaṭkāraṃ ca hantakāraṃ manuṣyāḥ svadhākāraṃ pitaras tasyāḥ prāṇa ṛṣabho mano vatsaḥ",
+   "last_words": "sa ha smāha pāṇinā mā prātṛda kas tv enayor ekadhābhūyaṃ bhūtvā paramatāṃ gacchatīti tasmā u haitad uvā",
+   "start": [
+    5,
+    8,
+    1
+   ],
+   "start_at_letter": 66,
+   "end": [
+    5,
+    12,
+    1
+   ],
+   "end_complete": false,
+   "letters": 1106,
+   "letters_differing_first": "2 of 121",
+   "letters_differing_last": "0 of 86"
+  },
+  {
+   "page": "f02v",
+   "item": "998",
+   "first_words": "ca vīty annaṃ vai vy anne hīmāni sarvāṇi bhūtāni viṣṭāni ram iti prāṇo vai raṃ prāṇe hīmāni sarvāṇi bhūtāni ramante",
+   "last_words": "prāṇo 'pāno vyāna ity aṣṭāv akṣarāṇy aṣṭākṣaraṃ ha vā ekaṃ gāyatryai padam etad u haivāsyā etat sa yāvad idaṃ prāṇi tāvad dha jayati yo 'syā",
+   "start": [
+    5,
+    12,
+    1
+   ],
+   "start_at_letter": 307,
+   "end": [
+    5,
+    14,
+    3
+   ],
+   "end_complete": false,
+   "letters": 1046,
+   "letters_differing_first": "2 of 94",
+   "letters_differing_last": "1 of 113"
+  },
+  {
+   "page": "f03r",
+   "item": "998",
+   "first_words": "etad evaṃ padaṃ vedāthāsyā etad eva turīyaṃ darśataṃ padaṃ parorajā ya eṣa tapati yad vai caturthaṃ tat turīyaṃ darśataṃ padam iti dadṛśa iva hy eṣa paro",
+   "last_words": "athāsyā etad eva turīyaṃ darśataṃ padaṃ parorajā ya eṣa tapati naiva kenacanāpyaṃ kuta u etāvat pratigṛhṇīyāt tasyā upasthānaṃ gāya",
+   "start": [
+    5,
+    14,
+    3
+   ],
+   "start_at_letter": 113,
+   "end": [
+    5,
+    14,
+    7
+   ],
+   "end_complete": false,
+   "letters": 1207,
+   "letters_differing_first": "0 of 127",
+   "letters_differing_last": "1 of 112"
+  },
+  {
+   "page": "f03v",
+   "item": "998",
+   "first_words": "try asy ekapadī dvipadī tripadī catuṣpady apad asi na hi padyase namas te turīyāya darśatāya padāya parorajase 'sāv ado mā prāpad iti",
+   "last_words": "agne naya supathā rāye asmān viśvāni deva vayunāni vidvān yuyodhy asmaj juhurāṇam eno bhūyiṣṭhāṃ te nama uktiṃ vidhema",
+   "start": [
+    5,
+    14,
+    7
+   ],
+   "start_at_letter": 19,
+   "end": [
+    5,
+    15,
+    1
+   ],
+   "end_complete": true,
+   "letters": 876,
+   "letters_differing_first": "2 of 111",
+   "letters_differing_last": "1 of 100",
+   "note": "After the last words the scribe writes the colophon 'iti pañcadaśaṃ brāhmaṇam || iti bṛhadāraṇyake saptamo 'dhyāyaḥ || bhāṣyānukrame pañcamo 'dhyāyaḥ || 5 || śrīviśveśvarārpaṇam astu': the seventh adhyaya of the Aranyaka, the fifth by the commentary's count"
+  }
+ ],
+ "6": [
+  {
+   "page": "f01r",
+   "item": "999",
+   "first_words": "yo ha vai jyeṣṭhaṃ ca śreṣṭhaṃ ca veda jyeṣṭhaś ca śreṣṭhaś ca svānāṃ bhavati prāṇo vai jyeṣṭhaś ca śreṣṭhaś ca jyeṣṭhaś ca śreṣṭhaś ca svānāṃ bhavaty api ca yeṣāṃ bubhūṣati ya evaṃ veda",
+   "last_words": "cakṣur hoccakrāma tat saṃvatsaraṃ proṣyāgatyovāca katham aśakata mad ṛte jīvitum iti te hocur yathāndhā apaśyantaś cakṣuṣā prāṇantaḥ prāṇena vadanto vācā śṛṇvantaḥ śrotreṇa vidvāṃso manasā pra",
+   "start": [
+    6,
+    1,
+    1
+   ],
+   "start_at_letter": 0,
+   "end": [
+    6,
+    1,
+    9
+   ],
+   "end_complete": false,
+   "letters": 1246,
+   "letters_differing_first": "1 of 154",
+   "letters_differing_last": "1 of 164",
+   "note": "Before the text the scribe writes 'śrīgaṇeśāya namaḥ | hariḥ oṃ', which is not part of the edition text shown"
+  },
+  {
+   "page": "f01v",
+   "item": "999",
+   "first_words": "jāyamānā retasaivam ajīviṣmeti praviveśa ha śrotram mano hoccakrāma tat saṃvatsaraṃ proṣyāgatyovāca katham aśakata mad ṛte jīvitum iti te hocur yathā mugdhā avidvāṃso manasā",
+   "last_words": "tam eva tad anam anagnaṃ kurvanto manyante śvetaketur ha vā āruṇeyaḥ pañcālānāṃ pariṣadam ājagāma",
+   "start": [
+    6,
+    1,
+    10
+   ],
+   "start_at_letter": 167,
+   "end": [
+    6,
+    2,
+    1
+   ],
+   "end_complete": false,
+   "letters": 1143,
+   "letters_differing_first": "2 of 148",
+   "letters_differing_last": "2 of 82",
+   "gap_before": 211,
+   "gap_note": "At the turn from fol. 1r to 1v the scribe's eye passed from 'prajāyamānā' in 6.1.9 to the same word in 6.1.10, so 6.1.10 (the departure of the ear) is not in the manuscript and is not shown here; 6.1.9 is finished on fol. 1v with the closing words of 6.1.10, 'praviveśa ha śrotram' where the edition has 'praviveśa ha cakṣuḥ'",
+   "omits": [
+    [
+     1,
+     10
+    ]
+   ],
+   "completes": [
+    1,
+    9
+   ]
+  },
+  {
+   "page": "f02r",
+   "item": "999",
+   "first_words": "sa ājagāma jaivaliṃ pravāhaṇaṃ paricārayamāṇaṃ tam udīkṣyābhyuvāda kumārā3 iti sa bho3 iti pratiśuśrāvānuśiṣṭo 'nv asi pitrety om iti hovāca",
+   "last_words": "sa hovāca pratijñāto ma eṣa varo yāṃ tu kumārasyānte vācam abhāṣathās tāṃ me brūhīti sa hovāca daiveṣu vai",
+   "start": [
+    6,
+    2,
+    1
+   ],
+   "start_at_letter": 44,
+   "end": [
+    6,
+    2,
+    6
+   ],
+   "end_complete": false,
+   "letters": 1211,
+   "letters_differing_first": "1 of 118",
+   "letters_differing_last": "1 of 88"
+  },
+  {
+   "page": "f02v",
+   "item": "999",
+   "first_words": "gautama tad vareṣu mānuṣāṇāṃ brūhīti sa hovāca vijñāyate hāsti hiraṇyasyāpāttaṃ go'śvānāṃ dāsīnāṃ pravārāṇāṃ paridhānasya",
+   "last_words": "śrotraṃ visphuliṅgās tasminn etasminn agnau devā annaṃ juhvati tasyā āhutyai retaḥ saṃbhavati yoṣā vā agnir gautama",
+   "start": [
+    6,
+    2,
+    6
+   ],
+   "start_at_letter": 18,
+   "end": [
+    6,
+    2,
+    13
+   ],
+   "end_complete": false,
+   "letters": 1051,
+   "letters_differing_first": "1 of 106",
+   "letters_differing_last": "1 of 93"
+  },
+  {
+   "page": "f03r",
+   "item": "999",
+   "first_words": "tasyā upastha eva samil lomāni dhūmo yonir arcir yad antaḥ karoti te 'ṅgārā abhinandā visphuliṅgās tasminn etasminn agnau devā reto juhvati",
+   "last_words": "atha ya etau panthānau na vidus te kīṭāḥ pataṅgā yad idaṃ dandaśūkam sa yaḥ kāmayeta mahat prāpnuyām ity udagayana āpūryamāṇapakṣasya puṇyāhe dvādaśāham u",
+   "start": [
+    6,
+    2,
+    13
+   ],
+   "start_at_letter": 17,
+   "end": [
+    6,
+    3,
+    1
+   ],
+   "end_complete": false,
+   "letters": 1237,
+   "letters_differing_first": "4 of 113",
+   "letters_differing_last": "0 of 129"
+  },
+  {
+   "page": "f03v",
+   "item": "999",
+   "first_words": "pasadvratī bhūtvaudumbare kaṃse camase vā sarvauṣadhaṃ phalānīti saṃbhṛtya parisamuhya parilipyāgnim upasamādhāya paristīryāvṛtājyaṃ saṃskṛtya",
+   "last_words": "brahmaṇe svāhety agnau hutvā manthe saṃsravam avanayati kṣatrāya svāhety agnau hutvā manthe saṃsravam avanayati bhūtāya svāhety agnau hutvā manthe saṃsravam avanayati bhaviṣya",
+   "start": [
+    6,
+    3,
+    1
+   ],
+   "start_at_letter": 73,
+   "end": [
+    6,
+    3,
+    3
+   ],
+   "end_complete": false,
+   "letters": 1213,
+   "letters_differing_first": "0 of 130",
+   "letters_differing_last": "0 of 154"
+  },
+  {
+   "page": "f04r",
+   "item": "999",
+   "first_words": "te svāhety agnau hutvā manthe saṃsravam avanayati viśvāya svāhety agnau hutvā manthe saṃsravam avanayati sarvāya svāhety agnau hutvā manthe saṃsravam avanayati prajāpataye svāhety agnau hutvā manthe saṃsravam avanayati athainam abhimṛśati bhramad asi jvalad asi",
+   "last_words": "yathetam etya jaghanenāgnim āsīno vaṃśaṃ japati taṃ haitam uddālaka āruṇir vājasaneyāya yājñavalkyāyāntevāsina uktvovācāpi ya enaṃ śuṣke sthāṇau",
+   "start": [
+    6,
+    3,
+    3
+   ],
+   "start_at_letter": 435,
+   "end": [
+    6,
+    3,
+    7
+   ],
+   "end_complete": false,
+   "letters": 1117,
+   "letters_differing_first": "0 of 228",
+   "letters_differing_last": "0 of 126"
+  },
+  {
+   "page": "f04v",
+   "item": "999",
+   "first_words": "niṣiñcej jāyerañ chākhāḥ praroheyuḥ palāśānīti etam u haiva vājasaneyo yājñavalkyo madhukāya paiṅgyāyāntevāsina uktvovācāpi",
+   "last_words": "eṣāṃ vai bhūtānāṃ pṛthivī rasaḥ pṛthivyā āpo 'pām oṣadhaya oṣadhīnāṃ puṣpāṇi puṣpāṇāṃ phalāni phalānāṃ puruṣaḥ puruṣasya retaḥ sa ha prajāpatir īkṣāṃ cakre ha",
+   "start": [
+    6,
+    3,
+    7
+   ],
+   "start_at_letter": 84,
+   "end": [
+    6,
+    4,
+    2
+   ],
+   "end_complete": false,
+   "letters": 1030,
+   "letters_differing_first": "0 of 108",
+   "letters_differing_last": "1 of 131"
+  },
+  {
+   "page": "f05r",
+   "item": "999",
+   "first_words": "ntāsmai pratiṣṭhāṃ kalpayānīti sa striyaṃ sasṛje tāṃ sṛṣṭvādha upāsta tasmāt striyam adha upāsīta sa etaṃ prāñcaṃ grāvāṇam ātmana eva samudapārayat",
+   "last_words": "sā ced asmai dadyād indriyeṇa te yaśasā yaśa ādadhāmīti yaśasvināv eva bhavataḥ sa yām icchet kāmayeta meti tasyām arthaṃ niṣṭhāya mukhena mukhaṃ saṃ",
+   "start": [
+    6,
+    4,
+    2
+   ],
+   "start_at_letter": 26,
+   "end": [
+    6,
+    4,
+    9
+   ],
+   "end_complete": false,
+   "letters": 1284,
+   "letters_differing_first": "0 of 128",
+   "letters_differing_last": "0 of 123"
+  },
+  {
+   "page": "f05v",
+   "item": "999",
+   "first_words": "dhāyopastham asyā abhimṛśya japed aṅgād aṅgāt saṃbhavasi hṛdayād adhijāyase sa tvam aṅgakaṣāyo 'si digdhaviddhām iva mādayemām amūṃ mayīti",
+   "last_words": "tām īśvarau janayitavai atha ya icchet putro me kapilaḥ piṅgalo jāyeta dvau vedāv anubruvīta sarvam āyur iyād iti",
+   "start": [
+    6,
+    4,
+    9
+   ],
+   "start_at_letter": 57,
+   "end": [
+    6,
+    4,
+    15
+   ],
+   "end_complete": false,
+   "letters": 1088,
+   "letters_differing_first": "1 of 117",
+   "letters_differing_last": "0 of 94"
+  },
+  {
+   "page": "f06r",
+   "item": "999",
+   "first_words": "dadhyodanaṃ pācayitvā sarpiṣmantam aśnīyātām īśvarau janayitavai atha ya icchet putro me śyāmo lohitākṣo jāyeta trīn vedān anubruvīta sarvam āyur iyād ity udaudanaṃ pācayitvā",
+   "last_words": "tasyām arthaṃ niṣṭhāya mukhena mukhaṃ saṃdhāya trir enām anulomām anumārṣṭi viṣṇur yoniṃ kalpayatu tvaṣṭā rūpāṇi piṃśatu ā",
+   "start": [
+    6,
+    4,
+    15
+   ],
+   "start_at_letter": 73,
+   "end": [
+    6,
+    4,
+    21
+   ],
+   "end_complete": false,
+   "letters": 1053,
+   "letters_differing_first": "1 of 151",
+   "letters_differing_last": "0 of 105",
+   "note": "In line 1 of fol. 6r the scribe repeated words of 6.4.15 ('kapilaḥ piṅgalo jāyeta dvau vedāv anubruvīta sarvam āyur iyād iti') and covered them with yellow pigment"
+  },
+  {
+   "page": "f06v",
+   "item": "999",
+   "first_words": "siñcatu prajāpatir dhātā garbhaṃ dadhātu te garbhaṃ dhehi sinīvāli garbhaṃ dhehi pṛthuṣṭuke garbhaṃ te aśvinau devāv ādhattāṃ puṣkarasrajau",
+   "last_words": "yas te stanaḥ śaśayo yo mayobhūr yo ratnadhā vasuvid yaḥ sudatraḥ yena viśvā puṣyasi vāryāṇi sarasvati tam iha dhātave kar iti a",
+   "start": [
+    6,
+    4,
+    21
+   ],
+   "start_at_letter": 149,
+   "end": [
+    6,
+    4,
+    28
+   ],
+   "end_complete": false,
+   "letters": 1108,
+   "letters_differing_first": "0 of 121",
+   "letters_differing_last": "0 of 104"
+  },
+  {
+   "page": "f07r",
+   "item": "999",
+   "first_words": "thāsya mātaram abhimantrayata ilāsi maitrāvaruṇī vīre vīram ajījanat sā tvaṃ vīravatī bhava yāsmān vīravato 'karad iti",
+   "last_words": "ālambīputrād ālambīputro jāyantīputrāj jāyantīputro māṇḍūkāyanīputrān māṇḍūkāyanīputro māṇḍū",
+   "start": [
+    6,
+    4,
+    28
+   ],
+   "start_at_letter": 1,
+   "end": [
+    6,
+    5,
+    2
+   ],
+   "end_complete": false,
+   "letters": 961,
+   "letters_differing_first": "1 of 102",
+   "letters_differing_last": "3 of 84"
+  },
+  {
+   "page": "f07v",
+   "item": "999",
+   "first_words": "kīputrān māṇḍūkīputraḥ śāṇḍilīputrāc chāṇḍilīputro rāthītarīputrād rāthītarīputro bhālukīputrād bhālukīputraḥ krauñcikīputrābhyāṃ krauñcikīputrau",
+   "last_words": "yajñavacaso rājastambāyanād yajñavacā rājastambāyanas turāt kāvaṣeyāt turaḥ kāvaṣeyaḥ prajāpateḥ prajāpatir bra",
+   "start": [
+    6,
+    5,
+    2
+   ],
+   "start_at_letter": 402,
+   "end": [
+    6,
+    5,
+    4
+   ],
+   "end_complete": false,
+   "letters": 908,
+   "letters_differing_first": "5 of 132",
+   "letters_differing_last": "3 of 97"
+  },
+  {
+   "page": "f08r",
+   "item": "999",
+   "first_words": "hmaṇo brahma svayaṃbhu brahmaṇe namaḥ",
+   "last_words": "hmaṇo brahma svayaṃbhu brahmaṇe namaḥ",
+   "start": [
+    6,
+    5,
+    4
+   ],
+   "start_at_letter": 265,
+   "end": [
+    6,
+    5,
+    4
+   ],
+   "end_complete": true,
+   "letters": 32,
+   "letters_differing_first": "1 of 32",
+   "letters_differing_last": "1 of 32",
+   "note": "Fol. 8r carries only the last words of 6.5.4, then the verse pūrṇam adaḥ, the colophon 'iti bṛhadāraṇye aṣṭamo 'dhyāyaḥ || 8 || bhāṣyānukrame ṣaṣṭho 'dhyāyaḥ || 6' (the eighth adhyaya of the Aranyaka, the sixth by the commentary's count), the scribe's note that Govinda wrote it at Varanasi in saṃvat 1846 on the eighth day of the bright half of Śrāvaṇa (1789 CE), a verse of homage to the gods and holy places of Kashi, and a table of the sections of the Upanishad"
+  }
+ ]
+}

@@ -43,6 +43,18 @@ GRETIL Taittiriya with Samkarabhasya (mula paragraphs only). English: Müller, S
 from the page images of archive.org p2upanishads00mluoft (leaves n102-n126) into
 data/sources/upanishads/english/muller1884_taittiriya.txt and compared word by word with the OCR of that copy.
 
+Brihadaranyaka (added Dec. 2026): Penn Ms. Coll. 390 Items 994-999, one manuscript of the Kanva recension in six
+parts (one per adhyaya), written at Varanasi in samvat 1846 (1789 CE). Six entries, one per adhyaya; a section holds
+the kandikas that end on one manuscript page. For every page the first and last words were read on the image
+(data/sources/upanishads/brihad_readings.json); the importer finds them in the edition text with an edit-distance
+search over the letters and checks that every page begins where the page before it ended (results in
+mapping_brihad.json). Sanskrit: GRETIL, Kanva recension with the commentary ascribed to Samkara, mula only; the half
+of 4.4.22 missing in the e-text is typed from the Nirnaya Sagar print of 1925. English: Müller, SBE 15 (1884)
+pp. 73-227, sacred-texts.com transcription read from Wayback Machine copies (sacred-texts.com refuses automated
+requests), compared word by word with the OCR of two scanned copies; 6.4 and 6.2.13, which Müller left partly in
+Sanskrit, are R. E. Hume's (1921), transcribed from the page images. An entry that has not changed keeps its verified_date, so
+re-running the importer reproduces the existing entries byte for byte.
+
 Usage:
     python3 scripts/import_upanishads.py                 # build (downloads TIFFs only for missing scans)
     python3 scripts/import_upanishads.py --tif-dir DIR   # use already downloaded OPenn TIFFs (6128_00NN.tif)
@@ -110,6 +122,31 @@ ITEMS["868"] = {"name": "Penn Ms. Coll. 390 Item 868", "tif": "3447_{:04d}.tif",
                 "url": "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item868.html",
                 "master": "https://openn.library.upenn.edu/Data/0002/mscoll390_item868/data/master/3447_{:04d}.tif",
                 "notes": "data/sources/upanishads/mapping_notes_868.txt", "width": 2400}
+# Brihadaranyaka (added Dec. 2026): one manuscript of 46 leaves kept as six items, one per adhyaya.
+# Item 994 has an unnumbered title leaf in front, so its photographs are one ahead of the folio numbers ("shift").
+BRIHAD_ITEMS = {  # adhyaya -> (item, TIFF prefix, last photograph, leaves, first page, last page)
+    1: ("994", "3415", 10, 9, "f01v", "f09v"),
+    2: ("995", "3416", 7, 7, "f01v", "f07v"),
+    3: ("996", "3465", 9, 9, "f01v", "f09v"),
+    4: ("997", "3464", 10, 10, "f01v", "f10v"),
+    5: ("998", "3463", 3, 3, "f01r", "f03v"),
+    6: ("999", "3462", 8, 8, "f01r", "f08r"),
+}
+for _adh, (_it, _pf, _last, _lv, _a, _b) in BRIHAD_ITEMS.items():
+    ITEMS[_it] = {"name": f"Penn Ms. Coll. 390 Item {_it}", "tif": _pf + "_{:04d}.tif",
+                  "single": {0, _last}, "narrow": set(), "shift": 1 if _it == "994" else 0,
+                  "url": f"https://openn.library.upenn.edu/Data/0002/html/mscoll390_item{_it}.html",
+                  "master": f"https://openn.library.upenn.edu/Data/0002/mscoll390_item{_it}/data/master/{_pf}" + "_{:04d}.tif",
+                  "notes": "data/sources/upanishads/mapping_brihad.json", "width": 2000, "quality": 82, "fold": True}
+
+
+def brihad_pages(adh):
+    """Folio sides of one adhyaya in order, e.g. f01v, f02r, ... (the text pages of its Penn item)."""
+    _, _, _, leaves, first, last = BRIHAD_ITEMS[adh]
+    seq = [f"f{n:02d}{s}" for n in range(1, leaves + 1) for s in "rv"]
+    return seq[seq.index(first):seq.index(last) + 1]
+
+
 NEEDED_868 = ["f01r", "f01v", "f02r", "f02v", "f03r", "f03v", "f04r", "f04v", "f05r", "f05v", "f06r", "f06v", "f07r",
               "f07v", "f08r", "f08v", "f09r", "f09v", "f10r", "f10v"]
 MS_DESC_868 = ("University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Item 868 "
@@ -159,8 +196,11 @@ def fetch(url, binary=True):
     return data if binary else data.decode("utf-8")
 
 
-def split_spread(tif_path, n_leaves, narrow, width=2400, band=(0.47, 0.53)):
-    """Return leaf images (top first) cropped from an OPenn spread photograph."""
+def split_spread(tif_path, n_leaves, narrow, width=2400, band=(0.47, 0.53), fold=False):
+    """Return leaf images (top first) cropped from an OPenn spread photograph.
+    fold=True (Items 994-999): every second opening is one folded sheet, so the two leaves touch and there is no dark
+    gap. The cut is the row in the middle of the photograph that is dark from edge to edge (the gap or the shadow of
+    the fold): the row whose 80th-percentile brightness is lowest, which lines of writing do not lower."""
     import numpy as np
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = None
@@ -171,7 +211,13 @@ def split_spread(tif_path, n_leaves, narrow, width=2400, band=(0.47, 0.53)):
     br = a > 110
     rows = br.mean(axis=1)
     h = len(rows)
-    if n_leaves == 2:
+    if n_leaves == 2 and fold:
+        lum = np.percentile(a[:, br.mean(axis=0) > 0.6], 80, axis=1)   # per row, over the columns of the paper
+        lum = np.convolve(lum, np.ones(3) / 3, mode="same")
+        lo, hi = int(h * 0.42), int(h * 0.58)
+        cut = lo + int(np.argmin(lum[lo:hi]))
+        halves = [(0, cut), (cut, h)]
+    elif n_leaves == 2:
         lo, hi = (int(h * band[0]), int(h * band[1])) if narrow else (int(h * 0.35), int(h * 0.65))
         cut = lo + int(np.argmin(rows[lo:hi]))
         halves = [(0, cut), (cut, h)]
@@ -195,13 +241,15 @@ def split_spread(tif_path, n_leaves, narrow, width=2400, band=(0.47, 0.53)):
 
 def make_scans(tif_dirs, force):
     SCAN_DIR.mkdir(parents=True, exist_ok=True)
-    for item, needed in (("869", NEEDED), ("1213", NEEDED_1213), ("945", needed_945()), ("1216", NEEDED_1216),
-                         ("1203", NEEDED_1203), ("868", NEEDED_868)):
+    jobs = [("869", NEEDED), ("1213", NEEDED_1213), ("945", needed_945()), ("1216", NEEDED_1216),
+            ("1203", NEEDED_1203), ("868", NEEDED_868)]
+    jobs += [(BRIHAD_ITEMS[adh][0], brihad_pages(adh)) for adh in sorted(BRIHAD_ITEMS)]
+    for item, needed in jobs:
         cfg = ITEMS[item]
         spreads = {}
         for fol in needed:
             sp, pos = folio_source(fol)
-            spreads.setdefault(sp, []).append((pos, fol))
+            spreads.setdefault(sp + cfg.get("shift", 0), []).append((pos, fol))
         for sp, items in sorted(spreads.items()):
             if not force and all((SCAN_DIR / f"penn{item}-{fol}.jpg").exists() for _, fol in items):
                 continue
@@ -216,11 +264,11 @@ def make_scans(tif_dirs, force):
                 print(f"  downloading {cfg['master'].format(sp)}")
                 local.write_bytes(fetch(cfg["master"].format(sp)))
             leaves = split_spread(local, 1 if sp in cfg["single"] else 2, sp in cfg["narrow"], cfg.get("width", 2400),
-                                  cfg.get("band", (0.47, 0.53)))
+                                  cfg.get("band", (0.47, 0.53)), cfg.get("fold", False))
             for pos, fol in items:
                 out = SCAN_DIR / f"penn{item}-{fol}.jpg"
                 leaf = leaves[min(pos, len(leaves) - 1)]   # a single-leaf photograph (e.g. Item 868 fol. 1r)
-                leaf.save(out, quality=85)
+                leaf.save(out, quality=cfg.get("quality", 85))
                 print(f"  {out.relative_to(ROOT)} {leaf.size}")
             if tmp:
                 tmp.cleanup()
@@ -801,6 +849,286 @@ def load_ns1925(name):
 
 
 # --------------------------------------------------------------------------------------------
+# Brihadaranyaka (Kanva recension) on Items 994-999: Sanskrit and English
+# --------------------------------------------------------------------------------------------
+# kandikas per brahmana in the Kanva recension (Limaye and Vadekar 1958 = GRETIL = Müller's numbering)
+BRIHAD_COUNTS = {1: [2, 7, 28, 17, 23, 3], 2: [20, 4, 6, 14, 19, 3], 3: [10, 13, 2, 2, 1, 1, 23, 12, 28],
+                 4: [7, 4, 38, 25, 15, 3], 5: [1, 3, 1, 1, 4, 1, 1, 1, 1, 1, 1, 1, 4, 8, 1], 6: [14, 16, 13, 28, 4]}
+# bold blocks of the GRETIL file that repeat words of the mula as lemmata of the commentary
+BRIHAD_GRETIL_DUP = {"yajamānaṃ devāḥ, darvīṃ pitaro 'nvāyattāḥ // 9 //",
+                     "jāta eva na jāyate ko nv enaṃ janayet punaḥ |",
+                     "vijñānam ānandaṃ brahma rātir dātuḥ parāyaṇam ||"}
+
+
+def load_brihadaranyaka():
+    """Brihadaranyaka Upanisad, Kanva recension: the mula (bold) text of GRETIL's file with the commentary ascribed to
+    Samkara, {(adhyaya, brahmana, kandika): [lines]}. A kandika closes at its reference 'BrhUp_a,b.k'; the verses of
+    3.9.28 carry 'BrhUp_3,9.28:1' to ':8' and are kept together as 3.9.28. Brahmana and adhyaya colophons and three
+    bold blocks that only repeat words of the mula inside the commentary are skipped."""
+    s = gretil("sa_bRhadAraNyakopaniSadkANva-recension-comm")
+    out, buf, skipped = {}, [], []
+    for tag, body in re.findall(r'<(hi|lg|l) rend="bold">(.*?)</\1>', s, re.S):
+        txt = re.sub(r"</?(p|hi|lg|l)[^>]*>", "\n", body)
+        ls = [clean(x) for x in txt.split("\n")]
+        ls = [x for x in ls if x]
+        if not ls:
+            continue
+        joined = " ".join(ls)
+        r = re.search(r"(\|\||\||//)\s*BrhUp_(\d+),(\d+)\.(\d+)(?::(\d+))?\s*(\|\||//)", joined)
+        if not r:
+            if joined in BRIHAD_GRETIL_DUP or (re.match(r"(// )?(oṃ )?(iti|atha) ", joined) and len(joined) < 110
+                                               and re.search(r"br[āa]hmaṇ|dhyāy", joined)):
+                skipped.append(joined)
+                continue
+            buf.extend(ls)               # first part of a kandika entered as several blocks (5.13.4)
+            continue
+        key = (int(r.group(2)), int(r.group(3)), int(r.group(4)))
+        close = "||" if r.group(1) == "|" else r.group(1)
+        ls[-1] = re.sub(r"\s*(\|\||\||//)\s*BrhUp_\d+,\d+\.\d+(:\d+)?\s*(\|\||//)", " " + close, ls[-1])
+        buf.extend(ls)
+        if r.group(5):                   # a verse of 3.9.28
+            out.setdefault(key, []).extend(buf)
+        else:
+            assert key not in out, key
+            out[key] = buf
+        buf = []
+    assert not buf, buf
+    assert len(skipped) == 43, len(skipped)
+    for adh, counts in BRIHAD_COUNTS.items():
+        for br, n in enumerate(counts, start=1):
+            have = sorted(k for a, b, k in out if (a, b) == (adh, br))
+            assert have == list(range(1, n + 1)), (adh, br, have)
+    assert len(out) == sum(sum(c) for c in BRIHAD_COUNTS.values()) == 435, len(out)
+    return out
+
+
+# editorial marks of the GRETIL file inside the mula, removed (listed in the entry notes)
+BRIHAD_GRETIL_FIXES = {
+    (2, 1, 19): ("kumāro add. vā", "kumāro vā"),
+    (3, 8, 8): (" (VAR for agātram: amātram)", ""),
+    (3, 9, 26): ("lokā add. aṣṭau", "lokā aṣṭau"),
+    (4, 3, 7): ("atikrāmati add. mṛtyo", "atikrāmati mṛtyo"),
+}
+
+
+# The GRETIL e-text breaks off in the middle of 4.4.22 (after 'pravrajanti'); the manuscript (Item 997 fol. 8r) and
+# Müller's English have the whole paragraph. The missing half is typed from the Nirnaya Sagar print of 1925 (p. 107)
+# into ns1925/brihad_4_4_22.txt and joined on here.
+BRIHAD_SUPPLEMENT = {(4, 4, 22): ("pravrajanti ||", "brihad_4_4_22", "4.4.22b")}
+
+
+def brihad_sanskrit():
+    """{(adhyaya, brahmana, kandika): html} with the four editorial marks removed and 4.4.22 completed."""
+    out = {}
+    for key, lines in load_brihadaranyaka().items():
+        t = lines_html(lines)
+        if key in BRIHAD_GRETIL_FIXES:
+            a, b = BRIHAD_GRETIL_FIXES[key]
+            assert t.count(a) == 1, (key, a)
+            t = t.replace(a, b)
+        if key in BRIHAD_SUPPLEMENT:
+            tail, name, ref = BRIHAD_SUPPLEMENT[key]
+            assert t.endswith(tail), (key, t[-40:])
+            t = t[:-len(" ||")] + "<br>" + load_ns1925(name)[ref]
+        out[key] = t
+    return out
+
+
+# English: F. Max Müller, SBE 15 (1884), pp. 73-227, in the transcription published by sacred-texts.com (J. B. Hare),
+# one file per brahmana (sbe15053.htm - sbe15099.htm). sacred-texts.com refuses automated requests, so the files were
+# taken from the Internet Archive's Wayback Machine copies of 2015-2016 (cached in english/sbe15_wayback/, with the
+# snapshot addresses in fetch_log.tsv). Every word was compared with the archive.org OCR of two copies of the printed
+# book; the slips found are corrected below, each checked on the printed page.
+ST_WAYBACK = "http://web.archive.org/web/2015id_/http://www.sacred-texts.com/hin/sbe15/"
+ST_SOURCE_FIXES = {
+    # paragraph numbers lost or misread in the transcription (printed: '8. 'And as', '3. 'Yâgñavalkya,' he said',
+    # '1. This is indeed')
+    61: [("<p>8., And as the sounds", "<p>8. 'And as the sounds")],
+    64: [("<p>1. 'Y&acirc;<I>g</I><I>&ntilde;</I>avalkya, he said,", "<p>3. 'Y&acirc;<I>g</I><I>&ntilde;</I>avalkya,' he said,")],
+    89: [("<p>This is indeed the highest penance, if a man, laid up", "<p>1. This is indeed the highest penance, if a man, laid up")],
+    # words
+    54: [("And if ever anyone tries", "And if ever any one tries")],
+    56: [("imperishable one, I then, verily", "imperishable one,' then, verily")],
+    72: [("whose mind is light.--the principle", "whose mind is light,--the principle")],
+    75: [("hastens back again as be came", "hastens back again as he came")],
+    79: [("(the visible Brahman) is full}", "(the visible Brahman) is full.")],
+}
+BRIHAD_VAMSA = ((2, 6), (4, 6), (6, 5))       # lineages: the teachers are numbered inside Müller's paragraphs
+
+
+def st_html(n):
+    p = SRC / "english" / "sbe15_wayback" / f"sbe15{n:03d}.htm"
+    if not p.exists():
+        import time
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_bytes(fetch(ST_WAYBACK + f"sbe15{n:03d}.htm"))
+        time.sleep(1.5)
+    return p.read_text(encoding="latin-1")
+
+
+def st_blocks(n):
+    """Printed paragraphs of one sacred-texts chapter file, in order: [(kind, label, html, continues)].
+    kind 'H' = heading, 'P' = paragraph; label = the number the paragraph opens with, if any; continues = the
+    transcription marks the paragraph as running on from the previous printed page."""
+    t = st_html(n)
+    for a, b in ST_SOURCE_FIXES.get(n, []):
+        assert t.count(a) == 1, (n, a, t.count(a))
+        t = t.replace(a, b)
+    mark = "at sacred-texts.com</FONT></P>"
+    t = t[t.index(mark) + len(mark):]
+    t = re.sub(r'<HR>\s*<CENTER>\s*<A HREF="[^"]*">Next:.*', "", t, flags=re.S)        # navigation at the foot
+    cut = t.find('<H3 ALIGN="CENTER">Footnotes</H3>')          # footnotes: from their heading to the end of the file,
+    if cut >= 0:                                               # or (6.1 only) to the page on which the text resumes
+        nxt = t.index('<p><a name="page_203">', cut) if n == 94 else len(t)
+        t = t[:cut] + t[nxt:]
+    t = re.sub(r'<P><A NAME="fn_\d+">.*?</[Pp]>', "", t, flags=re.S)      # footnotes without a heading (6.1, end)
+    t = re.sub(r'(&nbsp;|\s)*<A NAME="fr_\d+"></A><A HREF="[^"]*#fn_\d+"><FONT SIZE="1">\d+</FONT></A>', "", t)
+    t = re.sub(r'<a name="page_\w+"><font[^>]*>p\. \w+</font></A>', "\n", t)
+    t = re.sub(r'<span class="contnote">.*?</span>', "[[CONT]]", t, flags=re.S)
+    t = re.sub(r"<I>(.*?)</I>", r"[[EM]]\1[[/EM]]", t, flags=re.S | re.I)
+    t = re.sub(r"<h([1-4])[^>]*>(.*?)</h\1>", lambda m: "\n[[H]]" + re.sub(r"\s+", " ", m.group(2)) + "\n", t,
+               flags=re.S | re.I)
+    t = re.sub(r"<br\s*/?>", "[[BR]]", t, flags=re.I)
+    t = re.sub(r"</p>|<p[^>]*>|<hr[^>]*>", "\n", t, flags=re.I)
+    t = htmlmod.unescape(re.sub(r"<[^>]+>", "", t)).replace("\xa0", " ")
+    out = []
+    for ln in t.split("\n"):
+        ln = re.sub(r"\s+", " ", ln).strip()
+        if not ln:
+            continue
+        if ln.startswith("[[H]]"):
+            out.append(("H", None, ln[5:].replace("[[EM]]", "").replace("[[/EM]]", "").strip(), False))
+            continue
+        cont = ln.startswith("[[CONT]]")
+        ln = ln.replace("[[CONT]]", "").strip()
+        m = re.match(r"^(\d[\d ]*)\.(?:\s+|(?=[A-Z]))(.*)$", ln)     # '2 1.' is 21; '1.The' after a footnote mark
+        lab = m.group(1).replace(" ", "") if m else None
+        txt = m.group(2) if m else ln
+        txt = re.sub(r"\s*\[\[BR\]\]\s*", "<br>", txt).replace("[[EM]]", "<em>").replace("[[/EM]]", "</em>")
+        txt = txt.replace("--", "—")
+        out.append(("P", lab, txt, cont))
+    return out
+
+
+def eng_brihadaranyaka():
+    """Müller's Brihadaranyaka: {(adhyaya, brahmana): [(label, html), ...]} with his printed paragraph numbers.
+    A numbered printed paragraph opens a new unit when its number is the next one expected; other numbers (the slokas
+    inside 3.9.28, the teachers in the three lineages) stay in the text. Printed paragraphs without a number are joined
+    to the unit before them, with a line break, or with a space where the sentence runs on over a page break.
+    Returns also the unnumbered lines that stand before a first paragraph (the invocation before 3.1.1)."""
+    out, loose, adh, br = {}, [], 0, 0
+    for n in range(53, 100):
+        if n == 98:
+            continue                     # a later text of Hume's 6.4 added by the transcriber: not used (see eng_hume_brihad)
+        cur = None
+        for kind, lab, txt, cont in st_blocks(n):
+            if kind == "H":
+                hm = re.match(r"^(" + "|".join(ORD) + r")\s+(ADHY|BR)", txt, re.I)
+                if hm and hm.group(2).upper() == "ADHY":
+                    adh, br = ORD[hm.group(1).upper()], 0
+                elif hm:
+                    br, cur = ORD[hm.group(1).upper()], None
+                continue
+            paras = out.setdefault((adh, br), [])
+            new = lab is not None and int(lab) == len(paras) + 1
+            if new and (adh, br) in BRIHAD_VAMSA:
+                new = bool(re.match(r"(Now follows|from |The same as far)", txt))
+            if new:
+                cur = [lab, txt]
+                paras.append(cur)
+            elif cur is None:
+                loose.append(((adh, br), txt))
+            else:
+                piece = (lab + ". " if lab else "") + txt
+                cur[1] += (" " if cont or piece[:1].islower() else "<br>") + piece
+    return {k: [(l, t) for l, t in v] for k, v in out.items()}, loose
+
+def eng_hume_brihad():
+    """R. E. Hume's English (1921) for the paragraphs of adhyaya 6 that Müller did not translate in full:
+    {(brahmana, kandika): html} for 6.4.1-28 (Müller left nine of them in Sanskrit) and 6.2.13 (he left one sentence
+    in Sanskrit, in a footnote). Transcribed from the page images of the 1921 print (see 'method' in the file)."""
+    d = json.loads((SRC / "english" / "hume1921_brihad.json").read_text(encoding="utf-8"))
+    out = {tuple(int(x) for x in k.split(".")[1:]): v for k, v in d["paragraphs"].items()}
+    assert sorted(out) == [(2, 13)] + [(4, k) for k in range(1, 29)], sorted(out)[:3]
+    return out
+
+
+# ---- finding the words read on a page in the edition text ----
+_SKEL = {}
+for _a, _b in (("aā", "a"), ("iī", "i"), ("uū", "u"), ("ṛṝr", "r"), ("ḷl", "l"), ("e", "e"), ("o", "o"), ("k", "k"),
+               ("g", "g"), ("c", "c"), ("j", "j"), ("tṭ", "t"), ("dḍ", "d"), ("p", "p"), ("bv", "v"), ("y", "y"),
+               ("h", "h"), ("ṅñṇnmṃ", "n"), ("śṣs", "s")):
+    for _c in _a:
+        _SKEL[_c] = _b
+
+
+def brihad_skel(t):
+    """Letters of a Sanskrit string reduced for matching, with the position of each kept letter. The manuscript and the
+    edition differ in sandhi spelling, class nasals and anusvara, sibilants, b/v and doubled consonants, and a reading
+    may miss a vowel length; none of that matters for finding a place, so those differences are folded together."""
+    out, pos = [], []
+    for i, ch in enumerate(re.sub(r"<[^>]+>", lambda m: " " * len(m.group(0)), t).lower()):
+        c = _SKEL.get(ch)
+        if c and (not out or out[-1] != c):
+            out.append(c)
+            pos.append(i)
+    return "".join(out), pos
+
+
+def brihad_index(sa, adh):
+    """The edition text of one adhyaya as one skeleton string; owner[i] = index (in order) of the kandika a letter
+    belongs to. Returns (keys in order, skeleton, owner, first letter of each kandika)."""
+    keys = sorted(k for k in sa if k[0] == adh)
+    skel, owner, starts = [], [], []
+    for n, k in enumerate(keys):
+        s, _ = brihad_skel(sa[k])
+        starts.append(len(owner))
+        skel.append(s)
+        owner.extend([n] * len(s))
+    return keys, "".join(skel), owner, starts
+
+
+def _sellers(q, t):
+    """Edit distance of q against every place in t where q could end (start free): array of length len(t)+1."""
+    import numpy as np
+    tq = np.frombuffer(t.encode("ascii"), dtype=np.uint8)
+    ar = np.arange(len(t) + 1)
+    prev = np.zeros(len(t) + 1, dtype=np.int64)
+    for i, ch in enumerate(q, 1):
+        cur = np.empty(len(t) + 1, dtype=np.int64)
+        cur[0] = i
+        cur[1:] = np.minimum(prev[:-1] + (tq != ord(ch)), prev[1:] + 1)
+        prev = np.minimum.accumulate(cur - ar) + ar
+    return prev
+
+
+def brihad_locate(words, skel, near, side):
+    """Find words read on a page in the skeleton text of the adhyaya. side 'end': the place where the words end;
+    side 'start': the place where they begin. Returns (place, distance, letters, rivals). The place is the one with
+    the smallest edit distance; 'rivals' counts other places that match as well (within two letters), and when
+    there are any the one nearest to 'near' is taken, so a reading must be long enough to have no rival where that
+    matters (the importer checks this for every page end)."""
+    import numpy as np
+    q, _ = brihad_skel(words)
+    assert len(q) >= 12, words
+    d = _sellers(q, skel) if side == "end" else _sellers(q[::-1], skel[::-1])
+    best = int(d.min())
+    assert best <= max(3, len(q) * 0.2), ("not found", words[:40], best, len(q))
+    ok = np.where(d <= best + 2)[0]
+    groups = []                      # runs of neighbouring places count as one
+    for j in ok:
+        if groups and j - groups[-1][-1] <= len(q) // 2:
+            groups[-1].append(int(j))
+        else:
+            groups.append([int(j)])
+    places = [min(g, key=lambda j: (d[j], j)) for g in groups]
+    if side == "start":
+        places = [len(skel) - j for j in places]
+    place = min(places, key=lambda j: abs(j - near))
+    return place, best, len(q), len(places) - 1
+
+
+# --------------------------------------------------------------------------------------------
 # Mapping (all readings checked on the images; see mapping_notes_869.txt)
 # --------------------------------------------------------------------------------------------
 # (chapter, first verse, last verse, pages, note)
@@ -1245,7 +1573,8 @@ def entry_json(tid, title, description, intro, notes, sections, sa_src, sa_lic, 
             "scan_source": f"University of Pennsylvania Libraries, OPenn: {cfg['url']}",
             "scan_license": SCAN_LICENSE.replace("Item 869", f"Item {item}"),
             "scan_manuscript": {"869": MS_DESC, "1213": MS_DESC_1213, "945": MS_DESC_945, "1216": MS_DESC_1216,
-                                "1203": MS_DESC_1203, "868": MS_DESC_868}[item],
+                                "1203": MS_DESC_1203, "868": MS_DESC_868,
+                                **{k: MS_DESC_BRIHAD for k in BRIHAD_MS}}[item],
             "scan_mapping": "Each section was located by reading the manuscript page images (the manuscript has no verse "
                             "numbers; verses were identified by their words, chapter ends by the scribe's colophons and "
                             "numbers). Line-level readings are recorded in each scan_note and in "
@@ -1387,6 +1716,224 @@ def chandogya_sections(pr, sa, en_lab, pages):
             "scan_note": f"{ITEMS['945']['name']}. {note}The words were located in the GRETIL text by string matching "
                          "and the page boundaries follow from them; readings and results are stored in "
                          "data/sources/upanishads/mapping_945.json.",
+        })
+    return out, sorted(omitted)
+
+
+# --------------------------------------------------------------------------------------------
+# Brihadaranyaka on Items 994-999: page spans and sections
+# --------------------------------------------------------------------------------------------
+BRIHAD_MS = ("994", "995", "996", "997", "998", "999")
+MS_DESC_BRIHAD = ("University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Items 994-999 "
+                  "(Brhadaranyakopanisad, Kanva recension, text without commentary), one paper manuscript of 46 leaves "
+                  "kept as six items, one per adhyaya (9, 7, 9, 10, 3 and 8 leaves), 13 x 31 cm, 10-11 lines per side, "
+                  "Devanagari; dated samvat 1846 (1789 CE) and written at Varanasi by a scribe named Govinda "
+                  "(scribe's note on Item 999 fol. 8r)")
+# Müller's paragraphs that do not end where the kandikas of the Sanskrit edition end: (kandikas, his numbers).
+# Each such passage is shown whole, in one section, with his own numbers.
+BRIHAD_TIES = {(1, 3): [((17, 18), (17, 18)), ((21, 22), (21, 22)), ((27, 28), (27, 28))],
+               (2, 4): [((13, 14), (13,))],
+               (3, 9): [((18, 19), (18, 19))],
+               (5, 15): [((1,), (1, 2, 3, 4))]}
+BRIHAD_TITLES = {1: "The World as Sacrifice; the Self in the Beginning", 2: "Ajatasatru; Yajnavalkya and Maitreyi",
+                 3: "Yajnavalkya at the Court of Janaka", 4: "Yajnavalkya Teaches Janaka",
+                 5: "Supplementary Teachings", 6: "The Five Fires; Rites"}
+BRIHAD_SUMMARY = {
+    1: "It opens with the sacrificial horse seen as the whole world, tells how Death, who is hunger, made the world, and "
+       "how the gods overcame the demons through the breath in the mouth; the prayer 'Lead me from the unreal to the "
+       "real' stands in 1.3.28. Then the Self alone is in the beginning in the shape of a person and says 'I am'; "
+       "whoever knows 'I am Brahman' becomes all this. The chapter ends with the seven kinds of food and with name, "
+       "form and work.",
+    2: "The proud Gargya offers to teach King Ajatasatru about Brahman and ends as his pupil, learning of the Self in "
+       "sleep. Two forms of Brahman are described, and the teaching 'not this, not this'. Yajnavalkya, about to leave "
+       "home, teaches his wife Maitreyi that everything is dear for the sake of the Self. The honey teaching follows, "
+       "and a line of teachers.",
+    3: "At the court of King Janaka of Videha, Yajnavalkya claims a prize of a thousand cows and is questioned in turn "
+       "by seven brahmans and, twice, by Gargi Vacaknavi: on death, on what becomes of the dead, on the thread that "
+       "holds the world together, on the inner ruler and on the imperishable. Sakalya, the last to question him, "
+       "loses his head.",
+    4: "Yajnavalkya teaches King Janaka: what other teachers have said of Brahman, the light a man has when sun, moon "
+       "and fire are gone, the states of waking, dream and deep sleep, what happens at death, and the Self that is "
+       "'not this, not this'. The conversation with Maitreyi is told again, and a second line of teachers follows.",
+    5: "A supplement of short teachings: the verse 'That is full, this is full'; Prajapati's syllable 'da', which gods, "
+       "men and demons each understand in their own way and which the thunder repeats; the heart, the true, the person "
+       "in the sun and in the eye, lightning, speech as a cow, the fire within man, the Gayatri verse, and the prayer of "
+       "the dying to the sun and to Agni.",
+    6: "The senses quarrel over which of them is best, and breath wins. Svetaketu cannot answer the questions of King "
+       "Pravahana Jaivali, who then teaches his father the five fires and the two paths of the dead. The chapter ends "
+       "with rites: the mixed drink for one who wishes to become great, rites for begetting a child, and the line of "
+       "teachers of the school.",
+}
+BRIHAD_EN_FIXES = {
+    1: "1.3.18 'anyone' (printed any one), 1.5.2 'imperishable one, I then' (imperishable one,' then)",
+    2: "2.4.8 the lost paragraph number and opening quotation mark ('8., And as')",
+    3: "3.1.3 a wrong paragraph number and a lost quotation mark (\"1. 'Yâgñavalkya, he said\" for \"3. 'Yâgñavalkya,' "
+       "he said\"), 3.9.10 'light.' (light,)",
+    4: "4.3.34 'as be came' (as he came)",
+    5: "5.1.1 'is full}' (is full.), 5.11.1 the lost paragraph number",
+}
+BRIHAD_TIE_NOTES = {
+    1: "Müller's paragraphs follow the kandikas of the Kanva text. At 1.3.17-18, 1.3.21-22 and 1.3.27-28 his breaks fall "
+       "elsewhere than the Sanskrit ones; each pair is given whole in one section with his numbers.",
+    2: "Müller's paragraphs follow the kandikas of the Kanva text. He prints 2.4.13 and 2.4.14 as one paragraph (his 13), "
+       "so the two stand together in one section.",
+    3: "Müller's paragraphs follow the kandikas of the Kanva text. At 3.9.18-19 his break falls elsewhere than the "
+       "Sanskrit one, so the two are given whole in one section with his numbers. Elsewhere a break of his sometimes "
+       "falls a clause earlier or later than the Sanskrit one: at the end of 3.7.14 the manuscript has 'ity adhidaivatam "
+       "athādhibhūtam' and Müller translates both phrases there, while the GRETIL text lacks 'ity adhidaivatam' and "
+       "puts 'athādhibhūtam' at the head of 3.7.15.",
+    4: "Müller's paragraphs follow the kandikas of the Kanva text.",
+    5: "Müller's paragraphs follow the kandikas of the Kanva text. He numbers the four verses of 5.15 as paragraphs 1 to "
+       "4; the Sanskrit edition counts them as one kandika, and they are given with his numbers.",
+    6: "Müller's paragraphs follow the kandikas of the Kanva text.",
+}
+
+
+def brihad_units(adh, en, hume):
+    """English of one adhyaya in order: [(kandikas [(brahmana, kandika)], [(label, html)], 'M' or 'H')].
+    A unit is one kandika with the paragraph of the same number, or one passage of BRIHAD_TIES. In adhyaya 6 the
+    kandikas for which there is a Hume text (6.2.13 and 6.4) take it in place of Müller's."""
+    units = []
+    for br, n in enumerate(BRIHAD_COUNTS[adh], start=1):
+        paras = en[(adh, br)]
+        by_lab = dict(paras)
+        assert len(by_lab) == len(paras), (adh, br)
+        ties = {ks[0]: (ks, ls) for ks, ls in BRIHAD_TIES.get((adh, br), [])}
+        used, k = [], 1
+        while k <= n:
+            ks, ls = ties.get(k, ((k,), (k,)))
+            if adh == 6 and (br, k) in hume:
+                assert len(ks) == 1
+                units.append(([(br, k)], [(f"{br}.{k}", hume[(br, k)])], "H"))
+            else:
+                units.append(([(br, x) for x in ks], [(f"{br}.{l}", by_lab[str(l)]) for l in ls], "M"))
+            used += [str(l) for l in ls]
+            k = ks[-1] + 1
+        assert used == [l for l, _ in paras], (adh, br, used[-3:], [l for l, _ in paras][-3:])
+    return units
+
+
+def brihad_place_pages(adh, sa, readings):
+    """Find the first and last words of every page (brihad_readings.json) in the edition text of the adhyaya.
+    Returns (keys, starts, ends, spans, info, owner); spans[i] = (first letter, letter after the last) of page i in
+    the reduced text of the adhyaya. Checked here: every page begins exactly where the page before it ended, unless
+    the reading file declares letters the scribe left out (gap_before); the first page begins at the first letter and
+    the last page ends at the last; every page end is found at one place only, or else the next page begins right
+    after it at a place found without a rival."""
+    keys, skel, owner, starts = brihad_index(sa, adh)
+    ends = starts[1:] + [len(skel)]
+    spans, info, prev_end = [], [], 0
+    for pg in readings:
+        s, d1, n1, r1 = brihad_locate(pg["first"], skel, prev_end, "start")
+        e, d2, n2, r2 = brihad_locate(pg["last"], skel, s + 1100, "end")
+        assert s - prev_end == pg.get("gap_before", 0), (adh, pg["page"], "gap", s - prev_end)
+        assert e > s, (adh, pg["page"])
+        spans.append((s, e))
+        info.append((d1, n1, r1, d2, n2, r2))
+        prev_end = e
+    assert prev_end == len(skel), (adh, prev_end, len(skel))
+    for i, x in enumerate(info):
+        if x[5]:
+            assert i + 1 < len(info) and info[i + 1][2] == 0 and not readings[i + 1].get("gap_before"), \
+                (adh, readings[i]["page"], "page end found at more than one place")
+    return keys, starts, ends, spans, info, owner
+
+
+def brihad_page_table(adh, readings, placed):
+    """The result of the search, one record per page, for mapping_brihad.json."""
+    keys, starts, ends, spans, info, owner = placed
+    out = []
+    for pg, (s, e), (d1, n1, r1, d2, n2, r2) in zip(readings, spans, info):
+        a, b = owner[s], owner[e - 1]
+        rec = {"page": pg["page"], "item": BRIHAD_ITEMS[adh][0], "first_words": pg["first"], "last_words": pg["last"],
+               "start": [adh, keys[a][1], keys[a][2]], "start_at_letter": s - starts[a],
+               "end": [adh, keys[b][1], keys[b][2]], "end_complete": e == ends[b], "letters": e - s,
+               "letters_differing_first": f"{d1} of {n1}", "letters_differing_last": f"{d2} of {n2}"}
+        for f in ("gap_before", "gap_note", "omits", "completes", "note"):
+            if pg.get(f):
+                rec[f] = pg[f]
+        out.append(rec)
+    return out
+
+
+def brihad_sections(adh, sa, units, readings, placed):
+    """Sections of one adhyaya: a section holds the kandikas that end on one page, with every page they occupy.
+    A passage of BRIHAD_TIES stays whole; Hume's 6.4 and Müller's text never share a section; a kandika that the
+    scribe left out ('omits' in the reading file) is not shown."""
+    item = BRIHAD_ITEMS[adh][0]
+    keys, starts, ends, spans = placed[:4]
+    idx = {(k[1], k[2]): n for n, k in enumerate(keys)}
+    omitted = {tuple(x) for pg in readings for x in pg.get("omits", [])}
+    on_pages = {}
+    for bk, n in idx.items():
+        on_pages[bk] = [i for i, (s, e) in enumerate(spans) if s < ends[n] and e > starts[n]]
+    for i, pg in enumerate(readings):
+        if pg.get("completes"):                       # the page carries the closing words of this kandika
+            on_pages[tuple(pg["completes"])].append(i)
+        for x in pg.get("omits", []):
+            assert on_pages[tuple(x)] == [i], (adh, x)
+    assert all(on_pages[bk] for bk in idx), adh
+    gaps = []
+    for i, pg in enumerate(readings):
+        if pg.get("gap_before"):
+            a, b = spans[i - 1][1], spans[i][0]
+            hit = {bk for bk, n in idx.items() if starts[n] < b and ends[n] > a} - omitted
+            if pg.get("completes"):
+                hit.add(tuple(pg["completes"]))
+            gaps.append((hit, pg["gap_note"]))
+    groups = []
+    for ks, en_parts, who in units:
+        if any(bk in omitted for bk in ks):
+            assert len(ks) == 1, ks
+            continue
+        last = max(i for bk in ks for i in on_pages[bk])
+        if groups and groups[-1][0] == (last, who):
+            groups[-1][1].append((ks, en_parts))
+        else:
+            assert not groups or groups[-1][0][0] <= last
+            groups.append(((last, who), [(ks, en_parts)]))
+    fol = lambda f: f"{f[1:3].lstrip('0')}{f[3]}"
+    out = []
+    for (last, who), us in groups:
+        g = [bk for ks, _ in us for bk in ks]
+        pg_idx = sorted({i for bk in g for i in on_pages[bk]})
+        (b1, k1), (b2, k2) = g[0], g[-1]
+        sid = f"{adh}.{b1}.{k1}" if g[0] == g[-1] else (
+            f"{adh}.{b1}.{k1}-{k2}" if b1 == b2 else f"{adh}.{b1}.{k1}-{b2}.{k2}")
+        notes = []
+        for i in pg_idx:
+            pg = readings[i]
+            notes.append(f"fol. {fol(pg['page'])} begins ‹{' '.join(pg['first'].split()[:6])}› and ends "
+                         f"‹{' '.join(pg['last'].split()[-6:])}›")
+        extra = [readings[i]["note"] for i in pg_idx if readings[i].get("note")]
+        extra += [note for hit, note in gaps if hit & set(g)]
+        for ks, parts in us:
+            labs = [l for l, _ in parts]
+            if labs != [f"{b}.{k}" for b, k in ks]:
+                extra.append(f"Müller divides {adh}.{ks[0][0]}.{ks[0][1]}" + (f"-{ks[-1][1]}" if len(ks) > 1 else "") +
+                             " differently from the Sanskrit edition (his " +
+                             (f"paragraphs {labs[0]} to {labs[-1]}" if len(labs) > 1 else f"paragraph {labs[0]}") +
+                             "); the passage is given whole with his numbers")
+            elif len(ks) > 1:
+                extra.append(f"Müller's paragraphs {adh}.{ks[0][0]}.{ks[0][1]}-{ks[-1][1]} do not end where the kandikas "
+                             "of the Sanskrit edition end; the two are given together")
+        if who == "H":
+            extra.append("The English of 6.2.13 is R. E. Hume's (1921), because Max Müller left one sentence of it in "
+                         "Sanskrit" if g[0][0] == 2 else
+                         "The English of 6.4 is R. E. Hume's (1921), because Max Müller left nine of its paragraphs "
+                         "in Sanskrit")
+        note = "; ".join(notes) + " (first and last words read on the image, transliterated). " + \
+               ("Notes: " + ". ".join(extra) + ". " if extra else "")
+        out.append({
+            "section": sid,
+            "original_ref": f"Bṛhadāraṇyaka Upaniṣad {sid}",
+            "original_text": "<br>".join(f"<sup>{b}.{k}</sup>{sa[(adh, b, k)]}" for b, k in g),
+            "text": "<br>".join(f"<sup>{lab}</sup>{t}" for _, parts in us for lab, t in parts),
+            "scan_pages": [scan(readings[i]["page"], item) for i in pg_idx],
+            "scan_note": f"{ITEMS[item]['name']}. {note}The words were found in the edition text by letter matching "
+                         "that allows for differences of spelling, and the page boundaries follow from them; the full "
+                         "readings and the results are stored in data/sources/upanishads/brihad_readings.json and "
+                         "mapping_brihad.json.",
         })
     return out, sorted(omitted)
 
@@ -1950,9 +2497,135 @@ def main():
         "public domain in the US (published 1921)", "R. E. Hume (1921)", mapping_urls)))
     rows.append((tid, "Mandukya Upanishad", 14, "mandukya", "Mandukya Upanishad, 12 paragraphs"))
 
+    # ---------------- Brihadaranyaka 1-6 (items 994-999) ----------------
+    sa_b = brihad_sanskrit()
+    en_b, loose_b = eng_brihadaranyaka()
+    assert len(loose_b) == 1 and "Adoration" in loose_b[0][1], loose_b     # Müller's line before 3.1.1: not shown
+    hume_b = eng_hume_brihad()
+    rd_all = json.loads((SRC / "brihad_readings.json").read_text(encoding="utf-8"))
+    map_b = {"about": "Result of finding the first and last words of every page (brihad_readings.json) in the edition "
+                      "text, written by scripts/import_upanishads.py. start and end are [adhyaya, brahmana, kandika]; "
+                      "start_at_letter counts letters of the reduced text from the beginning of that kandika; "
+                      "letters_differing_* is the edit distance between the reading and the edition at the place found."}
+    fol = lambda f: f"{f[1:3].lstrip('0')}{f[3]}"
+    for adh in range(1, 7):
+        item = BRIHAD_ITEMS[adh][0]
+        rd = rd_all[str(adh)]
+        assert [p["page"] for p in rd] == brihad_pages(adh), adh
+        placed = brihad_place_pages(adh, sa_b, rd)
+        secs, omitted = brihad_sections(adh, sa_b, brihad_units(adh, en_b, hume_b), rd, placed)
+        map_b[str(adh)] = brihad_page_table(adh, rd, placed)
+        tid = PREFIX + f"brihadaranyaka-{adh}"
+        title = f"Brihadaranyaka Upanishad, Adhyaya {adh} ({BRIHAD_TITLES[adh]})"
+        gloss = (" Small notes between the lines and in the margins of this part explain single words; they are not part "
+                 "of the Upanishad and are not transcribed." if adh in (3, 4) else "")
+        gap_txt = {2: " At the turn from fol. 4r to 4v the copyist left out six words of 2.4.5; the paragraph is shown "
+                      "whole from the edition and the omission is noted in its section.",
+                   6: " At the turn from fol. 1r to 1v the copyist's eye passed between repeated words and paragraph "
+                      "6.1.10 was left out; it is not shown, because no page of this manuscript carries it."}.get(adh, "")
+        intro = (
+            "<p>The Brihadaranyaka Upanishad ('great forest teaching') closes the Satapatha Brahmana of the White "
+            "Yajurveda and is, with the Chandogya, the oldest and longest of the Upanishads. It has six chapters "
+            f"(adhyayas). This entry gives chapter {adh}. {BRIHAD_SUMMARY[adh]}</p>"
+            "<p>The page images come from University of Pennsylvania Libraries, Ms. Coll. 390 Items 994 to 999: one "
+            "paper manuscript of 46 leaves (13 x 31 cm), written in Devanagari with 10 to 11 lines to a side and kept "
+            "as six items, one for each chapter. The scribe's note at the end of the last chapter (Item 999, fol. 8r) "
+            "says that Govinda wrote it at Varanasi in samvat 1846, which is 1789 CE. The manuscript gives the Kanva "
+            "recension, the one Max Müller translated: its paragraph numbers and section endings agree with the edited "
+            "Kanva text. The scribe numbers the paragraphs (kandikas) and closes each section (brahmana) with a note; "
+            "his chapter endings count the chapters twice, as chapters 3 to 8 of the Aranyaka and as chapters 1 to 6 by "
+            f"the commentary's count. Chapter {adh} is Item {item}, fol. {fol(rd[0]['page'])} to fol. "
+            f"{fol(rd[-1]['page'])}.{gloss}</p>"
+            "<p>For every page, the first and last words were read on the image and found in the edited text; the page "
+            "boundaries follow from them. Each section below holds the paragraphs that end on one page, with every page "
+            f"they occupy.{gap_txt}</p>")
+        tnotes = [
+            "Sanskrit: GRETIL, Brhadaranyakopanisad (Kanva recension) with the commentary ascribed to Samkara, mula text "
+            "only. Paragraph numbers (brahmana.kandika) follow the edition. Editorial marks inside the e-text are removed "
+            "('add.' at 2.1.19, 3.9.26 and 4.3.7; a variant note at 3.8.8)."]
+        if adh == 4:
+            tnotes.append(
+                "The GRETIL e-text of 4.4.22 breaks off after 'pravrajanti' (the Sanskrit Wikisource copy has the same "
+                "break). The rest of the paragraph, from 'etaddha sma', is given from Isadyastottarasatopanisadah, ed. "
+                "Vasudev Laxman Sharma Panshikar (Bombay: Nirnaya Sagar Press, 1925), p. 107, typed from the page image "
+                "and transliterated letter by letter, so its words are not divided as in the GRETIL text. The manuscript "
+                "(fol. 8r, lines 6-10) and Müller's English both have the whole paragraph.")
+        tnotes.append(
+            "English: F. Max Müller, 'Brihadâranyaka-upanishad', The Upanishads part II, Sacred Books of the East 15 "
+            "(Oxford, 1884), pp. 73-227, in the transcription of sacred-texts.com (J. B. Hare), taken from Internet "
+            "Archive Wayback Machine copies of 2015-2016 because sacred-texts.com refuses automated requests. Every word "
+            "was compared with the archive.org text of two scanned copies of the book; footnotes are not reproduced." +
+            (f" Transcription slips corrected to the printed page, each checked on the page image: {BRIHAD_EN_FIXES[adh]}."
+             if adh in BRIHAD_EN_FIXES else ""))
+        tnotes.append(BRIHAD_TIE_NOTES[adh])
+        if adh == 6:
+            tnotes.append(
+                "Müller printed nine of the 28 paragraphs of 6.4 (3-5, 9-11 and 21-23) in Sanskrit instead of translating "
+                "them, and in 6.2.13 he left one sentence in Sanskrit in a footnote. So that every paragraph has an "
+                "English translation, the whole of 6.4 and paragraph 6.2.13 are given in R. E. Hume's translation (The "
+                "Thirteen Principal Upanishads, Oxford University Press, 1921, pp. 168-174 and 162), transcribed from "
+                "the page images of archive.org copy thirteenprincipa00hume and compared word by word with its OCR "
+                "text; Hume's footnotes and sub-heading are not reproduced. Hume prints the numbers of 6.4.5 and "
+                "6.2.14 inside sentences that begin at the end of the paragraph before; the text is divided at those "
+                "marks.")
+        tnotes.append("The manuscript readings differ from the edition in places; the Sanskrit shown is the edition text." +
+                      (" In 3.9.15 the GRETIL text reads 'hṛdayaṃ loko'; the manuscript has 'cakṣur loko', which is what "
+                       "Müller translates ('whose sight is the eye')." if adh == 3 else ""))
+        not_shown = {
+            1: "the scribe's invocation on fol. 1v and his chapter ending on fol. 9v",
+            2: "the scribe's invocation on fol. 1v and his chapter ending on fol. 7v",
+            3: "the scribe's invocation on fol. 1v, his chapter ending and three verses added in another hand on fol. 9v, "
+               "the small glosses, and Müller's line 'Adoration to the Highest Self (Paramâtman)!' before 3.1.1, which "
+               "has no counterpart in the Sanskrit text",
+            4: "the scribe's invocation on fol. 1v, his chapter ending and a verse in praise of Kashi on fol. 10v, and the "
+               "small glosses",
+            5: "the scribe's invocation on fol. 1r and his chapter ending on fol. 3v",
+            6: "paragraph 6.1.10, which the scribe left out; his invocation on fol. 1r; and, on fol. 8r, his chapter "
+               "ending, his note of date and place, a verse in praise of Kashi and a table of the sections",
+        }[adh]
+        tnotes.append(f"Not shown: {not_shown}.")
+        tnotes += [pg["note"] + "." for pg in rd if pg.get("note")] + [pg["gap_note"] + "." for pg in rd if pg.get("gap_note")]
+        e = entry_json(
+            tid, title,
+            f"Chapter {adh} of the Brihadaranyaka Upanishad in Sanskrit and " +
+            ("Max Müller's English (R. E. Hume's for 6.2.13 and 6.4)" if adh == 6 else "Max Müller's English") +
+            ", each passage linked to its page in a Sanskrit manuscript written at Varanasi in 1789, now at the "
+            f"University of Pennsylvania (Ms. Coll. 390 Item {item}).",
+            intro, tnotes, secs,
+            GRETIL + "sa_bRhadAraNyakopaniSadkANva-recension-comm.xml",
+            gretil_lic + ("; the second half of 4.4.22 from the Nirnaya Sagar edition of 1925 (public domain)"
+                          if adh == 4 else ""),
+            "F. Max Müller, The Upanishads II, SBE 15 (Oxford, 1884), pp. 73-227, transcription of sacred-texts.com read "
+            "from the Internet Archive Wayback Machine, http://web.archive.org/web/2015/http://www.sacred-texts.com/hin/"
+            "sbe15/index.htm" +
+            ("; 6.2.13 and 6.4: R. E. Hume, The Thirteen Principal Upanishads (Oxford University Press, 1921), pp. 162 and 168-174, "
+             "https://archive.org/details/thirteenprincipa00hume/page/168" if adh == 6 else ""),
+            "public domain (1884)" + ("; Hume: public domain in the US (published 1921)" if adh == 6 else ""),
+            "F. Max Müller (1884)" + ("; R. E. Hume (1921) for 6.2.13 and 6.4" if adh == 6 else ""),
+            [ITEMS[item]["url"],
+             f"https://openn.library.upenn.edu/Data/0002/mscoll390_item{item}/data/mscoll390_item{item}_TEI.xml"],
+            item=item)
+        e["verification"]["scan_mapping"] = (
+            "For every page of the manuscript the first and last words were read on the page image, transliterated and "
+            "found in the edition text; every page begins where the page before it ends, and the scribe's paragraph "
+            "numbers and section endings were read as a check. A section holds the paragraphs that end on one page and "
+            "lists every page they occupy; each scan_note quotes the words read. The full readings are in "
+            "data/sources/upanishads/brihad_readings.json and the results in data/sources/upanishads/mapping_brihad.json.")
+        entries.append((tid, e))
+        rows.append((tid, title, adh, "brihadaranyaka", f"Brihadaranyaka Upanishad {adh}"))
+    (SRC / "mapping_brihad.json").write_text(json.dumps(map_b, indent=1, ensure_ascii=False), encoding="utf-8")
+
     # ---------------- write ----------------
     for tid, e in entries:
-        (PUB_DIR / f"{tid}.json").write_text(json.dumps(e, indent=2, ensure_ascii=False), encoding="utf-8")
+        p = PUB_DIR / f"{tid}.json"
+        if p.exists():          # an entry whose content has not changed keeps the date it was verified on
+            old = json.loads(p.read_text(encoding="utf-8"))
+            was = old.get("verification", {}).get("verified_date")
+            if was and was != e["verification"]["verified_date"]:
+                e["verification"]["verified_date"] = was
+                if json.loads(json.dumps(e)) != old:
+                    e["verification"]["verified_date"] = TODAY
+        p.write_text(json.dumps(e, indent=2, ensure_ascii=False), encoding="utf-8")
     by_id = dict(entries)
     texts = []
     rank = {w: i for i, w in enumerate(WORK_SEQUENCE)}
@@ -1963,6 +2636,7 @@ def main():
             "id": tid, "slug": tid, "order": order, "title": title, "author_id": "upanishads",
             "language": "Sanskrit", "era": "Axial Age", "tradition": "hindu", "category": "sacred-text",
             "date_approx": ("c. 700-200 BCE (composition); manuscript copied 1836" if tid.endswith("chandogya-6")
+                            else "c. 700-200 BCE (composition); manuscript copied 1789" if work == "brihadaranyaka"
                             else "c. 700-200 BCE (composition); 18th or 19th c. (Penn manuscript)"), "century": -5,
             "source": e["source"], "description": e["description"],
             "themes": ["upanishads", work, "vedanta", "sanskrit", "manuscript", "verified"],
@@ -1977,18 +2651,21 @@ def main():
             "group": "India", "date_sort": -600,
             "author_name": "Principal Upanishads (c. 700-200 BCE; Penn manuscripts, 18th-19th c.)",
             "source_url": OPENN_ITEM,
-            "critical_edition": "GRETIL Sanskrit e-texts (Isa, Katha, Prasna, Mandukya, Aitareya, Taittiriya, Svetasvatara, Chandogya); Nirnaya "
-                                "Sagar edition of 1925, transcribed (Kena, Mundaka)",
-            "translator_name": "F. Max Müller (1879, 1884); R. E. Hume (1921) for the Mandukya",
+            "critical_edition": "GRETIL Sanskrit e-texts (Isa, Katha, Prasna, Mandukya, Aitareya, Taittiriya, Svetasvatara, Chandogya, "
+                                "Brihadaranyaka); Nirnaya Sagar edition of 1925, transcribed (Kena, Mundaka, half of "
+                                "Brihadaranyaka 4.4.22)",
+            "translator_name": "F. Max Müller (1879, 1884); R. E. Hume (1921) for the Mandukya and Brihadaranyaka 6.2.13 and 6.4",
             "original_lang_label": "Sanskrit (IAST)",
             "original_lang_code": "sa",
             "edition_label": "",
-            "search_terms": "upanishad upanisad taittiriya bhrigu varuna anandamaya five sheaths svetasvatara rudra siva maya yoga isa isavasya kena talavakara katha kathopanishad naciketas prasna pippalada mundaka angiras saunaka satyam eva jayate two birds mandukya aitareya prajnanam brahma chandogya uddalaka svetaketu tat tvam asi om atman brahman vedanta",
+            "search_terms": "upanishad upanisad taittiriya bhrigu varuna anandamaya five sheaths svetasvatara rudra siva maya yoga isa isavasya kena talavakara katha kathopanishad naciketas prasna pippalada mundaka angiras saunaka satyam eva jayate two birds mandukya aitareya prajnanam brahma chandogya uddalaka svetaketu tat tvam asi om atman brahman vedanta brihadaranyaka brhadaranyaka yajnavalkya maitreyi gargi janaka ajatasatru neti neti aham brahmasmi asato ma sad gamaya purnam adah five fires pravahana jaivali satapatha",
             "description": "Principal Upanishads in Sanskrit and English, each passage mapped to its page in Sanskrit "
                            "manuscripts at the University of Pennsylvania: the Isa, the Kena, the Katha (six vallis), the "
                            "Prasna (six questions), the Mundaka (three chapters) and the Mandukya from Ms. Coll. 390 Item "
                            "869, the Aitareya from Item 1216, the Taittiriya from Item 868, the Svetasvatara from Item 1203, and the complete Chandogya "
-                           "in eight chapters from Item 945 (chapter 6, 'thou art that', from Item 1213, copied in 1836).",
+                           "in eight chapters from Item 945 (chapter 6, 'thou art that', from Item 1213, copied in 1836), and the "
+                           "Brihadaranyaka in six chapters from Items 994 to 999, one manuscript written at Varanasi "
+                           "in 1789.",
         },
         "texts": texts,
         "authors": [{
@@ -2002,8 +2679,8 @@ def main():
 
     # mapping log
     log = {"manuscripts": {"869": MS_DESC, "1213": MS_DESC_1213, "945": MS_DESC_945, "1216": MS_DESC_1216,
-                           "1203": MS_DESC_1203, "868": MS_DESC_868},
-           "images": [ITEMS[k]["url"] for k in ("869", "1213", "945", "1216", "1203", "868")],
+                           "1203": MS_DESC_1203, "868": MS_DESC_868, "994-999": MS_DESC_BRIHAD},
+           "images": [ITEMS[k]["url"] for k in ("869", "1213", "945", "1216", "1203", "868") + BRIHAD_MS],
            "notes_869": (SRC / "mapping_notes_869.txt").read_text(encoding="utf-8").splitlines(),
            "notes_1213": (SRC / "mapping_notes_1213.txt").read_text(encoding="utf-8").splitlines(),
            "notes_1216": (SRC / "mapping_notes_1216.txt").read_text(encoding="utf-8").splitlines(),
@@ -2011,6 +2688,8 @@ def main():
            "notes_868": (SRC / "mapping_notes_868.txt").read_text(encoding="utf-8").splitlines(),
            "pages_945": "see data/sources/upanishads/mapping_945.json (first and last words of every page, read on "
                         "the images, and the resulting page spans)",
+           "pages_brihad": "see data/sources/upanishads/brihad_readings.json (first and last words of every page of "
+                           "Items 994-999, read on the images) and mapping_brihad.json (the resulting page spans)",
            "sections": {tid: [{"section": s["section"], "scan_pages": s["scan_pages"], "scan_note": s["scan_note"]}
                               for s in e["translation"]] for tid, e in entries}}
     (SRC / "mapping_log.json").write_text(json.dumps(log, indent=2, ensure_ascii=False), encoding="utf-8")

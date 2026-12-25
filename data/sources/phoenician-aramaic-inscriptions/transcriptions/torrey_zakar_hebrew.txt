@@ -1,0 +1,35 @@
+# Charles C. Torrey, "The Zakar and Kalamu Inscriptions", Journal of the American Oriental Society 35 (1915-17), pp. 353-369.
+# Zakar inscription, first fragment, 17 lines: Torrey's Hebrew-letter text, printed under "Text. (First Fragment.)" on pp. 354-355.
+# Transcribed from the page images torrey1917/pages600/p-003.png (p. 354, lines 1-15) and torrey1917/pages600/p-004.png (p. 355, lines 16-17).
+# Torrey's "(Second Fragment.)" (p. 355, 28 lines) is not transcribed. His headings are only "First Fragment" and "Second Fragment"; on p. 360 ("Notes to II") he calls the second fragment "the conclusion of the inscription which began on the broad face of the stone", so the first fragment is the text of the broad face.
+# One line per stone line: number|text, with Torrey's printed line numbers. Letters in logical order, final forms and word spaces as printed.
+# Torrey's conventions, in his own words (p. 354): "words or letters supplied by conjecture are enclosed in square brackets. A heavy dot over the letter indicates that it is wholly or partially obliterated, or uncertain, in the original."
+# U+0307 (dot above) after a letter = Torrey's heavy dot over that letter. There are eleven: line 2 alef; line 4 resh; line 6 final mem; line 8 mem, nun, tav and the vav of the next word; line 12 final nun; line 15 yod; line 16 kaph and lamed (the dot over lamed stands higher, above its ascender).
+# Shin and sin: Torrey's Hebrew type also prints the ordinary small diacritical point of shin and sin. It is kept as U+05C1 (point over the right arm, shin) and U+05C2 (point over the left arm, sin). These small points are a different mark from the heavy dot (about half its width, lower, and always at the far right or far left of the letter) and say nothing about the state of the stone.
+#   Sin point: lines 1, 5, 7, 9, 11 (first word). Shin point: lines 4 (last letter), 10 (twice), 11 (three times), 12, 13, 17.
+#   Shin is printed with no point at all in lines 1, 2 (three times), 3 (twice), 5 (the last letter of the sixth word) and 8 (second letter of the last word); that is kept as printed.
+# Lost letters: Torrey prints short dashes, not dots. They are kept in number, written as hyphens separated by single spaces and set off by one space: line 8 three and three, line 15 fifteen, line 16 ten, line 17 three before the words and twenty-one after them.
+# Square brackets are printed tight against the letters; a space inside or beside a bracket is written only where the print has a word space.
+# Judgement calls:
+#   Line 11, first word: the sin point is printed only as a faint speck (3 by 4 pixels at 600 dpi, where the other points are about 7 by 7). It sits exactly where the sin point sits in lines 1, 5, 7 and 9 (6 pixels in from the left edge of the letter, at point height), so it is written as a sin point; the scan cannot fully settle it.
+#   Line 12, the word before the last bracket: the second and third letters are both dalet (ayin, dalet, dalet, final nun). The third letter is the same printed shape as the dalet that ends the second word of line 4, with the roof projecting past the leg; resh in this type has a rounded corner. Torrey's own note on line 12 (p. 360) prints the word again, with dalet twice. Tesseract read this letter as resh, and so did a first reading by eye at low enlargement.
+#   Line 12: a small speck above that word (left of the ayin) is dirt, not a point.
+# Checks made: every letter read twice at 2x, points and dashes counted by blob measurement and looked at 3.5x to 6x, tesseract comparison, and a shape comparison of every resh, dalet and he. Tesseract still differs in these letters, all settled against it at 6x: line 4 the bracketed het (it reads he) and the last dalet of the fourth word (resh); line 11 the dalet of the second word (resh); line 12 the dalet of the fourth word and the second dalet of the word discussed above (resh); line 13 the tav of the fourth word (he). Its other differences are brackets read as vav, zayin or nun, and dashes read as letters.
+# Note on the scan: the page images are pure black and white and many letters are bit-for-bit identical copies of one another (the scan was compressed by symbol matching), so a letter shape can only be checked against the image, not against the original print.
+1|[נ]צבא זי שׂם זכר מלך [ח]מת ולעש לאלור [בחזרך]
+2|א̇נה זכר מלך חמת ולעש אש ענה אנה ו[שמע א]
+3|[ל]י בעלשמין וקם עמי והמלכני בעלשמ[ין ב]
+4|[ח]זר̇ך והוחד עלי ברהדד בר חזאל מלך ארם שׁ
+5|[ם] עשׂר מלכן ברהדד ומחנתה וברגש ומחנתה ו
+6|[מלך] קוה ומחנתה ומלך עמק ומחנתה ומלך גרגם̇ [ו]
+7|[מח]נתה ומלך שׂמאל ומ[חנת]ה ומלך מלז [ומ]ח[נתה ותרי]
+8|[מלכי] - - - [ומחנתהם ומלך] - - - [ו]מ̇[ח]נ̇ת̇[ה] ו̇שבע[תני]
+9|[ה]מו ומחנתהם ושׂמו כל מלכיא אל מצר על חז[רך]
+10|והרמו שׁר מן שׁר חזרך והעמקו חרץ מן חר[צה]
+11|ואשׂא ידי אל בעלשׁ[מי]ן ויענני בעלשׁמי[ן וישׁל]
+12|[ח] בעלשׁמין אלי ביד חזין וביד עדדן̇ [ויאמר ל]
+13|[י] בעלשׁמין אל תזחל כי אנה המל[כתך ואנה א]
+14|[ק]ם עמך ואנה אחצלך מן כל [מלכיא אל זי]
+15|מחאו עליך מצר וי̇אמר ל[י] - - - - - - - - - - - - - - -
+16|כ̇ל̇ מלכיא אל זי מחאו [עליך מצר] - - - - - - - - - -
+17|- - - ושׁורא זנה ז[י] - - - - - - - - - - - - - - - - - - - - -

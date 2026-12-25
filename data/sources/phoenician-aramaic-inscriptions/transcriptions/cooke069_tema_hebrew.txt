@@ -1,0 +1,48 @@
+# G. A. Cooke, A Text-Book of North-Semitic Inscriptions (Oxford: Clarendon Press, 1903), no. 69 (Tema; CIS ii 113), pp. 195-196.
+# Heading on p. 195: "ARABIA", then "69. Têma. CIS ii 113. Date prob. v cent. B.C. Louvre."
+# Transcribed from the page images cooke/pages/n222.jpg (p. 195: text a, lines 1 to 23) and cooke/pages/n223.jpg (p. 196: text b), archive.org textbookofnorths00cook.
+# One row per stone line: number|text, in logical order (the first letter of the line comes first).
+# Rows 1 to 23: the text printed under an italic "a", with the edition's own line numbers 1 to 23.
+# Rows b1 and b2: the two lines printed under an italic "b" at the top of p. 196. The edition prints these two lines WITHOUT line numbers; b1 and b2 are supplied here.
+# Square brackets (restorations) and word spaces as printed. Dots for lost letters: the printed number is kept, written apart with single spaces.
+# Dot counts (dots.py, confirmed by eye at 3x): line 1 ten before the first word and six at the end; line 2 two; line 4 three inside the bracket;
+#   line 5 twenty, then one word; lines 6 and 7 twenty-two dots each and no letters; line 8 four, then twelve; line 17 one at the end; line 20 two.
+# Brackets kept exactly as printed, also where they do not pair inside a line: line 2 has a closing bracket after the first four letters with no opening
+#   bracket printed before it (the line begins with two dots); the bracket opened in the middle of line 2 is closed in line 3 after the third letter.
+# Editor's points above letters: none are printed in this text (updots.py found none; every line was also read at 2.5x to 4x). A speck under the
+#   last word of line 18 is a flaw of the paper.
+# Numeral signs: the edition prints the numeral signs of the stone with special sorts, not with Hebrew letters. They are written here with the
+#   Unicode Imperial Aramaic number characters nearest to the printed shapes:
+#   U+1085C (twenty) = the printed sign shaped like a capital Z; U+1085B (ten) = the printed long horizontal bar with a short hook turned down at its
+#   right end; U+10858, U+10859, U+1085A (one, two, three) = a printed group of one, two or three upright strokes set close together.
+#   The values agree with the edition's own translation (22nd year, 16 palms, 5 palms, 21 palms).
+#   Line 1: Z sign and two strokes set close together (22). Line 18: the ten sign, a small space, then two groups of three strokes printed one above
+#   the other, the upper group standing above the line (16). Line 19: a group of three strokes, a word space, a group of two strokes (5).
+#   Line 20: Z sign and one stroke set close together (21).
+# Tesseract comparison (ocrcmp.py): all letters agree except two places settled at 4x: line 14, the last letter (yod) of the first word is printed;
+#   line 15, the second letter of the fourth word is dalet (its top bar runs out past the stem on the right), not resh.
+1|. . . . . . . . . . בשת 𐡜𐡙 . . . . . .
+2|. . בתימ]א צלם [זי מחרם ושנגלא
+3|ואש]ירא אלהי תימא לצלם זי
+4|[הגם . . .] שמה ביומא זן [בתי]מא
+5|. . . . . . . . . . . . . . . . . . . . זי
+6|. . . . . . . . . . . . . . . . . . . . . .
+7|. . . . . . . . . . . . . . . . . . . . . .
+8|. . . . א להן . . . . . . . . . . . . א
+9|זי [הקי]ם צלמשזב בר פטסרי
+10|[בבית צ]לם זי הגם להן אלהי
+11|תימא צ[דק]ו לצלמשזב בר פטסרי
+12|ולזרעה בבית צלם זי הגם וגבר
+13|זי יחבל סותא זא אלהי תימא
+14|ינסחוהי וזרעה ושמה מן אנפי
+15|תימא והא זא צדקתא זי י[הבו]
+16|צלם זי מחרם ושנגלא ואשירא
+17|אלהי תימא לצלם זי הגם א .
+18|מן חקלא דקלן 𐡛 𐡚𐡚 ומן שימתא
+19|זי מלכא דקלן 𐡚 𐡙 כל דקלן
+20|𐡜𐡘 . . שנה בשנה ואלהן ואנש
+21|לא יהנ[פק] צלמשזב בר פטסרי
+22|מן ביתא זנה ול[זר]עה ושמה
+23|כמ[ריא בב]יתא זנה [לעלמא]
+b1|צלמשזב
+b2|כמרא

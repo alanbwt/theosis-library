@@ -352,6 +352,26 @@
    "name": "Iceland",
    "lat": 64.6,
    "lon": -19.5
+  },
+  "oxyrhynchus": {
+   "name": "Oxyrhynchus",
+   "lat": 28.536,
+   "lon": 30.656
+  },
+  "hieropolis-phrygia": {
+   "name": "Hieropolis (Phrygia)",
+   "lat": 38.47,
+   "lon": 30.27
+  },
+  "cos": {
+   "name": "Cos",
+   "lat": 36.893,
+   "lon": 27.288
+  },
+  "elephantine": {
+   "name": "Elephantine",
+   "lat": 24.085,
+   "lon": 32.886
   }
  },
  "media": [
@@ -2145,6 +2165,318 @@
     1280
    ],
    "medium": "codex"
+  },
+  "plato-apology": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Socrates was tried in Athens in 399 BCE; Plato wrote there",
+   "composed": [
+    -399,
+    -390
+   ],
+   "copy": [
+    895,
+    895
+   ],
+   "medium": "codex",
+   "cover": "plato-apology/clarke39-f8r.jpg",
+   "fit": "cover",
+   "focus": [
+    0.45,
+    0.35
+   ]
+  },
+  "plato-crito": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Set in the prison of Athens in 399 BCE; Plato wrote there",
+   "composed": [
+    -399,
+    -390
+   ],
+   "copy": [
+    895,
+    895
+   ],
+   "medium": "codex",
+   "cover": "plato-crito/clarke39-f20v.jpg",
+   "fit": "cover",
+   "focus": [
+    0.45,
+    0.35
+   ]
+  },
+  "plato-phaedo": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Socrates died in the prison of Athens in 399 BCE; Plato wrote there",
+   "composed": [
+    -385,
+    -375
+   ],
+   "copy": [
+    895,
+    895
+   ],
+   "medium": "codex",
+   "cover": "plato-phaedo/clarke39-f26v.jpg",
+   "fit": "cover",
+   "focus": [
+    0.45,
+    0.35
+   ]
+  },
+  "plato-euthyphro": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Set at the King's Porch in the Agora of Athens; Plato wrote there",
+   "composed": [
+    -399,
+    -390
+   ],
+   "copy": [
+    895,
+    895
+   ],
+   "medium": "codex",
+   "cover": "plato-euthyphro/clarke39-f1r.jpg",
+   "fit": "cover",
+   "focus": [
+    0.45,
+    0.35
+   ]
+  },
+  "oxyrhynchus-thomas": {
+   "region": "egypt",
+   "place": "oxyrhynchus",
+   "note": "Found by Grenfell and Hunt in the rubbish mounds of Oxyrhynchus (el-Bahnasa) in 1897 and 1903",
+   "composed": [
+    60,
+    140
+   ],
+   "copy": [
+    200,
+    300
+   ],
+   "medium": "papyrus",
+   "cover": "oxyrhynchus-thomas/poxy1-verso.jpg",
+   "fit": "cover",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  "p-oxy-840": {
+   "region": "egypt",
+   "place": "oxyrhynchus",
+   "note": "Found by Grenfell and Hunt at Oxyrhynchus (el-Bahnasa); published 1908",
+   "composed": [
+    100,
+    200
+   ],
+   "copy": [
+    300,
+    400
+   ],
+   "medium": "codex",
+   "cover": "p-oxy-840/poxy840-lines-1-22.jpg",
+   "fit": "contain"
+  },
+  "abercius-inscription": {
+   "region": "greece",
+   "place": "hieropolis-phrygia",
+   "note": "Abercius set up his tomb at Hieropolis in Phrygia; Ramsay published the fragment from the hot springs there in 1883",
+   "composed": [
+    170,
+    216
+   ],
+   "copy": [
+    170,
+    216
+   ],
+   "medium": "stone",
+   "cover": "abercius-inscription/abercius-stone.jpg",
+   "fit": "contain"
+  },
+  "euclid-elements-1": {
+   "region": "greece",
+   "place": "alexandria",
+   "note": "Euclid taught at Alexandria under Ptolemy I; the manuscript was written at Constantinople in 888",
+   "composed": [
+    -300,
+    -300
+   ],
+   "copy": [
+    888,
+    888
+   ],
+   "medium": "codex",
+   "cover": "euclid-elements-1/dorville301-f31r.jpg",
+   "fit": "cover",
+   "focus": [
+    0.47,
+    0.62
+   ]
+  },
+  "hippocratic-oath": {
+   "region": "greece",
+   "place": "cos",
+   "note": "Hippocrates practised and taught on the island of Cos",
+   "composed": [
+    -430,
+    -350
+   ],
+   "copy": [
+    1301,
+    1325
+   ],
+   "medium": "codex",
+   "cover": "hippocratic-oath/barocci204-f009r.jpg",
+   "fit": "cover",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  "sophocles-oedipus-tyrannus": {
+   "region": "greece",
+   "place": "athens",
+   "note": "First staged in Athens, at the festival of Dionysus",
+   "composed": [
+    -435,
+    -425
+   ],
+   "copy": [
+    950,
+    1000
+   ],
+   "medium": "codex",
+   "cover": "sophocles-oedipus-tyrannus/laur32-9-f33v.jpg",
+   "fit": "cover",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  "sophocles-antigone": {
+   "region": "greece",
+   "place": "athens",
+   "note": "First staged in Athens, at the festival of Dionysus",
+   "composed": [
+    -443,
+    -440
+   ],
+   "copy": [
+    950,
+    1000
+   ],
+   "medium": "codex",
+   "cover": "sophocles-antigone/laur32-9-f50r.jpg",
+   "fit": "cover",
+   "focus": [
+    0.5,
+    0.3
+   ]
+  },
+  "elephantine-papyri": {
+   "region": "egypt",
+   "place": "elephantine",
+   "note": "Papers of the Jewish garrison on the island of Elephantine at Aswan, found there between 1893 and 1908",
+   "composed": [
+    -441,
+    -400
+   ],
+   "copy": [
+    -441,
+    -400
+   ],
+   "medium": "papyrus",
+   "cover": "elephantine-papyri/c32.jpg",
+   "fit": "contain",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "nash-papyrus": {
+   "region": "egypt",
+   "place": "fayum",
+   "note": "Bought from a dealer in Egypt by W. L. Nash; said to come from the Fayum",
+   "composed": [
+    -150,
+    -150
+   ],
+   "copy": [
+    -150,
+    -150
+   ],
+   "medium": "papyrus",
+   "cover": "nash-papyrus/or233-colour.jpg",
+   "fit": "contain",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "sennacherib-prism": {
+   "region": "mesopotamia",
+   "place": "nineveh",
+   "note": "Written at Nineveh for Sennacherib, king of Assyria; the prism is now in Chicago",
+   "composed": [
+    -691,
+    -689
+   ],
+   "copy": [
+    -689,
+    -689
+   ],
+   "medium": "clay",
+   "cover": "sennacherib-prism/a2793-side-3-col-iii-colour.jpg",
+   "fit": "contain",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "merneptah-stele": {
+   "region": "egypt",
+   "place": "thebes",
+   "note": "Set up in the funerary temple of Merneptah at Thebes, where Petrie found it in 1896",
+   "composed": [
+    -1208,
+    -1208
+   ],
+   "copy": [
+    -1208,
+    -1208
+   ],
+   "medium": "stone",
+   "cover": "merneptah-stele/stele-whole.jpg",
+   "fit": "contain",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "admonitions-of-ipuwer": {
+   "region": "egypt",
+   "place": "saqqara",
+   "note": "The only copy, bought with the Anastasi collection in 1828 and thought to come from Saqqara",
+   "composed": [
+    -1850,
+    -1650
+   ],
+   "copy": [
+    -1292,
+    -1187
+   ],
+   "medium": "papyrus",
+   "cover": "admonitions-of-ipuwer/recto-07-colour.jpg",
+   "fit": "cover",
+   "focus": [
+    0.5,
+    0.4
+   ]
   }
  },
  "sites": {

@@ -1,0 +1,86 @@
+{
+  "collection": {
+    "key": "ben-sira-hebrew",
+    "prefix": "verified-ben-sira-hebrew-",
+    "label": "Ben Sira in Hebrew (Cairo Genizah manuscript B)",
+    "group": "Dead Sea Scrolls & Second Temple",
+    "date_sort": -180,
+    "author_name": "Ben Sira (Jerusalem, early 2nd century BCE; Genizah copy)",
+    "source_url": "https://cudl.lib.cam.ac.uk/view/MS-TS-00016-00314",
+    "critical_edition": "S. Schechter and C. Taylor, The Wisdom of Ben Sira (Cambridge, 1899)",
+    "translator_name": "C. Taylor (1899)",
+    "original_lang_label": "Hebrew · Schechter's text (1899)",
+    "original_lang_code": "hbo",
+    "edition_label": "",
+    "search_terms": "ben sira sirach ecclesiasticus wisdom of ben sira wisdom of jesus son of sirach hebrew cairo genizah manuscript b schechter taylor taylor-schechter t-s 16.314 t-s 16.315 simon the high priest simon son of johanan praise of the fathers o give thanks his mercy endureth for ever sons of zadok thanksgiving acrostic wisdom poem apocrypha deuterocanonical second temple",
+    "description": "The Hebrew of Ben Sira (Ecclesiasticus) on the last three leaves of Genizah manuscript B in Cambridge University Library, chapters 49:12 to 51:30: each page on the library's photograph with Schechter's Hebrew text line by line and Charles Taylor's English of 1899."
+  },
+  "texts": [
+    {
+      "id": "verified-ben-sira-hebrew-ms-b-49-51",
+      "slug": "verified-ben-sira-hebrew-ms-b-49-51",
+      "order": 1,
+      "title": "The Wisdom of Ben Sira in Hebrew, Genizah manuscript B: chapters 49:12-51:30",
+      "author_id": "ben-sira",
+      "language": "Hebrew",
+      "era": "Second Temple",
+      "tradition": "jewish",
+      "category": "sacred-text",
+      "date_approx": "composed early 2nd century BCE; this copy 10th century CE (library catalogue)",
+      "century": -2,
+      "source": "Cambridge University Library photographs of T-S 16.314 and T-S 16.315 (Cambridge Digital Library) + Schechter's Hebrew text and Taylor's English in The Wisdom of Ben Sira (Cambridge, 1899)",
+      "description": "The last three leaves of the Hebrew Ben Sira in manuscript B from the Cairo Genizah, now in Cambridge University Library: Simon the high priest, the closing thanksgiving, the litany \"O give thanks\" and the poem on wisdom, page by page on the library's photographs with Schechter's Hebrew text and Taylor's English of 1899.",
+      "themes": [
+        "ben-sira",
+        "sirach",
+        "wisdom",
+        "cairo-genizah",
+        "second-temple",
+        "high-priest",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "ben-sira-hebrew/bs-b5-recto.jpg",
+            "caption": "T-S 16.314, folio B 5 recto: Ben Sira 49:12-50:10 (Cambridge University Library)"
+          },
+          {
+            "file": "ben-sira-hebrew/bs-b5-verso.jpg",
+            "caption": "T-S 16.314, folio B 5 verso: Ben Sira 50:11-22 (Cambridge University Library)"
+          },
+          {
+            "file": "ben-sira-hebrew/bs-b6-recto.jpg",
+            "caption": "T-S 16.315, folio B 6 recto: Ben Sira 50:22-51:5 (Cambridge University Library)"
+          },
+          {
+            "file": "ben-sira-hebrew/bs-b6-verso.jpg",
+            "caption": "T-S 16.315, folio B 6 verso: Ben Sira 51:6-12 (Cambridge University Library)"
+          },
+          {
+            "file": "ben-sira-hebrew/bs-b7-recto.jpg",
+            "caption": "T-S 16.315, folio B 7 recto: Ben Sira 51:12-20 (Cambridge University Library)"
+          },
+          {
+            "file": "ben-sira-hebrew/bs-b7-verso.jpg",
+            "caption": "T-S 16.315, folio B 7 verso: Ben Sira 51:21-30 (Cambridge University Library)"
+          }
+        ]
+      }
+    }
+  ],
+  "authors": [
+    {
+      "id": "ben-sira",
+      "name": "Ben Sira (Simon son of Jesus son of Eleazar son of Sira)",
+      "dates": "early 2nd century BCE",
+      "century": -2,
+      "era": "Second Temple",
+      "tradition": "jewish",
+      "language": "Hebrew",
+      "bio": "A teacher of wisdom in Jerusalem whose book, written in Hebrew early in the second century BCE, is known in the Greek Bible as Sirach or Ecclesiasticus. The subscription of Genizah manuscript B names him \"Simon, son of Jesus, son of Eleazar, son of Sira\"."
+    }
+  ]
+}

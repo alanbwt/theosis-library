@@ -1,0 +1,25 @@
+{
+  "@context" : "http://iiif.io/api/image/2/context.json",
+  "@id" : "https://images.lib.cam.ac.uk/iiif/MS-OR-00233-000-00001.jp2",
+  "protocol" : "http://iiif.io/api/image",
+  "width" : 6090,
+  "height" : 10048,
+  "sizes" : [
+     { "width" : 95, "height" : 157 },
+     { "width" : 190, "height" : 314 },
+     { "width" : 380, "height" : 628 },
+     { "width" : 761, "height" : 1256 }
+  ],
+  "tiles" : [
+     { "width" : 256, "height" : 256, "scaleFactors" : [ 1, 2, 4, 8, 16, 32, 64 ] }
+  ],
+  "profile" : [
+     "http://iiif.io/api/image/2/level1.json",
+     { "formats" : [ "jpg" ],
+       "qualities" : [ "native","color","gray","bitonal" ],
+       "supports" : ["regionByPct","regionSquare","sizeByForcedWh","sizeByWh","sizeAboveFull","rotationBy90s","mirroring"],
+       "maxWidth" : 2000,
+       "maxHeight" : 2000
+     }
+  ]
+}

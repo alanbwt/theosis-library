@@ -5,7 +5,8 @@
     "945": "University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Item 945 (Chandogyopanisad, prapathakas 1-8), 74 paper leaves, 11 x 17 cm, 10-11 lines per side, Devanagari, blue machine-made paper with watermarks, undated (catalogued 18th/19th c.)",
     "1216": "University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Item 1216 (Aitareyopanisad, followed by the opening of a Narayanopanisad), 7 paper leaves, 10 x 24 cm, 7 lines per side, Devanagari with red accent marks, undated (catalogued 18th/19th c.)",
     "1203": "University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Item 1203 (Svetasvataropanisad), 9 paper leaves, 11 x 25 cm, 9-10 lines per side, Devanagari, with verse numbers and marginal corrections; colophon on fol. 9r; undated (catalogued 18th/19th c.)",
-    "868": "University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Item 868 (Taittiriyopanisad), 10 paper leaves, 13 x 28 cm, 10-12 lines per side, Devanagari with red accent marks and double red margin lines, foliated 1-10; undated (catalogued 18th/19th c.)"
+    "868": "University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Item 868 (Taittiriyopanisad), 10 paper leaves, 13 x 28 cm, 10-12 lines per side, Devanagari with red accent marks and double red margin lines, foliated 1-10; undated (catalogued 18th/19th c.)",
+    "994-999": "University of Pennsylvania, Kislak Center for Special Collections, Ms. Coll. 390 Items 994-999 (Brhadaranyakopanisad, Kanva recension, text without commentary), one paper manuscript of 46 leaves kept as six items, one per adhyaya (9, 7, 9, 10, 3 and 8 leaves), 13 x 31 cm, 10-11 lines per side, Devanagari; dated samvat 1846 (1789 CE) and written at Varanasi by a scribe named Govinda (scribe's note on Item 999 fol. 8r)"
   },
   "images": [
     "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item869.html",
@@ -13,7 +14,13 @@
     "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item945.html",
     "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item1216.html",
     "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item1203.html",
-    "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item868.html"
+    "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item868.html",
+    "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item994.html",
+    "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item995.html",
+    "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item996.html",
+    "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item997.html",
+    "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item998.html",
+    "https://openn.library.upenn.edu/Data/0002/html/mscoll390_item999.html"
   ],
   "notes_869": [
     "Penn Ms. Coll. 390 Item 869 (Six early upanisads). Page readings, by eye on the OPenn master images (leaf crops).",
@@ -193,6 +200,7 @@
     "          aitareyaM ca bRhadAraNyakaM daza ||'; decorative border in red and black."
   ],
   "pages_945": "see data/sources/upanishads/mapping_945.json (first and last words of every page, read on the images, and the resulting page spans)",
+  "pages_brihad": "see data/sources/upanishads/brihad_readings.json (first and last words of every page of Items 994-999, read on the images) and mapping_brihad.json (the resulting page spans)",
   "sections": {
     "verified-upanishads-isa": [
       {
@@ -2211,6 +2219,723 @@
           "upanishads/penn869-f16v.jpg"
         ],
         "scan_note": "Penn Ms. Coll. 390 Item 869, fol. 16r, fol. 16v. Paragraph 9 begins at fol. 16r line 11 ‹jāgaritasthāno vaiśvānaro 'kāraḥ› and ends at fol. 16v line 1 ‹ādiś ca bhavati ya evaṃ veda›; paragraphs 10-12 follow to line 5 ‹ātmanātmānaṃ ya evaṃ veda›, then the colophon ‹iti māṇḍūkyopaniṣat samāptā paramānanda›. Checked on the image; readings logged in data/sources/upanishads/mapping_notes_869.txt."
+      }
+    ],
+    "verified-upanishads-brihadaranyaka-1": [
+      {
+        "section": "1.1.1-2",
+        "scan_pages": [
+          "upanishads/penn994-f01v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 1v begins ‹uṣā vā aśvasya medhyasya śiraḥ sūryaś› and ends ‹asmai bhavati ya evam etad arkasyārkatvaṃ› (first and last words read on the image, transliterated). Notes: Above the text the scribe writes an invocation (śrīgaṇeśāya namaḥ, the verse pūrṇam adaḥ, oṃ śāntiḥ, hariḥ oṃ), which is not part of the edition text shown. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.2.1-6",
+        "scan_pages": [
+          "upanishads/penn994-f01v.jpg",
+          "upanishads/penn994-f02r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 1v begins ‹uṣā vā aśvasya medhyasya śiraḥ sūryaś› and ends ‹asmai bhavati ya evam etad arkasyārkatvaṃ›; fol. 2r begins ‹veda āpo vā arkas tad yad› and ends ‹samabhavad yad aśvat tan medhyam abhū› (first and last words read on the image, transliterated). Notes: Above the text the scribe writes an invocation (śrīgaṇeśāya namaḥ, the verse pūrṇam adaḥ, oṃ śāntiḥ, hariḥ oṃ), which is not part of the edition text shown. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.2.7-3.3",
+        "scan_pages": [
+          "upanishads/penn994-f02r.jpg",
+          "upanishads/penn994-f02v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 2r begins ‹veda āpo vā arkas tad yad› and ends ‹samabhavad yad aśvat tan medhyam abhū›; fol. 2v begins ‹d iti tad evāśvamedhasyāśvamedhatvam eṣa ha› and ends ‹na udgātrātyeṣyantīti tam abhidrutya pāpmanāvidhyan sa› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.3.4-9",
+        "scan_pages": [
+          "upanishads/penn994-f02v.jpg",
+          "upanishads/penn994-f03r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 2v begins ‹d iti tad evāśvamedhasyāśvamedhatvam eṣa ha› and ends ‹na udgātrātyeṣyantīti tam abhidrutya pāpmanāvidhyan sa›; fol. 3r begins ‹yaḥ sa pāpmā yad evedam apratirūpaṃ› and ends ‹janam iyān nāntam iyān net pāpmā› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.3.10-19",
+        "scan_pages": [
+          "upanishads/penn994-f03r.jpg",
+          "upanishads/penn994-f03v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 3r begins ‹yaḥ sa pāpmā yad evedam apratirūpaṃ› and ends ‹janam iyān nāntam iyān net pāpmā›; fol. 3v begins ‹naṃ mṛtyum anvavāyānīti sā vā eṣā› and ends ‹u eva bṛhaspatir vāg vai bṛha› (first and last words read on the image, transliterated). Notes: Words of 1.3.15-16 that the scribe passed over ('… tā diśo 'bhavaṃs tā imā diśaḥ pareṇa mṛtyum atikrāntāḥ ||15|| atha mano 'tyavahat tad yadā mṛtyum atyamucyata') are added in the upper margin of fol. 3v. Müller's paragraphs 1.3.17-18 do not end where the kandikas of the Sanskrit edition end; the two are given together. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.3.20-26",
+        "scan_pages": [
+          "upanishads/penn994-f03v.jpg",
+          "upanishads/penn994-f04r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 3v begins ‹naṃ mṛtyum anvavāyānīti sā vā eṣā› and ends ‹u eva bṛhaspatir vāg vai bṛha›; fol. 4r begins ‹tī tasyā eṣa patis tasmād u› and ends ‹tamaso mā jyotir gamaya mṛtyor māmṛtaṃ› (first and last words read on the image, transliterated). Notes: Words of 1.3.15-16 that the scribe passed over ('… tā diśo 'bhavaṃs tā imā diśaḥ pareṇa mṛtyum atikrāntāḥ ||15|| atha mano 'tyavahat tad yadā mṛtyum atyamucyata') are added in the upper margin of fol. 3v. Müller's paragraphs 1.3.21-22 do not end where the kandikas of the Sanskrit edition end; the two are given together. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.3.27-4.2",
+        "scan_pages": [
+          "upanishads/penn994-f04r.jpg",
+          "upanishads/penn994-f04v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 4r begins ‹tī tasyā eṣa patis tasmād u› and ends ‹tamaso mā jyotir gamaya mṛtyor māmṛtaṃ›; fol. 4v begins ‹gamayeti sa yad āhāsato mā sad› and ends ‹striyā pūryata eva tāṃ samabhavat tato› (first and last words read on the image, transliterated). Notes: Müller's paragraphs 1.3.27-28 do not end where the kandikas of the Sanskrit edition end; the two are given together. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.4.3-6",
+        "scan_pages": [
+          "upanishads/penn994-f04v.jpg",
+          "upanishads/penn994-f05r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 4v begins ‹gamayeti sa yad āhāsato mā sad› and ends ‹striyā pūryata eva tāṃ samabhavat tato›; fol. 5r begins ‹manuṣyā ajāyanta so heyam īkṣāṃ cakre› and ends ‹sa prāṇann eva prāṇo nāma bhava› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.4.7-10",
+        "scan_pages": [
+          "upanishads/penn994-f05r.jpg",
+          "upanishads/penn994-f05v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 5r begins ‹manuṣyā ajāyanta so heyam īkṣāṃ cakre› and ends ‹sa prāṇann eva prāṇo nāma bhava›; fol. 5v begins ‹ti vadan vāk paśyaṃś cakṣuḥ śṛṇvañ› and ends ‹na priyaṃ yad etan manuṣyā vidyuḥ› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.4.11-14",
+        "scan_pages": [
+          "upanishads/penn994-f06r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 6r begins ‹brahma vā idam agra āsīd ekam› and ends ‹upāsīta sa ya ātmānam eva lokam› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.4.15-17",
+        "scan_pages": [
+          "upanishads/penn994-f06r.jpg",
+          "upanishads/penn994-f06v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 6r begins ‹brahma vā idam agra āsīd ekam› and ends ‹upāsīta sa ya ātmānam eva lokam›; fol. 6v begins ‹upāste na hāsya karma kṣīyate asmād› and ends ‹vai tām akṣitiṃ veda so 'nna› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.5.1-2",
+        "scan_pages": [
+          "upanishads/penn994-f06v.jpg",
+          "upanishads/penn994-f07r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 6v begins ‹upāste na hāsya karma kṣīyate asmād› and ends ‹vai tām akṣitiṃ veda so 'nna›; fol. 7r begins ‹m atti pratīkena sa devān apigacchati› and ends ‹manasā vijānāti yaḥ kaś ca śabdo› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.5.3-13",
+        "scan_pages": [
+          "upanishads/penn994-f07r.jpg",
+          "upanishads/penn994-f07v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 7r begins ‹m atti pratīkena sa devān apigacchati› and ends ‹manasā vijānāti yaḥ kaś ca śabdo›; fol. 7v begins ‹vāg eva saiṣā hy antam āyattaiṣā› and ends ‹'nantaṃ sa lokaṃ jayati sa e› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.5.14-16",
+        "scan_pages": [
+          "upanishads/penn994-f07v.jpg",
+          "upanishads/penn994-f08r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 7v begins ‹vāg eva saiṣā hy antam āyattaiṣā› and ends ‹'nantaṃ sa lokaṃ jayati sa e›; fol. 8r begins ‹ṣa saṃvatsaraḥ prajāpatiḥ ṣoḍaśakalas tasya rātraya› and ends ‹bhunajad iti tasmāt putram anuśiṣṭaṃ lokya› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.5.17-20",
+        "scan_pages": [
+          "upanishads/penn994-f08r.jpg",
+          "upanishads/penn994-f08v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 8r begins ‹ṣa saṃvatsaraḥ prajāpatiḥ ṣoḍaśakalas tasya rātraya› and ends ‹bhunajad iti tasmāt putram anuśiṣṭaṃ lokya›; fol. 8v begins ‹m āhus tasmād enam anuśāsati sa› and ends ‹tasmāc chrāmyaty eva vāk śrāmyati cakṣuḥ› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.5.21-6.1",
+        "scan_pages": [
+          "upanishads/penn994-f08v.jpg",
+          "upanishads/penn994-f09r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 8v begins ‹m āhus tasmād enam anuśāsati sa› and ends ‹tasmāc chrāmyaty eva vāk śrāmyati cakṣuḥ›; fol. 9r begins ‹śrāmyati śrotram athemam eva nāpnod yo› and ends ‹etad eṣām uktham ato hi sarvā› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "1.6.2-3",
+        "scan_pages": [
+          "upanishads/penn994-f09r.jpg",
+          "upanishads/penn994-f09v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 994. fol. 9r begins ‹śrāmyati śrotram athemam eva nāpnod yo› and ends ‹etad eṣām uktham ato hi sarvā›; fol. 9v begins ‹ṇi rūpāṇy uttiṣṭhanty etad eṣāṃ sāmaitad› and ends ‹nāmarūpe satyaṃ tābhyām ayaṃ prāṇaś channaḥ› (first and last words read on the image, transliterated). Notes: After the last words the scribe writes the colophon 'iti ṣaṣṭhaṃ brāhmaṇam || iti bṛhadāraṇyake tṛtīyo 'dhyāyaḥ || 3 || bhāṣyamate prathamo 'dhyāyaḥ || 1 ||': the third adhyaya of the Aranyaka, the first by the commentary's count. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      }
+    ],
+    "verified-upanishads-brihadaranyaka-2": [
+      {
+        "section": "2.1.1-6",
+        "scan_pages": [
+          "upanishads/penn995-f01v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 1v begins ‹dṛptabālākir hānūcāno gārgya āsa sa hovācājātaśatruṃ› and ends ‹hovāca gārgyo ya evāyam agnau puru› (first and last words read on the image, transliterated). Notes: Before the text the scribe writes 'śrīgaṇeśāya namaḥ || hariḥ oṃ', which is not part of the edition text shown. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "2.1.7-11",
+        "scan_pages": [
+          "upanishads/penn995-f01v.jpg",
+          "upanishads/penn995-f02r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 1v begins ‹dṛptabālākir hānūcāno gārgya āsa sa hovācājātaśatruṃ› and ends ‹hovāca gārgyo ya evāyam agnau puru›; fol. 2r begins ‹ṣa etam evāhaṃ brahmopāsa iti sa› and ends ‹iti sa hovācājātaśatrur mā maitasmin saṃva› (first and last words read on the image, transliterated). Notes: Before the text the scribe writes 'śrīgaṇeśāya namaḥ || hariḥ oṃ', which is not part of the edition text shown. In 2.1.11 the scribe passed over Ajatasatru's reply ('sa hovācājātaśatrur mā maitasmin saṃvadiṣṭhā dvitīyo 'napaga iti vā aham etam upāsa iti'); it is added in red in the lower margin of fol. 2r. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "2.1.12-16",
+        "scan_pages": [
+          "upanishads/penn995-f02r.jpg",
+          "upanishads/penn995-f02v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 2r begins ‹ṣa etam evāhaṃ brahmopāsa iti sa› and ends ‹iti sa hovācājātaśatrur mā maitasmin saṃva›; fol. 2v begins ‹diṣṭhā mṛtyur iti vā aham etam› and ends ‹bhavati gṛhītā vāg gṛhītaṃ cakṣur gṛhītaṃ› (first and last words read on the image, transliterated). Notes: In 2.1.11 the scribe passed over Ajatasatru's reply ('sa hovācājātaśatrur mā maitasmin saṃvadiṣṭhā dvitīyo 'napaga iti vā aham etam upāsa iti'); it is added in red in the lower margin of fol. 2r. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "2.1.17-2.1",
+        "scan_pages": [
+          "upanishads/penn995-f02v.jpg",
+          "upanishads/penn995-f03r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 2v begins ‹diṣṭhā mṛtyur iti vā aham etam› and ends ‹bhavati gṛhītā vāg gṛhītaṃ cakṣur gṛhītaṃ›; fol. 3r begins ‹śrotraṃ gṛhītaṃ manaḥ sa yatraitat svapnyayā› and ends ‹kanīnakā tayādityo yat kṛṣṇaṃ tenāgnir ya› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "2.2.2-3.3",
+        "scan_pages": [
+          "upanishads/penn995-f03r.jpg",
+          "upanishads/penn995-f03v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 3r begins ‹śrotraṃ gṛhītaṃ manaḥ sa yatraitat svapnyayā› and ends ‹kanīnakā tayādityo yat kṛṣṇaṃ tenāgnir ya›; fol. 3v begins ‹c chuklaṃ tenendro 'dharayainaṃ vartanyā pṛthivy› and ends ‹tasya hy eṣa rasa ity adhidaivatam› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "2.3.4-4.4",
+        "scan_pages": [
+          "upanishads/penn995-f04r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 4r begins ‹athādhyātmam idam eva mūrtaṃ yad anyat› and ends ‹na vā are jāyāyai kāmāya jāyā› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "2.4.5-8",
+        "scan_pages": [
+          "upanishads/penn995-f04r.jpg",
+          "upanishads/penn995-f04v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 4r begins ‹athādhyātmam idam eva mūrtaṃ yad anyat› and ends ‹na vā are jāyāyai kāmāya jāyā›; fol. 4v begins ‹priyā bhavati na vā are putrāṇāṃ› and ends ‹tu grahaṇena śaṅkhadhmasya vā śabdo gṛhītaḥ› (first and last words read on the image, transliterated). Notes: At the turn from fol. 4r to 4v the scribe's eye passed from the first 'jāyā' of 2.4.5 to the second: the words 'priyā bhavaty ātmanas tu kāmāya jāyā' are not in the manuscript. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "2.4.9-12",
+        "scan_pages": [
+          "upanishads/penn995-f05r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 5r begins ‹sa yathā vīṇāyai vādyamānāyai na bāhyāñ› and ends ‹bravīmy alaṃ vā ara idaṃ vijñānāya› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "2.4.13-5.4",
+        "scan_pages": [
+          "upanishads/penn995-f05r.jpg",
+          "upanishads/penn995-f05v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 5r begins ‹sa yathā vīṇāyai vādyamānāyai na bāhyāñ› and ends ‹bravīmy alaṃ vā ara idaṃ vijñānāya›; fol. 5v begins ‹yatra hi dvaitam iva bhavati tad› and ends ‹asyādityasya sarvāṇi bhūtāni madhu yaś cā› (first and last words read on the image, transliterated). Notes: Müller divides 2.4.13-14 differently from the Sanskrit edition (his paragraph 4.13); the passage is given whole with his numbers. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "2.5.5-10",
+        "scan_pages": [
+          "upanishads/penn995-f05v.jpg",
+          "upanishads/penn995-f06r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 5v begins ‹yatra hi dvaitam iva bhavati tad› and ends ‹asyādityasya sarvāṇi bhūtāni madhu yaś cā›; fol. 6r begins ‹yam asminn āditye tejomayo 'mṛtamayaḥ puruṣo› and ends ‹'yam ātmedam amṛtam idaṃ brahmedaṃ sarvam› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "2.5.11-15",
+        "scan_pages": [
+          "upanishads/penn995-f06v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 6v begins ‹ayaṃ dharmaḥ sarveṣāṃ bhūtānāṃ madhv asya› and ends ‹vṛṣṭim dadhyaṅ ha yan madhv ā› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "2.5.16-6.2",
+        "scan_pages": [
+          "upanishads/penn995-f06v.jpg",
+          "upanishads/penn995-f07r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 6v begins ‹ayaṃ dharmaḥ sarveṣāṃ bhūtānāṃ madhv asya› and ends ‹vṛṣṭim dadhyaṅ ha yan madhv ā›; fol. 7r begins ‹tharvaṇo vām aśvasya śīrṣṇā pra yad› and ends ‹ghṛtakauśikād ghṛtakauśikaḥ pārāśaryāyaṇāt pārāśaryāyaṇaḥ pārāśaryāt pārā› (first and last words read on the image, transliterated). Notes: Names of the line of teachers in 2.6.2 that the scribe passed over ('bhāradvājād bhāradvājo bhāradvājāc ca gautamāc ca gautamo bhāradvājād bhāradvājaḥ pārāśaryāt pārāśaryo') are added in the lower margin of fol. 7r. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "2.6.3",
+        "scan_pages": [
+          "upanishads/penn995-f07r.jpg",
+          "upanishads/penn995-f07v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 995. fol. 7r begins ‹tharvaṇo vām aśvasya śīrṣṇā pra yad› and ends ‹ghṛtakauśikād ghṛtakauśikaḥ pārāśaryāyaṇāt pārāśaryāyaṇaḥ pārāśaryāt pārā›; fol. 7v begins ‹śaryo jātūkarṇyāj jātūkarṇya āsurāyaṇāc ca yāskāc› and ends ‹parameṣṭhī brahmaṇo brahma svayaṃbhu brahmaṇe namaḥ› (first and last words read on the image, transliterated). Notes: Names of the line of teachers in 2.6.2 that the scribe passed over ('bhāradvājād bhāradvājo bhāradvājāc ca gautamāc ca gautamo bhāradvājād bhāradvājaḥ pārāśaryāt pārāśaryo') are added in the lower margin of fol. 7r. After the last words the scribe writes the colophon 'iti ṣaṣṭhaṃ brāhmaṇam || iti bṛhadāraṇyake caturtho 'dhyāyaḥ || 4 || bhāṣyānumate dvitīyo 'dhyāyaḥ || 2 || śrīviśveśāya namaḥ': the fourth adhyaya of the Aranyaka, the second by the commentary's count. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      }
+    ],
+    "verified-upanishads-brihadaranyaka-3": [
+      {
+        "section": "3.1.1-3",
+        "scan_pages": [
+          "upanishads/penn996-f01v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 1v begins ‹janako ha vaideho bahudakṣiṇena yajñeneje tatra› and ends ‹muktiḥ sātimuktiḥ yājñavalkyeti hovāca yad idaṃ› (first and last words read on the image, transliterated). Notes: Above the text the scribe writes an invocation (śrīgaṇeśāya namaḥ, the verse pūrṇam adaḥ, oṃ śāntiḥ, hariḥ oṃ), which is not part of the edition text shown. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.1.4-7",
+        "scan_pages": [
+          "upanishads/penn996-f01v.jpg",
+          "upanishads/penn996-f02r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 1v begins ‹janako ha vaideho bahudakṣiṇena yajñeneje tatra› and ends ‹muktiḥ sātimuktiḥ yājñavalkyeti hovāca yad idaṃ›; fol. 2r begins ‹sarvam ahorātrābhyām āptaṃ sarvam ahorātrābhyām abhipannaṃ› and ends ‹eva tābhir jayaty adha iva hi› (first and last words read on the image, transliterated). Notes: Above the text the scribe writes an invocation (śrīgaṇeśāya namaḥ, the verse pūrṇam adaḥ, oṃ śāntiḥ, hariḥ oṃ), which is not part of the edition text shown. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.1.8-2.8",
+        "scan_pages": [
+          "upanishads/penn996-f02r.jpg",
+          "upanishads/penn996-f02v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 2r begins ‹sarvam ahorātrābhyām āptaṃ sarvam ahorātrābhyām abhipannaṃ› and ends ‹eva tābhir jayaty adha iva hi›; fol. 2v begins ‹manuṣyalokaḥ yājñavalkyeti hovāca katibhir ayam adya› and ends ‹tvag vai grahaḥ sa sparśenātigrāheṇa gṛ› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.2.9-13",
+        "scan_pages": [
+          "upanishads/penn996-f02v.jpg",
+          "upanishads/penn996-f03r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 2v begins ‹manuṣyalokaḥ yājñavalkyeti hovāca katibhir ayam adya› and ends ‹tvag vai grahaḥ sa sparśenātigrāheṇa gṛ›; fol. 3r begins ‹hītas tvacā hi sparśān vedayata ity› and ends ‹pārikṣitā abhavan sa tvā pṛcchāmi yājñava› (first and last words read on the image, transliterated). Notes: Words of 3.2.11 that the scribe passed over ('ud asmāt prāṇāḥ krāmanty āho3 neti neti hovāca yājñavalkyo 'traiva samavanīyante') are added in red in the upper margin of fol. 3r. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.3.1-4.2",
+        "scan_pages": [
+          "upanishads/penn996-f03r.jpg",
+          "upanishads/penn996-f03v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 3r begins ‹hītas tvacā hi sparśān vedayata ity› and ends ‹pārikṣitā abhavan sa tvā pṛcchāmi yājñava›; fol. 3v begins ‹lkya kva pārikṣitā abhavann iti sa› and ends ‹upararāma atha hainaṃ kaholaḥ kauṣītakeyaḥ papraccha› (first and last words read on the image, transliterated). Notes: Words of 3.2.11 that the scribe passed over ('ud asmāt prāṇāḥ krāmanty āho3 neti neti hovāca yājñavalkyo 'traiva samavanīyante') are added in red in the upper margin of fol. 3r. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.5.1",
+        "scan_pages": [
+          "upanishads/penn996-f03v.jpg",
+          "upanishads/penn996-f04r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 3v begins ‹lkya kva pārikṣitā abhavann iti sa› and ends ‹upararāma atha hainaṃ kaholaḥ kauṣītakeyaḥ papraccha›; fol. 4r begins ‹yājñavalkyeti hovāca yad eva sākṣād aparokṣād› and ends ‹prajāpatilokeṣu gārgīti kasmin nu khalu prajāpatilokā› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.6.1-7.2",
+        "scan_pages": [
+          "upanishads/penn996-f04r.jpg",
+          "upanishads/penn996-f04v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 4r begins ‹yājñavalkyeti hovāca yad eva sākṣād aparokṣād› and ends ‹prajāpatilokeṣu gārgīti kasmin nu khalu prajāpatilokā›; fol. 4v begins ‹otāś ca protāś ceti brahmalokeṣu gārgīti› and ends ‹evam evaitad yājñavalkyāntaryāmiṇaṃ brūhīti yaḥ pṛ› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.7.3-14",
+        "scan_pages": [
+          "upanishads/penn996-f04v.jpg",
+          "upanishads/penn996-f05r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 4v begins ‹otāś ca protāś ceti brahmalokeṣu gārgīti› and ends ‹evam evaitad yājñavalkyāntaryāmiṇaṃ brūhīti yaḥ pṛ›; fol. 5r begins ‹thivyāṃ tiṣṭhan pṛthivyā antaro yaṃ pṛthivī› and ends ‹sarveṣu bhūteṣu tiṣṭhan sarvebhyo bhūtebhyo 'ntaro› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.7.15-8.1",
+        "scan_pages": [
+          "upanishads/penn996-f05r.jpg",
+          "upanishads/penn996-f05v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 5r begins ‹thivyāṃ tiṣṭhan pṛthivyā antaro yaṃ pṛthivī› and ends ‹sarveṣu bhūteṣu tiṣṭhan sarvebhyo bhūtebhyo 'ntaro›; fol. 5v begins ‹yaṃ sarvāṇi bhūtāni na vidur yasya› and ends ‹vaideho vograputra ujjyaṃ dhanur adhijyaṃ kṛtvā› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.8.2-8",
+        "scan_pages": [
+          "upanishads/penn996-f05v.jpg",
+          "upanishads/penn996-f06r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 5v begins ‹yaṃ sarvāṇi bhūtāni na vidur yasya› and ends ‹vaideho vograputra ujjyaṃ dhanur adhijyaṃ kṛtvā›; fol. 6r begins ‹dvau bāṇavantau sapatnātivyādhinau haste kṛtvopottiṣṭhed evam› and ends ‹akṣarasya praśāsane gārgi nimeṣā muhūrtā ahorā› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.8.9-12",
+        "scan_pages": [
+          "upanishads/penn996-f06r.jpg",
+          "upanishads/penn996-f06v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 6r begins ‹dvau bāṇavantau sapatnātivyādhinau haste kṛtvopottiṣṭhed evam› and ends ‹akṣarasya praśāsane gārgi nimeṣā muhūrtā ahorā›; fol. 6v begins ‹trāṇy ardhamāsā māsā ṛtavaḥ saṃvatsarā iti› and ends ‹yājñavalkyety eka ity om iti ho› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.9.1-9",
+        "scan_pages": [
+          "upanishads/penn996-f06v.jpg",
+          "upanishads/penn996-f07r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 6v begins ‹trāṇy ardhamāsā māsā ṛtavaḥ saṃvatsarā iti› and ends ‹yājñavalkyety eka ity om iti ho›; fol. 7r begins ‹vāca katame te trayaś ca trī› and ends ‹taṃ puruṣaṃ sarvasyātmanaḥ parāyaṇaṃ yam āttha› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.9.10-14",
+        "scan_pages": [
+          "upanishads/penn996-f07r.jpg",
+          "upanishads/penn996-f07v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 7r begins ‹vāca katame te trayaś ca trī› and ends ‹taṃ puruṣaṃ sarvasyātmanaḥ parāyaṇaṃ yam āttha›; fol. 7v begins ‹ya evāyaṃ śārīraḥ puruṣaḥ sa eṣa› and ends ‹veda vā ahaṃ taṃ puruṣaṃ sarva› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.9.15-20",
+        "scan_pages": [
+          "upanishads/penn996-f07v.jpg",
+          "upanishads/penn996-f08r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 7v begins ‹ya evāyaṃ śārīraḥ puruṣaḥ sa eṣa› and ends ‹veda vā ahaṃ taṃ puruṣaṃ sarva›; fol. 8r begins ‹syātmanaḥ parāyaṇaṃ yam āttha ya evāyam› and ends ‹yajñaḥ pratiṣṭhita iti dakṣiṇāyām iti kasmi› (first and last words read on the image, transliterated). Notes: Müller's paragraphs 3.9.18-19 do not end where the kandikas of the Sanskrit edition end; the two are given together. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.9.21-25",
+        "scan_pages": [
+          "upanishads/penn996-f08r.jpg",
+          "upanishads/penn996-f08v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 8r begins ‹syātmanaḥ parāyaṇaṃ yam āttha ya evāyam› and ends ‹yajñaḥ pratiṣṭhita iti dakṣiṇāyām iti kasmi›; fol. 8v begins ‹n nu dakṣiṇā pratiṣṭhiteti śraddhāyām iti› and ends ‹apānaḥ pratiṣṭhita iti vyāna iti kasmi› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.9.26-27",
+        "scan_pages": [
+          "upanishads/penn996-f08v.jpg",
+          "upanishads/penn996-f09r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 8v begins ‹n nu dakṣiṇā pratiṣṭhiteti śraddhāyām iti› and ends ‹apānaḥ pratiṣṭhita iti vyāna iti kasmi›; fol. 9r begins ‹n nu vyānaḥ pratiṣṭhita ity udāna› and ends ‹vijñānam ānandaṃ brahma rātir dātuḥ parāya› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "3.9.28",
+        "scan_pages": [
+          "upanishads/penn996-f09r.jpg",
+          "upanishads/penn996-f09v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 996. fol. 9r begins ‹n nu vyānaḥ pratiṣṭhita ity udāna› and ends ‹vijñānam ānandaṃ brahma rātir dātuḥ parāya›; fol. 9v begins ‹ṇaṃ tiṣṭhamānasya tadvida iti› and ends ‹ṇaṃ tiṣṭhamānasya tadvida iti› (first and last words read on the image, transliterated). Notes: Fol. 9v carries only the last words of 3.9.28, then the colophon 'iti navamaṃ brāhmaṇam || iti śrībṛhadāraṇyake bhāṣyānukrame tṛtīyo 'dhyāyaḥ || prathamād ārabhya pañcamo 'dhyāyaḥ' (the third adhyaya by the commentary's count, the fifth of the Aranyaka), the verse pūrṇam adaḥ, and three verses added in another hand (beginning 'ko devo yo manaḥsākṣī') that are not part of the Upanishad and are not shown. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      }
+    ],
+    "verified-upanishads-brihadaranyaka-4": [
+      {
+        "section": "4.1.1",
+        "scan_pages": [
+          "upanishads/penn997-f01v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 1v begins ‹janako ha vaideha āsāṃ cakre 'tha› and ends ‹sa hovāca yājñavalkyaḥ pitā me 'manyata› (first and last words read on the image, transliterated). Notes: Above the text the scribe writes an invocation (śrīgaṇeśāya namaḥ, the verse pūrṇam adaḥ, oṃ śāntiḥ, hariḥ oṃ), which is not part of the edition text shown. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.1.2-3",
+        "scan_pages": [
+          "upanishads/penn997-f01v.jpg",
+          "upanishads/penn997-f02r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 1v begins ‹janako ha vaideha āsāṃ cakre 'tha› and ends ‹sa hovāca yājñavalkyaḥ pitā me 'manyata›; fol. 2r begins ‹nānanuśiṣya hareteti yad eva te kaścid› and ends ‹dadāmīti hovāca janako vaidehaḥ sa hovāca› (first and last words read on the image, transliterated). Notes: Above the text the scribe writes an invocation (śrīgaṇeśāya namaḥ, the verse pūrṇam adaḥ, oṃ śāntiḥ, hariḥ oṃ), which is not part of the edition text shown. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.1.4-5",
+        "scan_pages": [
+          "upanishads/penn997-f02r.jpg",
+          "upanishads/penn997-f02v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 2r begins ‹nānanuśiṣya hareteti yad eva te kaścid› and ends ‹dadāmīti hovāca janako vaidehaḥ sa hovāca›; fol. 2v begins ‹yājñavalkyaḥ pitā me 'manyata nānanuśiṣya hareteti› and ends ‹bhūtāny abhikṣaranti devo bhūtvā devān apye› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.1.6-7",
+        "scan_pages": [
+          "upanishads/penn997-f02v.jpg",
+          "upanishads/penn997-f03r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 2v begins ‹yājñavalkyaḥ pitā me 'manyata nānanuśiṣya hareteti› and ends ‹bhūtāny abhikṣaranti devo bhūtvā devān apye›; fol. 3r begins ‹ti ya evaṃ vidvān etad upāste› and ends ‹atha vai te 'haṃ tad vakṣyāmi› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.2.1-3.1",
+        "scan_pages": [
+          "upanishads/penn997-f03r.jpg",
+          "upanishads/penn997-f03v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 3r begins ‹ti ya evaṃ vidvān etad upāste› and ends ‹atha vai te 'haṃ tad vakṣyāmi›; fol. 3v begins ‹yatra gamiṣyasīti bravītu bhagavān iti indho› and ends ‹pūrvaḥ papraccha yājñavalkya kiṃjyotir ayaṃ puruṣa› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.3.2-7",
+        "scan_pages": [
+          "upanishads/penn997-f03v.jpg",
+          "upanishads/penn997-f04r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 3v begins ‹yatra gamiṣyasīti bravītu bhagavān iti indho› and ends ‹pūrvaḥ papraccha yājñavalkya kiṃjyotir ayaṃ puruṣa›; fol. 4r begins ‹ity ādityajyotiḥ samrāḍ iti hovācādityenaivāyaṃ jyotiṣāste› and ends ‹svapno bhūtvemaṃ lokam atikrāmati mṛtyo rūpāṇi› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.3.8-13",
+        "scan_pages": [
+          "upanishads/penn997-f04v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 4v begins ‹sa vā ayaṃ puruṣo jāyamānaḥ śarīram› and ends ‹taṃ nāyataṃ bodhayed ity āhur durbhiṣajyaṃ› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.3.14-19",
+        "scan_pages": [
+          "upanishads/penn997-f04v.jpg",
+          "upanishads/penn997-f05r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 4v begins ‹sa vā ayaṃ puruṣo jāyamānaḥ śarīram› and ends ‹taṃ nāyataṃ bodhayed ity āhur durbhiṣajyaṃ›; fol. 5r begins ‹hāsmai bhavati yam eṣa na pratipadyate› and ends ‹manyate 'tha yatra deva iva rājevāha› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.3.20-27",
+        "scan_pages": [
+          "upanishads/penn997-f05r.jpg",
+          "upanishads/penn997-f05v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 5r begins ‹hāsmai bhavati yam eṣa na pratipadyate› and ends ‹manyate 'tha yatra deva iva rājevāha›; fol. 5v begins ‹m evedaṃ sarvo 'smīti manyate so› and ends ‹vidyate 'vināśitvān na tu tad dvitīya› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.3.28-32",
+        "scan_pages": [
+          "upanishads/penn997-f05v.jpg",
+          "upanishads/penn997-f06r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 5v begins ‹m evedaṃ sarvo 'smīti manyate so› and ends ‹vidyate 'vināśitvān na tu tad dvitīya›; fol. 6r begins ‹m asti tato 'nyad vibhaktaṃ yan› and ends ‹ūrdhvaṃ vimokṣāyaiva brūhīty atra ha yājñavalkyo› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.3.33-4.1",
+        "scan_pages": [
+          "upanishads/penn997-f06r.jpg",
+          "upanishads/penn997-f06v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 6r begins ‹m asti tato 'nyad vibhaktaṃ yan› and ends ‹ūrdhvaṃ vimokṣāyaiva brūhīty atra ha yājñavalkyo›; fol. 6v begins ‹bibhayāṃ cakāra medhāvī rājā sarvebhyo māntebhya› and ends ‹cakṣuṣo vā mūrdhno vānyebhyo vā śarīrade› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.4.2-6",
+        "scan_pages": [
+          "upanishads/penn997-f06v.jpg",
+          "upanishads/penn997-f07r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 6v begins ‹bibhayāṃ cakāra medhāvī rājā sarvebhyo māntebhya› and ends ‹cakṣuṣo vā mūrdhno vānyebhyo vā śarīrade›; fol. 7r begins ‹śebhyas tam utkrāmantaṃ prāṇo 'nūtkrāmati prāṇam› and ends ‹tasya prāṇā utkrāmanti brahmaiva san brahmāpyeti› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.4.7-17",
+        "scan_pages": [
+          "upanishads/penn997-f07v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 7v begins ‹tad eṣa śloko bhavati yadā sarve› and ends ‹uta śrotrasya śrotraṃ manaso ye mano› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.4.18-22",
+        "scan_pages": [
+          "upanishads/penn997-f07v.jpg",
+          "upanishads/penn997-f08r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 7v begins ‹tad eṣa śloko bhavati yadā sarve› and ends ‹uta śrotrasya śrotraṃ manaso ye mano›; fol. 8r begins ‹viduḥ te nicikyur brahma purāṇam agryam› and ends ‹taṃ viditvā na lipyate karmaṇā pāpa› (first and last words read on the image, transliterated). Notes: Fol. 8r lines 6-10 carry the second half of 4.4.22, from 'etad dha sma vai tat pūrve vidvāṃsaḥ prajāṃ na kāmayante' to 'nainaṃ kṛtākṛte tapataḥ' (read on the image). The GRETIL e-text breaks off before these words; they are shown from the Nirnaya Sagar edition of 1925, p. 107. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.4.23-5.5",
+        "scan_pages": [
+          "upanishads/penn997-f08r.jpg",
+          "upanishads/penn997-f08v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 8r begins ‹viduḥ te nicikyur brahma purāṇam agryam› and ends ‹taṃ viditvā na lipyate karmaṇā pāpa›; fol. 8v begins ‹keneti tasmād evaṃvic chānto dānta uparatas› and ends ‹hovāca na vā are patyuḥ kāmāya› (first and last words read on the image, transliterated). Notes: Fol. 8r lines 6-10 carry the second half of 4.4.22, from 'etad dha sma vai tat pūrve vidvāṃsaḥ prajāṃ na kāmayante' to 'nainaṃ kṛtākṛte tapataḥ' (read on the image). The GRETIL e-text breaks off before these words; they are shown from the Nirnaya Sagar edition of 1925, p. 107. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.5.6",
+        "scan_pages": [
+          "upanishads/penn997-f08v.jpg",
+          "upanishads/penn997-f09r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 8v begins ‹keneti tasmād evaṃvic chānto dānta uparatas› and ends ‹hovāca na vā are patyuḥ kāmāya›; fol. 9r begins ‹patiḥ priyo bhavaty ātmanas tu kāmāya› and ends ‹sarvaṃ taṃ parādād yo 'nyatrātmanaḥ sarvaṃ› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.5.7-12",
+        "scan_pages": [
+          "upanishads/penn997-f09r.jpg",
+          "upanishads/penn997-f09v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 9r begins ‹patiḥ priyo bhavaty ātmanas tu kāmāya› and ends ‹sarvaṃ taṃ parādād yo 'nyatrātmanaḥ sarvaṃ›; fol. 9v begins ‹vededaṃ brahmedaṃ kṣatram ime lokā ime› and ends ‹sa yathā saindhavaghano 'nantaro 'bāhyaḥ kṛtsno› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.5.13-6.1",
+        "scan_pages": [
+          "upanishads/penn997-f09v.jpg",
+          "upanishads/penn997-f10r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 9v begins ‹vededaṃ brahmedaṃ kṣatram ime lokā ime› and ends ‹sa yathā saindhavaghano 'nantaro 'bāhyaḥ kṛtsno›; fol. 10r begins ‹rasaghana evaivaṃ vā are 'yam ātmānantaro› and ends ‹gautamaḥ saitavāt saitavaḥ pārāśaryāyaṇāt pārāśaryāyaṇo gārgyā› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "4.6.2-3",
+        "scan_pages": [
+          "upanishads/penn997-f10r.jpg",
+          "upanishads/penn997-f10v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 997. fol. 10r begins ‹rasaghana evaivaṃ vā are 'yam ātmānantaro› and ends ‹gautamaḥ saitavāt saitavaḥ pārāśaryāyaṇāt pārāśaryāyaṇo gārgyā›; fol. 10v begins ‹yaṇād gārgyāyaṇa uddālakāyanād uddālakāyano jābālāyanāj jābālāyano› and ends ‹parameṣṭhī brahmaṇo brahma svayaṃbhu brahmaṇe namaḥ› (first and last words read on the image, transliterated). Notes: After the last words the scribe writes the colophon 'ṣaṣṭhaṃ brāhmaṇam || bhāṣyānusāreṇa caturtho 'dhyāyaḥ samāptaḥ', the verse pūrṇam adaḥ, 'iti śrībṛhadāraṇyake ṣaṣṭho 'dhyāyaḥ samāptaḥ' (the fourth adhyaya by the commentary's count, the sixth of the Aranyaka) and a verse of homage to the gods and holy places of Kashi (Varanasi). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      }
+    ],
+    "verified-upanishads-brihadaranyaka-5": [
+      {
+        "section": "5.1.1-4.1",
+        "scan_pages": [
+          "upanishads/penn998-f01r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 998. fol. 1r begins ‹pūrṇam adaḥ pūrṇam idaṃ pūrṇāt pūrṇam› and ends ‹satyaṃ hy eva brahma āpa eve› (first and last words read on the image, transliterated). Notes: Before the text the scribe writes 'śrīgaṇeśāya namaḥ || hariḥ oṃ'. Words of 5.4.1 that the scribe passed over ('jayatīmāṃl lokāñ jita in nv asāv asad ya evam etan mahad yakṣaṃ prathamajaṃ veda satyaṃ brahmeti') are added in the lower margin of fol. 1r. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "5.5.1-7.1",
+        "scan_pages": [
+          "upanishads/penn998-f01r.jpg",
+          "upanishads/penn998-f01v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 998. fol. 1r begins ‹pūrṇam adaḥ pūrṇam idaṃ pūrṇāt pūrṇam› and ends ‹satyaṃ hy eva brahma āpa eve›; fol. 1v begins ‹dam agra āsus tā āpaḥ satyam› and ends ‹catvāraḥ stanāḥ svāhākāro vaṣaṭkāro hantakāraḥ sva› (first and last words read on the image, transliterated). Notes: Before the text the scribe writes 'śrīgaṇeśāya namaḥ || hariḥ oṃ'. Words of 5.4.1 that the scribe passed over ('jayatīmāṃl lokāñ jita in nv asāv asad ya evam etan mahad yakṣaṃ prathamajaṃ veda satyaṃ brahmeti') are added in the lower margin of fol. 1r. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "5.8.1-11.1",
+        "scan_pages": [
+          "upanishads/penn998-f01v.jpg",
+          "upanishads/penn998-f02r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 998. fol. 1v begins ‹dam agra āsus tā āpaḥ satyam› and ends ‹catvāraḥ stanāḥ svāhākāro vaṣaṭkāro hantakāraḥ sva›; fol. 2r begins ‹dhākāras tasyai dvau stanau devā upajīvanti› and ends ‹paramatāṃ gacchatīti tasmā u haitad uvā› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "5.12.1-14.2",
+        "scan_pages": [
+          "upanishads/penn998-f02r.jpg",
+          "upanishads/penn998-f02v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 998. fol. 2r begins ‹dhākāras tasyai dvau stanau devā upajīvanti› and ends ‹paramatāṃ gacchatīti tasmā u haitad uvā›; fol. 2v begins ‹ca vīty annaṃ vai vy anne› and ends ‹prāṇi tāvad dha jayati yo 'syā› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "5.14.3-6",
+        "scan_pages": [
+          "upanishads/penn998-f02v.jpg",
+          "upanishads/penn998-f03r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 998. fol. 2v begins ‹ca vīty annaṃ vai vy anne› and ends ‹prāṇi tāvad dha jayati yo 'syā›; fol. 3r begins ‹etad evaṃ padaṃ vedāthāsyā etad eva› and ends ‹u etāvat pratigṛhṇīyāt tasyā upasthānaṃ gāya› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "5.14.7-15.1",
+        "scan_pages": [
+          "upanishads/penn998-f03r.jpg",
+          "upanishads/penn998-f03v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 998. fol. 3r begins ‹etad evaṃ padaṃ vedāthāsyā etad eva› and ends ‹u etāvat pratigṛhṇīyāt tasyā upasthānaṃ gāya›; fol. 3v begins ‹try asy ekapadī dvipadī tripadī catuṣpady› and ends ‹eno bhūyiṣṭhāṃ te nama uktiṃ vidhema› (first and last words read on the image, transliterated). Notes: After the last words the scribe writes the colophon 'iti pañcadaśaṃ brāhmaṇam || iti bṛhadāraṇyake saptamo 'dhyāyaḥ || bhāṣyānukrame pañcamo 'dhyāyaḥ || 5 || śrīviśveśvarārpaṇam astu': the seventh adhyaya of the Aranyaka, the fifth by the commentary's count. Müller divides 5.15.1 differently from the Sanskrit edition (his paragraphs 15.1 to 15.4); the passage is given whole with his numbers. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      }
+    ],
+    "verified-upanishads-brihadaranyaka-6": [
+      {
+        "section": "6.1.1-8",
+        "scan_pages": [
+          "upanishads/penn999-f01r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 1r begins ‹yo ha vai jyeṣṭhaṃ ca śreṣṭhaṃ› and ends ‹vācā śṛṇvantaḥ śrotreṇa vidvāṃso manasā pra› (first and last words read on the image, transliterated). Notes: Before the text the scribe writes 'śrīgaṇeśāya namaḥ | hariḥ oṃ', which is not part of the edition text shown. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.1.9-14",
+        "scan_pages": [
+          "upanishads/penn999-f01r.jpg",
+          "upanishads/penn999-f01v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 1r begins ‹yo ha vai jyeṣṭhaṃ ca śreṣṭhaṃ› and ends ‹vācā śṛṇvantaḥ śrotreṇa vidvāṃso manasā pra›; fol. 1v begins ‹jāyamānā retasaivam ajīviṣmeti praviveśa ha śrotram› and ends ‹ha vā āruṇeyaḥ pañcālānāṃ pariṣadam ājagāma› (first and last words read on the image, transliterated). Notes: Before the text the scribe writes 'śrīgaṇeśāya namaḥ | hariḥ oṃ', which is not part of the edition text shown. At the turn from fol. 1r to 1v the scribe's eye passed from 'prajāyamānā' in 6.1.9 to the same word in 6.1.10, so 6.1.10 (the departure of the ear) is not in the manuscript and is not shown here; 6.1.9 is finished on fol. 1v with the closing words of 6.1.10, 'praviveśa ha śrotram' where the edition has 'praviveśa ha cakṣuḥ'. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.2.1-5",
+        "scan_pages": [
+          "upanishads/penn999-f01v.jpg",
+          "upanishads/penn999-f02r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 1v begins ‹jāyamānā retasaivam ajīviṣmeti praviveśa ha śrotram› and ends ‹ha vā āruṇeyaḥ pañcālānāṃ pariṣadam ājagāma›; fol. 2r begins ‹sa ājagāma jaivaliṃ pravāhaṇaṃ paricārayamāṇaṃ tam› and ends ‹me brūhīti sa hovāca daiveṣu vai› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.2.6-12",
+        "scan_pages": [
+          "upanishads/penn999-f02r.jpg",
+          "upanishads/penn999-f02v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 2r begins ‹sa ājagāma jaivaliṃ pravāhaṇaṃ paricārayamāṇaṃ tam› and ends ‹me brūhīti sa hovāca daiveṣu vai›; fol. 2v begins ‹gautama tad vareṣu mānuṣāṇāṃ brūhīti sa› and ends ‹retaḥ saṃbhavati yoṣā vā agnir gautama› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.2.13",
+        "scan_pages": [
+          "upanishads/penn999-f02v.jpg",
+          "upanishads/penn999-f03r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 2v begins ‹gautama tad vareṣu mānuṣāṇāṃ brūhīti sa› and ends ‹retaḥ saṃbhavati yoṣā vā agnir gautama›; fol. 3r begins ‹tasyā upastha eva samil lomāni dhūmo› and ends ‹ity udagayana āpūryamāṇapakṣasya puṇyāhe dvādaśāham u› (first and last words read on the image, transliterated). Notes: The English of 6.2.13 is R. E. Hume's (1921), because Max Müller left one sentence of it in Sanskrit. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.2.14-16",
+        "scan_pages": [
+          "upanishads/penn999-f03r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 3r begins ‹tasyā upastha eva samil lomāni dhūmo› and ends ‹ity udagayana āpūryamāṇapakṣasya puṇyāhe dvādaśāham u› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.3.1-2",
+        "scan_pages": [
+          "upanishads/penn999-f03r.jpg",
+          "upanishads/penn999-f03v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 3r begins ‹tasyā upastha eva samil lomāni dhūmo› and ends ‹ity udagayana āpūryamāṇapakṣasya puṇyāhe dvādaśāham u›; fol. 3v begins ‹pasadvratī bhūtvaudumbare kaṃse camase vā sarvauṣadhaṃ› and ends ‹agnau hutvā manthe saṃsravam avanayati bhaviṣya› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.3.3-6",
+        "scan_pages": [
+          "upanishads/penn999-f03v.jpg",
+          "upanishads/penn999-f04r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 3v begins ‹pasadvratī bhūtvaudumbare kaṃse camase vā sarvauṣadhaṃ› and ends ‹agnau hutvā manthe saṃsravam avanayati bhaviṣya›; fol. 4r begins ‹te svāhety agnau hutvā manthe saṃsravam› and ends ‹yājñavalkyāyāntevāsina uktvovācāpi ya enaṃ śuṣke sthāṇau› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.3.7-13",
+        "scan_pages": [
+          "upanishads/penn999-f04r.jpg",
+          "upanishads/penn999-f04v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 4r begins ‹te svāhety agnau hutvā manthe saṃsravam› and ends ‹yājñavalkyāyāntevāsina uktvovācāpi ya enaṃ śuṣke sthāṇau›; fol. 4v begins ‹niṣiñcej jāyerañ chākhāḥ praroheyuḥ palāśānīti etam› and ends ‹sa ha prajāpatir īkṣāṃ cakre ha› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.4.1",
+        "scan_pages": [
+          "upanishads/penn999-f04v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 4v begins ‹niṣiñcej jāyerañ chākhāḥ praroheyuḥ palāśānīti etam› and ends ‹sa ha prajāpatir īkṣāṃ cakre ha› (first and last words read on the image, transliterated). Notes: The English of 6.4 is R. E. Hume's (1921), because Max Müller left nine of its paragraphs in Sanskrit. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.4.2-8",
+        "scan_pages": [
+          "upanishads/penn999-f04v.jpg",
+          "upanishads/penn999-f05r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 4v begins ‹niṣiñcej jāyerañ chākhāḥ praroheyuḥ palāśānīti etam› and ends ‹sa ha prajāpatir īkṣāṃ cakre ha›; fol. 5r begins ‹ntāsmai pratiṣṭhāṃ kalpayānīti sa striyaṃ sasṛje› and ends ‹tasyām arthaṃ niṣṭhāya mukhena mukhaṃ saṃ› (first and last words read on the image, transliterated). Notes: The English of 6.4 is R. E. Hume's (1921), because Max Müller left nine of its paragraphs in Sanskrit. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.4.9-14",
+        "scan_pages": [
+          "upanishads/penn999-f05r.jpg",
+          "upanishads/penn999-f05v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 5r begins ‹ntāsmai pratiṣṭhāṃ kalpayānīti sa striyaṃ sasṛje› and ends ‹tasyām arthaṃ niṣṭhāya mukhena mukhaṃ saṃ›; fol. 5v begins ‹dhāyopastham asyā abhimṛśya japed aṅgād aṅgāt› and ends ‹vedāv anubruvīta sarvam āyur iyād iti› (first and last words read on the image, transliterated). Notes: The English of 6.4 is R. E. Hume's (1921), because Max Müller left nine of its paragraphs in Sanskrit. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.4.15-20",
+        "scan_pages": [
+          "upanishads/penn999-f05v.jpg",
+          "upanishads/penn999-f06r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 5v begins ‹dhāyopastham asyā abhimṛśya japed aṅgād aṅgāt› and ends ‹vedāv anubruvīta sarvam āyur iyād iti›; fol. 6r begins ‹dadhyodanaṃ pācayitvā sarpiṣmantam aśnīyātām īśvarau janayitavai› and ends ‹yoniṃ kalpayatu tvaṣṭā rūpāṇi piṃśatu ā› (first and last words read on the image, transliterated). Notes: In line 1 of fol. 6r the scribe repeated words of 6.4.15 ('kapilaḥ piṅgalo jāyeta dvau vedāv anubruvīta sarvam āyur iyād iti') and covered them with yellow pigment. The English of 6.4 is R. E. Hume's (1921), because Max Müller left nine of its paragraphs in Sanskrit. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.4.21-27",
+        "scan_pages": [
+          "upanishads/penn999-f06r.jpg",
+          "upanishads/penn999-f06v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 6r begins ‹dadhyodanaṃ pācayitvā sarpiṣmantam aśnīyātām īśvarau janayitavai› and ends ‹yoniṃ kalpayatu tvaṣṭā rūpāṇi piṃśatu ā›; fol. 6v begins ‹siñcatu prajāpatir dhātā garbhaṃ dadhātu te› and ends ‹tam iha dhātave kar iti a› (first and last words read on the image, transliterated). Notes: In line 1 of fol. 6r the scribe repeated words of 6.4.15 ('kapilaḥ piṅgalo jāyeta dvau vedāv anubruvīta sarvam āyur iyād iti') and covered them with yellow pigment. The English of 6.4 is R. E. Hume's (1921), because Max Müller left nine of its paragraphs in Sanskrit. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.4.28",
+        "scan_pages": [
+          "upanishads/penn999-f06v.jpg",
+          "upanishads/penn999-f07r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 6v begins ‹siñcatu prajāpatir dhātā garbhaṃ dadhātu te› and ends ‹tam iha dhātave kar iti a›; fol. 7r begins ‹thāsya mātaram abhimantrayata ilāsi maitrāvaruṇī vīre› and ends ‹ālambīputro jāyantīputrāj jāyantīputro māṇḍūkāyanīputrān māṇḍūkāyanīputro māṇḍū› (first and last words read on the image, transliterated). Notes: The English of 6.4 is R. E. Hume's (1921), because Max Müller left nine of its paragraphs in Sanskrit. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.5.1",
+        "scan_pages": [
+          "upanishads/penn999-f07r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 7r begins ‹thāsya mātaram abhimantrayata ilāsi maitrāvaruṇī vīre› and ends ‹ālambīputro jāyantīputrāj jāyantīputro māṇḍūkāyanīputrān māṇḍūkāyanīputro māṇḍū› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.5.2-3",
+        "scan_pages": [
+          "upanishads/penn999-f07r.jpg",
+          "upanishads/penn999-f07v.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 7r begins ‹thāsya mātaram abhimantrayata ilāsi maitrāvaruṇī vīre› and ends ‹ālambīputro jāyantīputrāj jāyantīputro māṇḍūkāyanīputrān māṇḍūkāyanīputro māṇḍū›; fol. 7v begins ‹kīputrān māṇḍūkīputraḥ śāṇḍilīputrāc chāṇḍilīputro rāthītarīputrād rāthītarīputro› and ends ‹kāvaṣeyāt turaḥ kāvaṣeyaḥ prajāpateḥ prajāpatir bra› (first and last words read on the image, transliterated). The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
+      },
+      {
+        "section": "6.5.4",
+        "scan_pages": [
+          "upanishads/penn999-f07v.jpg",
+          "upanishads/penn999-f08r.jpg"
+        ],
+        "scan_note": "Penn Ms. Coll. 390 Item 999. fol. 7v begins ‹kīputrān māṇḍūkīputraḥ śāṇḍilīputrāc chāṇḍilīputro rāthītarīputrād rāthītarīputro› and ends ‹kāvaṣeyāt turaḥ kāvaṣeyaḥ prajāpateḥ prajāpatir bra›; fol. 8r begins ‹hmaṇo brahma svayaṃbhu brahmaṇe namaḥ› and ends ‹hmaṇo brahma svayaṃbhu brahmaṇe namaḥ› (first and last words read on the image, transliterated). Notes: Fol. 8r carries only the last words of 6.5.4, then the verse pūrṇam adaḥ, the colophon 'iti bṛhadāraṇye aṣṭamo 'dhyāyaḥ || 8 || bhāṣyānukrame ṣaṣṭho 'dhyāyaḥ || 6' (the eighth adhyaya of the Aranyaka, the sixth by the commentary's count), the scribe's note that Govinda wrote it at Varanasi in saṃvat 1846 on the eighth day of the bright half of Śrāvaṇa (1789 CE), a verse of homage to the gods and holy places of Kashi, and a table of the sections of the Upanishad. The words were found in the edition text by letter matching that allows for differences of spelling, and the page boundaries follow from them; the full readings and the results are stored in data/sources/upanishads/brihad_readings.json and mapping_brihad.json."
       }
     ]
   }

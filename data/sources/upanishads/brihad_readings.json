@@ -1,0 +1,490 @@
+{
+ "about": "First and last words of every page of the Brihadaranyaka manuscript (Penn Ms. Coll. 390 Items 994-999, one item per adhyaya), read on the page images and transliterated; 'note' records what else stands on the page; 'gap_before' is the number of letters of the edition text (as reduced by the importer for matching) that the scribe left out between the end of the previous page and the start of this one, explained in 'gap_note'; 'omits' lists paragraphs the scribe left out altogether (not shown on the site) and 'completes' the paragraph whose closing words the page carries after such an omission. scripts/import_upanishads.py finds the words in the edition text and writes the result to mapping_brihad.json.",
+ "items": {
+  "1": "994",
+  "2": "995",
+  "3": "996",
+  "4": "997",
+  "5": "998",
+  "6": "999"
+ },
+ "1": [
+  {
+   "page": "f01v",
+   "first": "uṣā vā aśvasya medhyasya śiraḥ sūryaś cakṣur vātaḥ prāṇo vyāttam agnir vaiśvānaraḥ",
+   "last": "tad evārkasyārkatvaṃ kaṃ ha vā asmai bhavati ya evam etad arkasyārkatvaṃ",
+   "note": "Above the text the scribe writes an invocation (śrīgaṇeśāya namaḥ, the verse pūrṇam adaḥ, oṃ śāntiḥ, hariḥ oṃ), which is not part of the edition text shown"
+  },
+  {
+   "page": "f02r",
+   "first": "veda āpo vā arkas tad yad apāṃ śara āsīt tat samahanyata sā pṛthivy abhavat",
+   "last": "so 'kāmayata medhyaṃ ma idaṃ syād ātmanvy anena syām iti tato 'śvaḥ samabhavad yad aśvat tan medhyam abhū"
+  },
+  {
+   "page": "f02v",
+   "first": "d iti tad evāśvamedhasyāśvamedhatvam eṣa ha vā aśvamedhaṃ veda ya enam evaṃ veda",
+   "last": "yaś cakṣuṣi bhogas taṃ devebhya āgāyad yat kalyāṇaṃ paśyati tad ātmane te vidur anena vai na udgātrātyeṣyantīti tam abhidrutya pāpmanāvidhyan sa"
+  },
+  {
+   "page": "f03r",
+   "first": "yaḥ sa pāpmā yad evedam apratirūpaṃ paśyati sa eva sa pāpmā atha ha śrotram ūcus tvaṃ na udgāyeti",
+   "last": "tad āsāṃ pāpmano vinyadadhāt tasmān na janam iyān nāntam iyān net pāpmā"
+  },
+  {
+   "page": "f03v",
+   "first": "naṃ mṛtyum anvavāyānīti sā vā eṣā devataitāsāṃ devatānāṃ pāpmānaṃ mṛtyum apahatyāthaināṃ mṛtyum atyavahat",
+   "last": "kasmāc cāṅgāt prāṇa utkrāmati tad eva tac chuṣyaty eṣa hi vā aṅgānāṃ rasaḥ eṣa u eva bṛhaspatir vāg vai bṛha",
+   "note": "Words of 1.3.15-16 that the scribe passed over ('… tā diśo 'bhavaṃs tā imā diśaḥ pareṇa mṛtyum atikrāntāḥ ||15|| atha mano 'tyavahat tad yadā mṛtyum atyamucyata') are added in the upper margin of fol. 3v"
+  },
+  {
+   "page": "f04r",
+   "first": "tī tasyā eṣa patis tasmād u bṛhaspatiḥ eṣa u eva brahmaṇaspatir vāg vai brahma tasyā eṣa patis",
+   "last": "sa yatra prastuyāt tad etāni japed asato mā sad gamaya tamaso mā jyotir gamaya mṛtyor māmṛtaṃ"
+  },
+  {
+   "page": "f04v",
+   "first": "gamayeti sa yad āhāsato mā sad gamayeti mṛtyur vā asat sad amṛtaṃ mṛtyor māmṛtaṃ gamayāmṛtaṃ mā kurv ity evaitad āha",
+   "last": "tasmād idam ardhabṛgalam iva sva iti ha smāha yājñavalkyas tasmād ayam ākāśaḥ striyā pūryata eva tāṃ samabhavat tato"
+  },
+  {
+   "page": "f05r",
+   "first": "manuṣyā ajāyanta so heyam īkṣāṃ cakre kathaṃ nu mātmana eva janayitvā saṃbhavati hanta tiro 'sānīti",
+   "last": "yathā kṣuraḥ kṣuradhāne 'vahitaḥ syād viśvaṃbharo vā viśvaṃbharakulāye taṃ na paśyanty akṛtsno hi sa prāṇann eva prāṇo nāma bhava"
+  },
+  {
+   "page": "f05v",
+   "first": "ti vadan vāk paśyaṃś cakṣuḥ śṛṇvañ śrotraṃ manvāno manas tāny asyaitāni karmanāmāny eva",
+   "last": "ekasminn eva paśāv ādīyamāne 'priyaṃ bhavati kim u bahuṣu tasmād eṣāṃ tan na priyaṃ yad etan manuṣyā vidyuḥ"
+  },
+  {
+   "page": "f06r",
+   "first": "brahma vā idam agra āsīd ekam eva tad ekaṃ san na vyabhavat tac chreyo rūpam atyasṛjata kṣatraṃ",
+   "last": "mahat puṇyaṃ karma karoti tad dhāsyāntataḥ kṣīyata evātmānam eva lokam upāsīta sa ya ātmānam eva lokam"
+  },
+  {
+   "page": "f06v",
+   "first": "upāste na hāsya karma kṣīyate asmād dhy evātmano yad yat kāmayate tat tat sṛjate atho ayaṃ vā ātmā sarveṣāṃ bhūtānāṃ lokaḥ",
+   "last": "tasmin sarvaṃ pratiṣṭhitaṃ yac ca prāṇiti yac ca na kasmāt tāni na kṣīyante 'dyamānāni sarvadā yo vai tām akṣitiṃ veda so 'nna"
+  },
+  {
+   "page": "f07r",
+   "first": "m atti pratīkena sa devān apigacchati sa ūrjam upajīvatīti ślokāḥ yat saptānnāni medhayā tapasājanayat piteti",
+   "last": "hrīr dhīr bhīr ity etat sarvaṃ mana eva tasmād api pṛṣṭhata upaspṛṣṭo manasā vijānāti yaḥ kaś ca śabdo"
+  },
+  {
+   "page": "f07v",
+   "first": "vāg eva saiṣā hy antam āyattaiṣā hi na prāṇo 'pāno vyāna udānaḥ samāno 'na ity etat sarvaṃ prāṇa eva",
+   "last": "sa yo haitān antavata upāste 'ntavantaṃ sa lokaṃ jayaty atha yo haitān anantān upāste 'nantaṃ sa lokaṃ jayati sa e"
+  },
+  {
+   "page": "f08r",
+   "first": "ṣa saṃvatsaraḥ prajāpatiḥ ṣoḍaśakalas tasya rātraya eva pañcadaśa kalā dhruvaivāsya ṣoḍaśī kalā",
+   "last": "etāvad vā idaṃ sarvam etan mā sarvaṃ sann ayam ito bhunajad iti tasmāt putram anuśiṣṭaṃ lokya"
+  },
+  {
+   "page": "f08v",
+   "first": "m āhus tasmād enam anuśāsati sa yadaivaṃvid asmāl lokāt praity athaibhir eva prāṇaiḥ saha putram āviśati",
+   "last": "tāni mṛtyuḥ śramo bhūtvopayeme tāny āpnot tāny āptvā mṛtyur avārundha tasmāc chrāmyaty eva vāk śrāmyati cakṣuḥ"
+  },
+  {
+   "page": "f09r",
+   "first": "śrāmyati śrotram athemam eva nāpnod yo 'yaṃ madhyamaḥ prāṇas tāni jñātuṃ dadhrire",
+   "last": "etad eṣāṃ brahmaitad dhi sarvāṇi nāmāni bibharti atha rūpāṇāṃ cakṣur ity etad eṣām uktham ato hi sarvā"
+  },
+  {
+   "page": "f09v",
+   "first": "ṇi rūpāṇy uttiṣṭhanty etad eṣāṃ sāmaitad dhi sarvai rūpaiḥ samam etad eṣāṃ brahmaitad dhi sarvāṇi rūpāṇi bibharti atha karmaṇām ā",
+   "last": "tad etad amṛtaṃ satyena channaṃ prāṇo vā amṛtaṃ nāmarūpe satyaṃ tābhyām ayaṃ prāṇaś channaḥ",
+   "note": "After the last words the scribe writes the colophon 'iti ṣaṣṭhaṃ brāhmaṇam || iti bṛhadāraṇyake tṛtīyo 'dhyāyaḥ || 3 || bhāṣyamate prathamo 'dhyāyaḥ || 1 ||': the third adhyaya of the Aranyaka, the first by the commentary's count"
+  }
+ ],
+ "2": [
+  {
+   "page": "f01v",
+   "first": "dṛptabālākir hānūcāno gārgya āsa sa hovācājātaśatruṃ kāśyaṃ brahma te bravāṇīti sa hovācājāta",
+   "last": "jiṣṇur hāparājiṣṇur bhavaty anyatastyajāyī sa hovāca gārgyo ya evāyam agnau puru",
+   "note": "Before the text the scribe writes 'śrīgaṇeśāya namaḥ || hariḥ oṃ', which is not part of the edition text shown"
+  },
+  {
+   "page": "f02r",
+   "first": "ṣa etam evāhaṃ brahmopāsa iti sa hovācājātaśatrur mā maitasmin saṃvadiṣṭhā viṣāsahir iti vā aham etam upāsa iti",
+   "last": "nāsmād gaṇaś chidyate sa hovāca gārgyo ya evāyaṃ chāyāmayaḥ puruṣa etam evāhaṃ brahmopāsa iti sa hovācājātaśatrur mā maitasmin saṃva",
+   "note": "In 2.1.11 the scribe passed over Ajatasatru's reply ('sa hovācājātaśatrur mā maitasmin saṃvadiṣṭhā dvitīyo 'napaga iti vā aham etam upāsa iti'); it is added in red in the lower margin of fol. 2r"
+  },
+  {
+   "page": "f02v",
+   "first": "diṣṭhā mṛtyur iti vā aham etam upāsa iti sa ya etam evam upāste sarvaṃ haivāsmiṃl loka āyur eti nainaṃ purā kālān mṛtyur āgaccha",
+   "last": "ya eṣo 'ntar hṛdaya ākāśas tasmiñ chete tāni yadā gṛhṇāty atha haitat puruṣaḥ svapiti nāma tad gṛhīta eva prāṇo bhavati gṛhītā vāg gṛhītaṃ cakṣur gṛhītaṃ"
+  },
+  {
+   "page": "f03r",
+   "first": "śrotraṃ gṛhītaṃ manaḥ sa yatraitat svapnyayā carati te hāsya lokās tad uteva mahārājo bhavaty uteva mahābrāhmaṇa",
+   "last": "tad yā imā akṣan lohinyo rājayas tābhir enaṃ rudro 'nvāyatto 'tha yā akṣann āpas tābhiḥ parjanyo yā kanīnakā tayādityo yat kṛṣṇaṃ tenāgnir ya"
+  },
+  {
+   "page": "f03v",
+   "first": "c chuklaṃ tenendro 'dharayainaṃ vartanyā pṛthivy anvāyattā dyaur uttarayā nāsyānnaṃ kṣīyate ya evaṃ veda tad eṣa śloko bhavaty arvāgbilaś camasa ū",
+   "last": "tasyaitasyāmūrtasyaitasyāmṛtasyaitasya yata etasya tyasyaiṣa raso ya eṣa etasmin maṇḍale puruṣas tasya hy eṣa rasa ity adhidaivatam"
+  },
+  {
+   "page": "f04r",
+   "first": "athādhyātmam idam eva mūrtaṃ yad anyat prāṇāc ca yaś cāyam antar ātmann ākāśa etan martyam etat sthitam etat sat",
+   "last": "sa hovāca na vā are patyuḥ kāmāya patiḥ priyo bhavaty ātmanas tu kāmāya patiḥ priyo bhavati na vā are jāyāyai kāmāya jāyā"
+  },
+  {
+   "page": "f04v",
+   "first": "priyā bhavati na vā are putrāṇāṃ kāmāya putrāḥ priyā bhavanty ātmanas tu kāmāya putrāḥ priyā bhavanti na vā are vittasya kāmāya vittaṃ pri",
+   "last": "sa yathā śaṅkhasya dhmāyamānasya na bāhyāñ chabdāñ chaknuyād grahaṇāya śaṅkhasya tu grahaṇena śaṅkhadhmasya vā śabdo gṛhītaḥ",
+   "gap_before": 31,
+   "gap_note": "At the turn from fol. 4r to 4v the scribe's eye passed from the first 'jāyā' of 2.4.5 to the second: the words 'priyā bhavaty ātmanas tu kāmāya jāyā' are not in the manuscript"
+  },
+  {
+   "page": "f05r",
+   "first": "sa yathā vīṇāyai vādyamānāyai na bāhyāñ chabdāñ chaknuyād grahaṇāya vīṇāyai tu grahaṇena vīṇāvādasya vā śabdo gṛhītaḥ sa yathā",
+   "last": "sā hovāca maitreyy atraiva mā bhagavān amūmuhan na pretya saṃjñāstīti sa hovāca na vā are 'haṃ mohaṃ bravīmy alaṃ vā ara idaṃ vijñānāya"
+  },
+  {
+   "page": "f05v",
+   "first": "yatra hi dvaitam iva bhavati tad itara itaraṃ jighrati tad itara itaraṃ paśyati tad itara itaraṃ śṛṇoti tad itara itaram abhivadati",
+   "last": "yaś cāyam adhyātmaṃ prāṇas tejomayo 'mṛtamayaḥ puruṣo 'yam eva sa yo 'yam ātmedam amṛtam idaṃ brahmedaṃ sarvam ayam ādityaḥ sarveṣāṃ bhūtānāṃ madhv asyādityasya sarvāṇi bhūtāni madhu yaś cā"
+  },
+  {
+   "page": "f06r",
+   "first": "yam asminn āditye tejomayo 'mṛtamayaḥ puruṣo yaś cāyam adhyātmaṃ cākṣuṣas tejomayo 'mṛtamayaḥ puruṣo 'yam eva sa yo 'yam ātmedam amṛta",
+   "last": "ayam ākāśaḥ sarveṣāṃ bhūtānāṃ madhv asyākāśasya sarvāṇi bhūtāni madhu yaś cāyam asminn ākāśe tejomayo 'mṛtamayaḥ puruṣo yaś cāyam adhyātmaṃ hṛdy ākāśas tejomayo 'mṛtamayaḥ puruṣo 'yam eva sa yo 'yam ātmedam amṛtam idaṃ brahmedaṃ sarvam"
+  },
+  {
+   "page": "f06v",
+   "first": "ayaṃ dharmaḥ sarveṣāṃ bhūtānāṃ madhv asya dharmasya sarvāṇi bhūtāni madhu yaś cāyam asmin dharme tejomayo 'mṛtamayaḥ puruṣo yaś cāyam adhyā",
+   "last": "sarva eta ātmānaḥ samarpitāḥ idaṃ vai tan madhu dadhyaṅṅ ātharvaṇo 'śvibhyām uvāca tad etad ṛṣiḥ paśyann avocat tad vāṃ narā sanaye daṃsa ugram āviṣ kṛṇomi tanyatur na vṛṣṭim dadhyaṅ ha yan madhv ā"
+  },
+  {
+   "page": "f07r",
+   "first": "tharvaṇo vām aśvasya śīrṣṇā pra yad īm uvāceti idaṃ vai tan madhu dadhyaṅṅ ātharvaṇo 'śvibhyām uvāca tad etad ṛṣiḥ paśyann avocat ātharvaṇāyāśvinā dadhīce 'śvyaṃ śiraḥ praty airayatam",
+   "last": "vaijavāpāyanaḥ kauśikāyaneḥ kauśikāyaniḥ ghṛtakauśikād ghṛtakauśikaḥ pārāśaryāyaṇāt pārāśaryāyaṇaḥ pārāśaryāt pārā",
+   "note": "Names of the line of teachers in 2.6.2 that the scribe passed over ('bhāradvājād bhāradvājo bhāradvājāc ca gautamāc ca gautamo bhāradvājād bhāradvājaḥ pārāśaryāt pārāśaryo') are added in the lower margin of fol. 7r"
+  },
+  {
+   "page": "f07v",
+   "first": "śaryo jātūkarṇyāj jātūkarṇya āsurāyaṇāc ca yāskāc cāsurāyaṇas traivaṇes traivaṇir aupajandhaner aupajandhanir āsurer āsurir",
+   "last": "sanāroḥ sanāruḥ sanātanāt sanātanaḥ sanagāt sanagaḥ parameṣṭhinaḥ parameṣṭhī brahmaṇo brahma svayaṃbhu brahmaṇe namaḥ",
+   "note": "After the last words the scribe writes the colophon 'iti ṣaṣṭhaṃ brāhmaṇam || iti bṛhadāraṇyake caturtho 'dhyāyaḥ || 4 || bhāṣyānumate dvitīyo 'dhyāyaḥ || 2 || śrīviśveśāya namaḥ': the fourth adhyaya of the Aranyaka, the second by the commentary's count"
+  }
+ ],
+ "3": [
+  {
+   "page": "f01v",
+   "first": "janako ha vaideho bahudakṣiṇena yajñeneje tatra ha kurupañcālānāṃ brāhmaṇā abhisametā babhūvus tasya ha janakasya vaidehasya vijijñāsā babhūva",
+   "last": "tad yeyaṃ vāk so 'yam agniḥ sa hotā sa muktiḥ sātimuktiḥ yājñavalkyeti hovāca yad idaṃ",
+   "note": "Above the text the scribe writes an invocation (śrīgaṇeśāya namaḥ, the verse pūrṇam adaḥ, oṃ śāntiḥ, hariḥ oṃ), which is not part of the edition text shown"
+  },
+  {
+   "page": "f02r",
+   "first": "sarvam ahorātrābhyām āptaṃ sarvam ahorātrābhyām abhipannaṃ kena yajamāno 'horātrayor āptim atimucyata ity adhvaryuṇartvijā cakṣu",
+   "last": "yā hutā atinedante pitṛlokam eva tābhir jayaty atīva hi pitṛloko yā hutā adhiśerate manuṣyalokam eva tābhir jayaty adha iva hi"
+  },
+  {
+   "page": "f02v",
+   "first": "manuṣyalokaḥ yājñavalkyeti hovāca katibhir ayam adya brahmā yajñaṃ dakṣiṇato devatābhir gopāyatīty ekayeti kata",
+   "last": "hastau vai grahaḥ sa karmaṇātigrāheṇa gṛhīto hastābhyāṃ hi karma karoti tvag vai grahaḥ sa sparśenātigrāheṇa gṛ"
+  },
+  {
+   "page": "f03r",
+   "first": "hītas tvacā hi sparśān vedayata ity ete 'ṣṭau grahā aṣṭāv atigrahāḥ yājñavalkyeti hovāca yad idaṃ sarvaṃ mṛtyor annaṃ kā",
+   "last": "yal lokānām antān apṛcchāmāthainam abrūma kva pārikṣitā abhavann iti kva pārikṣitā abhavan sa tvā pṛcchāmi yājñava",
+   "note": "Words of 3.2.11 that the scribe passed over ('ud asmāt prāṇāḥ krāmanty āho3 neti neti hovāca yājñavalkyo 'traiva samavanīyante') are added in red in the upper margin of fol. 3r"
+  },
+  {
+   "page": "f03v",
+   "first": "lkya kva pārikṣitā abhavann iti sa hovācovāca vai so 'gacchan vai te tad yatrāśvamedhayājino gacchantīti kva nv aśvamedhayājino gacchantīti dvā",
+   "last": "ato 'nyad ārtaṃ tato hoṣastaś cākrāyaṇa upararāma atha hainaṃ kaholaḥ kauṣītakeyaḥ papraccha"
+  },
+  {
+   "page": "f04r",
+   "first": "yājñavalkyeti hovāca yad eva sākṣād aparokṣād brahma ya ātmā sarvāntaras taṃ me vyācakṣvety eṣa ta ātmā sarvāntaraḥ katamo yājñavalkya sarvāntaro yo 'śanāyāpipāse śokaṃ mohaṃ jarāṃ mṛtyum atyeti",
+   "last": "kasmin nu khalv indralokā otāś ca protāś ceti prajāpatilokeṣu gārgīti kasmin nu khalu prajāpatilokā"
+  },
+  {
+   "page": "f04v",
+   "first": "otāś ca protāś ceti brahmalokeṣu gārgīti kasmin nu khalu brahmalokā otāś ca protāś ceti sa hovāca gārgi mātiprākṣīr mā te mūrdhā vyapapta",
+   "last": "vāyunā hi gautama sūtreṇa saṃdṛbdhāni bhavantīty evam evaitad yājñavalkyāntaryāmiṇaṃ brūhīti yaḥ pṛ"
+  },
+  {
+   "page": "f05r",
+   "first": "thivyāṃ tiṣṭhan pṛthivyā antaro yaṃ pṛthivī na veda yasya pṛthivī śarīraṃ yaḥ pṛthivīm antaro yamayaty eṣa ta ātmāntaryāmy amṛtaḥ yo 'psu ti",
+   "last": "yas tejo 'ntaro yamayaty eṣa ta ātmāntaryāmy amṛta ity adhidaivatam athādhibhūtam yaḥ sarveṣu bhūteṣu tiṣṭhan sarvebhyo bhūtebhyo 'ntaro"
+  },
+  {
+   "page": "f05v",
+   "first": "yaṃ sarvāṇi bhūtāni na vidur yasya sarvāṇi bhūtāni śarīraṃ yaḥ sarvāṇi bhūtāny antaro yamayaty eṣa ta ātmāntaryāmy amṛta ity adhibhūtam athādhyātmam",
+   "last": "sā hovācāhaṃ vai tvā yājñavalkya yathā kāśyo vā vaideho vograputra ujjyaṃ dhanur adhijyaṃ kṛtvā"
+  },
+  {
+   "page": "f06r",
+   "first": "dvau bāṇavantau sapatnātivyādhinau haste kṛtvopottiṣṭhed evam evāhaṃ tvā dvābhyāṃ praśnābhyām upodasthāṃ tau me brūhīti pṛccha gārgīti",
+   "last": "etasya vā akṣarasya praśāsane gārgi dyāvāpṛthivyau vidhṛte tiṣṭhata etasya vā akṣarasya praśāsane gārgi nimeṣā muhūrtā ahorā"
+  },
+  {
+   "page": "f06v",
+   "first": "trāṇy ardhamāsā māsā ṛtavaḥ saṃvatsarā iti vidhṛtās tiṣṭhanty etasya vā akṣarasya praśāsane gārgi prācyo 'nyā nadyaḥ syandante śvetebhyaḥ parvate",
+   "last": "katy eva devā yājñavalkyeti dvāv ity om iti hovāca katy eva devā yājñavalkyety adhyardha ity om iti hovāca katy eva devā yājñavalkyety eka ity om iti ho"
+  },
+  {
+   "page": "f07r",
+   "first": "vāca katame te trayaś ca trī ca śatā trayaś ca trī ca sahasreti sa hovāca mahimāna evaiṣām ete trayastriṃśat tv eva devā iti katame",
+   "last": "pṛthivy eva yasyāyatanam agnir loko mano jyotir yo vai taṃ puruṣaṃ vidyāt sarvasyātmanaḥ parāyaṇaṃ sa vai veditā syād yājñavalkya veda vā ahaṃ taṃ puruṣaṃ sarvasyātmanaḥ parāyaṇaṃ yam āttha"
+  },
+  {
+   "page": "f07v",
+   "first": "ya evāyaṃ śārīraḥ puruṣaḥ sa eṣa vadaiva śākalya tasya kā devatety amṛtam iti hovāca kāma eva yasyāyatanaṃ hṛdayaṃ loko",
+   "last": "ya evāyaṃ chāyāmayaḥ puruṣaḥ sa eṣa vadaiva śākalya tasya kā devateti mṛtyur iti hovāca rūpāṇy eva yasyāyatanaṃ cakṣur loko mano jyotir yo vai taṃ puruṣaṃ vidyāt sarvasyātmanaḥ parāyaṇaṃ sa vai veditā syād yājñavalkya veda vā ahaṃ taṃ puruṣaṃ sarva"
+  },
+  {
+   "page": "f08r",
+   "first": "syātmanaḥ parāyaṇaṃ yam āttha ya evāyam ādarśe puruṣaḥ sa eṣa vadaiva śākalya tasya kā devatety asur iti hovāca āpa eva yasyāyatana",
+   "last": "kiṃdevato 'syāṃ dakṣiṇāyāṃ diśy asīti yamadevata iti sa yamaḥ kasmin pratiṣṭhita iti yajña iti kasmin nu yajñaḥ pratiṣṭhita iti dakṣiṇāyām iti kasmi"
+  },
+  {
+   "page": "f08v",
+   "first": "n nu dakṣiṇā pratiṣṭhiteti śraddhāyām iti yadā hy eva śraddhatte 'tha dakṣiṇāṃ dadāti śraddhāyāṃ hy eva dakṣiṇā pratiṣṭhiteti kasmin nu śraddhā pratiṣṭhiteti hṛdaya iti hovāca",
+   "last": "kasmin nu tvaṃ cātmā ca pratiṣṭhitau stha iti prāṇa iti kasmin nu prāṇaḥ pratiṣṭhita ity apāna iti kasmin nv apānaḥ pratiṣṭhita iti vyāna iti kasmi"
+  },
+  {
+   "page": "f09r",
+   "first": "n nu vyānaḥ pratiṣṭhita ity udāna iti kasmin nūdānaḥ pratiṣṭhita iti samāna iti sa eṣa neti nety ātmāgṛhyo na hi gṛhyate 'śīryo na hi śīryate",
+   "last": "kasmān mūlāt prarohati jāta eva na jāyate ko nv enaṃ janayet punaḥ vijñānam ānandaṃ brahma rātir dātuḥ parāya"
+  },
+  {
+   "page": "f09v",
+   "first": "ṇaṃ tiṣṭhamānasya tadvida iti",
+   "last": "ṇaṃ tiṣṭhamānasya tadvida iti",
+   "note": "Fol. 9v carries only the last words of 3.9.28, then the colophon 'iti navamaṃ brāhmaṇam || iti śrībṛhadāraṇyake bhāṣyānukrame tṛtīyo 'dhyāyaḥ || prathamād ārabhya pañcamo 'dhyāyaḥ' (the third adhyaya by the commentary's count, the fifth of the Aranyaka), the verse pūrṇam adaḥ, and three verses added in another hand (beginning 'ko devo yo manaḥsākṣī') that are not part of the Upanishad and are not shown"
+  }
+ ],
+ "4": [
+  {
+   "page": "f01v",
+   "first": "janako ha vaideha āsāṃ cakre 'tha ha yājñavalkya āvavrāja taṃ hovāca yājñavalkya kim artham acārīḥ paśūn icchann aṇvantān ity ubhayam eva samrāḍ iti hovāca",
+   "last": "vāg vai samrāṭ paramaṃ brahma nainaṃ vāg jahāti sarvāṇy enaṃ bhūtāny abhikṣaranti devo bhūtvā devān apy eti ya evaṃ vidvān etad upāste hastyṛṣabhaṃ sahasraṃ dadāmīti hovāca janako vaidehaḥ sa hovāca yājñavalkyaḥ pitā me 'manyata",
+   "note": "Above the text the scribe writes an invocation (śrīgaṇeśāya namaḥ, the verse pūrṇam adaḥ, oṃ śāntiḥ, hariḥ oṃ), which is not part of the edition text shown"
+  },
+  {
+   "page": "f02r",
+   "first": "nānanuśiṣya hareteti yad eva te kaścid abravīt tac chṛṇavāmety abravīn ma udaṅkaḥ śaulbāyanaḥ prāṇo vai brahmeti yathā mātṛmān pitṛ",
+   "last": "cakṣur vai samrāṭ paramaṃ brahma nainaṃ cakṣur jahāti sarvāṇy enaṃ bhūtāny abhikṣaranti devo bhūtvā devān apy eti ya evaṃ vidvān etad upāste hastyṛṣabhaṃ sahasraṃ dadāmīti hovāca janako vaidehaḥ sa hovāca"
+  },
+  {
+   "page": "f02v",
+   "first": "yājñavalkyaḥ pitā me 'manyata nānanuśiṣya hareteti yad eva te kaścid abravīt tac chṛṇavāmety abravīn me gardabhīvipīto bhāradvājaḥ śrotraṃ vai bra",
+   "last": "manasā vai samrāṭ striyam abhihāryate tasyāṃ pratirūpaḥ putro jāyate sa ānando mano vai samrāṭ paramaṃ brahma nainaṃ mano jahāti sarvāṇy enaṃ bhūtāny abhikṣaranti devo bhūtvā devān apye"
+  },
+  {
+   "page": "f03r",
+   "first": "ti ya evaṃ vidvān etad upāste hastyṛṣabhaṃ sahasraṃ dadāmīti hovāca janako vaidehaḥ sa hovāca yājñavalkyaḥ pitā me 'manyata nānanuśiṣya hareteti yad eva te kaścid abravīt tac chṛṇavāmety abravīn me vidagdhaḥ śākalyo hṛdayaṃ vai brahmeti",
+   "last": "uktopaniṣatka ito vimucyamānaḥ kva gamiṣyasīti nāhaṃ tad bhagavan veda yatra gamiṣyāmīty atha vai te 'haṃ tad vakṣyāmi"
+  },
+  {
+   "page": "f03v",
+   "first": "yatra gamiṣyasīti bravītu bhagavān iti indho ha vai nāmaiṣa yo 'yaṃ dakṣiṇe 'kṣan puruṣas taṃ vā etam indhaṃ santam indra ity ācakṣate parokṣe",
+   "last": "tasmai ha yājñavalkyo varaṃ dadau sa ha kāmapraśnam eva vavre taṃ hāsmai dadau taṃ ha samrāḍ eva pūrvaḥ papraccha yājñavalkya kiṃjyotir ayaṃ puruṣa"
+  },
+  {
+   "page": "f04r",
+   "first": "ity ādityajyotiḥ samrāḍ iti hovācādityenaivāyaṃ jyotiṣāste palyayate karma kurute vipalyetīty evam evaitad yājñavalkya",
+   "last": "katama ātmeti yo 'yaṃ vijñānamayaḥ prāṇeṣu hṛdy antarjyotiḥ puruṣaḥ sa samānaḥ sann ubhau lokāv anusaṃcarati dhyāyatīva lelāyatīva sa hi svapno bhūtvemaṃ lokam atikrāmati mṛtyo rūpāṇi"
+  },
+  {
+   "page": "f04v",
+   "first": "sa vā ayaṃ puruṣo jāyamānaḥ śarīram abhisaṃpadyamānaḥ pāpmabhiḥ saṃsṛjyate sa utkrāman mriyamāṇaḥ pāpmano vijahāti tasya vā etasya puruṣasya dve eva sthāne bhavata",
+   "last": "uteva strībhiḥ saha modamāno jakṣad utevāpi bhayāni paśyan ārāmam asya paśyanti na taṃ paśyati kaścaneti taṃ nāyataṃ bodhayed ity āhur durbhiṣajyaṃ"
+  },
+  {
+   "page": "f05r",
+   "first": "hāsmai bhavati yam eṣa na pratipadyate 'tho khalv āhur jāgaritadeśa evāsyaiṣa iti yāni hy eva jāgrat paśyati tāni supta ity atrāyaṃ puruṣaḥ svayaṃjyoti",
+   "last": "atha yatrainaṃ ghnantīva jinantīva hastīva vicchāyayati gartam iva patati yad eva jāgrad bhayaṃ paśyati tad atrāvidyayā manyate 'tha yatra deva iva rājevāha"
+  },
+  {
+   "page": "f05v",
+   "first": "m evedaṃ sarvo 'smīti manyate so 'sya paramo lokaḥ tad vā asyaitad aticchando 'pahatapāpmābhayaṃ rūpaṃ tad yathā priyayā striyā saṃpariṣvakto na bāhyaṃ kiṃcana veda nāntaram",
+   "last": "yad vai tan na manute manvāno vai tan na manute na hi mantur mater viparilopo vidyate 'vināśitvān na tu tad dvitīya"
+  },
+  {
+   "page": "f06r",
+   "first": "m asti tato 'nyad vibhaktaṃ yan manvīta yad vai tan na spṛśati spṛśan vai tan na spṛśati na hi spraṣṭuḥ spṛṣṭer viparilopo vidyate 'vināśitvān na",
+   "last": "eṣa brahmalokaḥ samrāḍ iti hovāca yājñavalkyaḥ so 'haṃ bhagavate sahasraṃ dadāmy ata ūrdhvaṃ vimokṣāyaiva brūhīty atra ha yājñavalkyo"
+  },
+  {
+   "page": "f06v",
+   "first": "bibhayāṃ cakāra medhāvī rājā sarvebhyo māntebhya udarautsīd iti sa vā eṣa etasmin svapnānte ratvā caritvā dṛṣṭvaiva puṇyaṃ ca pāpaṃ ca punaḥ pratinyāyaṃ pratiyony ādravati buddhāntāyaiva",
+   "last": "ekībhavati na vijānātīty āhus tasya haitasya hṛdayasyāgraṃ pradyotate tena pradyotenaiṣa ātmā niṣkrāmati cakṣuṣo vā mūrdhno vānyebhyo vā śarīrade"
+  },
+  {
+   "page": "f07r",
+   "first": "śebhyas tam utkrāmantaṃ prāṇo 'nūtkrāmati prāṇam anūtkrāmantaṃ sarve prāṇā anūtkrāmanti savijñāno bhavati savijñānam evānvavakrāmati taṃ vidyākarmaṇī samanvārabhete pūrvaprajñā ca",
+   "last": "athākāmayamāno yo 'kāmo niṣkāma āptakāma ātmakāmo na tasya prāṇā utkrāmanti brahmaiva san brahmāpyeti"
+  },
+  {
+   "page": "f07v",
+   "first": "tad eṣa śloko bhavati yadā sarve pramucyante kāmā ye 'sya hṛdi śritāḥ atha martyo 'mṛto bhavaty atra brahma samaśnuta iti tad yathāhinirlvayanī valmīke mṛtā pratyastā śayīta",
+   "last": "tam eva manya ātmānaṃ vidvān brahmāmṛto 'mṛtam prāṇasya prāṇam uta cakṣuṣaś cakṣur uta śrotrasya śrotraṃ manaso ye mano"
+  },
+  {
+   "page": "f08r",
+   "first": "viduḥ te nicikyur brahma purāṇam agryam manasaivānudraṣṭavyaṃ neha nānāsti kiṃcana mṛtyoḥ sa mṛtyum āpnoti ya iha nāneva paśyati",
+   "last": "tad etad ṛcābhyuktam eṣa nityo mahimā brāhmaṇasya na vardhate karmaṇā no kanīyān tasyaiva syāt padavit taṃ viditvā na lipyate karmaṇā pāpa",
+   "note": "Fol. 8r lines 6-10 carry the second half of 4.4.22, from 'etad dha sma vai tat pūrve vidvāṃsaḥ prajāṃ na kāmayante' to 'nainaṃ kṛtākṛte tapataḥ' (read on the image). The GRETIL e-text breaks off before these words; they are shown from the Nirnaya Sagar edition of 1925, p. 107"
+  },
+  {
+   "page": "f08v",
+   "first": "keneti tasmād evaṃvic chānto dānta uparatas titikṣuḥ samāhito bhūtvātmany evātmānaṃ paśyati sarvam ātmānaṃ paśyati nainaṃ pāpmā tarati sarvaṃ pāpmānaṃ tarati",
+   "last": "priyā vai khalu no bhavatī satī priyam avṛdhad dhanta tarhi bhavaty etad vyākhyāsyāmi te vyācakṣāṇasya tu me nididhyāsasveti sa hovāca na vā are patyuḥ kāmāya"
+  },
+  {
+   "page": "f09r",
+   "first": "patiḥ priyo bhavaty ātmanas tu kāmāya patiḥ priyo bhavati na vā are jāyāyai kāmāya jāyā priyā bhavaty ātmanas tu kāmāya jāyā priyā bhavati",
+   "last": "vedās taṃ parādur yo 'nyatrātmano vedān veda bhūtāni taṃ parādur yo 'nyatrātmano bhūtāni veda sarvaṃ taṃ parādād yo 'nyatrātmanaḥ sarvaṃ"
+  },
+  {
+   "page": "f09v",
+   "first": "vededaṃ brahmedaṃ kṣatram ime lokā ime devā ime vedā imāni bhūtānīdaṃ sarvaṃ yad ayam ātmā sa yathā dundubher hanyamānasya na bāhyā",
+   "last": "sarveṣām adhvanāṃ pādāv ekāyanam evaṃ sarveṣāṃ vedānāṃ vāg ekāyanam sa yathā saindhavaghano 'nantaro 'bāhyaḥ kṛtsno"
+  },
+  {
+   "page": "f10r",
+   "first": "rasaghana evaivaṃ vā are 'yam ātmānantaro 'bāhyaḥ kṛtsnaḥ prajñānaghana evaitebhyo bhūtebhyaḥ samutthāya tāny evānuvinaśyati na pretya saṃjñā",
+   "last": "kauśikāc ca gautamāc ca gautamaḥ āgniveśyād āgniveśyo gārgyād gārgyo gārgyād gārgyo gautamād gautamaḥ saitavāt saitavaḥ pārāśaryāyaṇāt pārāśaryāyaṇo gārgyā"
+  },
+  {
+   "page": "f10v",
+   "first": "yaṇād gārgyāyaṇa uddālakāyanād uddālakāyano jābālāyanāj jābālāyano mādhyandināyanān mādhyandināyanaḥ saukarāyaṇāt saukarāyaṇaḥ kāṣāyaṇāt",
+   "last": "sanāroḥ sanāruḥ sanātanāt sanātanaḥ sanagāt sanagaḥ parameṣṭhinaḥ parameṣṭhī brahmaṇo brahma svayaṃbhu brahmaṇe namaḥ",
+   "note": "After the last words the scribe writes the colophon 'ṣaṣṭhaṃ brāhmaṇam || bhāṣyānusāreṇa caturtho 'dhyāyaḥ samāptaḥ', the verse pūrṇam adaḥ, 'iti śrībṛhadāraṇyake ṣaṣṭho 'dhyāyaḥ samāptaḥ' (the fourth adhyaya by the commentary's count, the sixth of the Aranyaka) and a verse of homage to the gods and holy places of Kashi (Varanasi)"
+  }
+ ],
+ "5": [
+  {
+   "page": "f01r",
+   "first": "pūrṇam adaḥ pūrṇam idaṃ pūrṇāt pūrṇam udacyate pūrṇasya pūrṇam ādāya pūrṇam evāvaśiṣyate oṃ khaṃ brahma khaṃ purāṇaṃ vāyuraṃ kham iti ha smāha kauravyāyaṇīputro",
+   "last": "sa yo haitaṃ mahad yakṣaṃ prathamajaṃ veda satyaṃ brahmeti satyaṃ hy eva brahma āpa eve",
+   "note": "Before the text the scribe writes 'śrīgaṇeśāya namaḥ || hariḥ oṃ'. Words of 5.4.1 that the scribe passed over ('jayatīmāṃl lokāñ jita in nv asāv asad ya evam etan mahad yakṣaṃ prathamajaṃ veda satyaṃ brahmeti') are added in the lower margin of fol. 1r"
+  },
+  {
+   "page": "f01v",
+   "first": "dam agra āsus tā āpaḥ satyam asṛjanta satyaṃ brahma brahma prajāpatiṃ prajāpatir devāṃs te devāḥ satyam evopāsate tad etat tryakṣaraṃ satyam iti",
+   "last": "vidyud brahmety āhur vidānād vidyud vidyaty enaṃ pāpmano ya evaṃ veda vidyud brahmeti vidyud dhy eva brahma vācaṃ dhenum upāsīta tasyāś catvāraḥ stanāḥ svāhākāro vaṣaṭkāro hantakāraḥ sva"
+  },
+  {
+   "page": "f02r",
+   "first": "dhākāras tasyai dvau stanau devā upajīvanti svāhākāraṃ ca vaṣaṭkāraṃ ca hantakāraṃ manuṣyāḥ svadhākāraṃ pitaras tasyāḥ prāṇa ṛṣabho mano vatsaḥ",
+   "last": "sa ha smāha pāṇinā mā prātṛda kas tv enayor ekadhābhūyaṃ bhūtvā paramatāṃ gacchatīti tasmā u haitad uvā"
+  },
+  {
+   "page": "f02v",
+   "first": "ca vīty annaṃ vai vy anne hīmāni sarvāṇi bhūtāni viṣṭāni ram iti prāṇo vai raṃ prāṇe hīmāni sarvāṇi bhūtāni ramante",
+   "last": "prāṇo 'pāno vyāna ity aṣṭāv akṣarāṇy aṣṭākṣaraṃ ha vā ekaṃ gāyatryai padam etad u haivāsyā etat sa yāvad idaṃ prāṇi tāvad dha jayati yo 'syā"
+  },
+  {
+   "page": "f03r",
+   "first": "etad evaṃ padaṃ vedāthāsyā etad eva turīyaṃ darśataṃ padaṃ parorajā ya eṣa tapati yad vai caturthaṃ tat turīyaṃ darśataṃ padam iti dadṛśa iva hy eṣa paro",
+   "last": "athāsyā etad eva turīyaṃ darśataṃ padaṃ parorajā ya eṣa tapati naiva kenacanāpyaṃ kuta u etāvat pratigṛhṇīyāt tasyā upasthānaṃ gāya"
+  },
+  {
+   "page": "f03v",
+   "first": "try asy ekapadī dvipadī tripadī catuṣpady apad asi na hi padyase namas te turīyāya darśatāya padāya parorajase 'sāv ado mā prāpad iti",
+   "last": "agne naya supathā rāye asmān viśvāni deva vayunāni vidvān yuyodhy asmaj juhurāṇam eno bhūyiṣṭhāṃ te nama uktiṃ vidhema",
+   "note": "After the last words the scribe writes the colophon 'iti pañcadaśaṃ brāhmaṇam || iti bṛhadāraṇyake saptamo 'dhyāyaḥ || bhāṣyānukrame pañcamo 'dhyāyaḥ || 5 || śrīviśveśvarārpaṇam astu': the seventh adhyaya of the Aranyaka, the fifth by the commentary's count"
+  }
+ ],
+ "6": [
+  {
+   "page": "f01r",
+   "first": "yo ha vai jyeṣṭhaṃ ca śreṣṭhaṃ ca veda jyeṣṭhaś ca śreṣṭhaś ca svānāṃ bhavati prāṇo vai jyeṣṭhaś ca śreṣṭhaś ca jyeṣṭhaś ca śreṣṭhaś ca svānāṃ bhavaty api ca yeṣāṃ bubhūṣati ya evaṃ veda",
+   "last": "cakṣur hoccakrāma tat saṃvatsaraṃ proṣyāgatyovāca katham aśakata mad ṛte jīvitum iti te hocur yathāndhā apaśyantaś cakṣuṣā prāṇantaḥ prāṇena vadanto vācā śṛṇvantaḥ śrotreṇa vidvāṃso manasā pra",
+   "note": "Before the text the scribe writes 'śrīgaṇeśāya namaḥ | hariḥ oṃ', which is not part of the edition text shown"
+  },
+  {
+   "page": "f01v",
+   "first": "jāyamānā retasaivam ajīviṣmeti praviveśa ha śrotram mano hoccakrāma tat saṃvatsaraṃ proṣyāgatyovāca katham aśakata mad ṛte jīvitum iti te hocur yathā mugdhā avidvāṃso manasā",
+   "last": "tam eva tad anam anagnaṃ kurvanto manyante śvetaketur ha vā āruṇeyaḥ pañcālānāṃ pariṣadam ājagāma",
+   "gap_note": "At the turn from fol. 1r to 1v the scribe's eye passed from 'prajāyamānā' in 6.1.9 to the same word in 6.1.10, so 6.1.10 (the departure of the ear) is not in the manuscript and is not shown here; 6.1.9 is finished on fol. 1v with the closing words of 6.1.10, 'praviveśa ha śrotram' where the edition has 'praviveśa ha cakṣuḥ'",
+   "gap_before": 211,
+   "omits": [
+    [
+     1,
+     10
+    ]
+   ],
+   "completes": [
+    1,
+    9
+   ]
+  },
+  {
+   "page": "f02r",
+   "first": "sa ājagāma jaivaliṃ pravāhaṇaṃ paricārayamāṇaṃ tam udīkṣyābhyuvāda kumārā3 iti sa bho3 iti pratiśuśrāvānuśiṣṭo 'nv asi pitrety om iti hovāca",
+   "last": "sa hovāca pratijñāto ma eṣa varo yāṃ tu kumārasyānte vācam abhāṣathās tāṃ me brūhīti sa hovāca daiveṣu vai"
+  },
+  {
+   "page": "f02v",
+   "first": "gautama tad vareṣu mānuṣāṇāṃ brūhīti sa hovāca vijñāyate hāsti hiraṇyasyāpāttaṃ go'śvānāṃ dāsīnāṃ pravārāṇāṃ paridhānasya",
+   "last": "śrotraṃ visphuliṅgās tasminn etasminn agnau devā annaṃ juhvati tasyā āhutyai retaḥ saṃbhavati yoṣā vā agnir gautama"
+  },
+  {
+   "page": "f03r",
+   "first": "tasyā upastha eva samil lomāni dhūmo yonir arcir yad antaḥ karoti te 'ṅgārā abhinandā visphuliṅgās tasminn etasminn agnau devā reto juhvati",
+   "last": "atha ya etau panthānau na vidus te kīṭāḥ pataṅgā yad idaṃ dandaśūkam sa yaḥ kāmayeta mahat prāpnuyām ity udagayana āpūryamāṇapakṣasya puṇyāhe dvādaśāham u"
+  },
+  {
+   "page": "f03v",
+   "first": "pasadvratī bhūtvaudumbare kaṃse camase vā sarvauṣadhaṃ phalānīti saṃbhṛtya parisamuhya parilipyāgnim upasamādhāya paristīryāvṛtājyaṃ saṃskṛtya",
+   "last": "brahmaṇe svāhety agnau hutvā manthe saṃsravam avanayati kṣatrāya svāhety agnau hutvā manthe saṃsravam avanayati bhūtāya svāhety agnau hutvā manthe saṃsravam avanayati bhaviṣya"
+  },
+  {
+   "page": "f04r",
+   "first": "te svāhety agnau hutvā manthe saṃsravam avanayati viśvāya svāhety agnau hutvā manthe saṃsravam avanayati sarvāya svāhety agnau hutvā manthe saṃsravam avanayati prajāpataye svāhety agnau hutvā manthe saṃsravam avanayati athainam abhimṛśati bhramad asi jvalad asi",
+   "last": "yathetam etya jaghanenāgnim āsīno vaṃśaṃ japati taṃ haitam uddālaka āruṇir vājasaneyāya yājñavalkyāyāntevāsina uktvovācāpi ya enaṃ śuṣke sthāṇau"
+  },
+  {
+   "page": "f04v",
+   "first": "niṣiñcej jāyerañ chākhāḥ praroheyuḥ palāśānīti etam u haiva vājasaneyo yājñavalkyo madhukāya paiṅgyāyāntevāsina uktvovācāpi",
+   "last": "eṣāṃ vai bhūtānāṃ pṛthivī rasaḥ pṛthivyā āpo 'pām oṣadhaya oṣadhīnāṃ puṣpāṇi puṣpāṇāṃ phalāni phalānāṃ puruṣaḥ puruṣasya retaḥ sa ha prajāpatir īkṣāṃ cakre ha"
+  },
+  {
+   "page": "f05r",
+   "first": "ntāsmai pratiṣṭhāṃ kalpayānīti sa striyaṃ sasṛje tāṃ sṛṣṭvādha upāsta tasmāt striyam adha upāsīta sa etaṃ prāñcaṃ grāvāṇam ātmana eva samudapārayat",
+   "last": "sā ced asmai dadyād indriyeṇa te yaśasā yaśa ādadhāmīti yaśasvināv eva bhavataḥ sa yām icchet kāmayeta meti tasyām arthaṃ niṣṭhāya mukhena mukhaṃ saṃ"
+  },
+  {
+   "page": "f05v",
+   "first": "dhāyopastham asyā abhimṛśya japed aṅgād aṅgāt saṃbhavasi hṛdayād adhijāyase sa tvam aṅgakaṣāyo 'si digdhaviddhām iva mādayemām amūṃ mayīti",
+   "last": "tām īśvarau janayitavai atha ya icchet putro me kapilaḥ piṅgalo jāyeta dvau vedāv anubruvīta sarvam āyur iyād iti"
+  },
+  {
+   "page": "f06r",
+   "first": "dadhyodanaṃ pācayitvā sarpiṣmantam aśnīyātām īśvarau janayitavai atha ya icchet putro me śyāmo lohitākṣo jāyeta trīn vedān anubruvīta sarvam āyur iyād ity udaudanaṃ pācayitvā",
+   "last": "tasyām arthaṃ niṣṭhāya mukhena mukhaṃ saṃdhāya trir enām anulomām anumārṣṭi viṣṇur yoniṃ kalpayatu tvaṣṭā rūpāṇi piṃśatu ā",
+   "note": "In line 1 of fol. 6r the scribe repeated words of 6.4.15 ('kapilaḥ piṅgalo jāyeta dvau vedāv anubruvīta sarvam āyur iyād iti') and covered them with yellow pigment"
+  },
+  {
+   "page": "f06v",
+   "first": "siñcatu prajāpatir dhātā garbhaṃ dadhātu te garbhaṃ dhehi sinīvāli garbhaṃ dhehi pṛthuṣṭuke garbhaṃ te aśvinau devāv ādhattāṃ puṣkarasrajau",
+   "last": "yas te stanaḥ śaśayo yo mayobhūr yo ratnadhā vasuvid yaḥ sudatraḥ yena viśvā puṣyasi vāryāṇi sarasvati tam iha dhātave kar iti a"
+  },
+  {
+   "page": "f07r",
+   "first": "thāsya mātaram abhimantrayata ilāsi maitrāvaruṇī vīre vīram ajījanat sā tvaṃ vīravatī bhava yāsmān vīravato 'karad iti",
+   "last": "ālambīputrād ālambīputro jāyantīputrāj jāyantīputro māṇḍūkāyanīputrān māṇḍūkāyanīputro māṇḍū"
+  },
+  {
+   "page": "f07v",
+   "first": "kīputrān māṇḍūkīputraḥ śāṇḍilīputrāc chāṇḍilīputro rāthītarīputrād rāthītarīputro bhālukīputrād bhālukīputraḥ krauñcikīputrābhyāṃ krauñcikīputrau",
+   "last": "yajñavacaso rājastambāyanād yajñavacā rājastambāyanas turāt kāvaṣeyāt turaḥ kāvaṣeyaḥ prajāpateḥ prajāpatir bra"
+  },
+  {
+   "page": "f08r",
+   "first": "hmaṇo brahma svayaṃbhu brahmaṇe namaḥ",
+   "last": "hmaṇo brahma svayaṃbhu brahmaṇe namaḥ",
+   "note": "Fol. 8r carries only the last words of 6.5.4, then the verse pūrṇam adaḥ, the colophon 'iti bṛhadāraṇye aṣṭamo 'dhyāyaḥ || 8 || bhāṣyānukrame ṣaṣṭho 'dhyāyaḥ || 6' (the eighth adhyaya of the Aranyaka, the sixth by the commentary's count), the scribe's note that Govinda wrote it at Varanasi in saṃvat 1846 on the eighth day of the bright half of Śrāvaṇa (1789 CE), a verse of homage to the gods and holy places of Kashi, and a table of the sections of the Upanishad"
+  }
+ ]
+}

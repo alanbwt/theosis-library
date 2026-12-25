@@ -98,6 +98,28 @@ REMOVE = {
     ("verified-ashoka-edicts-dhauli", "I"):
         "Rock Edict I at Dhauli: only scattered words survive on the rock and the only English is of the "
         "Jaugada version, so the passage is not shown.",
+    # The English of these passages says far more than survives on the photographed object (over three
+    # times the collection's usual English-to-original length; found by audit_three_parts.py, 2026-12-24).
+    ("verified-ashoka-edicts-jaugada", "V"):
+        "Rock Edict V at Jaugada: only a few words of eight lines survive on the rock, so the passage is not shown.",
+    ("verified-ashoka-edicts-delhi-mirath", "I"):
+        "Pillar Edict I on the Delhi-Mirath pillar: only two broken phrases survive, so the passage is not shown.",
+    ("verified-inanas-descent-ob", "102-107"):
+        "Lines 102-107: only the first sign or two of each line survive on the photographed tablet, so the passage is not shown.",
+    ("verified-inanas-descent-ob", "195-203"):
+        "Lines 195-203: only scattered signs of these lines survive on the photographed tablet, so the passage is not shown.",
+    ("verified-inanas-descent-ob", "204-208"):
+        "Lines 204-208: only the first signs of each line survive on the photographed tablet, so the passage is not shown.",
+    ("verified-cuthaean-legend-standard-babylonian", "175-180"):
+        "Lines 175-180: only the last sign or two of each line survive on the photographed tablet, so the passage is not shown.",
+    ("verified-enuma-elish-tablet-vii", "79-83"):
+        "Lines 79-83: only the first sign or two of each line survive on the photographed tablet, so the passage is not shown.",
+    ("verified-gilgamesh-tablet-ii", "290-296"):
+        "Lines 290-296: only the last sign or two of each line survive on the photographed tablet, so the passage is not shown.",
+    ("verified-gilgamesh-tablet-vi", "95-101"):
+        "Lines 95-101: only the first sign or two of each line survive on the photographed tablet, so the passage is not shown.",
+    ("verified-inanas-descent-ob", "254-262"):
+        "Lines 254-262: only scattered signs of five of these lines survive on the photographed tablet, so the passage is not shown.",
 }
 TRIM_ENGLISH = {
     # (slug, section): (text to cut from the English, replacement note for scan_note)

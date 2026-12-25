@@ -1,0 +1,65 @@
+Elephantine papyri: transcription files and conventions (shared by every group)
+===========================================================================
+
+Source of text and English: A. E. Cowley, Aramaic Papyri of the Fifth Century B.C. (Oxford 1923),
+archive.org item aramaicpapyrioff00ahikuoft (University of Toronto copy). Page images are cached as
+cowley1923/n<leaf>.jpg, leaf = printed page + 35. The Toronto copy carries a reader's pencil and
+blue-ink marks (underlines, brackets drawn round the italics of the translations, marginal words):
+these are not print and are ignored.
+
+Cowley's own conventions (p. vi of his preface): "Doubtful letters are overlined. Letters restored are
+enclosed between square brackets. ... In the translation, restorations are indicated as far as
+possible by italics."
+
+Photographs: the collotype plates of E. Sachau, Aramaeische Papyrus und Ostraka aus einer juedischen
+Militaer-Kolonie zu Elephantine (Leipzig 1911), plates volume, archive.org item aramaischepapyru02sach.
+Full-size scans are cached as sachau1911/aramaischepapyru02sach_<nnnn>.jp2, nnnn = Tafel number + 4.
+
+1. cowley_<group>_aramaic.txt
+   # comment
+   @ <unit id> | <Cowley's heading for the unit as printed>
+   <line number>|<line in reading order, right to left>
+   - Letters as printed, with final forms as printed.
+   - [ and ] where Cowley prints them, in reading order ([ where a restoration begins, ] where it
+     ends). Cowley often prints no bracket at the edge of a line; none is added.
+   - A doubtful (overlined) letter is followed by U+0305 (combining overline).
+   - A row of dots (lost text not restored) is one U+2026 (…), whatever its printed length.
+   - Numeral signs, in reading order: / = a thin unit stroke, \ = the thick stroke that closes a
+     group of units, ¬ = the sign for 10, Ʒ = the sign for 20. Any other sign is described in a
+     # comment where it first occurs.
+   - Anything else Cowley prints (letters above the line, blank spaces he marks) is described in a
+     # comment at that line.
+
+2. cowley_<group>_english.txt
+   # comment
+   @ <unit id>
+   Running text. {n} stands where Cowley prints the superscript number of line n. <em>...</em>
+   marks his italics (restorations). Blank line between his paragraphs. His footnote marks are
+   left out. Everything else as printed (round brackets, question marks, dots as …).
+
+3. sections_<group>.json
+   A list of sections in reading order:
+   {"unit": "<unit id>", "section": "<short id>", "lines": [first, last], "title": "<short topic>",
+    "tafel": <Sachau plate number>, "jp2": "aramaischepapyru02sach_<nnnn>.jp2",
+    "crop": [x0, y0, x1, y1],            pixels of the full-size jp2
+    "image": "<file name>.jpg",          file to be written under site/assets/scans/elephantine-papyri/
+    "checked": "what was read on the plate: label printed on the plate, margin line numbers, first
+                and last legible words of the first and last line, line count"}
+   The importer crops, scales the long side to at most 2,000 px and saves JPEG quality 82.
+
+Method for every text: tesseract (Hebrew model) on each printed line as a base, corrected by eye
+against the page image enlarged two to three times; then a second, separate pass over every line
+against the page image. English: archive.org OCR as a base, corrected against the page image, italics
+marked from the page image; then a second pass.
+
+Addendum (signs added by single groups; each is explained in that group's file header)
+- %    the sign for 100 (behistun); thousands are strokes followed by the letters לף, as printed.
+- +    the dividing mark between sayings that Cowley prints as a small cross (ahiqar-a, ahiqar-b).
+- ‖    a wide blank Cowley leaves inside a line (ahiqar-b).
+- ⟨ ⟩  words printed above the line (c15, c30-32, ahiqar-a).
+- ?    Cowley's own question mark inside a line (ahiqar-a, ahiqar-b, behistun).
+- A-H  Cowley's capital letters inside Ahiqar lines 208-221, marking the pieces of column xiv.
+- ( )  Cowley's round brackets (c15 line 36, erased words).
+- Line ids: 181-183 is one row of dots that Cowley numbers 179-183 in the translation. The rows 197* to 200*, d1
+  and d2 of Ahiqar column xiii (pieces c and d, no translation) are kept in the file and not published.
+- Section notes ("checked") quote plate captions with a plain hyphen where the print has a long dash.

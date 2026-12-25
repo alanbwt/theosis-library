@@ -4,7 +4,7 @@ Importer: `scripts/import_upanishads.py` (re-runnable; `--tif-dir DIR` may be gi
 scans that already exist are not remade unless `--force`).
 Shelf: India. Era: Axial Age. Tradition: hindu. Language code: `sa`.
 
-## Contents (31 entries, 251 sections)
+## Contents (37 entries, 341 sections)
 
 | Order | Entry | Sections | Manuscript pages |
 |---|---|---|---|
@@ -20,9 +20,10 @@ Shelf: India. Era: Axial Age. Tradition: hindu. Language code: `sa`.
 | 24-28 | Chandogya Upanishad, prapathakas 1-5 | 19+18+17+18+16 | Item 945 fol. 1v-47v |
 | 29 | Chandogya Upanishad, prapathaka 6 ("tat tvam asi") | 26 | Item 1213 fol. 1v-7v |
 | 30-31 | Chandogya Upanishad, prapathakas 7-8 | 15+11 | Item 945 fol. 56r-74v |
+| 32-37 | Brihadaranyaka Upanishad, adhyayas 1-6 (Kanva recension, 434 of 435 kandikas) | 17+13+17+19+6+18 | Items 994-999 (87 pages) |
 
-The Isa, Kena, Katha, Prasna, Mundaka, Mandukya, Aitareya, Taittiriya, Svetasvatara and Chandogya are complete, apart from the gaps
-listed below. Reading order now follows the works (Item 869 order first), so the order numbers of the older entries moved.
+The Isa, Kena, Katha, Prasna, Mundaka, Mandukya, Aitareya, Taittiriya, Svetasvatara, Chandogya and Brihadaranyaka are complete, apart
+from the gaps listed below. Reading order now follows the works (Item 869 order first), so the order numbers of the older entries moved.
 
 ## Sources
 
@@ -35,11 +36,21 @@ listed below. Reading order now follows the works (Item 869 order first), so the
   - Ms. Coll. 390 Item 1203, Svetasvataropanisad, 9 leaves, 11 x 25 cm, 9 lines per side, undated (catalogued 18th/19th c.).
   - Ms. Coll. 390 Item 868, Taittiriyopanisad, 10 leaves, 13 x 28 cm, 10-12 lines per side, red accents, undated (catalogued
     18th/19th c.). Fol. 1r and 10v are single photographs; the importer keeps the whole photograph for them.
-  Files: `site/assets/scans/upanishads/penn{869,1216,945,1213,1203,868}-fNN[rv].jpg` (223 files).
+  - Ms. Coll. 390 Items 994-999, Brhadaranyakopanisad, Kanva recension, text without commentary: one manuscript of 46 leaves
+    kept as six items, one per adhyaya (9, 7, 9, 10, 3 and 8 leaves), 13 x 31 cm, 10-11 lines per side. The scribe's note on
+    Item 999 fol. 8r dates it samvat 1846, Sravana, bright half, eighth day (1789 CE) and says Govinda wrote it at Varanasi.
+    Items 996 and 997 carry small glosses on single words between the lines and in the margins. Item 994 has an unnumbered
+    title leaf, so its photographs run one ahead of the folio numbers. On these wide leaves the importer finds the gap
+    between the two leaves of a photograph by brightness (`fold`), and saves 2,000 px wide JPEGs at quality 82.
+  Files: `site/assets/scans/upanishads/penn{869,1216,945,1213,1203,868}-fNN[rv].jpg` (223 files) and
+  `penn{994,995,996,997,998,999}-fNN[rv].jpg` (87 files, added Dec. 2026; 37 MB).
 - **Sanskrit.** GRETIL TEI files (CC BY-NC-SA 4.0), cached in `data/sources/upanishads/gretil/`: Isa (Kanva, mula of the file with
   Samkara's commentary; Sansknet input checked against Limaye and Vadekar 1958), Katha (Vienna student team after Olivelle 1998),
   Prasna, Aitareya and Chandogya (mula of the files with Samkara's commentary; Sansknet input), Mandukya (input by Jeff Samuels),
-  Taittiriya (mula paragraphs of the file with Samkarabhasya, data entry Ivan Andrijanic after the Motilal Banarsidass 1964 text).
+  Taittiriya (mula paragraphs of the file with Samkarabhasya, data entry Ivan Andrijanic after the Motilal Banarsidass 1964 text),
+  Brihadaranyaka (Kanva recension, mula of the file with the commentary ascribed to Samkara; 435 kandikas, counts per brahmana
+  checked against the edition's numbering). The e-text breaks off in the middle of 4.4.22; the missing half was typed from the
+  page image of the Nirnaya Sagar print of 1925, p. 107 (`ns1925/brihad_4_4_22.txt`, page image in `ns1925/ia/`).
 - **English.** F. Max Müller, The Upanishads, SBE 1 (1879: Isa, Aitareya, Chandogya) and SBE 15 (1884: Katha, Prasna); R. E. Hume,
   The Thirteen Principal Upanishads (1921) for the Mandukya. All public domain. Isa, Katha, Prasna and Chandogya come from the
   proofread English Wikisource transcription (`english/ws_*.json`). The Aitareya (SBE 1 pp. 237-246) and the Mandukya (Hume
@@ -55,10 +66,23 @@ listed below. Reading order now follows the works (Item 869 order first), so the
   each page read in full on the image) into `english/muller1884_taittiriya.txt`, then aligned word by word with the hOCR of that
   copy; all 96 remaining differences were checked: OCR noise in diacritics and italics, footnote markers, the vallī invocations
   (kept apart) or Müller's sentence numbers.
+  The Brihadaranyaka (SBE 15 pp. 73-227) is too long to transcribe from page images in one round. English Wikisource has no
+  proofread text of it. The sacred-texts.com transcription (J. B. Hare) is complete, but sacred-texts.com refuses automated
+  requests (as does oll.libertyfund.org); that was not worked around. The same files were read from the Internet Archive's
+  Wayback Machine copies of 2015-2016 (`english/sbe15_wayback/`, with the snapshot addresses in `fetch_log.tsv`), one request
+  at a time. All 30,565 words were then aligned with the archive.org OCR of two scanned copies of the book; the eight slips
+  found were corrected to the printed page, each checked on the page image (`english/sbe15_pages/`): three paragraph numbers
+  (2.4.8, 3.1.3, 5.11.1) and five words or marks (1.3.18, 1.5.2, 3.9.10, 4.3.34, 5.1.1). Footnotes are left out.
+  Müller did not translate everything: he printed nine paragraphs of 6.4 in Sanskrit and left one sentence of 6.2.13 in Sanskrit
+  in a footnote (his footnotes were searched for other such cases; none found). For 6.4 (28 paragraphs) and 6.2.13 the English
+  is R. E. Hume's (1921, pp. 168-174 and 162), transcribed from the page images of archive.org `thirteenprincipa00hume`
+  (`english/hume1921_brihad.json`, pages in `english/hume_pages/`) and compared word by word with the OCR of that copy: no
+  difference in wording. The Hume text that sacred-texts.com appends to this chapter was not used: its wording differs
+  from the 1921 print in more than a dozen places.
 
 ## Mapping method
 
-None of the manuscripts numbers verses or paragraphs. Every page used was read on the image.
+Items 869 to 1216 below do not number verses or paragraphs; Items 994-999 number the kandikas. Every page used was read on the image.
 - Items 869, 1213, 1216, 1203: every verse was located by its words; chapter ends by the scribe's colophons and khanda numbers.
   Line-by-line readings: `data/sources/upanishads/mapping_notes_869.txt`, `mapping_notes_1213.txt`, `mapping_notes_1216.txt`,
   `mapping_notes_1203.txt`, `mapping_notes_868.txt`. In Item 868 the scribe ends every anuvaka with its number and a summary line
@@ -69,6 +93,17 @@ None of the manuscripts numbers verses or paragraphs. Every page used was read o
   located in the GRETIL text by string matching; the page boundaries follow from them. A few pages matched less closely because
   of variant wording, a page break inside a word, or words the copyist skipped; each of these was reviewed against the edition text
   and, where text is missing, on the image.
+- Items 994-999 (87 pages): the first and last words of every page were read on enlarged strips of the image and typed in
+  transliteration into `data/sources/upanishads/brihad_readings.json`, with what else stands on the page (invocations, chapter
+  endings, words added in the margin). The importer reduces both the reading and the edition text to a letter skeleton (vowel
+  length, kind of nasal and sibilant, b/v and doubled consonants disregarded) and finds each reading by edit distance. It
+  refuses to build unless every page begins exactly where the page before it ended, the first page begins at the first letter
+  of the adhyaya, the last page ends at its last letter, and every page end is found at one place only (or the next page begins
+  right after it at a place found without a rival). The two places where the scribe left text out are declared in the reading
+  file with the number of letters missing. Results: `mapping_brihad.json`. The brahmana endings and kandika numbers the scribe
+  writes were read as a check and agree with the Kanva edition (in places his kandika numbers run one behind or ahead).
+  As a check on the e-text, the amount of edition text placed on each page was compared within each item: full pages hold about 950 to
+  1,320 letters; the one page that held far less (Item 997 fol. 8r, 748) led to the lacuna in 4.4.22.
 - A section holds the verses or paragraphs that end on one page, listed with every page they occupy.
 - The OPenn catalogue's folio ranges for Item 869 are off (Katha ends and Prasna begins on fol. 8v, the Mundaka ends on 15v and the
   Mandukya fills 16r-16v); the marginal running titles and colophons confirm the ranges used.
@@ -77,10 +112,27 @@ None of the manuscripts numbers verses or paragraphs. Every page used was read o
 
 ## Gaps and known issues
 
-- **Brihadaranyaka not built.** Müller's SBE 15 English (about 150 printed pages) exists online only as uncorrected OCR and
-  has to be transcribed from the page images first, as was done for the Svetasvatara and Taittiriya; not attempted in this
-  round for lack of time. The Sanskrit (Kanva recension with Samkara's commentary) is cached in `gretil/`. Candidate Penn
-  manuscripts: 722, 847, 994-999, 1099, 1104, 1223, 1238 (not examined).
+- **Brihadaranyaka 6.1.10 is not shown.** At the turn from fol. 1r to 1v of Item 999 the scribe's eye passed from
+  'prajāyamānā' in 6.1.9 to the same word in 6.1.10, so the paragraph on the departure of the ear is on no page. 6.1.9 is shown
+  with both pages (its last word on fol. 1v is 'śrotram' where the edition has 'cakṣuḥ').
+- **Brihadaranyaka 2.4.5:** at the turn from fol. 4r to 4v of Item 995 the scribe left out six words ('priyā bhavaty ātmanas
+  tu kāmāya jāyā'). The paragraph is shown whole from the edition and the scan note names the missing words. Other words the
+  scribe passed over were added by him in the margins (1.3.15-16, 2.1.11, 2.6.2, 3.2.11, 5.4.1) and are noted.
+- **Brihadaranyaka 4.4.22:** the second half of the Sanskrit comes from the Nirnaya Sagar print of 1925, transliterated letter by
+  letter, so its words are not divided as in the GRETIL text around it. GRETIL's plain-text file and the Sanskrit Wikisource
+  copy have the same break. Smaller lacunae of the e-text inside a page would not be caught by the page check.
+- **Brihadaranyaka English is a mix in adhyaya 6:** Müller, except 6.2.13 and 6.4, which are Hume's (see Sources). Hume's and
+  Müller's passages never share a section, so on three pages of Item 999 two sections end instead of one.
+- **Brihadaranyaka, Müller's paragraph division:** at 1.3.17-18, 1.3.21-22, 1.3.27-28 and 3.9.18-19 his breaks fall elsewhere
+  than the kandikas, he prints 2.4.13-14 as one paragraph, and he numbers the four verses of 5.15 as 1-4. Each such passage is
+  given whole with his numbers. At 3.7.14-15 the difference is one clause and is only noted.
+- **Brihadaranyaka, not shown:** the scribe's invocations and chapter endings, the glosses of Items 996 and 997, three verses in
+  another hand on Item 996 fol. 9v, the verse in praise of Kashi and the table of sections on Item 999 fol. 8r, and Müller's
+  line 'Adoration to the Highest Self (Paramâtman)!' before 3.1.1, which has no Sanskrit counterpart in the edition.
+  Other Penn copies (722, 847, 1099, 1104, 1223, 1238) were not needed; 847 was looked at and not used.
+- **Kaushitaki and Maitri (Maitrayana-Brahmana) Upanishads not built.** Müller translated both (SBE 1 and SBE 15). Not started
+  in this round: no manuscript was looked for, and neither the Sanskrit nor the English source was checked. Owner: next builder
+  of this key.
 - **Taittiriya:** each section is one anuvaka (31 sections). The invocation 'saha nau avatu' that the manuscript and Müller
   give before vallis 2 and 3 is not in the GRETIL text and is not shown (Müller's English for it is kept in the
   transcription file under '## invocation'). The manuscript's anuvaka summaries are not shown. In 3.10 the manuscript has
@@ -115,7 +167,27 @@ None of the manuscripts numbers verses or paragraphs. Every page used was read o
 
 - Prasna 6.8 in Müller ends "Tat sat. Harih, Om!", which is not in the GRETIL Sanskrit; kept as printed.
 - Chandogya 1.2.1 in Müller reads "Whent he Devas" (a misprint in the 1879 book, marked [sic] on Wikisource); kept as printed.
+- Brihadaranyaka: Müller's English rests on a transcription read from web-archive copies. Its words were checked against OCR of
+  the printed book, but OCR cannot check his italic letters and diacritics (Yâ*gñ*avalkya and the like), so those were not
+  verified letter by letter.
+- Brihadaranyaka 3.9.15: GRETIL reads 'hṛdayaṃ loko'; the manuscript has 'cakṣur loko', which is what Müller translates. The
+  edition text is shown as GRETIL has it.
+- Brihadaranyaka 4.4.22: the 1925 print reads 'sajjate' where the same formula elsewhere in GRETIL reads 'sajyate'; kept as printed.
 
 ## Check
 
-`python3 scripts/check_collection.py upanishads` -> `upanishads: 31 entries, 251 sections, 0 hard failures, 0 warnings`
+`python3 scripts/check_collection.py upanishads` -> `upanishads: 37 entries, 341 sections, 0 hard failures, 0 warnings`
+
+`python3 scripts/audit_three_parts.py --only upanishads` -> `HARD FAILURES 0   warnings 10`. Seven of the warnings are new and are
+"English may not be English" on sections that are mostly proper names or short (the three lines of teachers 2.6, 4.6 and 6.5,
+3.9.10-14, 6.4.1); the other three were there before (two Chandogya sections spread over 5 and 6 photographs, Taittiriya 1.2).
+
+Re-running the importer leaves an unchanged entry's `verified_date` alone, so the 31 older entries come out byte for byte as
+before (compared with copies taken before the Brihadaranyaka was added, Dec. 24, 2026); the 223 older scan files and the 31
+older rows of `data/collections/upanishads.json` are unchanged too.
+
+## Proposed atlas block (for the integrator)
+
+No change proposed. The existing block for `upanishads` in `data/atlas.json` still fits: region `india`, place `kashi`, composed
+-700 to -200, copy 1700 to 1850, medium `folio`. The Brihadaranyaka manuscript was written at Varanasi (Kashi) in 1789, inside
+that copy range.

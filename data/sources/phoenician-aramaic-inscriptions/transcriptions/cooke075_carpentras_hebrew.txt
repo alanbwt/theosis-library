@@ -1,0 +1,15 @@
+# G. A. Cooke, A Text-Book of North-Semitic Inscriptions (Oxford: Clarendon Press, 1903), no. 75 (Egypt; the Carpentras Stele; CIS ii 141), p. 205.
+# Heading on p. 205: "75. Egypt; the Carpentras Stele. CIS ii 141. v-iv cent. B.C. Museum of Carpentras (S. France)."
+# Transcribed from the page image cooke/pages/n232.jpg (archive.org textbookofnorths00cook, leaf n232). The Hebrew text and the translation both stand
+# on p. 205; p. 206 (cooke/pages/n233.jpg) holds only the rest of the commentary.
+# One row per stone line: number|text, in logical order (the first letter of the line comes first). The edition's own line numbers 1 to 4.
+# Word spaces as printed (the lines are justified, so the printed spaces vary in width; each is written as one space).
+# Lost letters: line 4 ends with eight printed dots (dots.py, confirmed by eye at 3.5x), written apart with single spaces.
+# No square brackets and no editor's points above letters are printed in this text (updots.py found none; every word was read at 3.5x).
+# A small speck under the second letter of the second word of line 1 and faint specks after the last word of line 2 are flaws of the paper, not printed marks.
+# Tesseract comparison (ocrcmp.py): lines 1 and 2 agree in every letter. In lines 3 and 4 tesseract dropped three yods (line 3: the last letter of the
+#   fourth word and the last letter of the seventh word; line 4: the last letter of the first word); all three are clearly printed at 3.5x and are kept.
+1|בריכה תבא ברת תחפי תמנחא זי אוסרי אלהא
+2|מנדעם באיש לא עבדת וכרצי איש לא אמרת תמה
+3|קדם אוסרי בריכה הוי מן קדם אוסרי מין קחי
+4|הוי פלחה נמעתי ובין חסיה . . . . . . . .

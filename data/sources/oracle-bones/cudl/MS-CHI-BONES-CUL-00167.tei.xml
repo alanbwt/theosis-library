@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/tei-for-special-collections/consolidated-schema/refs/heads/main/releases/rng/cdcp.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/tei-for-special-collections/consolidated-schema/refs/heads/main/releases/rng/cdcp.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="manuscript_1">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>CUL167</title>
+            <funder>Digitized with the generous support of the Avery-Tsui Foundation</funder>
+         </titleStmt>
+         <publicationStmt>
+            <publisher>Cambridge University Library</publisher>
+                    <idno type="ARKCAM" subtype="cudl" resp="#CUDLPIDWorkflow">ark:/12090/cula/zdgs276j3</idno>
+                    <idno type="ARKCAM" subtype="tei" resp="#CUDLPIDWorkflow">ark:/12090/cula/t69txdv0w</idno>
+                    <idno type="ARKCAM" subtype="iiif" resp="#CUDLPIDWorkflow">ark:/12090/cula/9kfn8f9mx</idno>
+            <pubPlace>Cambridge</pubPlace>
+            <availability status="restricted" xml:id="displayImageRights">
+               <p>Cambridge University Library</p>
+            </availability>
+            <availability status="restricted" xml:id="downloadImageRights">
+               <licence target="http://creativecommons.org/licenses/by-nc/4.0/">Images made
+						available for download are licensed under a Creative Commons
+						Attribution-NonCommercial 4.0 Unported License (CC BY-NC 4.0)</licence>
+            </availability>
+            <availability status="restricted" xml:id="metadataRights">
+               <licence target="http://creativecommons.org/licenses/by-nc/4.0/">This metadata
+						is licensed under a Creative Commons Attribution-NonCommercial 3.0 Unported
+						License.</licence>
+            </availability>
+            <availability status="restricted" xml:id="watermark">
+               <licence>Cambridge University Library (CC BY-NC 4.0)</licence>
+            </availability>
+         </publicationStmt>
+         <sourceDesc>
+            <msDesc>
+               <msIdentifier>
+                  <country>United Kingdom</country>
+                  <region type="county">Cambridgeshire</region>
+                  <settlement>Cambridge</settlement>
+                  <institution>Cambridge University</institution>
+                  <repository>Cambridge University Library</repository>
+                  <idno>CUL167</idno>
+               </msIdentifier>
+               <msContents>
+                  <summary>
+                     <seg type="para">Over three thousand years old, the Chinese Inscribed
+								Oracle Bones in the <ref target="https://www.lib.cam.ac.uk/collections/departments/chinese-collections/chinese-collections-physical-format/finding-list-1">Hopkins Collection</ref> are by far the oldest written
+								materials in Cambridge University Library which is part of <ref target="https://www.lib.cam.ac.uk/collections/departments/chinese-collections">Chinese Collections.</ref>
+                     </seg>
+                     <seg type="para">The oracle bone texts are the oldest extant documents
+								written in the Chinese language. Inscribed on ox shoulder-blades and
+								the flat under-part of turtle shells, they record questions to which
+								answers were sought by divination at the court of the royal house of
+								Shang 商, which ruled central China between the 16th and 11th
+								centuries B.C.E.</seg>
+                  </summary>
+                  <msItem>
+                     <title>剑桥大学金璋甲骨收藏</title>
+                     <title type="alt">Hopkins Oracle Bone Collection CUL167</title>
+                     <textLang mainLang="chi">Chinese</textLang>
+                     <note>
+                        <ref target="https://www.lib.cam.ac.uk/collections/departments/chinese-collections/chinese-collections-physical-format/finding-list-1">Full list of contents</ref>
+                     </note>
+                     <editor key="person_v89501310" ref="http://viaf.org/viaf/89501310" role="fmo">Hopkins, Lionel Charles, 1854-1952</editor>
+                     <note>
+                        <p>
+                           <hi rend="bold">Theme: </hi>
+                           <ref target="/search?page=1&amp;facets=Collection%3A%3AWongAvery%7C%7CSubject%3A%3ADreams%20and%20portents" type="cudl_link">Dreams and portents</ref>
+                           <lb/>
+                           <hi rend="bold">Physical feature:</hi>
+									Red pigment present.<lb/>
+                        </p>
+                     </note>
+                  </msItem>
+               </msContents>
+               <physDesc>
+                  <objectDesc>
+                     <supportDesc>
+								</supportDesc>
+                  </objectDesc>
+                  <handDesc>
+                     <handNote>甲骨文 Jiaguwen</handNote>
+                  </handDesc>
+               </physDesc>
+               <history>
+                  <origin>
+                     <origDate calendar="Gregorian" from="-1400" to="-1200" notBefore="-1400" notAfter="-1200">1400-1200 BCE</origDate>
+                     <origPlace key="place_g1000111" ref="1000111">Yinxu, Anyang, China</origPlace>
+                  </origin>
+                  <provenance>Bequeathed to the University Library by Lionel Charles Hopkins
+							(1854-1952) in 1952. Purchased by Hopkins from Frank Herring Chalfant
+							(1862-1914). </provenance>
+               </history>
+               <additional>
+                  <adminInfo>
+                     <recordHist>
+                        <source>F.H. Chalfant: <hi rend="italic">The Hopkins Collection of
+										Inscribed Oracle Bone</hi>, New York, 1939</source>
+                     </recordHist>
+                     <availability status="restricted">
+                        <p>Entry to read in the Library is permitted only on presentation of
+									a valid reader's card for admissions procedures contact <ref target="http://www.lib.cam.ac.uk/cgi-bin/eligibility.cgi/">Cambridge University Library Admissions</ref>). Contact the
+									Manuscripts Department for further information on the
+									availability of this manuscript</p>
+                     </availability>
+                  </adminInfo>
+               </additional>
+            </msDesc>
+         </sourceDesc>
+      </fileDesc>
+      <encodingDesc>
+         <classDecl>
+            <taxonomy xml:id="LCSH">
+               <bibl>
+                  <ref target="http://id.loc.gov/authorities/about.html#lcsh">Library of
+							Congress Subject Headings</ref>
+               </bibl>
+            </taxonomy>
+            <taxonomy xml:id="BONECLASSIFICATIONS">
+               <bibl>Wong Avery Bone Classifications</bibl>
+            </taxonomy>
+            <taxonomy xml:id="COLLECTIONCATEGORIES">
+               <bibl>WongAvery Collection Categories</bibl>
+            </taxonomy>
+         </classDecl>
+                <appInfo>
+                    <application xml:id="CUDLPIDWorkflow" ident="CUDLPIDWorkflow" version="1.0.0">
+                        <label>ARK minting pipeline</label>
+                    </application>
+                </appInfo>
+      </encodingDesc>
+      <profileDesc>
+         <textClass>
+            <keywords scheme="#LCSH">
+               <list>
+                  <item>
+                     <term key="subject_sh85066583">Inscriptions, Chinese</term>
+                  </item>
+                  <item>
+                     <term key="subject_sh85023992">China -- Civilization</term>
+                  </item>
+               </list>
+            </keywords>
+            <keywords scheme="#BONECLASSIFICATIONS">
+               <list>
+                  <item>
+                     <term>Dreams and portents</term>
+                  </item>
+               </list>
+            </keywords>
+            <keywords scheme="#COLLECTIONCATEGORIES">
+               <list>
+                  <item>
+                     <term>Oracle Bone Collection</term>
+                  </item>
+               </list>
+            </keywords>
+         </textClass>
+      </profileDesc>
+      <revisionDesc>
+         <change when="2026-03-30" status="released">Item released</change>
+                <change when="2026-05-21">ARKCAM persistent identifier added by <name ref="#CUDLPIDWorkflow">CUDL PID Workflow</name></change>
+      </revisionDesc>
+   </teiHeader>
+   <facsimile>
+      <graphic decls="#document-thumbnail" url="MS-CHI-BONES-CUL-00167-000-00001"/>
+      <surface n="1" xml:id="page-surface-1">
+         <graphic decls="#downloadImageRights #download" url="MS-CHI-BONES-CUL-00167-000-00001" height="8757px" width="3907px" rend="portrait"/>
+      </surface>
+      <surface n="2" xml:id="page-surface-2">
+         <graphic decls="#downloadImageRights #download" url="MS-CHI-BONES-CUL-00167-000-00002" height="8757px" width="3907px" rend="portrait"/>
+      </surface>
+   </facsimile>
+   <text>
+      <body>
+         <div>
+            <pb facs="#page-surface-1" n="1" xml:id="page-pb-1"/>
+            <pb facs="#page-surface-2" n="2" xml:id="page-pb-2"/>
+         </div>
+      </body>
+   </text>
+</TEI>

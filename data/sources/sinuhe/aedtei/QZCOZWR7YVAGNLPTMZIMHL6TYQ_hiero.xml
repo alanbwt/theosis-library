@@ -1,0 +1,1672 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="aed_schema.xsd"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:id="hieroQZCOZWR7YVAGNLPTMZIMHL6TYQ">
+<teiHeader>
+<fileDesc>
+<titleStmt>
+<title>〈Verso: 〉Sinuhe</title>
+<respStmt>
+<resp>converted to XML encodings</resp>
+<name ref="http://d-nb.info/gnd/173759734">Simon D. Schweitzer</name>
+</respStmt>
+<respStmt>
+<resp>edition by</resp>
+<name>Frank Feder</name>
+</respStmt>
+</titleStmt>
+<editionStmt>
+<edition>Digitale Ausgabe von 〈Verso: 〉Sinuhe nach den <ref target="urn:nbn:de:kobv:b4-opus4-29190">Daten</ref> des <ref target="http://aaew.bbaw.de/tla">TLA-Projekts</ref></edition>
+<principal>
+<persName>Frank Feder</persName>
+</principal>
+</editionStmt>
+<publicationStmt>
+<publisher>AED</publisher>
+<idno>QZCOZWR7YVAGNLPTMZIMHL6TYQ</idno>
+<availability xml:lang="en" status="free">
+<licence target="http://creativecommons.org/licenses/by-sa/4.0/">Metadata and texts are released as Creative Commons, Attribution-ShareAlike 4.0 (CC BY-SA 4.0)</licence>
+</availability>
+<date>2019-11-19</date>
+</publicationStmt>
+<sourceDesc>
+<msDesc>
+<msIdentifier>
+<repository ref="ths:GOUD7BQ5DBCENBWBR4KFWDW5SI">Ägyptisches Museum und Papyrussammlung</repository>
+<idno>P 10499</idno>
+<msName>pBerlin P 10499 aus Theben-West (R)</msName>
+</msIdentifier>
+<msContents>
+<msItem>
+<title type="modern">〈Verso: 〉Sinuhe</title>
+<textLang mainLang="egy-egym-Egyh-Egyhmdb">Mittelägyptisch-Mittelhieratische Buchschrift
+</textLang>
+</msItem>
+</msContents>
+<physDesc>
+<objectDesc>
+<supportDesc xml:id="tlaYV7WMU4GANE7ZBVBHRVADVAPWM">
+<support>
+<objectType ref="ths:5QIW3ZRHQFGINHBP4GI2GI4LFA">Schriftrolle</objectType>
+</support>
+</supportDesc>
+</objectDesc>
+</physDesc>
+<history>
+<origin>
+<origDate>
+<date type="earliest" datingPoint="ths:GKB34UGJLZA6ZPUYTDRQ7UNPH4" notBefore="-1793">13. / 14. Dynastie</date>
+<date type="latest" datingPoint="ths:GKB34UGJLZA6ZPUYTDRQ7UNPH4" notAfter="-1650">13. / 14. Dynastie</date>
+</origDate>
+<origPlace ref="ths:YF6WKS2KHNBMVF4XX3PLFKIBZU">Ramesseum
+<note>Zum Fundort der sog. Ramesseumsbibliothek siehe M. Downing und R.B. Parkinson, The Tomb of the Ramesseum Papyri in the Newberry Papers, The Griffith Institute Oxford, in: British Museum Studies in Ancient Egypt and Sudan 23, 2016, 35-45 (Fs Bridget Leach). </note>
+</origPlace>
+</origin>
+</history>
+<additional>
+<listBibl>
+<bibl>A. H. Gardiner, Die Erzählung des Sinuhe und die Hirtengeschichte, Hieratische Papyrus aus den Königlichen Museen zu Berlin V (1909) mit Tafel 1-4 [*P,T,Ü].
+A. H. Gardiner, Notes on the story of Sinuhe, Paris 1916 [*T,Ü,*K].
+R. Koch, Die Erzählung des Sinuhe, BiAe XVII (1990) [T,K].</bibl>
+</listBibl>
+</additional>
+<msPart>
+<msIdentifier>
+<repository ref="ths:GOUD7BQ5DBCENBWBR4KFWDW5SI">Ägyptisches Museum und Papyrussammlung</repository>
+<idno>P 10499</idno>
+</msIdentifier>
+</msPart>
+</msDesc>
+</sourceDesc>
+</fileDesc>
+<encodingDesc>
+<listPrefixDef>
+<prefixDef ident="tla" matchPattern="(d+)" replacementPattern="dictionary.xml#l$1"></prefixDef>
+</listPrefixDef>
+<listPrefixDef>
+<prefixDef ident="ths" matchPattern="([wd]+)" replacementPattern="thesaurus.xml"></prefixDef>
+</listPrefixDef>
+<listPrefixDef>
+<prefixDef ident="m" matchPattern="(w+)" replacementPattern="morphologicalFeatures.xml"></prefixDef>
+</listPrefixDef>
+<listPrefixDef>
+<prefixDef ident="src" matchPattern="([wd]+)" replacementPattern="QZCOZWR7YVAGNLPTMZIMHL6TYQ.xml#l$1"></prefixDef>
+</listPrefixDef>
+</encodingDesc>
+<profileDesc>
+<langUsage>
+<language ident="egy-egym-Egyh-Egyhmdb">Mittelägyptisch-Mittelhieratische Buchschrift
+</language>
+</langUsage>
+<particDesc>
+<listPerson type="editorial">
+<person>
+<persName>Frank Feder</persName>
+</person>
+</listPerson>
+</particDesc>
+</profileDesc>
+<revisionDesc status="published">
+<listChange>
+<change>73-7cae72f6b8f57dc507a235ad458f847d</change>
+</listChange>
+</revisionDesc>
+</teiHeader>
+<text>
+<body>
+<ab>
+<s corresp="src:tlaIBUBd6zi1EvQsE1DphEarPjN9uE">
+<w corresp="src:tlaIBUBdyKTHqpjlE5fi7CBLUR3Y6o">𓂋𓊪𓂝𓏏</w>
+<w corresp="src:tlaIBUBd52EQVJU0UQ4rQbIMvVMB2w">𓄂𓂝</w>
+</s>
+<s corresp="src:tlaIBUBd0IlOPBfL07sooq2vUIRCIc">
+<w corresp="src:tlaIBUBdQb7JtqGUEWhpKQ5r5mQkWo"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd2tQptKolUn5oGQyfCcJQg0"><unclear></unclear></w>
+</s>
+<s corresp="src:tlaIBUBd9A6mgRiMUDQl4XSr7lQY4U">
+<w corresp="src:tlaIBUBd0FoM2iVDE1Wq2pnPY7jqqo"><unclear>𓃥𓂝𓆓𓂝𓈘𓈇𓐖𓏏𓆊𓆊𓅆𓅓𓇾𓇾𓇾𓄝𓏏𓅂𓌙</unclear></w>
+</s>
+<s corresp="src:tlaIBUBd76koCZzcE6ambo1RKADqaQ">
+<w corresp="src:tlaIBUBdQDHllK73UZUqxoxtBhFjjs">𓇓𓏏𓈖𓂋𓐍𓏛𓌴𓐙𓂝𓏛</w>
+<w corresp="src:tlaIBUBd6t52q4mkU5VncQghjLLVnI"><unclear>𓌻𓂋𓇋𓀁</unclear></w>
+<w corresp="src:tlaIBUBd4qiSBF0z0wIl0GVwOjkMp4">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd84QdlZn5kPQrgJmikFrblY">
+<w corresp="src:tlaIBUBd3UaytgxsE3Tr8eg8f44pBk"><unclear>𓌞</unclear></w>
+<w corresp="src:tlaIBUBdz5P4waYPEcCj500UHTZ1qY"><unclear>𓉔𓏏𓆮𓀀</unclear></w>
+<w corresp="src:tlaIBUBdxxK5M7U40Gzu3yG9Q6Vq6I">𓆓𓂧</w>
+<w corresp="src:tlaIBUBdxMyEueihUIptWY2OC0MUVc">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd5chmmatI0bjtzUlpL5BBAY">
+<w corresp="src:tlaIBUBd1LyhwdyH0w8q0rWrBVcrfs">𓏌𓎢𓀀</w>
+<w corresp="src:tlaIBUBd2L92selk0tciWGxTsVp5hw">𓌞𓏲𓀀</w>
+<w corresp="src:tlaIBUBd8Q5Yz3inUxQixJ6Urr2Cfc">𓌞𓋴𓂻</w>
+<w corresp="src:tlaIBUBd0dJYiVCqEDSjUYEhjYleTU">𓎟𓀀</w>
+<w corresp="src:tlaIBUBd6CUKhtTukYDmJ7LE6GwFAg">𓆑</w>
+<w corresp="src:tlaIBUBdw8I7X73zEJ4p0GcpM0qWDg">𓅡𓎢𓀀</w>
+<w corresp="src:tlaIBUBdxWWrvEZk0mmn9KoSzuksJU">𓈖</w>
+<w corresp="src:tlaIBUBdzWCxxeNMkpihyajNskvWCA">𓇓𓏏𓈖𓊒𓏏𓉐</w>
+<w corresp="src:tlaIBUBd9ArBQGZrUYHkdoSRaQ8oaY"><unclear>𓂋𓏏</unclear></w>
+<w corresp="src:tlaIBUBd6AikGLejkWSuYMbiSNM6l0"><note>Keine Entsprechung in Unicode für G36-D21-X1-V28-W14-O34-G43-X1-A2-Z2-B56</note></w>
+<w corresp="src:tlaIBUBd7LeWYvojUDYlhoAdpIjxNs">𓇓𓏏𓈖𓈞𓏏</w>
+<w corresp="src:tlaIBUBdWYduQSQAE3bvGonAwsHiZ4"><note>Keine Entsprechung in Unicode für F12-S29-D21-X1-O34-N35-B56</note></w>
+<w corresp="src:tlaIBUBdQMzul9rREybvuim22VxEqY">𓅓</w>
+<w corresp="src:tlaIBUBd8R1piFfr0EHg6RZY4GolZQ"><unclear>𓎸𓏛𓏏𓏥</unclear></w>
+<w corresp="src:tlaIBUBd99ja84FQUNIklkWiyEWdIM">𓇓𓏏𓈖𓅭𓏏</w>
+<w corresp="src:tlaIBUBd600bve7EksIixs10sUeUZU"><unclear>𓇋𓏠𓈖𓅓𓄂𓏏𓏤</unclear></w>
+<w corresp="src:tlaIBUBdxQGY5QQj035gWf3y2IPzOM">𓅓</w>
+<w corresp="src:tlaIBUBdzdn5aOX703glyt6K8txVr8">𓀠𓄤𓏤𓏥𓊖</w>
+<w corresp="src:tlaIBUBdxHzYLKWUECTgwtf2WvMKIw"><note>Keine Entsprechung in Unicode für F35-F35-F35-B56</note></w>
+<w corresp="src:tlaIBUBdWQ8BRn3LkJIt8BcMM0p2nY"><unclear>𓎟𓏏𓇋𓐍𓄪𓏤</unclear></w>
+</s>
+<s corresp="src:tlaIBUBd7wBorjdsUWelMIbWV6ZWQU">
+<w corresp="src:tlaIBUBd4pC5lQ6F00ciJ2VsZPcgwE">𓆳𓏏𓊗</w>
+<w corresp="src:tlaIBUBd7MVHAuD9k9qs93fGIqqgI4">𓎆𓎆𓎆</w>
+<w corresp="src:tlaIBUBd9SRfVk7SEIbngrggw8peJU">𓇹</w>
+<w corresp="src:tlaIBUBd2eoC3x6t0OuqFvMBUBokrI">𓏥</w>
+<w corresp="src:tlaIBUBd0PeF0dN30NqnJnA40GfHsY">𓆷𓐍𓏏</w>
+<w corresp="src:tlaIBUBd2fpqWRXxkWWtjgTAwrWNgs">𓇳</w>
+<w corresp="src:tlaIBUBdz22vslcA048p845XvYNaj4"><note>Keine Entsprechung in Unicode für 4-3</note></w>
+</s>
+<s corresp="src:tlaIBUBdyFEBW0qFkfkp5beWZjbRDY">
+<w corresp="src:tlaIBUBd0v2nmbH902ogDGqrCTgm00">𓂝𓂋𓈐</w>
+<w corresp="src:tlaIBUBdQbT38FN10LEiCf0lymm9GE">𓊹𓏤</w>
+<w corresp="src:tlaIBUBdWf1W56S4kMklICFYtfV9vs">𓂋</w>
+<w corresp="src:tlaIBUBd0gnWC9oqUpqqYGhWh5PjE0">𓈌𓏏𓉐</w>
+<w corresp="src:tlaIBUBdxjh4YNZ3092m6gRq1WNi1U">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBdQuDyifW30YytryQ9wZrLHU">
+<w corresp="src:tlaIBUBd9Qe6HU0WkzTlj1PCAW51sI">𓇓𓏏𓆤𓏏</w>
+<w corresp="src:tlaIBUBd2d8lla730xfubjuCsM5oaQ">𓇳𓋴𓊵𓏏𓊪𓄣𓏤</w>
+<w corresp="src:tlaIBUBdwHNVxAAnkPKnbibxFrgqPo">𓋴𓁷𓂋𓇯</w>
+<w corresp="src:tlaIBUBd4sOFGQoVU9GsRGGSm8PZ38">𓆑</w>
+<w corresp="src:tlaIBUBd88w66tgLE8kl23yJULXn9o">𓂋</w>
+<w corresp="src:tlaIBUBdWnOfGnENUVFgWVL6Wo5K4A">𓊪𓏏𓇯</w>
+<w corresp="src:tlaIBUBd2dhIQqReUB1tlWmPBtAaP4">𓎸𓅓𓏛</w>
+<w corresp="src:tlaIBUBd1V7aAQqDk1Cqjb7ROoqQWk">𓅓</w>
+<w corresp="src:tlaIBUBd9BdctQfaklpm8KfVIetjQA">𓇋𓏏𓈖𓇳</w>
+</s>
+<s corresp="src:tlaIBUBdQJcxPee7ESXjsJyXJzu4Wg">
+<w corresp="src:tlaIBUBd2cwf84xp0QJo6yPxnXtmUw">𓎛𓂝𓄹</w>
+<w corresp="src:tlaIBUBd3ACzlJ1hkfBguonYWZTAEE">𓊹</w>
+<w corresp="src:tlaIBUBdx62705eNEd9taM6PVZXdbM">𓍋𓃀𓐍𓏴𓏛</w>
+<w corresp="src:tlaIBUBdWvEUZKsUUM7oZ5j52gui3M">𓅓</w>
+<w corresp="src:tlaIBUBdxoxDZgZK0wAlXsfdVmn5sk">𓁹</w>
+<w corresp="src:tlaIBUBd1qOOQTWGEHDgkGNKbvvRqY">𓇓𓏲</w>
+</s>
+<s corresp="src:tlaIBUBd7ggV7XwsEzFniYIGzVHnlk">
+<w corresp="src:tlaIBUBd8AyZ6AIBUwHtG7VdjbcjDE">𓇋𓏲</w>
+<w corresp="src:tlaIBUBd82iDOolKEHlquVg1i44oHM">𓄚𓈖𓏌𓏲𓊖</w>
+<w corresp="src:tlaIBUBdwUmhiPpXUCigc2RjatpObU">𓅓</w>
+<w corresp="src:tlaIBUBdxzZTpqufE70taGX0FWwNgU">𓋴𓎼𓂋𓀁</w>
+</s>
+<s corresp="src:tlaIBUBd4BQ7T4mE0wAj8ChWdRQNSg">
+<w corresp="src:tlaIBUBdz4ZRTh5mUCKnUJMaZVlff0">𓄣𓏥</w>
+<w corresp="src:tlaIBUBd4xDEfEQOUANi4GcAiLsrIQ">𓅓</w>
+<w corresp="src:tlaIBUBd3BaTwakH0IfnJNSCphSNvQ">𓅠𓅓𓏲𓅪𓏥</w>
+</s>
+<s corresp="src:tlaIBUBd8XXTdXjrE1jpW4nROWxTZg">
+<w corresp="src:tlaIBUBd7zl1Colr0ibjI2GXB9qsV0">𓂋𓏲𓏏𓏭𓇯𓅨𓂋𓏏𓏭𓇯</w>
+<w corresp="src:tlaIBUBdycpk96Q2EXVg5UD7kqM0Fo"><unclear>𓐍𓏏𓅓𓋩𓂝</unclear></w>
+</s>
+<s corresp="src:tlaIBUBd7N5Tn19hk1uijpdQs3ggGg">
+<w corresp="src:tlaIBUBdWZrCU9KQEHAsE6po4TFT4Q"><unclear>𓏏𓀙𓀀𓏥</unclear></w>
+<w corresp="src:tlaIBUBdWQ2yNqL3kXhhfW7sxKC9b8">𓅓</w>
+<w corresp="src:tlaIBUBd6vcE9G9WkxarJQzmBhPWNE"><unclear>𓏤𓁷𓏤𓌳𓊨𓏏𓂾</unclear></w>
+</s>
+<s corresp="src:tlaIBUBd965qGQq9EbXidhoALci2cQ">
+<w corresp="src:tlaIBUBd9Q9yW87WERXqXQMzqa2Fb8">𓊪𓂝𓏏𓀀𓁐𓏥</w>
+<w corresp="src:tlaIBUBd0CfV4zR3kpWiG7IorFDEDw">𓅓</w>
+<w corresp="src:tlaIBUBdwHQBX2Vl0i3qCrrXKz9XMo"><unclear>𓇋𓅓𓀁𓏥</unclear></w>
+</s>
+<s corresp="src:tlaIBUBdQ1Cl8QvQU82ouqzjoN1Ll4">
+<w corresp="src:tlaIBUBdwUCholEvkz6m76ZT75QIwE">𓇋𓋴𓏏</w>
+<w corresp="src:tlaIBUBdxgWhbW9JU3Ggvy6s2nwIcU">𓂋𓆑</w>
+<w corresp="src:tlaIBUBd9FHJ9h24UYhjW9z6Fnc0hk">𓊄𓃀𓂻𓈖</w>
+<w corresp="src:tlaIBUBd7EGoyyckERVnJXrM08zEQg"><unclear>𓍛</unclear></w>
+<w corresp="src:tlaIBUBdwAIP3Qku0DbkoHBMnzJXTE">𓆑</w>
+<w corresp="src:tlaIBUBd6PkYM7YOEMttJIPFDVw5E4">𓀎𓀀𓏥</w>
+<w corresp="src:tlaIBUBdQaWw5i7P0rmjS3pgX6v5r8">𓂋</w>
+<w corresp="src:tlaIBUBdyg204k4F0uioQ8hW0T4Zkk"><unclear>𓇾𓏤</unclear></w>
+<w corresp="src:tlaIBUBd53PHBfAgELCsQgjGYLvLbQ">𓍘𓅓𓎛𓇋𓌙𓀀𓁐𓏥𓈉</w>
+</s>
+<s corresp="src:tlaIBUBd7bzbPoefU5qjnWwDaeL9QM">
+<w corresp="src:tlaIBUBd512mSetuU2ZiwWiQj5beOg">𓅭</w>
+<w corresp="src:tlaIBUBd2854HHNfEbgoN6wet4HYbI">𓆑</w>
+<w corresp="src:tlaIBUBd04S8S46IUTQkEXlbtub2Uk">𓀗𓀀</w>
+<w corresp="src:tlaIBUBdyvJ4QiI4kwRlQ8bO6NPHis">𓅓</w>
+<w corresp="src:tlaIBUBdQmQafAugEh9hpYTzMooV50">𓁷𓂋𓏭𓇯</w>
+<w corresp="src:tlaIBUBdzMMn4K8xEjCqAzd3frWtH8">𓇋𓂋𓏭</w>
+<w corresp="src:tlaIBUBd957CAJlOEJAm2W63DjtGuA">𓊹𓄤</w>
+<w corresp="src:tlaIBUBd4zz5Q2MjUROmp3WJVWIQLg">𓄊𓋴𓂋𓏏𓊃𓈖</w>
+</s>
+<s corresp="src:tlaIBUBd6wxWb9T90Nttd3ILKGOPn4">
+<w corresp="src:tlaIBUBdxo3qW3ZQ0gRiVUQuWjYemg">𓍘</w>
+<w corresp="src:tlaIBUBdyYMeihBhUF6l3isPOD7OtU">𓇓𓏲</w>
+<w corresp="src:tlaIBUBd7xtGlvWGEHxkyAT68WGhWQ">𓉔𓄿𓃀𓂻</w>
+<w corresp="src:tlaIBUBd9QQWAQInUQNn2AunY7FrW4">𓂋</w>
+<w corresp="src:tlaIBUBdwdEgx8p0EtMkh4vnM85GYY">𓎛𓀗𓏷𓏏𓂝</w>
+<w corresp="src:tlaIBUBd7Qeegp0L0dclBERU93MLk0">𓈉𓏏𓏥</w>
+<w corresp="src:tlaIBUBdwWtFcMa1UaFrpDILMbap3A">𓂋</w>
+<w corresp="src:tlaIBUBd3eGbWxAnEupmIKmXDDv12c">𓋴𓈎𓂋𓌪𓂝</w>
+<w corresp="src:tlaIBUBdydkoXNvHkF6qw5iOaK1vVQ"><unclear>𓅓𓏲𓏥</unclear></w>
+<w corresp="src:tlaIBUBd3ttQBHDjUUFlc7PFIbk0P8">𓋣𓈖𓏌𓏲𓌙𓀀𓁐𓏥𓈉</w>
+</s>
+<s corresp="src:tlaIBUBd7qZG18FT0AysmMXvs06RDo">
+<w corresp="src:tlaIBUBd7KlXQ2kX04TgNPaEHV8Io4">𓍘</w>
+<w corresp="src:tlaIBUBdybynItw300zlnaTiPNYWK4">𓇓𓏲</w>
+<w corresp="src:tlaIBUBd0XSQFcackOVk70W89qTsQ0">𓈞𓅓𓂝</w>
+<w corresp="src:tlaIBUBd9xOEzbJHk3boasFqTBcskI">𓇍𓇋𓇋𓂻</w>
+<w corresp="src:tlaIBUBd6C8CPOCNUdauplAgpBohZ4">𓆑</w>
+<w corresp="src:tlaIBUBdWhrCNTrJ0W2qne3RungK8A">𓏎𓈖𓈖</w>
+<w corresp="src:tlaIBUBd5TNNScCW0NwoAzKvbuAQJU">𓆑</w>
+<w corresp="src:tlaIBUBd62ynNA5cUUUtFNQ6bQFtLg">𓋴𓈎𓂋𓌪𓂝𓋹𓈖𓐍𓌙𓀀𓁐𓏥</w>
+<w corresp="src:tlaIBUBdWJSRDzrIkQTtIjdarAyQOQ">𓈖</w>
+<w corresp="src:tlaIBUBd7OkLR2bKEaUpkB3e2EYf7g">𓋣𓈖𓏌𓏲𓌙𓀀𓁐𓏥</w>
+<w corresp="src:tlaIBUBd7BzZuaWNkhWoAOLyC6VvWE">𓏠𓈖𓏠𓈖𓏏𓃒𓏥</w>
+<w corresp="src:tlaIBUBd5x6mASWQEp2uQGADW6Z2No">𓎟𓏏</w>
+<w corresp="src:tlaIBUBdx9tna6TMkLirR0KvUcn4GU">𓂜𓈖</w>
+<w corresp="src:tlaIBUBd6Zzsdt8JkdQvsbI0GDN4NA">𓇥𓂋𓏲𓈐𓏥</w>
+<w corresp="src:tlaIBUBd3TKFTzEVEYLvuGaeoqjCU0">𓋴</w>
+</s>
+<s corresp="src:tlaIBUBdyaPIjxp7kEVki7Wg4cznYA">
+<w corresp="src:tlaIBUBdwGcmQEEr0W9tRzQSW53A9A">𓋴𓍋𓅓𓂋𓏲𓀙𓀀𓏥</w>
+<w corresp="src:tlaIBUBd8sMNMsMt0yKkRlBDa9vt48">𓏌𓏤</w>
+<w corresp="src:tlaIBUBd3t8W0Vn1UWtgj2oQ4wnmL8">𓍉𓊃𓉐</w>
+<w corresp="src:tlaIBUBd7D3qzY1ekCjvLYcht4eNMc">𓉔𓄿𓃀𓂻</w>
+<w corresp="src:tlaIBUBdy1XogG7ekCboCNnkFGQX1o">𓋴𓈖𓏥</w>
+<w corresp="src:tlaIBUBdzWGzBSi9UjGuIwraGc5Qe0">𓂋</w>
+<w corresp="src:tlaIBUBd2vjCh8ROEzBtFSqDTJvNLI">𓐛𓏤</w>
+<w corresp="src:tlaIBUBdxTQCbzHJkD7kQ6UkOcGGv4">𓋀𓏏𓏭𓈉</w>
+<w corresp="src:tlaIBUBdQp7Rx9PWUYDntaWilgqcQ4">𓂋</w>
+<w corresp="src:tlaIBUBdxusPqvOqULwhnx0gN7WfJE">𓂋𓂝𓏏</w>
+<w corresp="src:tlaIBUBd1lry8jbRU0inmc7yEfiwuw">𓂋𓐍𓏛</w>
+<w corresp="src:tlaIBUBd6jYsnCxtUZihLW0QHDyZj8">𓇓𓏏𓈖𓅭𓀀</w>
+<w corresp="src:tlaIBUBdzrMIuZiE0hzp9MgBW0XBSE">𓋴𓌫𓅓𓏛𓏥</w>
+<w corresp="src:tlaIBUBd9d1TVWLQUeelf12CBzvsQk">𓆣𓂋</w>
+<w corresp="src:tlaIBUBdxP2Ecwe60RMmqYBzCqd6Dk">𓅓</w>
+<w corresp="src:tlaIBUBd20qpjEJNkRdhOaeVObZEus">𓂝𓄚𓈖𓏌𓍘𓏏𓏭𓉐</w>
+</s>
+<s corresp="src:tlaIBUBd1TfdQeFjUnss3kVEGr9JP8">
+<w corresp="src:tlaIBUBdxOU1EXVXE0ers1KyX83cXU">𓅠𓅓𓈖</w>
+<w corresp="src:tlaIBUBdxAIaij6jEVBnKLi0xW0KWk">𓇓𓏲</w>
+<w corresp="src:tlaIBUBd5qDWLW0wUWxg94EDCrfrMM">𓄋𓊪𓏲𓅂𓂻𓀀𓏥</w>
+<w corresp="src:tlaIBUBdzHesEPC4EliuLGXPtjQ9K8">𓁷𓏤</w>
+<w corresp="src:tlaIBUBdQIQgeOT70M7iKmnhncwelo">𓍯𓄿𓏏𓈐</w>
+<w corresp="src:tlaIBUBd9q8Vouda0NVrEejW9DC5so">𓄖𓂻𓈖</w>
+<w corresp="src:tlaIBUBd99HfLyLXEwWgfwh2u35qJQ">𓋴𓈖𓏥</w>
+<w corresp="src:tlaIBUBd6OL65b8M0INtrjTOWqUImE">𓇓𓏲</w>
+<w corresp="src:tlaIBUBd4ovL6aNe00lrvrZYThDQYQ">𓂋</w>
+<w corresp="src:tlaIBUBd8YPEwBW9kQQkzMrFH1rJnk">𓏏𓂋𓆵𓇳</w>
+<w corresp="src:tlaIBUBdyQdf41qlE1flLqhJBAcu1s">𓈖</w>
+<w corresp="src:tlaIBUBd6XxKpYrV09Hu4jrUQSXQu4">𓆼𓄿𓏲𓏭𓇰</w>
+</s>
+<s corresp="src:tlaIBUBdwBWDbnaW0b8nVEnMSIapfw">
+<w corresp="src:tlaIBUBd3stjUl5rUQEkY5FVVrK7dA"><note>Keine Entsprechung in Unicode für D35-O34-Q3-O50-Ff100</note></w>
+<w corresp="src:tlaIBUBd1ETgB1CmUtot2DaW7cJwWc">𓋴𓇋𓆛𓈖𓈖𓂻</w>
+<w corresp="src:tlaIBUBd7wHjKyBqkA4sSrpYmumUcI">𓆑</w>
+<w corresp="src:tlaIBUBd4jpGCtCr0zrm2R6eleiv10">𓂋𓋴𓋴𓏭𓈐</w>
+</s>
+<s corresp="src:tlaIBUBdwOAxQx0TEH4qZ8MpXKQ7y4">
+<w corresp="src:tlaIBUBd47Pzcv63kf4s9uLWnzHkH4">𓃀𓇋𓎢𓅄</w>
+<w corresp="src:tlaIBUBdWP1JqqcYEJlkWOwQWpYLAQ">𓂝𓄡𓆃</w>
+<w corresp="src:tlaIBUBd1nkNNqUYUvdlO1JzZMOX5s">𓆑</w>
+<w corresp="src:tlaIBUBd0aMot9IE0bbnSKSFuZ6Wm8">𓎛𓈖𓂝</w>
+<w corresp="src:tlaIBUBd2PBachVA0tQjsB7Q3Y0PmM"><unclear>𓌞𓋴𓏥</unclear></w>
+<w corresp="src:tlaIBUBd0K6sM3M00X0lEvvWDjsfaY">𓆑</w>
+<w corresp="src:tlaIBUBdQt1z6cSckvlqkLmIR2jhEY">𓂜𓈖</w>
+<w corresp="src:tlaIBUBd8O4A5teH0UdhOU3Vqp5UMI">𓂋𓂝𓏏</w>
+<w corresp="src:tlaIBUBdxxkfd1nxUuhsBavKuG5UB0">𓂋𓐍𓏛</w>
+<w corresp="src:tlaIBUBd5ds7Oyr2EeXnvECt42OB2E">𓋴𓏏</w>
+<w corresp="src:tlaIBUBdyJzU52FQkIZtBjKOEvvP38">𓀎𓀀𓏥</w>
+<w corresp="src:tlaIBUBdQZD1QwXu0LXt3Q4zozDV3s">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBdWnBTg2ok0qYnLB0HsGREIU">
+<w corresp="src:tlaIBUBd0WofMsGA0N6nbTC8cFQ4Qo">𓇋𓋴𓏏</w>
+<w corresp="src:tlaIBUBdWsBUiJSq0u2i0jVOns8KkI">𓉔𓄿𓃀𓂻</w>
+<w corresp="src:tlaIBUBd9e9x7fvu0WAmHaL3rHDges">𓂋</w>
+<w corresp="src:tlaIBUBd3Edb182YU77tn9jOl2tMS0"><unclear>𓇓𓄟𓋴𓏲𓀔𓏥</unclear></w>
+<w corresp="src:tlaIBUBd32u5bzpakaDh2BxVFwQSdw">𓃹𓈖𓏲𓏥</w>
+<w corresp="src:tlaIBUBd1XxcVVRsUJSqHxXAU9nF00">𓅓𓆱𓐍𓏏𓂻</w>
+<w corresp="src:tlaIBUBd787hasqb0tJp1OEFsLGw7w">𓆑</w>
+<w corresp="src:tlaIBUBdW40lQQBcE4DjQSB5MJr7kM"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd9ilMBzahUZRvZ9lpw2iEDM">𓀎𓀀𓏥</w>
+<w corresp="src:tlaIBUBdWaHTZ4dc0ZSrtuKqIZ8bm0">𓊪𓈖</w>
+</s>
+<s corresp="src:tlaIBUBd0c9zMQnvkgnlJhaf2ZbCVk">
+<w corresp="src:tlaIBUBdQaO5a7XOETIkuX8rXjQqRA">𓈖𓇋𓀁𓈖</w>
+<w corresp="src:tlaIBUBd3MQzGWP40HLm1Wj9ZURWQs">𓏏𓏲</w>
+<w corresp="src:tlaIBUBd5T2EXztKEevsa1xrcQYthE">𓈖</w>
+<w corresp="src:tlaIBUBdwRB5qG9GUEvv9No2golEag">𓌡𓂝𓏤</w>
+<w corresp="src:tlaIBUBdwA6tsWLyky0pFxxBK9xxS8">𓇋𓅓</w>
+<w corresp="src:tlaIBUBdwfR0jkj5k4sg4h0tGmwS6g">𓇋𓋴𓏏</w>
+<w corresp="src:tlaIBUBd4sMrDTmJUk7hTznEvodZ2o">𓏲𓀀</w>
+<w corresp="src:tlaIBUBdQZImVJzCEEhnoa2wh6WzLo">𓊢𓂝𓂻𓎢𓏲𓀀</w>
+</s>
+<s corresp="src:tlaIBUBd28PB6n6MUNBuVMINBfMA6k">
+<w corresp="src:tlaIBUBd4fQ7WXKBU8ktCpyxtd8LOU">𓄔𓅓𓈖</w>
+<w corresp="src:tlaIBUBd2dcb9uHc0SXnBsvbpX8vJ8">𓀀</w>
+<w corresp="src:tlaIBUBd6N3ESMYUk40kfParHimUQk">𓊤𓏲𓀁</w>
+<w corresp="src:tlaIBUBd144wBrzAUrQgBSnOYJrQOo">𓆑</w>
+<w corresp="src:tlaIBUBd2wFVM7nckanlUN2iwwCQ9U">𓇋𓏲</w>
+<w corresp="src:tlaIBUBdWjqE9RXJEsntgMtdbNHgQA">𓆑</w>
+<w corresp="src:tlaIBUBd9ApVUvmsEQ0uiuVamBOHeM">𓌃𓂧𓏲𓀁</w>
+<w corresp="src:tlaIBUBdzQ3ZUWqWkTFsQKIJaJqRgQ">𓆑</w>
+<w corresp="src:tlaIBUBdw6KszyrnEFFhMhWpwShffk">𓇋𓏲</w>
+<w corresp="src:tlaIBUBd9zsyYB5Ikofj3gIdMh9AoY">𓀀</w>
+<w corresp="src:tlaIBUBd4sfWrk3i0lujQXpXIyczjc">𓅓𓂝𓂋𓏲𓈐𓏥</w>
+<w corresp="src:tlaIBUBdzShZmlfhUCvuXWIKlQV1vo">𓍯𓄿𓈐</w>
+</s>
+<s corresp="src:tlaIBUBd4AflspHl0jZkd9AgKWpQ7Y">
+<w corresp="src:tlaIBUBd6dvhiCmq0UDhg2lYWLWs08">𓊪𓊃𓐍𓂻</w>
+<w corresp="src:tlaIBUBd4khUaBUf0zOiED6pPotiLI">𓄣𓏤</w>
+<w corresp="src:tlaIBUBdyOCugsiqULAjBwxWDvSZ38">𓀀</w>
+<w corresp="src:tlaIBUBd9kTNZ0uIUjdhmdzOshC8zQ">𓊃𓈙𓂻</w>
+<w corresp="src:tlaIBUBd7Wms33vFUgFqRWy0aGf6zQ">𓂝𓏤𓏲𓏭</w>
+<w corresp="src:tlaIBYAd0XCEFPwgEOniwntkbbizNI">𓀀</w>
+</s>
+<s corresp="src:tlaIBUBd6AYzww0rkwPgXejp75H4Ss">
+<w corresp="src:tlaIBUBdWJ38m9IN0snpVDdVanIdzI">𓋴𓂧𓄿𓅯𓅪</w>
+<w corresp="src:tlaIBUBdQ2wePuepkxEiwthoQHERZY">𓐍𓂋𓀒</w>
+<w corresp="src:tlaIBUBdWXMwWYlaU5UuvpOwyVfRZk">𓅓</w>
+<w corresp="src:tlaIBUBd7bA9if3xkmemNDHlIuMUFI">𓂝𓏏𓄹</w>
+<w corresp="src:tlaIBUBd0CJbMLZukYwsoQsQgzEcyY">𓀀</w>
+<w corresp="src:tlaIBUBd9vInHKsbELZgyP3gT9MNWM">𓎟𓏏</w>
+</s>
+<s corresp="src:tlaIBUBdQ2WVCQf2Uuxka3Rf2sKfvo">
+<w corresp="src:tlaIBUBd8IWvaW9NEpfnq96cHTJOBQ">𓈖𓆑𓂝𓂻𓈖</w>
+<w corresp="src:tlaIBUBdyFhvuh9IEjTirLMl41Vvq0">𓀀</w>
+<w corresp="src:tlaIBUBd7QEufw3WUcOlO8V8CP6B38">𓏲𓀀</w>
+<w corresp="src:tlaIBUBd3bU4LQHkkr7uspOI9gTGZU">𓅓</w>
+<w corresp="src:tlaIBUBd1WOkgUpWkJjkHcgeUlTR9Y">𓈖𓆑𓏏𓆑𓏏𓂻</w>
+<w corresp="src:tlaIBUBdQV4mTI8skKLhpQsUBAKd4A">𓂋</w>
+<w corresp="src:tlaIBUBd7r85S3iI0YJhJvRbim0hm0">𓎛𓎛𓏭𓂻</w>
+<w corresp="src:tlaIBUBd9CuQbpybUlllKQaspJcSlc">𓈖</w>
+<w corresp="src:tlaIBUBd4EUQG4IYE37mebbtVE2EG4">𓀀</w>
+<w corresp="src:tlaIBUBd0xt4LB2nkGWlnMWHbbNZ3U">𓊨𓏏𓏥</w>
+<w corresp="src:tlaIBUBd3OAU5H00kGDtSNlXaV4Yng">𓂧𓎼𓀉</w>
+</s>
+<s corresp="src:tlaIBUBdx3NFbndfEwWvRZY7ycHzmo">
+<w corresp="src:tlaIBUBdzvkhs9YE08tl127dnCePo8">𓂋𓂝𓏏</w>
+<w corresp="src:tlaIBUBdzIIUE4QW0lqvQsff7KqLko">𓀀</w>
+<w corresp="src:tlaIBUBd9KiC3byjUi3naAonPeUkBc">𓅱𓀀</w>
+<w corresp="src:tlaIBUBd4Go3reYVE8wmXdLPTnFq74">𓏶𓅓𓏏𓏲</w>
+<w corresp="src:tlaIBUBdQykDXlsSkmKhEXodXkNsoc">𓃀𓅡𓄿𓏏𓏭𓆰𓆰</w>
+<w corresp="src:tlaIBUBdWHWQVkjvkR1qF0hEsixo8E">𓂋</w>
+<w corresp="src:tlaIBUBdWD4fOar2U8SpmkCY7arUVI">𓃛𓏲𓏏𓂻</w>
+<w corresp="src:tlaIBUBdztCFlIc0UXPnQrhcSabPvY"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd2XyWLZK4EdgnOKxqtST7mQ">𓍯𓄿𓏏𓈐</w>
+<w corresp="src:tlaIBUBd6cFCMph3UpXjfQphkosZB4">𓈝𓅓𓏲𓂻𓀀</w>
+<w corresp="src:tlaIBUBd2DwxtPufkvzjMPUsGnKYMA"><unclear></unclear></w>
+<w corresp="src:tlaIBUBdzA3tr509E2VuRhsBDthjgA">𓋴</w>
+</s>
+<s corresp="src:tlaIBUBdyWhUiYmzUj5mu8ZJA7XF6c">
+<w corresp="src:tlaIBUBd1QUneGWc0mXhQplQxk9GtU">𓁹𓏏</w>
+<w corresp="src:tlaIBUBd4oCScQeWkCyi4NFGiKcW2s">𓀀</w>
+<w corresp="src:tlaIBUBdyFOXUQKX0YAqBdbjoLyQPo"><unclear>𓈝𓅓𓂻</unclear></w>
+<w corresp="src:tlaIBUBd1K2b06JeU91txeJ3umPBBk">𓅓𓏃𓈖𓏏𓇋𓇋𓏏𓊛</w>
+</s>
+<s corresp="src:tlaIBUBd3fTECaQWkuYgKqdQ4NpTJQ">
+<w corresp="src:tlaIBUBdWIBQGNvwE0Hh90QvWSQV34">𓂜</w>
+<w corresp="src:tlaIBUBd7Vxp6v4M0r3u1ijlzW6evA"><unclear>𓎢𓀁</unclear></w>
+<w corresp="src:tlaIBUBd4XsSpAu009Av2UZ7Gbl8oQ">𓀀</w>
+<w corresp="src:tlaIBUBd5lmoicMOkkijQrEGW1u9Tc">𓄭𓂋𓂻</w>
+<w corresp="src:tlaIBUBd1qx6xY0zUbXjtaQh25o1UI">𓂋</w>
+<w corresp="src:tlaIBUBd7hvOGSt0kWZqM5zpQmbM00">𓄚𓈖𓏌𓏲𓊖</w>
+<w corresp="src:tlaIBUBdwGWeDh8mkRxrm8zGrbPIeY">𓊪𓈖</w>
+<w corresp="src:tlaIBUBd1ff8sTwh0lSqWr36MiExXE">𓐍𓂸𓏏𓏫𓀁𓈖</w>
+<w corresp="src:tlaIBUBdw934f0ngEDFh7G8RTc6IXA">𓀀</w>
+<w corresp="src:tlaIBUBd0Omln3aZEWzv1vL23hpKpM">𓆣𓂋</w>
+<w corresp="src:tlaIBUBdyUFkbsMoEyyrAPHXWX4CJY">𓇉𓄿𓂝𓇋𓇋𓏏𓂝𓏥</w>
+</s>
+<s corresp="src:tlaIBUBd7DNZ749PkjukTQ7XEOWjXY">
+<w corresp="src:tlaIBUBd781bSKKtEREoyEQ0IGcn5g">𓂜𓂜</w>
+<w corresp="src:tlaIBUBd0GTWhd8hU4FsKkzNyleFpM">𓆓𓂧</w>
+<w corresp="src:tlaIBUBd6a0LVArO0cXpYiF21zXmW4">𓀀</w>
+<w corresp="src:tlaIBUBd1YFcZ4QD0LOgK2IUuIS0Zc">𓋹𓈖𓐍</w>
+<w corresp="src:tlaIBUBd6no2MLB4kTYtCAHjnEqjsQ">𓂋𓐟𓏤</w>
+<w corresp="src:tlaIBUBdwKsHB9eQ0Z1obWXCZhDgn0">𓇑𓇑</w>
+</s>
+<s corresp="src:tlaIBUBd9nqaYEuFUbIgv8XQ3B6KlM">
+<w corresp="src:tlaIBUBd1iFKWpc9UQpvToqHuLSCzc">𓈖𓌰𓅓𓇋𓍔𓂝𓈖</w>
+<w corresp="src:tlaIBUBdWFnEZBVrU5QlbBc7cpWXGs">𓀀</w>
+<w corresp="src:tlaIBUBd1XOe6Fxd0NgpRKXiuF4n1A">𓌴𓐙𓂝𓏏𓏭𓆄𓈘𓈇</w>
+<w corresp="src:tlaIBUBd7Lsca26U0oJkYzTdA2RAyw">𓅓𓉔𓄿𓏲𓏛𓏥</w>
+<w corresp="src:tlaIBUBd389IlIjM0QSkQMtRgGKAW0">𓈖𓉔𓏏𓆮</w>
+<w corresp="src:tlaIBUBdx0LyBR7TU2OjC4KlCiYVlE"><unclear>𓄥𓄿𓏛</unclear></w>
+<w corresp="src:tlaIBUBd62u2P9G8kE0oY241Mfqfac"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd24NN3YeT0mHkWa2EkBjffY">𓅓</w>
+<w corresp="src:tlaIBUBd6RSaeGUZUxRtEmPa9WVTzc">𓈀𓏤𓈇𓋴𓄤𓆑𓂋𓏲</w>
+</s>
+<s corresp="src:tlaIBUBd2wWPniMiE6jpQG5zw00624">
+<w corresp="src:tlaIBUBd1FBmBrNSUU2r7ltzu2iTjk">𓅨𓂋𓈙𓇳𓈖</w>
+<w corresp="src:tlaIBUBd1NVJAvvukJ1owIgnuUhkoY">𓀀</w>
+<w corresp="src:tlaIBUBdzOiKG1WM0WAjURMrYSRn2k">𓇋𓅓</w>
+<w corresp="src:tlaIBUBd7p5gncnQktonkXFi9xHdaU">𓅓</w>
+<w corresp="src:tlaIBUBdwG571zUmk7drAWGvUgwMm0">𓐖𓈇</w>
+<w corresp="src:tlaIBUBdzxiFsjHHEftuTC89HjCjG4">𓈖</w>
+<w corresp="src:tlaIBUBdQR3TrYQ4EKVjLu5jmp3BPU">𓇏𓏏𓈇</w>
+</s>
+<s corresp="src:tlaIBUBd8jvHFLWtEMug0Wn5hPQ3W0">
+<w corresp="src:tlaIBUBd3lWlc6iwE9dkgt3tRZekvQ">𓎗𓆓𓂻𓈖</w>
+<w corresp="src:tlaIBUBd4Z2bMv8AkMNnBnOSTHIAPc">𓀀</w>
+<w corresp="src:tlaIBUBdywNmg3I7UwQjeTSnKNBLW8">𓃹𓈖</w>
+<w corresp="src:tlaIBUBd7jTiZbWhUYsoNIrC3Cr52E">𓉔𓂋𓏲𓇳𓏤</w>
+<w corresp="src:tlaIBUBdWF4oKWrOkEIgsjJEeUt0aA"><unclear>𓐍𓊪𓈖</unclear></w>
+<w corresp="src:tlaIBUBd1OlTsETbUH5gYtyLl46im4">𓀀</w>
+<w corresp="src:tlaIBUBd43vC1lgsknonI0NUK5IHjA">𓊃𓀀𓏤</w>
+<w corresp="src:tlaIBUBdziK31SEskl2or5bDatJi9c">𓊢𓂝𓂻</w>
+<w corresp="src:tlaIBUBdW2ONpFgLUZjo40wVmHLLeA">𓅓</w>
+<w corresp="src:tlaIBUBd7rQQpFQRENcg6dbT1nlVw4">𓂋𓏤𓍯𓄿𓏏𓈐</w>
+<w corresp="src:tlaIBUBdzEG9FWiyEBJmKBuDBwBeYQ">𓀀</w>
+</s>
+<s corresp="src:tlaIBUBd2aJslqltUQHsd3JxTlWqU8">
+<w corresp="src:tlaIBUBd4jJB0bnn06attnYIIYPmuQ">𓏏𓂋𓆵𓀃𓏛𓈖</w>
+<w corresp="src:tlaIBUBd7UEIsNP60K4kX195I9I3vU">𓆑</w>
+<w corresp="src:tlaIBUBd3XCsD9gLUWUgHrMMLWl0nk">𓏲𓀀</w>
+<w corresp="src:tlaIBUBd41WY9Okv0N8sWUbLu9xSo4">𓅾𓀁</w>
+<w corresp="src:tlaIBUBd5Vq02dlH0jcg3vpMXuecSA"><unclear></unclear></w>
+<w corresp="src:tlaIBUBdzQBwcHCmE3IkRsbowoiP6Q">𓈖</w>
+<w corresp="src:tlaIBUBd2XxFw0wOkkwgHyJJslaXiI">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd7RavEXad0LNplETXkNd7qc">
+<w corresp="src:tlaIBUBdyLQ16YxD0a2k1oynyQct3o">𓆣𓂋𓈖</w>
+<w corresp="src:tlaIBUBd2wZhAz3IUAtmCU7qmJVRQI">𓏏𓂋𓆵𓇳</w>
+<w corresp="src:tlaIBUBd4cPzqBigUyRjXxZBLKVlSo">𓈖</w>
+<w corresp="src:tlaIBUBd6W6ikeQwUgPkRekWs0sABE">𓄟𓋴𓇋𓇋𓏏𓏒𓏥</w>
+<w corresp="src:tlaIBUBd8vz9Ic25ko8j43TrEzqsAc"><unclear>𓐟𓄿𓎛𓂻𓈖</unclear></w>
+<w corresp="src:tlaIBUBdzQi0UztwU5eiC6TvWW34Mo">𓀀</w>
+<w corresp="src:tlaIBUBd579fSO1AUaYlxqdEzcOtAM">𓂋</w>
+<w corresp="src:tlaIBUBd0dlyBx7U0Fcq5Yh1EEc24o">𓂧𓏇𓇋𓈇</w>
+<w corresp="src:tlaIBUBdzYiQbix3UZDs4TJd7U123U">𓈖</w>
+<w corresp="src:tlaIBUBdx8QILSkb0CAueEflC8xDIY">𓎼𓏲𓃒</w>
+</s>
+<s corresp="src:tlaIBUBdQ7dSsVH1053lOLCJttqy74">
+<w corresp="src:tlaIBUBd9BhnpVgcE2gqN4rOSZd5Rc">𓍑𓄿𓊛𓈖</w>
+<w corresp="src:tlaIBUBd1Z73zJYfkRHg1WavVxRRz4">𓀀</w>
+<w corresp="src:tlaIBUBd52MdPr9fkQ4tWrsTfN0hQY"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd2zfLXUU90NArsJ0wKLQOnc">𓏲𓋴𓐍𓏏𓎺𓊛</w>
+<w corresp="src:tlaIBUBd6OVLKQxXEpsiVreG98hBWo">𓂜𓈖</w>
+<w corresp="src:tlaIBUBd9Wm5RSbqUWMllRoUbni3uk">𓈞𓅓𓏲𓊦</w>
+<w corresp="src:tlaIBUBd1FtoO8bW0rTrwG8JycPSvo">𓋴</w>
+<w corresp="src:tlaIBUBdx7nHB3z0kN6m0fcF49VC2E">𓅓</w>
+<w corresp="src:tlaIBUBd75PQDV4AUXmhu1GwAtwwhw">𓋴𓅱𓏏𓊡</w>
+<w corresp="src:tlaIBUBd9gy6xsXFUqdmYx7fIsXSug">𓈖</w>
+<w corresp="src:tlaIBUBdW5YGeYJUURJl8iL7BZHKio"><unclear>𓏏𓏏𓈉</unclear></w>
+</s>
+<s corresp="src:tlaIBUBd2xeU6Kt7ECZkd7z3ZuFnWI">
+<w corresp="src:tlaIBUBdwgOehPjIEuDixokmseMGpE">𓏴𓂻𓈖</w>
+<w corresp="src:tlaIBUBd6QQyfqHPEE0qaGkOn5gAXc">𓀀</w>
+<w corresp="src:tlaIBUBd4NG4OMQ90UzgE1fPMK95Kg">𓁷𓏤</w>
+<w corresp="src:tlaIBUBd3YQ8gW4KU7Ylce28qMwdcs">𓋁𓃀𓅂𓈉</w>
+<w corresp="src:tlaIBUBdWc8WM3WSERDilFx4Tr7fWQ"><unclear>𓀁𓎢𓏲𓀗𓈉</unclear></w>
+<w corresp="src:tlaIBUBdxhcYhTWBU7YucqUW2HyACY">𓅓𓁷𓂋𓇋𓇋𓏏𓇯</w>
+<w corresp="src:tlaIBUBd9y5JLscjkDOlsFyo8VaXv0"><unclear>𓏏𓈋𓂧𓈙𓂋𓏯𓆗</unclear></w>
+</s>
+<s corresp="src:tlaIBUBd6AuQ7AEYk8Or6BAQrIYVbM">
+<w corresp="src:tlaIBUBd8bE9gEyTErrjma2RAIgEL0"><unclear>𓂋𓂝𓈖</unclear></w>
+<w corresp="src:tlaIBUBdwtKHeYEaE0NisRpjIJtQxQ">𓀀</w>
+<w corresp="src:tlaIBUBd37q3mXBXEG1jlRBwtnUbHs">𓍯𓄿𓏏𓈐</w>
+<w corresp="src:tlaIBUBd2nEX6qNVkCTr2g4EgRB43k">𓈖</w>
+<w corresp="src:tlaIBUBd1GxDyhxXEk4nzEjnvZBor4"><unclear>𓂾</unclear></w>
+<w corresp="src:tlaIBUBdzarITqoMkrQm7LpqiW5BnU"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd74D7sNAYkcehHC9BVh8hOo"><unclear>𓅓𓐍𓂧</unclear></w>
+<w corresp="src:tlaIBUBd3Q1arWV5EHqkZsKgYzqNtU">𓂧𓏇𓇋𓂻𓈖</w>
+<w corresp="src:tlaIBUBd1QOuBeTDk8QpWFta2oJd7s">𓀀</w>
+<w corresp="src:tlaIBUBd2NBWHZheUtlhPJ1u0EYm4Y"><unclear>𓋾𓇋𓆛𓈖</unclear></w>
+<w corresp="src:tlaIBUBd7eAuQ7z6kzekFsQR7yTUFs">𓁹𓇋𓇋</w>
+<w corresp="src:tlaIBUBd0UWi7OTDErkjBUXsCPCFTA">𓂋</w>
+<w corresp="src:tlaIBUBd64B6jtmt0o5kPgpbozzQw8">𓍚𓂻</w>
+<w corresp="src:tlaIBUBdyGi9LTX4EvJgsygE6KmMnE">𓄝𓏏𓅂𓌙𓀀𓁐𓏥</w>
+<w corresp="src:tlaIBUBdzbHWkS0EUVlqQsMZQ42fRU">𓂋</w>
+<w corresp="src:tlaIBUBd79mCqoi10inhrQ1EvqFSCE">𓊪𓏏𓊪𓏏𓀜</w>
+<w corresp="src:tlaIBUBd9AGC6A6XENIu7gQZEpsFLk">𓈖𓌰𓅓𓍔𓂝𓀀𓏥𓈙𓂝𓏭𓈒𓏥𓀀𓁐𓏥</w>
+</s>
+<s corresp="src:tlaIBUBd9eVpWlhS0Gkga6QWd8psI4">
+<w corresp="src:tlaIBUBd1GRlXevU0kxuDwzBMfZKA8">𓊏𓊪𓂝𓈖</w>
+<w corresp="src:tlaIBUBdzVPliX0vE3elQzM7L71SEU">𓀀</w>
+<w corresp="src:tlaIBUBd05oiQMdTU1okFA5N6iuuxE">𓎢𓊃𓀗𓏥</w>
+<w corresp="src:tlaIBYCFa4DjLnQNkXxoQWs0kJfBJU">𓀀</w>
+<w corresp="src:tlaIBUBdzuhh75GVkYbn2ix5An2qaY">𓅓</w>
+<w corresp="src:tlaIBUBdz6vsHyoGE2HrR9yNQCCXaU">𓃀𓅡𓄿𓏏𓆰</w>
+<w corresp="src:tlaIBUBd5yWQXKhDkzcv3LX1xr2SR0">𓅓</w>
+<w corresp="src:tlaIBUBd2lUwQZmK02goVQYJ1NhFYw">𓅾𓀁</w>
+<w corresp="src:tlaIBUBd43UwUpXdE9PlynVYKD50A0">𓌴𓁹𓄿𓄿</w>
+<w corresp="src:tlaIBUBdQfXcxwupka1mS7xo2TJ3Uw"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd1AjrmZHrktokXSNkufqUJw"><unclear><note>Keine Entsprechung in Unicode für G36-D21-N37A-M17-M17-N5</note></unclear></w>
+<w corresp="src:tlaIBUBd9E4KDOY20iQj2KMAsIOkhs">𓁶</w>
+<w corresp="src:tlaIBUBd70FjZaK4EQWkRZq1DYQ3AQ"><note>Keine Entsprechung in Unicode für M17-K1-N35-D58-O36A</note></w>
+<w corresp="src:tlaIBUBd4GOrAIj6Uong8LzcZ2WOSo"><unclear>𓏶𓅓</unclear></w>
+<w corresp="src:tlaIBUBd8XqrI3bcEEXuEbgQE8yvRw">𓉔𓂋𓏲𓇳𓏤</w>
+<w corresp="src:tlaIBUBdzGuFnqW8khjrGsRG1UZyT4">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd24SHrR0d0axtQ6tKcH8Gik">
+<w corresp="src:tlaIBUBd7WQmSWTq0M8lE8GILNusCA">𓁹𓏏</w>
+<w corresp="src:tlaIBUBd4gcoPc600jMi7wVCfxC360">𓀀</w>
+<w corresp="src:tlaIBUBdQkAWz1k100zvJVQCDtPFzM">𓈝𓅓𓏏𓂻</w>
+<w corresp="src:tlaIBUBdwtErD6QFEs5vYNJs7dAqnQ"><unclear></unclear></w>
+<w corresp="src:tlaIBUBdwLPcqkDokZmrucxzvxjaBs">𓏏𓂋𓆵𓇳</w>
+<w corresp="src:tlaIBUBdxt7SWdrrkSCjC8CnWnNhbI">𓈖</w>
+<w corresp="src:tlaIBUBd5ccNgwAeU3uiB35ggwIFLg"><note>Keine Entsprechung in Unicode für M12-G1-Z7-N46</note></w>
+</s>
+<s corresp="src:tlaIBUBd7zhwBE7GEHzid43bMgj9IQ">
+<w corresp="src:tlaIBUBdQUvcx9YW0JRu6u0zIGGT30">𓌉𓆓𓇳𓈖</w>
+<w corresp="src:tlaIBUBdyNwuFjuVUiftjXeyBtoO5Q">𓇾𓈇𓏤</w>
+<w corresp="src:tlaIBUBd5tm3oxNLUQ5s50HqQmURZg"><unclear>𓄖</unclear></w>
+<w corresp="src:tlaIBUBd1llxt7VTU0wgC1gX2vx5dk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd79qxjHMWksMsNvcdvfydY8">𓊪𓏏𓈖𓈉</w>
+</s>
+<s corresp="src:tlaIBUBd2l085Y2dEWnrT4ngL5qYis">
+<w corresp="src:tlaIBUBd30tWHeRQELbgG3uvyvqQQI"><unclear>𓐍𓈖𓏲𓀀</unclear></w>
+<w corresp="src:tlaIBUBdwZlO9CzWkwCgwg51YBal9c">𓁷𓏤</w>
+<w corresp="src:tlaIBUBd00GL9UFU0JLk91KCpxttXo"><unclear>𓈇</unclear></w>
+<w corresp="src:tlaIBUBdxF01nQIt0UlrDoem5DaWdI"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd2F4sgYWKUqPvcahQv0AJxM">𓆎𓅓𓅨𓂋𓈘𓈇</w>
+<w corresp="src:tlaIBUBdyhRlfWpckgwjqTpf5MFokc">𓐍𓂋𓀒</w>
+<w corresp="src:tlaIBUBd5sHLqrNNknJo195wanJRcc">𓈖</w>
+<w corresp="src:tlaIBUBd4AvH0aZm07MvQtfUPd1oAQ">𓇋𓃀𓃙𓏏𓈗</w>
+<w corresp="src:tlaIBUBd10WQAOrRURAgXsx6l1gTQI"><unclear>𓄿𓋴</unclear></w>
+<w corresp="src:tlaIBUBd5WMRYUhdUKflbxF421iYiE"><unclear>𓋴</unclear></w>
+<w corresp="src:tlaIBUBd2InnNQ2QUS3mUhHxHQ2wyg">𓏲𓀀</w>
+</s>
+<s corresp="src:tlaIBUBd6ywvk6kU0cNp8veOYTKrdU">
+<w corresp="src:tlaIBUBd3xzPCgGaE2jpCxxOSvUEMU"><unclear>𓈖𓍑𓄿𓎢𓏲</unclear></w>
+<w corresp="src:tlaIBUBd33MLomW2EUQulw0mqyq3qc">𓐍𓐍𓄃</w>
+<w corresp="src:tlaIBUBd2MWRmZTzEIargi0kSt24QE">𓀀</w>
+<w corresp="src:tlaIBUBd1Wo6nOaJkVgpgMPOJ9rQP4"><unclear>𓐍</unclear></w>
+<w corresp="src:tlaIBUBdQv16ZTqLkP1ofOpjiGQQ4k">𓆓𓂧𓈖</w>
+<w corresp="src:tlaIBUBdx74X4aqpUDNnQxjQz2heDY"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd2e88S34gEznt3IFqjCjszU">𓂧𓊪𓏏𓄓𓀁</w>
+<w corresp="src:tlaIBUBd6Q3fMo7ekQwkoUSJWlMxaY">𓅓𓏏𓏱</w>
+<w corresp="src:tlaIBUBd56HVUK8mkkklohlf94dpOc"><unclear>𓇑</unclear></w>
+</s>
+<s corresp="src:tlaIBUBdywUr4j6yUClgsnlxsx6zGY">
+<w corresp="src:tlaIBUBdy2oLx2QpEG6iYXCBLCxEss"><unclear>𓏏𓍞𓂝</unclear></w>
+<w corresp="src:tlaIBUBdzzoFMDCEkVDtq9O4Gv5wjY">𓀀</w>
+<w corresp="src:tlaIBUBd23IkHklnkUQp9Zhm2saYIk">𓄣𓏤</w>
+<w corresp="src:tlaIBUBd1QNpDOlzExhqcZ6G8iAnw8">𓀀</w>
+<w corresp="src:tlaIBUBd1tjsVeYgEpJr3C9nYftFYA"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd1VqusrvCEhWv6SihRTUFwE"><unclear></unclear></w>
+<w corresp="src:tlaIBUBdwPzvyFQgE5cidbfmMnDpRw"><unclear>𓎛𓂝𓄹</unclear></w>
+<w corresp="src:tlaIBUBdWRcMRlbxE70rLKnEZUCeHM">𓀀</w>
+<w corresp="src:tlaIBUBd2ZYQdxtd0mdiblQlVLmwLg">𓄔𓅓𓈖</w>
+<w corresp="src:tlaIBUBd0NfUnVdWEqzqdh7B50X2lo">𓀀</w>
+<w corresp="src:tlaIBUBdwECNCtOfUznmZ0uKHxDWbk"><unclear></unclear></w>
+<w corresp="src:tlaIBUBdQGLEQ344Ev6mZjsS9vo7cg"><unclear>𓈖𓌰𓅓𓇋𓀁</unclear></w>
+<w corresp="src:tlaIBUBd8OtcOTm80ygsHMU4EDMp0g">𓈖</w>
+<w corresp="src:tlaIBUBdyvsgrQdA0JygdgYzMdGd0Y">𓏠𓈖𓏠𓈖𓏏𓃒𓏥</w>
+</s>
+<s corresp="src:tlaIBUBdwHQrsElZEv9qShPQ4PH9K4">
+<w corresp="src:tlaIBUBd21NXWMCnE4wkCNEgHFYBTw"><unclear>𓅠𓎛𓁹𓈖</unclear></w>
+<w corresp="src:tlaIBUBd8QSZW2yKU7QrkYNbk4L1rc">𓀀</w>
+<w corresp="src:tlaIBUBdwESChj59kg2oa53WWsu8AM"><unclear>𓄝𓏏𓅂𓌙𓀀</unclear></w>
+<w corresp="src:tlaIBUBdxvyQkxqKESmgdImmn3UdLI">𓋷𓄿𓀁𓈖</w>
+<w corresp="src:tlaIBUBd9pi4TeeQUV0lgRAWpsMrRo">𓏲𓀀</w>
+<w corresp="src:tlaIBUBd3vDcq3zQ09Hjp3mGFVUvEo">𓅓𓂝𓏏𓈖𓌙𓅯𓀀</w>
+<w corresp="src:tlaIBUBd9nDZrmkUkrnieTZ2M1UhHk">𓇋𓅓</w>
+<w corresp="src:tlaIBUBdyv35hQHUUeZhbewGpvM2hs">𓅮𓄿</w>
+<w corresp="src:tlaIBUBdyg2E3frLEr3may44nEg6Lk">𓃹𓈖𓈖</w>
+<w corresp="src:tlaIBUBd1y90h5rR0bvq2b782Jtyuk">𓁷𓏤</w>
+<w corresp="src:tlaIBUBd2plnXXhAE6zrX9gKWicQx8">𓆎𓏏𓊖</w>
+</s>
+<s corresp="src:tlaIBUBdzsRHXGDVUiQqFEOkXG6p4M">
+<w corresp="src:tlaIBUBd09fWYZVhUTEnyOAiN47qx4">𓊢𓂝𓈖</w>
+<w corresp="src:tlaIBUBdxQG84xMRUuQpUvcc3W0mts">𓂋𓂝𓈖</w>
+<w corresp="src:tlaIBUBd8Yk3GOZFE1KsDPnQ3CSLqE">𓆑</w>
+<w corresp="src:tlaIBUBdWx0TKhzqE33lpvxesRWCn4">𓈖</w>
+<w corresp="src:tlaIBUBd7W3apcQi0GVvhmQgmVzwTU">𓀀</w>
+<w corresp="src:tlaIBUBd6S7gsY410Kohu4YmdMgxJc">𓈗</w>
+<w corresp="src:tlaIBUBd7W0LU1t4EnQllbcJlGwyGU"><unclear>𓊪𓆑𓋴𓊮</unclear></w>
+<w corresp="src:tlaIBUBdxtPuBCOEEiHrW4Qs99HkuE"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd35EqTI5aEZflRUGkYl0nYs"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6SwiVE2E0WZguYqkSlnkBg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd4b0sipz6UdLvBBvXhWOnn0"><unclear>𓇋𓁹𓏏</unclear></w>
+</s>
+<s corresp="src:tlaIBUBd1hAnhw8hUfgqY4EoaWQL7s">
+<w corresp="src:tlaIBUBd6Lqo5JxiUKXp0244HTGalk">𓈝𓅓𓂻𓈖</w>
+<w corresp="src:tlaIBUBd2frr3QQAU8aoxkVWbAFG6A">𓀀</w>
+<w corresp="src:tlaIBUBdyFewFpH2UNRggr8mtVAmio">𓎛𓈖𓂝</w>
+<w corresp="src:tlaIBUBd285b7WoI0BOqWdSYqUtWo0">𓆑</w>
+<w corresp="src:tlaIBUBdz0gu6QYzkhvnwfkxbVo9cI">𓈖</w>
+<w corresp="src:tlaIBUBd1eEHV4ixkPLqlKyLzQG8xM">𓏲𓎛𓇋𓇋𓏏𓌙𓀀𓁐𓏥</w>
+<w corresp="src:tlaIBUBd1UZSffZZU7pgKqDu2SDnKY">𓆑</w>
+<w corresp="src:tlaIBUBdzDZCNCp5Ekoj1bjmBPbtZY">𓄤𓆑𓂋</w>
+<w corresp="src:tlaIBUBdzWejnCrYkQdq5nTvf5vBkM"><unclear>𓁹𓈖</unclear></w>
+<w corresp="src:tlaIBUBdzqQjrZ6WkYmlAvGH6b50c4">𓋴𓈖𓏥</w>
+<w corresp="src:tlaIBUBdwuOMNWtzkhGoicHWow1rVU"><unclear></unclear></w>
+<w corresp="src:tlaIBUBdQX5YwnqZE0BiA094ALSiNw"><unclear></unclear></w>
+</s>
+<s corresp="src:tlaIBUBd1CQ2ukiMEnjg1NsMkSgGrs">
+<w corresp="src:tlaIBUBdwr5SQmIhEGWn4QKEH3BMrA">𓂋𓂝𓈖</w>
+<w corresp="src:tlaIBUBd3rCW7Qg60rhozVQxP0OmKE"><unclear>𓏲</unclear></w>
+<w corresp="src:tlaIBUBd387gJRHCUvTjbAH2auRUxc"><unclear>𓏏𓏤</unclear></w>
+<w corresp="src:tlaIBUBd6GOmJr0UkmltX3z8VWsLAI">𓈖</w>
+<w corresp="src:tlaIBUBd8HQcYmdjkqLu4DDNj4j3kA">𓈉𓏏𓏤</w>
+<w corresp="src:tlaIBUBd2xVzBnXrU4loRifqHVEJd4">𓆑𓐍𓍼𓂻𓈖</w>
+<w corresp="src:tlaIBUBd5p23t5uXUlEmeZ4TtgTQVc">𓀀</w>
+<w corresp="src:tlaIBUBd0c9NQTQXEeGpfztZYndvm0">𓂋</w>
+<w corresp="src:tlaIBUBd8GoFxWeRE9opYCBjAiFNNU">𓊶𓈖𓏭𓈉</w>
+<w corresp="src:tlaIBUBd3gfcnxuIkHunWQTzgxJQCI"><unclear>𓎛𓎿𓊃</unclear></w>
+<w corresp="src:tlaIBUBdWEHopYcr0eQkdSWuZf3URs"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd2SWpQy1U0kQoHxWlL6FtoA"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd9bstANq1kKMvNmJjilTzHk"><unclear>𓂧𓅓𓇋𓈉</unclear></w>
+</s>
+<s corresp="src:tlaIBUBd2MGw4sKs0XTvz88zyJHMqs">
+<w corresp="src:tlaIBUBd31geem1705yvSGWp5Fluzk">𓁹𓈖</w>
+<w corresp="src:tlaIBUBdyWiupdqNEfnn514gLGZcD4">𓀀</w>
+<w corresp="src:tlaIBUBd7Xv2Lpv6E9gpSGRer16r6I">𓆳𓏏</w>
+<w corresp="src:tlaIBUBd8s0vbTOfU1BkExvifhUQTM">𓏤</w>
+<w corresp="src:tlaIBUBd7hIKQWtm0i8nPC6iOWhjNQ">𓐞</w>
+<w corresp="src:tlaIBUBd7ytwZgWe0RjkJqNqc4k9nc">𓇋𓅓</w>
+<w corresp="src:tlaIBUBd6nVrTJpREupuP3GHAP5YJg"><unclear>𓏎𓈖</unclear></w>
+<w corresp="src:tlaIBUBdQ3QofzpTkBcqq9l6Df8mKE">𓏲𓀀</w>
+<w corresp="src:tlaIBUBdzOEGm3LCEYBnS6hQrNhWMQ"><unclear>𓂝𓅓𓂜𓈖𓈙𓈇𓀀</unclear></w>
+<w corresp="src:tlaIBUBd8dU2hSmM0G9tHteod01WYU">𓋾𓈎𓀀</w>
+<w corresp="src:tlaIBUBd9Pxc3hCHkKsqvTkDtEjWbQ"><unclear>𓊪</unclear></w>
+<w corresp="src:tlaIBUBd9RQadsqDkQRh4i0xe02jJo">𓈖</w>
+<w corresp="src:tlaIBUBd0Un9ipcCUU0uwavx7WNXc8"><unclear>𓈖𓏌𓏲𓌙𓅯𓈉𓁷𓂋𓏏𓇯</unclear></w>
+</s>
+<s corresp="src:tlaIBUBdQJ6e7Xo7UftuGPyhGVpoj4">
+<w corresp="src:tlaIBUBd6yYrBuQzk4omEMwS8vZuKU">𓆓𓂧</w>
+<w corresp="src:tlaIBUBd8cbLF8fr0PotQGh8usEesk">𓆑</w>
+<w corresp="src:tlaIBUBd60MLtQAkE6PoTOlKKWytMs">𓈖</w>
+<w corresp="src:tlaIBUBd11wvDowUkplnVfN7LJAHYo">𓀀</w>
+<w corresp="src:tlaIBUBd3FnvLXgekF8vVJViVKKlg0">𓄤𓆑𓂋</w>
+<w corresp="src:tlaIBUBdwZgbKPpOkRXsyXEBg8PW4I">𓏏𓏲</w>
+<w corresp="src:tlaIBUBd9biJdZpxk85mEPjA493QFg">𓎛𓈖𓂝</w>
+<w corresp="src:tlaIBUBdxH0LoYyRUfQqRPLPagrnrw">𓀀</w>
+<w corresp="src:tlaIBUBdQP8TBFt5E32uWnILWS6wQc">𓄔𓅓</w>
+<w corresp="src:tlaIBUBdyBGoBBscEnWnQRpARAViuA">𓎢</w>
+<w corresp="src:tlaIBUBd6c2BrkLRkxprtB6otrDVg4"><unclear>𓂋𓆎𓊖</unclear></w>
+</s>
+<s corresp="src:tlaIBUBdymYHQ0qeEhvpcY9q51eqQo">
+<w corresp="src:tlaIBUBd8TbEsI2WkU7qNEeAsZ2Pyo">𓆓𓂧𓈖</w>
+<w corresp="src:tlaIBUBdyykaroGdEvWifComuWtW6A">𓆑</w>
+<w corresp="src:tlaIBUBd7J86OChrkXfssYWXoQ2fAw">𓇑𓇑</w>
+<w corresp="src:tlaIBUBdyT8CprGAEsgnWXnfccWA98">𓂋𓐍𓏛𓈖</w>
+<w corresp="src:tlaIBUBd6A2WVEhv0RlkMz9Zl5UHk8">𓆑</w>
+<w corresp="src:tlaIBUBd3jfWQSdZUeGjyZ6h82HO40">𓐪𓂧𓏌𓏛</w>
+<w corresp="src:tlaIBUBd8X5lPToiUIHqPxMBwrVock">𓀀</w>
+<w corresp="src:tlaIBUBdyyEf58XoUCCvY1k40CYkT0">𓄔𓅓𓈖</w>
+<w corresp="src:tlaIBUBd7EtlUzRukSgjmfMYPBybmg">𓆑</w>
+<w corresp="src:tlaIBUBd29VBfVog0sOnLwpj42tu1k"><unclear>𓐟𓄿𓏛</unclear></w>
+<w corresp="src:tlaIBUBd66rdD6boESxlJ45qugGX10">𓀀</w>
+<w corresp="src:tlaIBUBdWBAe0PZUUTwiQrdwfDBLDw">𓂸𓏏𓂋𓂭𓂭𓀁𓈖</w>
+<w corresp="src:tlaIBUBd19EjNg030imsHvRiN52sLg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdWC0tAsIu0pUqKd32cMS29o">𓂋𓍿𓀀𓏥𓆎𓏏𓊖</w>
+<w corresp="src:tlaIBUBdQA48XIJLUAflGMM4dEfSCY">𓈖𓏏𓅂𓏥</w>
+<w corresp="src:tlaIBUBd8kxSFYAakDygiFeDyL3eXo">𓇋𓅓</w>
+<w corresp="src:tlaIBUBdQ27K7DqW0Z5oYtsrivKMDA">𓎛𓈖𓂝</w>
+<w corresp="src:tlaIBUBd7F1L2PEhk1TnChVbci7bTQ">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd3WD6lt0TUR5o7YerKUIL4Q">
+<w corresp="src:tlaIBUBd8QMFl8DW08Bh4F3eHrqyBQ">𓊢𓂝𓈖</w>
+<w corresp="src:tlaIBUBdxOftIwHPUfjkRbEUxydSHI"><unclear>𓆓𓂧</unclear></w>
+<w corresp="src:tlaIBUBdygPLw5EuUw8hmRGz1v5UF4"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd4dArjWcd0Izskui6SqWVQ0"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd2t4Pj94MEMlhdvktoes4oY"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd5jrjYS0WEKxrUX589MpcXE"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd2FWCH7DiUCMmDSMjZx6ayM"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd5UWdwqLyE8ih7y5W8xevH4">𓇑𓇑</w>
+<w corresp="src:tlaIBUBdyWByRVA7USCkxZwQGtGgBU">𓁷𓏤𓊄𓇋𓍱𓊃𓏏𓀁</w>
+<w corresp="src:tlaIBUBd9t37ecNzELvh2VPQjylkuk"><unclear>𓇋𓈖𓏲</unclear></w>
+<w corresp="src:tlaIBUBdyviZxSIM0fVmWt55m1giKM">𓃹𓈖</w>
+<w corresp="src:tlaIBUBd5eedeTcBUAMoQsTMDLh7yk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6pPweEgQUJEsTRpHHJwTlU"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd630dSuMGUVIt2IElxjBisg"><unclear>𓏲𓊖</unclear></w>
+</s>
+<s corresp="src:tlaIBUBdWL59mAfuk0Vru3rUEQ4LQk">
+<w corresp="src:tlaIBUBd1ZnA9QWX0dqkVy0MAmtSAY">𓊢𓂝𓈖</w>
+<w corresp="src:tlaIBUBd3oAGyIm8kEMi6syLjuY4ss">𓆓𓂧𓈖</w>
+<w corresp="src:tlaIBUBdWpz9Lwf9EGBgmoyfuHvfQg">𓀀</w>
+<w corresp="src:tlaIBUBd67dfBhbsUv2okC9XckyK5o">𓈖</w>
+<w corresp="src:tlaIBUBd4MVRqqLokMykXpFOgHz8bA">𓆑</w>
+<w corresp="src:tlaIBUBdwAHiwC6T07ksQLLPoORdrw"><unclear>𓋴𓊵𓏏𓊪𓄣</unclear></w>
+<w corresp="src:tlaIBUBd2grqj3Wf0ixsMoYBqH41Os"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdzgfD6pcVUuIkIuY7KK6bj0"><unclear>𓏲𓍑𓄿𓂻</unclear></w>
+<w corresp="src:tlaIBUBd9vQzrzWiUtRth1JWYjFDa8">𓂋</w>
+<w corresp="src:tlaIBUBd3seDPx7CUHEuqYdr3EoUFw">𓈌𓏏𓉐</w>
+<w corresp="src:tlaIBUBd57iJ0P1EkNSn740aQhEsfo">𓂜</w>
+<w corresp="src:tlaIBUBd7j0bV4twE4rv8NwGdUSw1Q"><unclear>𓂋𓈖</unclear></w>
+<w corresp="src:tlaIBUBd5CPE0IkQ0oNnzhpZkbGho4">𓏏𓏲</w>
+<w corresp="src:tlaIBUBd50WDLzQB0WblQlO3wD6E0Y">𓆣𓂋𓏏</w>
+<w corresp="src:tlaIBUBd92RWUULgkGPoqmJbe7s0S4">𓁷𓂋</w>
+<w corresp="src:tlaIBUBdQKK1KTTbEgvpIyACoVQ2rg">𓋴</w>
+</s>
+<s corresp="src:tlaIBUBd4V9p3rQZUQmh88zaWha3l4">
+<w corresp="src:tlaIBUBdw54XvT0vU7IlZx4e8a7kVY">𓆓𓂧𓈖</w>
+<w corresp="src:tlaIBUBd49ZEkaSKUvlgLRP4HXByg4">𓀀</w>
+<w corresp="src:tlaIBUBd1xzGErWTEfArZmiqgy5YrY">𓇓𓏲𓏏</w>
+<w corresp="src:tlaIBUBd9FKlNBblk6QgQ4XqrExAzk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdxbvDYdtIEc9raWszAogGfo">𓇋𓏲𓄟𓋴𓀁</w>
+<w corresp="src:tlaIBUBd19PBWLgAE5Qrqbbp6xA2fo"><unclear>𓇋</unclear></w>
+<w corresp="src:tlaIBUBd4r1LA9bl0PIko46bhmM4Ws"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdyQGeaHnqUtrr3PdMvSwsDM">𓅓</w>
+<w corresp="src:tlaIBUBdyiUGuAsNERQmuFaWYjNd30">𓀎𓀀𓏥</w>
+<w corresp="src:tlaIBUBd9BXp59wikRQuEfeSXkK6hg">𓈖</w>
+<w corresp="src:tlaIBUBd5gjTNfMn0zmg8lrc0CsyAI">𓇾𓈇𓏤</w>
+<w corresp="src:tlaIBUBdz0CUOCuhUKEmkXOOXQz5W8">𓍘𓅓𓎛𓇋𓌙𓀀𓁐𓏥𓈉</w>
+<w corresp="src:tlaIBUBd81g21vq0E0wvCnQIAwBQmc">𓄙𓅓𓀁</w>
+<w corresp="src:tlaIBUBdQgAz6U2GkLkmm5oLiXoeN4">𓏏𓏲</w>
+<w corresp="src:tlaIBUBdxa1Hohf80Q4iiawvcKQ7Jk">𓈖</w>
+<w corresp="src:tlaIBUBdQhdpyEUQENbjY2ovkPJUGI">𓀀</w>
+<w corresp="src:tlaIBUBdzVQoyOVpk6LtcvOkvi2ojQ"><unclear></unclear></w>
+</s>
+<s corresp="src:tlaIBUBdWg1utYlv0KilNYaKZwYUKc">
+<w corresp="src:tlaIBUBd4kgTOjVl0spoB8OsjyOe08"><unclear>𓄣</unclear></w>
+<w corresp="src:tlaIBUBd412WkyJjU7XswVt3mC6s9A">𓀀</w>
+<w corresp="src:tlaIBUBd4PdEMS4N0MpsXooVks1Dmw">𓄿𓉔𓂧𓅪</w>
+<w corresp="src:tlaIBUBd3FhgTmcs0wWmyOh2GGJ77M"><unclear>𓏎𓈖</unclear></w>
+<w corresp="src:tlaIBUBdzMQQORWHUEcijEhbQ7UJ1M">𓆑</w>
+<w corresp="src:tlaIBUBd52znsNfMkFQutPFHixxhis">𓏲𓀀</w>
+<w corresp="src:tlaIBUBdWFolLt2z0EFuvIBwtannZI"><unclear>𓏤</unclear></w>
+<w corresp="src:tlaIBUBd2jrKRZ1RUROmSiZsFEzeUQ">𓍯𓄿𓏏𓈐𓈇</w>
+<w corresp="src:tlaIBUBd86yRF3J0U5TrO8W345TwWY"><unclear>𓏲𓂝𓂋𓏏𓂾𓏥</unclear></w>
+</s>
+<s corresp="src:tlaIBUBd3mgSVyFy0yNoy4GCY8JNaM">
+<w corresp="src:tlaIBUBd2EGIM0OQk4PppwX7PorKZY">𓂜</w>
+<w corresp="src:tlaIBUBd1dnPeN6mkgbjPEh76O29ts"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6C5UYtQCE9WllDVWUL2QcM">𓏏𓏲𓀀</w>
+<w corresp="src:tlaIBUBdyqCz1XkqEpIjlrb2MfRqvI"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd7jFeTB8FUT7rWBBthWa2Pg"><unclear></unclear></w>
+<w corresp="src:tlaIBUBdwixrgeH1UGtq4d8s9YIQdA"><unclear></unclear></w>
+<w corresp="src:tlaIBUBdzgoPhA1ckUVu5NB8EaLt6k">𓂜</w>
+<w corresp="src:tlaIBUBdzJ0r6WffEXznQTBW7sz4Hw">𓏲𓆑𓄿𓅯𓀁𓏏𓏲</w>
+<w corresp="src:tlaIBUBdQHCTxpKEEHDopyC7rWQ9Qw">𓂋𓁷𓏤𓀀</w>
+</s>
+<s corresp="src:tlaIBUBdxDLDVobVEUliVQM88ZQVDM">
+<w corresp="src:tlaIBUBdyftkxxJck9IpBXRmsgYAks">𓇋𓏲</w>
+<w corresp="src:tlaIBUBd0pKIUZJWEGOvloHiWpuxZk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6MYnkLL5kM1lM19JuJ16aU"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdWUlWx6bPEQPl3WF0kz5iIo"><unclear>𓅓</unclear></w>
+<w corresp="src:tlaIBUBdxuf4UjVU0DyirnEMCx7T1c">𓏇𓇋</w>
+<w corresp="src:tlaIBUBd0OMofAAEkXJk73qH80eOSw">𓌴𓁹𓄿𓄿</w>
+<w corresp="src:tlaIBUBdW2Sk4SJikQepbNiquhj6Dg">𓇓𓏲</w>
+<w corresp="src:tlaIBUBdQpaVq7rE0lqu8yjulSAGNk">𓇋𓂧𓎛𓇋𓇋𓇇𓊖𓀀</w>
+<w corresp="src:tlaIBUBdwsQIGuFc0v0oQeM84JZeKY">𓅓</w>
+<w corresp="src:tlaIBUBd31koAukGkWDvTxJCo8GFNQ"><unclear>𓍋</unclear></w>
+<w corresp="src:tlaIBUBd9W8ceVBQUWBrFK9QeANRI8"><unclear>𓊃𓏤</unclear></w>
+<w corresp="src:tlaIBUBd7d9DhTtQkiJgJ4dwApZIn4">𓈖</w>
+<w corresp="src:tlaIBUBd8qGdEnvMESvo41vyWwjVck">𓆞𓄿𓏏𓈇𓏥</w>
+<w corresp="src:tlaIBUBd5eeAnmitk5DnEoc5qiU7Nc">𓅓</w>
+<w corresp="src:tlaIBUBd9RW3vfDW0mEplGolYlrQBM">𓇾𓈇𓏤𓐮𓏏𓏭𓈉</w>
+</s>
+<s corresp="src:tlaIBUBd08xXJ6NWE36tNsMKyqIsxg">
+<w corresp="src:tlaIBUBd25CZGNCHk42qK1g0L1dW9k">𓊢𓂝𓈖</w>
+<w corresp="src:tlaIBUBdyNoQVbAqEo1lBNuqtxmDLk">𓆓𓂧𓈖</w>
+<w corresp="src:tlaIBUBd2t0rQW5JUwmrGBWmDSSkbg">𓆑</w>
+<w corresp="src:tlaIBUBd4rhDnGc0EdwnhPW4KsquW0">𓐍𓏏𓆑</w>
+<w corresp="src:tlaIBUBd9tlNDXZWkh1ioAgLUzbEoQ">𓀀</w>
+<w corresp="src:tlaIBUBdQPG8079M07rngilaMsWLGc">𓃹𓈖𓈖</w>
+<w corresp="src:tlaIBUBdWMmxQ7IjUtxvBsd3jXs9E4">𓇋𓂋𓆑</w>
+<w corresp="src:tlaIBUBd8ttMEEMfULquLjbPmfojwM">𓇾𓈇𓏤</w>
+<w corresp="src:tlaIBUBdycEDfpFnElWocRt0alM2AE">𓊪𓆑</w>
+<w corresp="src:tlaIBUBd5QZJ6IDyUWlpzHNXGU5YkI">𓏇𓇋𓅓𓂝</w>
+<w corresp="src:tlaIBUBd2wrglBbrU2gmIBzHFwMt9U"><unclear>𓐍𓂸𓏏𓏫𓀁</unclear></w>
+<w corresp="src:tlaIBUBdQFQgH8z00jAoYrnMUVPKhY">𓆑</w>
+<w corresp="src:tlaIBUBdwbGwgKfSEucgnYEEQ39puQ"><unclear>𓊹</unclear></w>
+<w corresp="src:tlaIBUBd8QCh4w00EawlKKieQZauUU">𓊪𓆑</w>
+<w corresp="src:tlaIBUBd0qJqeRZU0pNokZMAsIWd9o">𓏠𓈖𓐍𓏯𓏛</w>
+<w corresp="src:tlaIBUBdxZyQW2MI07kluhFlSzziA4">𓃹𓈖𓈖𓏲</w>
+<w corresp="src:tlaIBUBd51nuZR9QEVihYQcf4yOkFo"><unclear>𓅾</unclear></w>
+<w corresp="src:tlaIBUBd5KvWbf5Hk6vjKarQ8yYQtQ">𓆑</w>
+<w corresp="src:tlaIBUBdxjUWPbO0klWmQexIG4R8nY"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdyBabkxzjEKjoF6Pl1T5wLg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd0z2iyE1Q0PAjmJtKVWlJPw"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdyFCAQDcqUoHiwT6DPMEo70"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd7ZfohNsG0dWlcbvU9riRGQ"><unclear>𓅨𓏏𓆗</unclear></w>
+<w corresp="src:tlaIBUBd65NmluHKEhFmDvuCwHIZpY"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd5MtCdmia0H3gVSLz5AiTeo">𓆳𓏏𓏤</w>
+<w corresp="src:tlaIBUBdxmYyqAacE3Kjwhm99xcJAQ">𓇋𓂧𓏲𓇲</w>
+</s>
+<s corresp="src:tlaIBUBd3IUpnrBsERoj5kOFENOUlk">
+<w corresp="src:tlaIBUBd3QrRWbZx0Yvghhn9VjF2lA"><unclear>𓂧</unclear></w>
+<w corresp="src:tlaIBUBd08We4W0G0phkJzMD5lWVRE"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdwTtPQnF7kSWi28cdDFaG4A"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdQaIhGNRJ07PrMQJtUERvu4">𓈖</w>
+<w corresp="src:tlaIBUBdyjSneEHzkZogt6AVdurYyI">𓆑</w>
+<w corresp="src:tlaIBUBdQ9uMwQ4r0jQld4SYerqSeE">𓈖𓈞𓅓𓂝𓈖</w>
+<w corresp="src:tlaIBUBdxNReWnT0UnympwQYiYZSYc">𓅭𓀀</w>
+<w corresp="src:tlaIBUBdxiTNzwQpkSNmboQdrRurTA">𓆑</w>
+<w corresp="src:tlaIBUBdz5jTnMwUU2At5BheMc2480">𓅧𓈎𓂻</w>
+<w corresp="src:tlaIBUBd0FtHmvw8EQ0jBXCIs68B2k">𓂋</w>
+<w corresp="src:tlaIBUBdQpEeKUyiEnHu0dB5NfvIiY"><unclear>𓉥𓂝</unclear></w>
+<w corresp="src:tlaIBUBdzMxoijau0GJouOlzTb7xsQ"><unclear>𓂝𓈖</unclear></w>
+<w corresp="src:tlaIBUBdxid6QoZKUucvQCGwii2u04">𓆑</w>
+<w corresp="src:tlaIBUBd6dDj5Q9DkxQtkexPLRPpQ8"><unclear>𓃛𓂝𓏏𓏯</unclear></w>
+<w corresp="src:tlaIBUBdwFYbzg9AUmjq3yLWjYrNbg">𓈖𓏏</w>
+<w corresp="src:tlaIBUBd9QNzq4YAkkxssaEZenFpwg">𓇋𓏏𓆑𓅆</w>
+<w corresp="src:tlaIBUBdwh1NG2sWEQQo0W75fNqJmc">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd4jFQ3mY7EevvG1XgQOnfrM">
+<w corresp="src:tlaIBUBd3dekhEQUUFxrSpVgK4u3J0">𓊹𓏤</w>
+<w corresp="src:tlaIBUBd51w3aIcJEWhnPAm2wspiis">𓊪𓏲</w>
+<w corresp="src:tlaIBUBdwlknjjZeUBDsGeSLLSBW9w">𓎼𓂋𓏏</w>
+<w corresp="src:tlaIBUBd2bUPVspfkCusqAhNTpoInQ"><unclear>𓈖</unclear></w>
+<w corresp="src:tlaIBUBd1UCMZG8mkjluSNG9TnuXvQ"><note>Keine Entsprechung in Unicode für 2-W24</note></w>
+<w corresp="src:tlaIBUBdzLFlWJtHkVTupcslV9Qrms">𓆑</w>
+<w corresp="src:tlaIBUBd04eO7pH0UljtYuORYN03Zc">𓂜𓈖</w>
+<w corresp="src:tlaIBUBd98q7HVTiUNdswCOxRBDJTY">𓎢𓇋𓇋</w>
+<w corresp="src:tlaIBUBd7o3mvoNJkxPtZQwnW6MBQQ">𓆣𓂋</w>
+<w corresp="src:tlaIBUBd2LBErVdD0IDtDjcz4t9Qxs">𓌨𓂋𓄂𓏏𓏤</w>
+<w corresp="src:tlaIBUBd1k9BGLtokG6qiJHUzpz0tY">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd99ftDYku0QwuE2gfb6JfUU">
+<w corresp="src:tlaIBUBd25wy3q62Usqh7vMLO6N9Sw">𓎟</w>
+<w corresp="src:tlaIBUBd8w356qHokrwsWuyCbFeV9g"><unclear>𓋴𓐟𓄿𓀁</unclear></w>
+<w corresp="src:tlaIBUBd9ijx99k70gznHQUjrEGCck">𓊪𓏲</w>
+<w corresp="src:tlaIBUBd8nd8i7MREUFvPiNQuyIPcw">𓇋𓈎𓂋𓏛</w>
+<w corresp="src:tlaIBUBdQLFMqFKo0X2iLQMJYoXHk0">𓋴𓐍𓂋𓏲𓏛𓏥</w>
+<w corresp="src:tlaIBUBdxWAjPOPRUamjzYbJIzqlD8">𓏠𓈖𓐍𓏯𓏛</w>
+<w corresp="src:tlaIBUBd1Cf05yVCE1isxLluoTKXlk">𓎗𓏏𓌃𓂧𓏲𓏛𓏥</w>
+<w corresp="src:tlaIBUBd9rtobPNkknBt4CtlmQK7n8">𓉐𓂋𓏏𓂻</w>
+<w corresp="src:tlaIBUBdzVZNNQznU5Qi1Pe4UPI450">𓉔𓄿𓏏𓂻</w>
+<w corresp="src:tlaIBUBd0MLRqKO8EsUlK3Ekiaq1RY">𓐍𓏏𓆑</w>
+<w corresp="src:tlaIBUBd8N0oLCPPUvau4otHv2YBQc">𓎗𓏲𓏛</w>
+<w corresp="src:tlaIBUBd6XzEllIoEcpkvBmUacRwX8">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd6jxExU2fkT0u4KmQ0GNnFs">
+<w corresp="src:tlaIBUBd9Tw1YJP3U4gvk3orN9TOE8">𓈖𓏏𓆑</w>
+<w corresp="src:tlaIBUBdxWZMQMhqkH4kvP2zHTpNGM">𓂧𓄿𓇋𓂋𓌗𓀜</w>
+<w corresp="src:tlaIBUBd9696KMztEZYrwuW3M7sfNs"><unclear>𓈉</unclear></w>
+<w corresp="src:tlaIBUBd3QeJ0bHnUN2rT5P2P4aiKw">𓇋𓏲</w>
+<w corresp="src:tlaIBUBdzmN0P1D6kIbvQyNEZblUCM"><unclear>𓇋𓏏𓅆</unclear></w>
+<w corresp="src:tlaIBUBd5TvnNbdJ0QjhM9dtngyNPk">𓆑</w>
+<w corresp="src:tlaIBUBdWqjVejUpU4yk46yXE9apEg"><unclear>𓄚𓏌𓏲</unclear></w>
+<w corresp="src:tlaIBUBdWfLWKgTbE9WhTod0tGfNZ0">𓉥𓂝𓉐</w>
+<w corresp="src:tlaIBUBdWUAWfyg2U17hzFTXNGRoSQ">𓆑</w>
+<w corresp="src:tlaIBUBd5P8jcQZvUKNhB8Lmy0UhsI">𓋴𓏇𓇋𓀁</w>
+<w corresp="src:tlaIBUBd36QQw2ff0hxvgT9OQLVQyY">𓆑</w>
+<w corresp="src:tlaIBUBd4uHWwzrjEF4oH0lLHu6VTY">𓈖</w>
+<w corresp="src:tlaIBUBd8V0Ypco70k9s3jEDrJtB6w">𓆑</w>
+<w corresp="src:tlaIBUBd6T9nw1aUkpUnc8vaTts2Fw">𓆷𓄿𓏏𓏛</w>
+<w corresp="src:tlaIBUBd8WxINGtpEMGofaZL5O4gy0">𓆑</w>
+<w corresp="src:tlaIBUBd0NEgVNYE0Wjsj54QUQnI9k">𓆣𓂋</w>
+</s>
+<s corresp="src:tlaIBUBd0Q906QDyUKDr0zrsvTI2m4">
+<w corresp="src:tlaIBUBdQwLm0MjJUARlmAFpX5fQPA"><unclear>𓆱𓐍𓏏𓀜</unclear></w>
+<w corresp="src:tlaIBUBd7WT1UmbVUu0hlzPNKkEspg">𓊪𓏲</w>
+<w corresp="src:tlaIBUBdwqbLhX7e0RNtq7uwfLEyZs">𓎼𓂋𓏏</w>
+<w corresp="src:tlaIBUBd5k2xjRBQUwWktwXV0wtoaM">𓁹</w>
+<w corresp="src:tlaIBUBdx81PlaWPUmgoZw5xMlAAdg">𓅓</w>
+<w corresp="src:tlaIBUBdQzmQSghj0pHs4hpkzBiuz4">𓐍𓊪𓈙𓄗𓂝</w>
+<w corresp="src:tlaIBUBdwoTp0X2fUcMpnOk2J6OEIw">𓆑</w>
+<w corresp="src:tlaIBUBd4MgDP6LbU6CpZVPWDcliQo"><unclear>𓉐𓂋</unclear></w>
+<w corresp="src:tlaIBUBd8tX7PBoC0aDjTPhKNkR1QE">𓂜𓈖</w>
+<w corresp="src:tlaIBUBd8dGSiJNQkoGjvGe0c4sAaU">𓏏𓅱𓏏𓀾𓏛</w>
+<w corresp="src:tlaIBUBd0b2zcJuv06RpejV40SqPI4">𓈖</w>
+<w corresp="src:tlaIBUBdx3dCNJ5u0pQnIMqACT5mr8"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdwUvuaHrj0uspu3QV45E1BY">𓌴𓁹𓄿𓄿𓏏𓏲</w>
+<w corresp="src:tlaIBUBdzzN3EOM40tAmpxAQ0pq42k">𓆑</w>
+<w corresp="src:tlaIBUBd0aPnmWzgUANmvYmQX5ARBI">𓉔𓄿𓂻</w>
+<w corresp="src:tlaIBUBdz7XYTQgHUqJpSPqt0RsJAw">𓆑</w>
+<w corresp="src:tlaIBUBd4PTYC5yLkd2tsstibbvfGM"><unclear>𓂋𓏤</unclear></w>
+<w corresp="src:tlaIBUBdWE4hQsYSkwNhjn1UXBjYbU">𓈍𓂝𓅓𓂻𓈖</w>
+<w corresp="src:tlaIBUBd4CF0A2CmEQIpBbQlbSImVg">𓆑</w>
+<w corresp="src:tlaIBUBd7nCXSsHlEfZpWWEjJ2AYt0">𓂋𓏤𓍑𓄿𓏲𓀀𓏥</w>
+</s>
+<s corresp="src:tlaIBUBd1fmYrFJd0srmPJlbS7rFr0">
+<w corresp="src:tlaIBUBd5Wi8t7V3EnWpLUB4ZhkuiE">𓏲𓂝𓆑𓍢𓂝𓂝𓃀𓄏</w>
+<w corresp="src:tlaIBUBd7UXrz1EdkEIvzMXG0ImW2A">𓊪𓏲</w>
+<w corresp="src:tlaIBUBdzr1QSb9Q0fssvvZzDjFosE">𓋴𓎼𓈖𓈖𓀉</w>
+<w corresp="src:tlaIBUBd0Jrtk3Ack4emKKJqamwdGk">𓂧𓏏𓏥</w>
+<w corresp="src:tlaIBUBd4uEQFpTQk7crxpOJiKKR3A">𓂜</w>
+<w corresp="src:tlaIBUBd4n2BpkW8EbcjRW3GnQv3Qs">𓋭𓊃𓍢𓂝𓈖</w>
+<w corresp="src:tlaIBUBdW17n1txVUewoPFfVoJy7z8">𓊤𓏲𓇋𓇋𓏲𓀜𓏱𓏥</w>
+<w corresp="src:tlaIBUBdzB0cIyka0MTtAnxoK8TLF4">𓆑</w>
+<w corresp="src:tlaIBUBdxwi4yXZZ03Hodt4oO7pp1I">𓍚𓏲𓀜𓏥</w>
+</s>
+<s corresp="src:tlaIBUBd2wkEOiaMkoPjVlbQwiVQt0">
+<w corresp="src:tlaIBUBd6baR0ENokLYt4SD3as8xRc">𓇋𓂝𓈗𓁷𓏤</w>
+<w corresp="src:tlaIBUBd5Z2s0TnC0gYpETJu5HkKis">𓊪𓏲</w>
+<w corresp="src:tlaIBUBd1jAOYUnKUo5mW74JNudPdg">𓏏𓈙𓃀𓏴</w>
+<w corresp="src:tlaIBUBdz7qE5Wsf0c7mKQJwx5Lwk8"><unclear>𓄋𓏥</unclear></w>
+<w corresp="src:tlaIBUBd1CryB2qfEMOhzYCHEfxsLI">𓂜</w>
+<w corresp="src:tlaIBUBdWAskVF4BUXriLEbMEYdD3I">𓊢𓂝𓂻𓈖</w>
+<w corresp="src:tlaIBUBdwtnGPobrkQZmjkLxtIjDZA">𓏏𓏲</w>
+<w corresp="src:tlaIBUBdQbDfmWGXEhGiAtOy11WCzY">𓅓𓉔𓄿𓏲𓏛𓏥</w>
+<w corresp="src:tlaIBUBdW0dbO7sPkiKli8WuJK2x5s">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBdzNasetHqEZooJyzGmVMAU0">
+<w corresp="src:tlaIBUBd47dkaSTGUgDksHFiOsDK1g">𓊪𓂧𓌒𓂻𓂻𓏏𓏥</w>
+<w corresp="src:tlaIBUBd2Q0F8VzN0pLkoCLxd9JmUc">𓊪𓏲</w>
+<w corresp="src:tlaIBUBdQz5HNzbXkgPoPGKn9FuRe4">𓋴𓄝𓂝</w>
+<w corresp="src:tlaIBUBd3nTBkklKkckvMdsnz3o0Bc">𓆑</w>
+<w corresp="src:tlaIBUBd5aQAo13eEQdii1VRzGQWNY">𓃀𓉔𓄿𓏲𓂻𓀀</w>
+<w corresp="src:tlaIBUBd8r4O4j8Zk84pE1Y7XSmh0Q">𓂜𓈖</w>
+<w corresp="src:tlaIBUBdwOGglHLxkQAo6nJX9LCEn4">𓄖𓏲𓏭</w>
+<w corresp="src:tlaIBUBd3UG8YpqX0rDpTGpnDqigQg">𓈖</w>
+<w corresp="src:tlaIBUBdyuKB6cyiUWDs2khpMIWvpU">𓂞𓂞𓈖𓆑𓐟𓏤𓀀</w>
+</s>
+<s corresp="src:tlaIBUBdQfaLOPfY0hqo2uoIDqAhLw">
+<w corresp="src:tlaIBUBd8wuJm8UuUSMr3IcSoiWeGo">𓊢𓂝𓂻𓄣𓏤</w>
+<w corresp="src:tlaIBUBd1Sax3VrcU4RvvARYyjYyb4">𓊪𓏲</w>
+<w corresp="src:tlaIBUBdzRhkVUfxEptnASXihztWOU">𓅓</w>
+<w corresp="src:tlaIBUBd5R6iT9B6kQXo407nuGyL30">𓄿𓏏𓏯𓇳</w>
+<w corresp="src:tlaIBUBd2FWET5glEQWiLKTpmaSBz0">𓋴𓐟𓄿𓋴𓐟𓄿𓂻</w>
+<w corresp="src:tlaIBUBdwPhDS9PiEFts6MWAX7x9Dg"><unclear>𓂽</unclear></w>
+<w corresp="src:tlaIBUBdy56m6Qz70WKgtVimPeHPzM">𓊪𓏲</w>
+<w corresp="src:tlaIBUBd1f0jZFkmUa9pG3nMROMdb4">𓂜</w>
+<w corresp="src:tlaIBUBd69eEbAs108DrjvlEBqoylA">𓂋𓂝𓈖</w>
+<w corresp="src:tlaIBUBd4DcId0RA0Drg4L5juC99Xc">𓆑</w>
+<w corresp="src:tlaIBUBd5i3CimTSEvJvcfKVuvF6RQ">𓐟𓏤</w>
+<w corresp="src:tlaIBUBd0nY6iKZREiLuAMQDZZeAiA">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBdxpQ9hM4bEgcqh77RMICqH4">
+<w corresp="src:tlaIBUBd9fbzgdDDERysatzzJt3iqU"><unclear>𓂸𓏏𓏛𓄣𓏤</unclear></w>
+<w corresp="src:tlaIBUBdQdP7DQ7i0WvgQRFQFRdJVY"><unclear>𓊪</unclear></w>
+<w corresp="src:tlaIBUBd07jSxjbRU8Aq0CstpUbP7k"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd7uoDJ9dnETJnYm3GBWnJHg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd4JMIXlwh0ZQoW9bGRD8bzs"><unclear>𓆈𓏏𓀀𓁐𓏥</unclear></w>
+<w corresp="src:tlaIBUBd1s2buydt0wCrRWblLSjXOY">𓂜</w>
+<w corresp="src:tlaIBUBd3jonAoSakq3riV1vhHwMiY">𓂋𓂝𓈖</w>
+<w corresp="src:tlaIBUBd4Om2G4ffULgrDZ65qOUNpo">𓆑</w>
+<w corresp="src:tlaIBUBdw4TTuBAOUy0nRiFoQrzy7w"><unclear>𓈞𓊃</unclear></w>
+<w corresp="src:tlaIBUBdxXYcEoey0iJq3ZvmyuwRjs">𓇉𓄿𓁶</w>
+<w corresp="src:tlaIBUBd4lTrwSt007CjZWi7Q2boG0"><unclear>𓄣</unclear></w>
+<w corresp="src:tlaIBUBd4LKTcYItU2tm0AhgjSYVck"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+</s>
+<s corresp="src:tlaIBUBdQpYAGcVrElcmSv4VlVo7W4">
+<w corresp="src:tlaIBUBdyKRYBmR1kHYrxBCErA4xzE"><unclear>𓂧𓏴𓁷𓏤</unclear></w>
+<w corresp="src:tlaIBUBd6iimBkfl07Ln3ARySW9GwY"><unclear>𓏲</unclear></w>
+<w corresp="src:tlaIBUBd1s1N6QVUEUrnVKg1xRIPC8">𓉔𓄿𓂻</w>
+<w corresp="src:tlaIBUBdzcRZRFob0sglFtXd2W9c1Y">𓆑</w>
+<w corresp="src:tlaIBUBd89X1Jy8M0WhmeVug6QiuWI">𓋁𓃀𓅂𓀀𓁐𓏥</w>
+<w corresp="src:tlaIBUBd4KMQ11xzk2bjoyJ2eqHWEQ"><unclear>𓆼</unclear></w>
+<w corresp="src:tlaIBUBd57Y8mQQUEtGpOTtso7I0RM"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd87O12MQgU5UkeVuInymQNE"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdxrQC6GljUseipbBf0IjJT8">𓇉𓄿𓈎𓂝</w>
+<w corresp="src:tlaIBUBdQotclX8lkeUlpbBFJwTTtk"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd6ZNfSPVIElpunMZwLoJQUo">𓂋𓏤𓌒𓏏𓌙𓏱𓏥</w>
+</s>
+<s corresp="src:tlaIBUBdwNNa6tlH0p5kD8U6cUkivg">
+<w corresp="src:tlaIBUBdyJrWyQheUqRvzQaBenkUG8">𓅷𓄿𓄿𓂝</w>
+<w corresp="src:tlaIBUBd1OWicpKM0NQoJc4oNvHzHA">𓆑</w>
+<w corresp="src:tlaIBUBdwZTcEpkpUv5vgc2B9vGcbI">𓇋𓆎𓅓𓄛</w>
+<w corresp="src:tlaIBUBd18A1rm2tEpYtqsZs47lIA8"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd3u5XCDpW0Y4nSR5mYjyVQI">𓏏𓇋𓏏𓇋𓂻</w>
+<w corresp="src:tlaIBUBd4Eb3KvbXkO8oWpfWpIECQA">𓂜</w>
+<w corresp="src:tlaIBUBd22Q9Fz5FELfjSMtejk27Fg">𓄙𓅓𓏛𓈖</w>
+<w corresp="src:tlaIBUBdQKWlAiYeUzUlRnZ6Ardw6w">𓆑</w>
+<w corresp="src:tlaIBUBd6B0xLbZU0FfqZsWnWhDtKs"><unclear>𓏤</unclear></w>
+<w corresp="src:tlaIBUBdwC8nr0oykCnj5RnTNrFJlc">𓂋</w>
+<w corresp="src:tlaIBUBd6ij8ShQJUtAnE4BrkU8Z1w">𓄡𓂧𓃀𓀜</w>
+</s>
+<s corresp="src:tlaIBUBd64XAlNzz0b6kpMgRTaSoQA">
+<w corresp="src:tlaIBUBdw78Gk6ftknNqHUKrVQWdC4">𓃀𓉔𓄿𓂻</w>
+<w corresp="src:tlaIBUBd0zwR3fJuUe9scYQtfxM9Hc">𓌒𓏏𓌙𓏱𓏥</w>
+<w corresp="src:tlaIBUBd0G5qYjOWkUQs1QV0m3I8Qo"><unclear>𓌨𓂋</unclear></w>
+<w corresp="src:tlaIBUBd3YWk0AgyUnmrLMag3CGPLQ">𓆑</w>
+<w corresp="src:tlaIBUBd4BYww300Ed4qAoDjtmSRXc">𓏇𓇋</w>
+<w corresp="src:tlaIBUBdzMqLrpTH0SGono27zN0ve0">𓅢𓏛𓏥</w>
+<w corresp="src:tlaIBUBd5fj6IzRw02MjQ7e1XSu0BA">𓏌𓏤</w>
+<w corresp="src:tlaIBUBd0wo4gJCiEAyuPymaGUBmwY">𓅨𓂋𓏏𓆗</w>
+</s>
+<s corresp="src:tlaIBUBdwnzdd2TvkvAhqQa6ynThGk">
+<w corresp="src:tlaIBUBdQWm9uQgWEjOtLqcloxp6gQ">𓂚𓄿𓀜</w>
+<w corresp="src:tlaIBUBd1Gg2Ocj2EiwijqQlhVMHYI">𓆑</w>
+<w corresp="src:tlaIBUBdycM6svIzkbqsklbTqBlyXM">𓐍𓂸𓏏𓏫</w>
+<w corresp="src:tlaIBUBd2ZdpBuP6UYpr9Nl0wrgB64">𓆑</w>
+<w corresp="src:tlaIBUBd8UaCS28ZUR7gTppajKhWbc">𓄖𓏲𓏭</w>
+<w corresp="src:tlaIBUBdyKNt14WwEM1gljQHw07xjM">𓂜</w>
+<w corresp="src:tlaIBUBdxTNhDx0wEW7mpwdwtEEs8I"><unclear>𓊃𓅭𓄿</unclear></w>
+<w corresp="src:tlaIBUBd4ylQh2WaUmQmMDTdCwXe0M">𓆑</w>
+<w corresp="src:tlaIBUBd1Fm09gM2U2HqyTIZrb3Md0"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd7biV0mZfEwev6wVq8RmwP8"><unclear>𓏏𓊗𓏥</unclear></w>
+</s>
+<s corresp="src:tlaIBUBdQHN1rzvLUbCngubsNmzoos">
+<w corresp="src:tlaIBUBd5vM9aGywUABu89F0iuRFLM">𓎟</w>
+<w corresp="src:tlaIBUBdQ6CBSES3kOulXwNVKG1pIw"><unclear>𓆭</unclear></w>
+<w corresp="src:tlaIBUBd6qL7kxHQkw6jnoCzXnGIvY">𓊪𓏲</w>
+<w corresp="src:tlaIBUBd9cKXBnfIU72naNvLBfUllE">𓉻𓂝𓄿𓏛</w>
+<w corresp="src:tlaIBUBd5eR2FrtyUpymA1f7qRfjk0"><unclear>𓃀𓈖𓂋𓇋𓏏𓇜𓏥</unclear></w>
+<w corresp="src:tlaIBUBd5gYvuAcGEnqk07Ir50XTTs">𓎁𓏏𓂝𓈖</w>
+<w corresp="src:tlaIBUBdzHxWgr7SkhJu7EL1rrYj1w">𓆑</w>
+<w corresp="src:tlaIBUBdWCETpJzTUcigtXUIx3F8Iw">𓅓</w>
+<w corresp="src:tlaIBUBdxB5cjBDyEAHm75ENWAQTEA">𓌻𓂋𓅱𓏏𓀁</w>
+</s>
+<s corresp="src:tlaIBUBd3ooF5cUT0DDlkhIFpXMQCw">
+<w corresp="src:tlaIBUBdWXIe7Yf1Uxbn0vDw1cI9Fk">𓌻𓂋𓀁</w>
+<w corresp="src:tlaIBUBd4KyCy3kb0Mxt3nymU9wn4E"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdQBzL2AeY0xSqXTQWO8QFvk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdwqIYvnW3kJKkT8SXh5H0rM"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd7u4giWfck12mWRJx8ZRfN0">𓂋</w>
+<w corresp="src:tlaIBUBdwWqBUG7ckktqdvHyDqKyQo">𓎛𓂝𓄹</w>
+<w corresp="src:tlaIBUBd6cpzgFGRUBmn9wFH3wpaJ0"><unclear>𓈖𓏥</unclear></w>
+<w corresp="src:tlaIBUBd5rZvoTz0UEXnfXCGnzWTV4">𓎛𓂝𓀠𓏛</w>
+<w corresp="src:tlaIBUBdWouQZKqVUo0pm5j4zMHFZM">𓋴𓏏</w>
+<w corresp="src:tlaIBUBd6WIHyQj4kcIpPMwb0Yt1WQ">𓇋𓅓</w>
+<w corresp="src:tlaIBUBdzWaNhQJ3UKIjl6YjgIRVqg">𓆑</w>
+<w corresp="src:tlaIBUBdwaVFpxnUUzyrehx6Dg1sGA">𓂋</w>
+<w corresp="src:tlaIBUBdQyJhZovQk1Skg4XZAWYJMo">𓊹𓏤</w>
+<w corresp="src:tlaIBUBd0v49HNFkEcRgWN2Su0fU5E">𓋴𓈖𓏥</w>
+</s>
+<s corresp="src:tlaIBUBd9zLmBKZiE9JlgYqVYWdDZM">
+<w corresp="src:tlaIBUBdwcEfPRVGU89qf6fOVFQjQA"><unclear>𓏴𓂻</unclear></w>
+<w corresp="src:tlaIBUBd3RHpUnCnE2sqoWUq5XxlaQ"><unclear>𓏲𓂺𓀀𓏥</unclear></w>
+<w corresp="src:tlaIBUBdxIvIy4lIUu1sEAkCupjVog">𓈞𓏏𓁐𓏥</w>
+<w corresp="src:tlaIBUBd4H1yr6nY05siEeRJ9dZXY8">𓁷𓏤</w>
+<w corresp="src:tlaIBUBd9aZPnTJK0xfv4xHg19ZEYI"><unclear>𓂋𓈖𓈖𓅱𓏏</unclear></w>
+<w corresp="src:tlaIBUBd92uiZ1ei04bhc55I1FLMno">𓇋𓅓</w>
+<w corresp="src:tlaIBUBd1Gq912LQk4otJVONk1l2zM">𓆑</w>
+<w corresp="src:tlaIBUBd2abOMNa20V6uAQ1ZbYBRh4">𓇋𓏲</w>
+<w corresp="src:tlaIBUBdw4AgsWPD0x3kRWn2IfVW9E">𓆑</w>
+<w corresp="src:tlaIBUBd1kdDD1CHkfFnJql7KEg3YQ">𓅓</w>
+<w corresp="src:tlaIBUBdwAVjBwOQEQ7rvtbpFlbU1E">𓇓𓏏𓈖𓅆</w>
+</s>
+<s corresp="src:tlaIBUBd4UaqQfdCkXvjQYRU9CTvJU">
+<w corresp="src:tlaIBUBd0bV6rB0akkWolT3VJ7QiEw"><unclear>𓎁𓏏𓀜</unclear></w>
+<w corresp="src:tlaIBUBd9pgDpnmt0mkj5F5aQEPD90">𓆑</w>
+<w corresp="src:tlaIBUBd05MdnPkSkDAnjGsj90D8Ro">𓅓</w>
+<w corresp="src:tlaIBUBd4jB5sza90dEr9SxARTKsQY">𓋴𓏲𓎛𓏏𓆇</w>
+<w corresp="src:tlaIBUBd9AUzYTUIUEXkPYIuTySu2U"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd7Qcnh30dEntkxJmjYBCsQU">𓁷𓏤</w>
+<w corresp="src:tlaIBUBd0fcky9iKURnqfVr6j7K4to">𓆑</w>
+<w corresp="src:tlaIBUBd0OQCWAE5khyiHM05Uatjy8">𓂋</w>
+<w corresp="src:tlaIBUBd1LDQD2ZtUiQiUWqWG7JzAs">𓋴</w>
+<w corresp="src:tlaIBUBd6slOKe5GE59peUQWPQsuzQ"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdz1EkvVi90O9sWSUfQijQ9s">𓄟𓋴𓁑𓏏𓏲</w>
+<w corresp="src:tlaIBUBdxaMDqmsZkcao7PUNwUHYDY">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBdzE0AMhnRE5unB6gukUjWUI">
+<w corresp="src:tlaIBUBdy62xbKjQ0QJvVDbpZe1WGk"><unclear>𓆈𓏥</unclear></w>
+<w corresp="src:tlaIBUBdQE5VPgAFEH8orxYEnWn3YQ">𓊪𓏲</w>
+<w corresp="src:tlaIBUBdW4QpRWEl0vwuUZbkXJ7QHk"><unclear>𓄟𓋴𓁑𓀀𓁐𓏥</unclear></w>
+<w corresp="src:tlaIBUBd1QWJ5bUlkxfn70HfVTMDkE">𓎛𓈖𓂝</w>
+<w corresp="src:tlaIBUBd3VJMQByAU16uj7DPTg4Lqk">𓆑</w>
+<w corresp="src:tlaIBUBd0977znCyUY2ur7eWiMDoEU"><unclear>𓌡𓀀𓏤</unclear></w>
+<w corresp="src:tlaIBUBd7eaFbpsiEW3uMilhLSTARs"><unclear>𓏲</unclear></w>
+<w corresp="src:tlaIBUBd3e2e4tDpUmzlhvQXhnL5Z4"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd5mkbzhMyULmkmga1zWyMm0">𓂞𓂞</w>
+<w corresp="src:tlaIBUBd5MdZ4sOQk7Gkp9alHoPKsk">𓊹𓏤</w>
+</s>
+<s corresp="src:tlaIBUBd8hIWB2IlUf9qpBvjHFSWWY">
+<w corresp="src:tlaIBUBd2qiQF6RbEQTribmf1ISOpA"><unclear>𓈙𓇋𓂊</unclear></w>
+<w corresp="src:tlaIBUBd20UXWK9V0VrvygNMm2M1Pk">𓇾𓈇𓏤</w>
+<w corresp="src:tlaIBUBdx7GqbWL20KruQYhBCCQ9Xg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd8QvmA32mU4pgkwAPcVOdQI"><unclear>𓏛</unclear></w>
+<w corresp="src:tlaIBUBd7OdlA60M0WWoOPwHQsRrrw">𓆑</w>
+<w corresp="src:tlaIBUBd2yr2eNQdU3FgmAbotg9wEk"><unclear>𓊃</unclear></w>
+<w corresp="src:tlaIBUBd9mo7WTMyUiKsQYmHmLwzpM"><unclear>𓏏𓍔𓏴𓈇𓏥</unclear></w>
+<w corresp="src:tlaIBUBdwUQD9lftEB7k17jqUWWEus">𓆑</w>
+<w corresp="src:tlaIBUBd7kZQEtS20sjvWU7JegmyqE">𓊪𓏲</w>
+</s>
+<s corresp="src:tlaIBUBdQ7KsR4oiEKnpQuQZKmcA48">
+<w corresp="src:tlaIBUBd7WbJZF5L0j9vv8ImUpu7Tg"><unclear>𓇋</unclear></w>
+<w corresp="src:tlaIBUBd27Gr4W7zkdcuv6W0QOiPoQ">𓆑</w>
+<w corresp="src:tlaIBUBd0vQJejxb06us6PEySQwwCo">𓂋</w>
+<w corresp="src:tlaIBUBd0QWG77F9kv6ln1mquKujxU"><unclear>𓎁𓏏𓀜</unclear></w>
+<w corresp="src:tlaIBUBd0rxg3idtEYZs4YItro4tPc"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd96BhYthrUUtn3CSBW1zrfY"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd0ODuQHHrEH4iZ5S1clIdSU">𓂜𓈖</w>
+<w corresp="src:tlaIBUBd0fvExuBdUSIl7MV46RIFyk">𓎢𓄿𓀁</w>
+<w corresp="src:tlaIBUBd9GWlXtr50xXjliWnxbeHNI">𓆑</w>
+<w corresp="src:tlaIBUBd6DEnjmTxUt8l6iHx4UV5sg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd5R6TaD7W0TCosARx5WzTiE"><unclear>𓈉𓏥</unclear></w>
+<w corresp="src:tlaIBUBdyl3WJ6fPE2AsN4Z1uVqFmY">𓎔𓏏𓏏𓈇𓏥</w>
+</s>
+<s corresp="src:tlaIBUBdQ5hKFB8tU1zrQYOlwyzfnE">
+<w corresp="src:tlaIBUBdyti8k3v1UdJu3kgMzGKd2g"><unclear>𓁹𓈖𓏲</unclear></w>
+<w corresp="src:tlaIBUBd9wHI3q1r03su23cJbomUBQ">𓆑</w>
+<w corresp="src:tlaIBUBdzQfPhw1LUVih361lJfxIpU">𓂋</w>
+<w corresp="src:tlaIBUBd8ib5vtTVEqlleXleqUtWC0"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd3ZWeAKumkYggskl7BwocXA"><unclear>𓅂𓌙𓀀𓁐𓏥</unclear></w>
+<w corresp="src:tlaIBUBd85I5khoWkSbrwWNFiLuQiY">𓂋</w>
+<w corresp="src:tlaIBUBd0HDFWQlXUPNg5UCP2Braz4">𓊪𓏏𓊪𓏏𓀜</w>
+<w corresp="src:tlaIBUBdwPKkRQma0OOozibE8Kycs8"><unclear>𓈖𓌰𓅓𓇋𓏲𓍔𓁐𓏥</unclear></w>
+</s>
+<s corresp="src:tlaIBUBdwwSibJ4D0EjszpOPK9FkCA">
+<w corresp="src:tlaIBUBdzt26aFjQ0nQtiPiYWcSTzE">𓉔𓄿𓃀𓂻</w>
+<w corresp="src:tlaIBUBdxti2Xb3dETFjp7qRGnt7WI">𓈖</w>
+<w corresp="src:tlaIBUBdxnIPUi5sECoj6xSAdxcEQU"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd3uLHYTrBEYeueLtHmfNNXE">𓇋𓅓𓐛𓂝</w>
+<w corresp="src:tlaIBUBd3saszAklE02tc0gm8gsNXE">𓂋𓐍𓏛</w>
+<w corresp="src:tlaIBUBd7tVASxzN0EZgRSB6gz1WiU">𓆑</w>
+<w corresp="src:tlaIBUBdxjWNfIsvU8LkhGwxvp5Q8A"><unclear>𓈖</unclear></w>
+<w corresp="src:tlaIBUBdQ6QqfpdmUc1qVd48SFsAWs">𓎡</w>
+<w corresp="src:tlaIBUBd6a36vE6Q0QDuRhgqJzLoPs"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdwLtxcE1WUzDtRimTEmYcCA"><unclear>𓀁</unclear></w>
+<w corresp="src:tlaIBUBd0up7q5QqE8TmUhtFu2Wtvo">𓍯𓄿𓈐</w>
+<w corresp="src:tlaIBUBd14RRQSQ8kmLrUDaaETm0b8">𓂋</w>
+<w corresp="src:tlaIBUBd4wZbXnLRUQwqfyQV6ByJIE"><unclear>𓍛</unclear></w>
+<w corresp="src:tlaIBUBd5OQHW8psEenpxXciuTROOI"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+</s>
+<s corresp="src:tlaIBUBd9XHmKmx60byo73PBBL2uz4">
+<w corresp="src:tlaIBUBd5w93jrz20iHsJqusTnLfCk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd1LiWXpQq04As4XolVVZUfg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd1TtlGotBkQ3gv8ZPVUcGng"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd7sWhw5zFk88lhjKjtI2bW8"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdxhGxUVRUU6CiganZYGzaQU">𓎟𓏏</w>
+<w corresp="src:tlaIBUBd9vKqOa2TEjAj4IVs5EbLZ0">𓁹</w>
+<w corresp="src:tlaIBUBd1croLIEiESSiVyQucXS26Y">𓆑</w>
+<w corresp="src:tlaIBUBd8y7DWsdvUn4sfpmFgOBLzg">𓈖</w>
+<w corresp="src:tlaIBUBd6gqOykIQEmLkZFgMlBwVCA">𓎢</w>
+<w corresp="src:tlaIBUBd61SaWJXVE1TtAMB9YEqmA0"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd4CqNM4iH0aNhuPxAQCq5AA"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd0pDHoVlWU5htJXCG2SJhAI"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdzaD49hmYkdBrbgmfnDBARU"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd1ixTetsskbwhwAfBVv1WLI"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6ajnjZ5h02atcW4QC4UsHk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd5ZlKbQ5ekF2qBTxJ09I3PU">𓁹</w>
+<w corresp="src:tlaIBUBd81bhUMxhUo8ixxQEmRO6Ww"><unclear>𓏲𓄤𓆑𓂋</unclear></w>
+<w corresp="src:tlaIBUBd4yOhjIC9UdrrVOtsnDPStE">𓈖</w>
+<w corresp="src:tlaIBUBdykItA0wo0U2hRa1H2I6gXk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdWMtMAiJ4k8RtODFBfj4AgM"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd9IoFB7tdUjWrYVU1fOQbtI"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdwT7N5QhvUfXpElWJgcsiQA"><unclear>𓏤</unclear></w>
+<w corresp="src:tlaIBUBd0WWXRQ7vUilp7MrfTdFLxE">𓈗</w>
+<w corresp="src:tlaIBUBd22YIj49iEzQv7Uhk76TJWY">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd1hP0Owy8EiwlBaUWdE9fAs">
+<w corresp="src:tlaIBUBd7kMX1i10kseq4erzBGWdAA"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd70yvqJZMkRvm4VfK39B3Kw"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdQuzhK8C1kcQvBIVwR6dK9A"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd1Kvxp1BP0aRjh2MKpNQWBc"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdyfUc2uPy0YlqV4KWPVdNpk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdxrVliG0BEb3hN2JCtoyGg4"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd93mYSHfQkvgj8GWZooL1jg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd3CFkp8yOk6HltYMWFTyVRs"><unclear>𓄤𓂋</unclear></w>
+<w corresp="src:tlaIBUBd9v8uwMotkNVpyOkYQ9g0pg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdziNwpiiFEbLr3EZ3Wn7NBA">𓂜𓈖𓏏𓏭</w>
+<w corresp="src:tlaIBUBd91NVBxvfU9LtxCXQ2PArBM">𓏏𓏲</w>
+<w corresp="src:tlaIBUBdx9iOrqv4kRbo3FQXxF6WcA"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd91JWcO7iUH3rfFHSK1BWNA"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+</s>
+<s corresp="src:tlaIBUBdwmPWM3CEkcqu9mJdMRf7cU">
+<gap reason="lost" />
+<w corresp="src:tlaIBUBdQVQ5Aaw40vKiZ3plyvZAsE">𓇋𓅓𓐛𓂝</w>
+<w corresp="src:tlaIBUBd8iNr3Ihq0qdoED7FbqNHHE">𓏏𓏲</w>
+<w corresp="src:tlaIBUBd9VVAhwR2EM4gXQiSyEhe9g">𓉻𓂝𓄿𓈐</w>
+<w corresp="src:tlaIBUBd07roynEd09srjw7u91QV20"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd1GoQWpyNEW2q0ocebVCGn4"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdzJDakWVzEL3twedbYs0Wbc"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6CVPU30VEFTgiL6v9UPn7w"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd5TqxMqggUcwqdInccVAhhs"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd9ydT9prNEiAlAMfj4EOROQ"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd26l3xevskS7kJyRUYwNtW0"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+</s>
+<s corresp="src:tlaIBUBdQ25ywseXkjnk447gHO8siQ">
+<w corresp="src:tlaIBUBd2WrlyA6CEGfkOb5oexoTcg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdzKk3z7UuU5IibG5R0ZFtPM"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd43fI89TckCatqUyLfHrYWw"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6ZOu5c4rE98thKPzTz2bOQ"><note>Keine Entsprechung in Unicode für diese Graphien</note></w>
+<w corresp="src:tlaIBUBd31lNdLPgUGOjFQ9uQmYZGc"><note>Keine Entsprechung in Unicode für diese Graphien</note></w>
+<w corresp="src:tlaIBUBdWt4X2UNhEIUs7IZUAXwEhU"><note>Keine Entsprechung in Unicode für diese Graphien</note></w>
+<w corresp="src:tlaIBUBd3Pt8OgxkE7spFmhQsLffME"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBdz8KxU6lMkI6tWi3Le9ts98">
+<w corresp="src:tlaIBUBd5RRBAtdn04Nvo3SwJcNtQ0"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd698RPFK4ETMhFsCuKpv7F8"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdQUoOkw03EXyvlZbVMAXlqo"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd2TYs4ULFkMwvYwmCLZb3vE"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd0QRQhtGeUWErnPbUjPTPvU"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdyGP8oOJ50tAu10CZNFlY9o"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdxx7D2WSzUURuSgCIhhBWvQ"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6JdqyUEbURhoqRnS01cbhM"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdxdBs18A3EaSvmqwDPDXj5A">𓆑</w>
+<w corresp="src:tlaIBUBd5w3biWVl0wAuQlLtGsWCZI">𓅓</w>
+<w corresp="src:tlaIBUBd9W2X9f9Q0WUmvzYLRbPbho">𓋴𓏏𓊪𓏲𓍉𓏛</w>
+<w corresp="src:tlaIBUBd9ZkX9WYH0d0lRvSOBFnwN0"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdQhUXSIl20cfnzHju6fd64I"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdxE9A73l60I6v8NisiI5DJU"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdQTKyg04IkNmm0v8Y79WtXM"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd3ACL2S4oEBpruX62WPILQk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6pGgNfvj0irsUqgOgY59u4"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdwMu1fj0Q08VmNOqN3TWxPc"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdzMYV0stuEhQmXI0u97qlks">𓈖</w>
+<w corresp="src:tlaIBUBdz58G0N2QE2Fl48Pt5ECUfE">𓎢𓏏</w>
+<w corresp="src:tlaIBUBdyERBFWIG0AIjWvw0gQJrC4">𓈉𓏏𓏤</w>
+</s>
+<s corresp="src:tlaIBUBd5sVcnChNkeUnwebenWGHpo">
+<w corresp="src:tlaIBUBdWAtrzmCuUeQtx85cMy31hY">𓇾𓈇𓏤</w>
+<w corresp="src:tlaIBUBd55xLMh1d0NbrSJ2EYlZQ24"><unclear>𓊪</unclear></w>
+<w corresp="src:tlaIBUBd6L4HZPWqUbTmtHx1HBFCHI"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdwFOX2gB0kebmtftgtXMGLM"><unclear>𓄿𓄿</unclear></w>
+<w corresp="src:tlaIBUBdyOM3MZHZENCjX3HcLk22tg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd3a9deRIO0JshHY3GGmX0vg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd7sytK3qDkA4oPZUhQt5gIw"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd6vRYE8FL02epetWzL7nxD0"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd5ibbN8JzUSLoyDRaq59dWs"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd18TcixVl03TkRUObsYpeTY"><unclear></unclear></w>
+<w corresp="src:tlaIBUBdQvNXlrRkUvPpuVRn2tPlaI"><unclear></unclear></w>
+</s>
+<s corresp="src:tlaIBUBd5wqOkynJkSxq90Y8rX15gk">
+<w corresp="src:tlaIBUBd1Le0v95NElXkfPT1LPPqVA">𓇋𓏲</w>
+<w corresp="src:tlaIBUBdy9aEw9bxElevg82Ctxc5Nk">𓂧𓄿𓃀𓇭</w>
+<w corresp="src:tlaIBUBdz3F4DyuskcBgmra0FZwHfM"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd32wQw0ngUQQsTQFT8RNu0M"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd7GiLCxLFEEejtyY06cP96E">𓎛𓈖𓂝</w>
+<w corresp="src:tlaIBUBd3g93xDQUEDyvhcXafjB6iE"><unclear>𓇋𓈒𓏥</unclear></w>
+<w corresp="src:tlaIBUBdzB2z4PNakCTqrCvP5LxdtQ">𓅨𓂋</w>
+<w corresp="src:tlaIBUBd2BpW1hQ8EdptAeH7DQJwek">𓈖</w>
+<w corresp="src:tlaIBUBd5oir4pwIUuEvp9VMJ2oHx0">𓆑</w>
+<w corresp="src:tlaIBUBdzHBMfMOKE0sg5W9qfo9XX8">𓇋𓂋𓊪𓏊𓏥</w>
+<w corresp="src:tlaIBUBd3HKBCj31UJVg5oQHGWH2yQ"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6cDiJadT00FrtOdzEoKsWk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+</s>
+<s corresp="src:tlaIBUBdW0PMLRxQUz5g65itZPgDGc">
+<w corresp="src:tlaIBUBdy1lOWicpkQPr9UVn3JkmaI"><unclear>𓉻𓂝𓄿</unclear></w>
+<w corresp="src:tlaIBUBd09S5XFPBUTwuS8teaFJIVg"><unclear>𓆤𓏏</unclear></w>
+<w corresp="src:tlaIBUBd0rIEAcXA0sStSa0SPVJLNk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdwHT0LVs807uv4fJFf2CX9A"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd4Dqzi9YwkxjgwU9iGEpWXo"><unclear>𓃀𓅡𓄿</unclear></w>
+<w corresp="src:tlaIBUBdzEauhn4m0CvgQOyWHyss3s"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdWhBLUPMX0fyiydZIq6SZsM"><unclear>𓂷𓈒𓏥</unclear></w>
+<w corresp="src:tlaIBUBd6Ml1W4F70foilfBkwbfzCA">𓎟</w>
+<w corresp="src:tlaIBUBd5EDitWHmkjWty4JKmWF2V0"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdxN8HwOvGkSyqDTci18tyJo"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd4HvygsaYECPkcVc1BFt06E"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+</s>
+<s corresp="src:tlaIBUBd4rDvgxI70QmrTOUcP1ohCE">
+<w corresp="src:tlaIBUBdzXXoEWe3kcWnagqOqubUqg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd9sezHsYckYJno3QTjiwRD0"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6TqINSdcUD4skf3ZWWJsn8"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd3Dg3GjQnEXFrfX3QfxOU3Q"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdyHnBuQGlU9QkjQyTuUKgUg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd9dhMEdzaUPUsp1pw6xkAhk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd5hWTD1fXESUjPbguXE5OTg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdwbmYAjNl0MDo4kSWRxIDZg">𓇥𓂋𓏲𓈐𓏥</w>
+<w corresp="src:tlaIBUBdwrSf4zOKUAOlZX7C7QsG1g"><unclear>𓏠𓈖</unclear></w>
+<w corresp="src:tlaIBUBd3n41GckuUNNoPlbY1WQh4c"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+</s>
+<s corresp="src:tlaIBUBd1TrxUnrvUPju1yHsuTAJWc">
+<w corresp="src:tlaIBUBd0ZQz8Fqukduqa9ZpWyDQaQ"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd5AXrlqiWEAxnL3TleM7WjY"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6E4PHzyLkUjieosBCxGvl8"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdW2lPtItpkAHtBGqWUQTnJE"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd9lWTuW0fkjRojSNXgKlrxU"><unclear>𓄿𓈎𓂝</unclear></w>
+<w corresp="src:tlaIBUBd6E3wpMWj0Yigw169fQxSFc"><unclear>𓏲𓎛</unclear></w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBdwQwjG9GdEMzseQvxVQmRqk">
+<w corresp="src:tlaIBUBdxZ5WQMWLkv6q4fVf5kLVXk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdWTYFajcQUJFmjMWw4mWVl4"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd4JQKMWqdUg7qeGroK2KUzQ"><unclear>𓈙𓂋𓊮</unclear></w>
+<w corresp="src:tlaIBUBd72lzGWcp0gfjAWApR6t9Gw"><unclear>𓇉𓏲</unclear></w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBd1V4Z7W6SkVMqQ1xAQWM7CA">
+<gap reason="lost" />
+<w corresp="src:tlaIBUBd4478fU57kAvu41N8kpF8zs">𓅜𓐍𓏛𓈖</w>
+<w corresp="src:tlaIBUBd59t3QIZ80sGuJDzq91pykw"><unclear></unclear></w>
+<w corresp="src:tlaIBUBdzOpwP6FSUyatpn0YS7a7P0">𓅓</w>
+<w corresp="src:tlaIBUBd7ssZfQeEUzLm4Mcop3C9cs">𓄣𓏤</w>
+<w corresp="src:tlaIBUBd11UYr0FOklWiSOAt223G7M">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd4qadNZd5EQOjqmQAbJKtsE">
+<gap reason="lost" />
+<w corresp="src:tlaIBUBdyDCsODfWE7ag97zXeXuYIU">𓅓</w>
+<w corresp="src:tlaIBUBd4L4oZgHWEkNvWL2Bf3PhKY">𓄂𓏏𓏤</w>
+<w corresp="src:tlaIBUBdwejVlrPQ01Hu4RWO0V9nWs">𓀔𓏲𓀀𓁐𓏥</w>
+<w corresp="src:tlaIBUBd7kXxK516U7ftHWwVVWaSSk">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd7lBM3eZlU4ksnQ0BH5Q0yY">
+<gap reason="lost" />
+<w corresp="src:tlaIBUBdxES74YJQk3UoxEN1uHhQCg"><unclear>𓀜𓀀</unclear></w>
+<w corresp="src:tlaIBUBdWc95r8JW06Wkz1NEnQjSI8">𓈖</w>
+<w corresp="src:tlaIBUBd7AUh6hV9EPAvhywjfEYQ3A"><unclear>𓂋𓏏𓈖𓏌𓏲𓌙𓅯</unclear></w>
+</s>
+<s corresp="src:tlaIBUBdzHlDNTl5UDZmmbRWCn5xNg">
+<gap reason="lost" />
+<w corresp="src:tlaIBUBdxSzMogLa0B5vGEcZOReJrg">𓂜𓈖</w>
+<w corresp="src:tlaIBUBd9CmXnAG6EYlrZ5ksQfqDyM"><note>Keine Entsprechung in Unicode für 2-W24-A1</note></w>
+<w corresp="src:tlaIBUBd7Q6Iir4Ek1egTVLF6ZVy9s">𓆑</w>
+<w corresp="src:tlaIBUBd7WSjK37zUNIi6TuSB9gK8Q"><unclear>𓂧𓄿𓇋</unclear></w>
+<w corresp="src:tlaIBUBdwZ2IZQ4eksSt0vONUieoTg"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBdz1YjRa0Nk5RrHQl7KrtT7E">
+<gap reason="lost" />
+<w corresp="src:tlaIBUBdwP73VbfgkEIsM6r5y0OaQ4"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd0RQTaNVXEOBsbMecIl9NLk">𓀀</w>
+<w corresp="src:tlaIBUBd4fI7Lrs0U54lFUKno2RaJE"><unclear>𓎢𓄿𓀁</unclear></w>
+<w corresp="src:tlaIBUBd9gW9Au1FkXuiyiVEkDOLzU"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBdzNrgAsEnEN2jyj6lT0kWOY">
+<gap reason="lost" />
+<w corresp="src:tlaIBUBd66ZQ8VpiU6nj7QgmznNJvc"><unclear>𓐩𓏌𓐩𓏌𓀁</unclear></w>
+<w corresp="src:tlaIBUBdQR6xWHx6kwLmteqskJCbBk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBdxzfXoTh7kcyt1gLQrcLxQ8">
+<gap reason="lost" />
+<w corresp="src:tlaIBUBd9Sbi8hLNEm4sQ9sebcmla4"><unclear>𓋴𓏏</unclear></w>
+<w corresp="src:tlaIBUBd1fRy3YaNk9fheLQFLdOS84"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd5oHZex89EPTk9dDa3YhPuo">𓅓</w>
+<w corresp="src:tlaIBUBdyEC4oaGIU5asXOaOMcsD1g">𓂝𓆑𓄿𓇋𓇋𓉐</w>
+<w corresp="src:tlaIBUBd7eJYQ5VJEqZgyrlTu2z8WM">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBdxLO13ijDU6nl5qOv5jmXVQ">
+<w corresp="src:tlaIBUBd8UqDVyMXUC1vCy7v1GVWQs">𓇋𓈖</w>
+<w corresp="src:tlaIBUBdzyBJKENx0uHitw6Pycy3Ik">𓈖𓏏𓊪𓏲</w>
+<w corresp="src:tlaIBUBd8T9C92U7E7soouuKfp8nfg">𓃹𓈖𓉿𓂝𓈖</w>
+<w corresp="src:tlaIBUBd7NjB2lty0w2hIET4hY6xtI">𓀀</w>
+<w corresp="src:tlaIBUBdQQLrGsxwUT7pNxViw5WWdk"><unclear>𓐟</unclear></w>
+<w corresp="src:tlaIBUBd5EyCmYgWktphnLy8CckWjA"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd7bYtzvXhEVohW1g6ueADYE">𓋴𓈖𓃀𓊅𓂻𓈖</w>
+<w corresp="src:tlaIBUBd1IXO2RKbE6ahxVs21XPv5A"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdW1zmEu61U5vu3R9gL7kDWw">𓇋𓆛𓈖𓃀𓏏𓊅𓏥</w>
+<w corresp="src:tlaIBUBd3PL4bezTkWFmVkjElVli9o">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd2AQRYtTTUvUiCN7lCtp2Og">
+<w corresp="src:tlaIBUBd4M7Y4Jtwk8CtIWmnhVPEuU">𓂋𓈎𓏏𓂢𓄣𓏤</w>
+<w corresp="src:tlaIBUBdzoic9vWzEXfluGt4QQnJic"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdyNYb4DAcE8ZsWm4LXKupc4">𓁷𓏤</w>
+<w corresp="src:tlaIBUBdxkWMld4oEtUozxwmSA4lqU">𓌴𓁹𓄿𓄿</w>
+<w corresp="src:tlaIBUBd5G0W7hsSEWDh0nJNtTyyq8">𓆑</w>
+<w corresp="src:tlaIBUBdwSBSwcDDUZtlrPnoL3b5Wo">𓏲𓀀</w>
+<w corresp="src:tlaIBUBd6wD4K1pZkJWuAt2SUsiMMM">𓁷𓏤</w>
+<w corresp="src:tlaIBUBd9oTjjQ8XEY1qxoBSas1bQA">𓁹𓏏</w>
+<w corresp="src:tlaIBUBd10IiQqPqUQ9lW6isNYtqvo"><unclear>𓄋𓊪𓏴𓂻</unclear></w>
+<w corresp="src:tlaIBUBdQwhRWzX6Ug2rXZVeZaJtoM">𓎡</w>
+</s>
+<s corresp="src:tlaIBUBdwNq7d9soESSsCWYjijm5Qs">
+<w corresp="src:tlaIBUBdWuveBScxER6mWfRHYWbpvI">𓈖𓈞𓅓𓂝𓈖</w>
+<w corresp="src:tlaIBUBdzulBUKg7U2cjf56dMqRoBQ"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdwS924Fk9EaUmIAXWCg7NyI">𓏇𓇋</w>
+<w corresp="src:tlaIBUBd8Xh0PLqxEGGit0jRnRP7gw">𓃒</w>
+<w corresp="src:tlaIBUBd3eFOw6RK0PrsdhtVt9PUus">𓈖</w>
+<w corresp="src:tlaIBUBd8gwVWDXR0CDlOIGbSHxijg">𓎛𓏲𓏲𓃒𓏥</w>
+<w corresp="src:tlaIBUBdQ4661lPKkZQhG36887liOM">𓅓𓁷𓂋𓄣</w>
+<w corresp="src:tlaIBUBdWqcBIHErU6uh7PoMcE382A"><unclear>𓎢</unclear></w>
+<w corresp="src:tlaIBUBd1rHD9F1v064ksQUkszupoM"><note>Keine Entsprechung in Unicode für M17-D46-D21-F143-E1-Z2</note></w>
+</s>
+<s corresp="src:tlaIBUBdQRSYivAM0L6vqrN5oE83W0">
+<w corresp="src:tlaIBYCFkrL4Cgx402QilGIkPC1L48"><unclear>𓎼𓏤𓄿</unclear></w>
+<w corresp="src:tlaIBUBd9DTkZHmD0QAvKJsWr1cbXo">𓂓𓂸𓃒</w>
+<w corresp="src:tlaIBUBd5CRkoUHLESZmp5DCXp2f4w"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdWHxWQAuXkbjl6W3z8NgJbw"><unclear>𓅱𓏏</unclear></w>
+<w corresp="src:tlaIBUBd3piYwoAWEDnm6UmVkLoG30"><unclear>𓎼𓏲𓃒</unclear></w>
+<w corresp="src:tlaIBUBdW6QPpMkD0oChscZX8wC4M4">𓁷𓏤</w>
+<w corresp="src:tlaIBUBd73QhQ48Lk9MlP6HXwb1Q7s"><unclear>𓂷𓂝</unclear></w>
+<w corresp="src:tlaIBUBd5iOjVMWR08yriU8FSVRs4I">𓂋</w>
+<w corresp="src:tlaIBUBdWmgFuWDzEv8lucX9CZmyyQ">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd34Z1u6zvkxtjem2RZweQyY">
+<w corresp="src:tlaIBUBd5ZbnVY1uEwdprWpMR9ddHM">𓇋𓈖𓇋𓏲</w>
+<w corresp="src:tlaIBUBd8ohTVSvzkTAm7ry2kt230k"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6inQbaeDEaagcQbQUQg4VI"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdW4t7BYYVU9XjJiOQvBMX3Q"><unclear>𓌻</unclear></w>
+<w corresp="src:tlaIBUBd68HGNT7NEOduwg5zmifrgs"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd48N6rVxRkVPjkVassQSDHA"><unclear>𓄿𓏛</unclear></w>
+<w corresp="src:tlaIBUBd6A7T9eyRUkdgQQnoaxeKpo">𓈖</w>
+<w corresp="src:tlaIBUBd7wZekZd20CktFPZlkF6ceM"><unclear>𓏤𓁷𓂋𓏭𓀀</unclear></w>
+</s>
+<s corresp="src:tlaIBUBdyLQvHQfk01iiww9AuAA9Ng">
+<w corresp="src:tlaIBUBd7aN3J50YkiXrO4dWBXei1o">𓂜</w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBdw2vmqlXgEhmgNH1K1mW5Go">
+<w corresp="src:tlaIBUBdxRUXk0A0UyslZoQlD0gJlU">𓂻𓅱𓏏</w>
+<w corresp="src:tlaIBUBd4Ckm6AF5E6coXjlpXAb0BM">𓊪𓏲</w>
+<w corresp="src:tlaIBUBd61QP9GyQ037kqEKl4qWOnw">𓁹𓈖</w>
+<w corresp="src:tlaIBUBd7yYZhiPDUDTh9S1QBmWWNM">𓆑</w>
+<w corresp="src:tlaIBUBd9MQp8u63UIRlwkhzWtS47U">𓈖</w>
+<w corresp="src:tlaIBUBd26uMkYGzEPxqLnMZPa86Kw">𓀀</w>
+<w corresp="src:tlaIBUBd91XqtXvZE0IsqKEWP3CNC0">𓊢𓂝𓂻𓎢𓏲𓀀</w>
+<w corresp="src:tlaIBUBdxyQQOVxQkA2uhQaIBrVZt8">𓂞𓈖</w>
+<w corresp="src:tlaIBUBdWQGWyYrTEt5ophqRCopOjM">𓀀</w>
+<w corresp="src:tlaIBUBd11Qz3uUbUiAmW3UU1Oxl14">𓏲𓀀</w>
+<w corresp="src:tlaIBUBd2B1CgJjkE77mbSy0OJwQoM"><unclear>𓅓𓉔𓏛𓏥</unclear></w>
+<w corresp="src:tlaIBUBd4rNYFgPvU3dsRvveqHnQMA">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd7Ezy2KHUEgwtIqkRUv7wnQ">
+<w corresp="src:tlaIBUBd4zFmDPzT0SOjwpDLd2mvrw"><unclear>𓄂𓏭𓄣</unclear></w>
+<w corresp="src:tlaIBUBdW2LQCjfN0lBrJJeAaopLjw">𓎟</w>
+<w corresp="src:tlaIBUBd9Atp3Cni0O4hiIM5jQmHwg">𓌳𓄿𓄡𓊮</w>
+<w corresp="src:tlaIBUBd4doaXy9m0aYnfjGIeahEcM">𓈖</w>
+<w corresp="src:tlaIBUBd1UtFGT4h0PXlrPhUK0zIp4">𓀀</w>
+<w corresp="src:tlaIBUBd6CldL1Gd0T3vMolG3PpDFI">𓈞𓏏𓁐𓏥𓅷𓄿𓇋𓇋𓏲𓂺𓀀𓏥</w>
+<w corresp="src:tlaIBUBd6TlZkta2UNGkTWb8V5j0OM"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdzoNsxMWQ0pNjMYEmtKKdV4">𓂝𓂝𓇋𓀁</w>
+</s>
+<s corresp="src:tlaIBUBd3JD3qyQrEOQpmBgk95NXQI">
+<w corresp="src:tlaIBUBd3pBFi1meEWEnqM9PPTDfG0">𓄣𓏤</w>
+<w corresp="src:tlaIBUBdWKQrJxYzk1gndKdQc4PZGg">𓎟</w>
+<w corresp="src:tlaIBUBd3I2VGY3jEEjnqOj7Zk2As8">𓍋𓅓𓂋𓅪</w>
+<w corresp="src:tlaIBUBdxA0ajEY8EJXnpkZNp1SUyQ">𓈖</w>
+<w corresp="src:tlaIBUBd1TZPm1WdkQfspUkAZz7Qco">𓀀</w>
+<w corresp="src:tlaIBUBd4MIHT7WvEuIv7Puq53tXk0">𓂋𓆓𓂧</w>
+<w corresp="src:tlaIBUBdyeKJ6g8DkzykWXSFiBRovA">𓇋𓈖𓇋𓏲</w>
+<w corresp="src:tlaIBUBd8lBepxiIE9goKilZaD49No">𓃹𓈖</w>
+<w corresp="src:tlaIBUBdxs95vnVA0cxlwJp18vEzYo"><unclear>𓎡𓇋𓀀</unclear></w>
+<w corresp="src:tlaIBUBd2lZgWVkYkuLhIcNuBLQLoM">𓈖𓆱𓐍𓏏𓂝</w>
+<w corresp="src:tlaIBUBd3nzEcGSukCVsKIfioRgNSY">𓂚𓄿𓀜</w>
+<w corresp="src:tlaIBUBd53vpxiqQkRzji3Qsnw1S3I">𓂋</w>
+<w corresp="src:tlaIBUBd518e2MkLkpbvQPUFqUo6ts">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBd81MBVZZQ06ZtW3uOrspr84">
+<w corresp="src:tlaIBUBd93W1WB1oEtyrWoeHDyOuOA">𓊢𓂝𓈖</w>
+<w corresp="src:tlaIBUBd0dpiOJ9H05inz3793ZlH8Q">𓇋𓆎𓅓𓄛</w>
+<w corresp="src:tlaIBUBd2tkW1i4HUcPjQTHbwiMjQk">𓆑</w>
+<w corresp="src:tlaIBUBd8Kfj3aVm0f4vhX0C4ocD7o">𓈘𓈖𓃀𓈔</w>
+<w corresp="src:tlaIBUBd2oejcI2S0BXlAQz7m4xqkE">𓆑</w>
+<w corresp="src:tlaIBUBdy5MTMhvqEzNsArYynPyUCY">𓎛𓊪𓏏𓂘</w>
+<w corresp="src:tlaIBUBd5VwJClTJkLroN6GrFHDVDk">𓆑</w>
+<w corresp="src:tlaIBUBdQNQym4sCUvMgxKezthrQxA">𓄓𓈖</w>
+<w corresp="src:tlaIBUBdW77xc5dpU7qvJPmgyrz38M">𓈖𓋴𓏭𓅱𓏏𓆱𓏥</w>
+<w corresp="src:tlaIBUBd2iWg71aYUUQpPWpO7aCO2Q">𓐍𓂋𓀒</w>
+<w corresp="src:tlaIBUBd8BvsUuK1ExTl8259PW7iWU">𓈖</w>
+<w corresp="src:tlaIBUBdwJ7CKdWdU71ly6gX29aWQU"><unclear></unclear></w>
+<w corresp="src:tlaIBUBdwhQWwNwKUqqsfocg2EW6Dw"><unclear>𓅓𓆱𓐍</unclear></w>
+<w corresp="src:tlaIBUBd9AkTTEaIUcWhHMWbUFyjJY">𓉐𓂋𓂻𓈖</w>
+<w corresp="src:tlaIBUBd5gOoWi9EUCztwH7hT76tPo"><unclear></unclear></w>
+<w corresp="src:tlaIBUBd6ETGciioktou7jlJTI94D8">𓅓</w>
+<w corresp="src:tlaIBUBdwS01AbkGkvmrksTYHKkp9g">𓈍𓂝𓏲𓆱𓏥</w>
+<w corresp="src:tlaIBUBdwCWXYu6G0dLrxE6xylY24Q">𓆑</w>
+<w corresp="src:tlaIBUBdWxfJ3meO0X7qWeU9OyTTwo"><unclear>𓈖</unclear></w>
+<w corresp="src:tlaIBUBd3ckYPiJy0TBg9gtv0cWpx4">𓀀</w>
+<w corresp="src:tlaIBUBd58kzKW6t0e6hQX400W8XMM">𓏴𓂻</w>
+<w corresp="src:tlaIBUBdyUMF4NmTEo0tlhszqzJMI4">𓁷𓂋𓏤</w>
+<w corresp="src:tlaIBUBdQRSbcsPokNniShEyTtk50I">𓀀</w>
+<w corresp="src:tlaIBUBdWrgesQJ8UvOqBv3iQHt40A"><unclear>𓂚𓄿𓏲</unclear></w>
+<w corresp="src:tlaIBUBd87KtU9C0kbeu0lBE9gCQIM"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd5Lzt6GGW0WXqAaKWmWKbng">𓊃𓊪𓊗𓏛𓈖𓂜𓏏𓏏𓅪𓏥</w>
+<w corresp="src:tlaIBUBdwrkrQI9lkftrA1GmWpYTdA"><unclear>𓌡𓏲𓂝</unclear></w>
+<w corresp="src:tlaIBUBdzcDRrHn8EmOuBYghAVentc">𓁷𓏤</w>
+<w corresp="src:tlaIBUBd6N5peJjvU5SvrRh4QhdZhI">𓄚𓈖</w>
+<w corresp="src:tlaIBUBd7kqwnc55E4OuTu9xXyeqZs">𓅓</w>
+<w corresp="src:tlaIBUBd0NT7KBufEhvtW8yDP1bce4">𓌡𓏲𓂝𓏤</w>
+</s>
+<s corresp="src:tlaIBUBdzxHHk2l5ExMrvd7ZeweF7g">
+<w corresp="src:tlaIBUBdxQbMno7IktdqWFrc0MW7WY">𓊢𓂝𓈖</w>
+<w corresp="src:tlaIBUBd0Y4Fi18JUptgYvEiZ7asi8">𓁹𓈖</w>
+<w corresp="src:tlaIBUBd2ufiSfrJEKJiTBnZpoNQzo">𓆑</w>
+<w corresp="src:tlaIBUBd7LxCIwt9URkoOGtpSE76eg">𓄖𓂝</w>
+<w corresp="src:tlaIBUBdxBvZJo7Nk3vsy8yXVTBL6s">𓆑</w>
+<w corresp="src:tlaIBUBdyafkqxX6ElYmlChaNnc4Pk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd0JMkHyqbEttjAxjZP2eIpk"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd3G5gtZ8wkDRuDJ4ZzV8q5A">𓐍𓂸𓏏𓏫𓀁𓈖</w>
+<w corresp="src:tlaIBUBdyZf0Wx5ckWsmSfUKnpd6SI">𓆑</w>
+<w corresp="src:tlaIBUBdwY6nsT480Zyv4Q2uUnNb5s">𓎛𓅱𓏏𓆑𓂝</w>
+<w corresp="src:tlaIBUBd1iHEui81UsWsZ4uGZObVfc">𓀀</w>
+</s>
+<s corresp="src:tlaIBUBd7pDcRv3akI9hFssvTbxuKY">
+<w corresp="src:tlaIBUBd91G8Y6k9UKtgU4ZqduEnRc">𓈍𓂝𓅓𓂻𓈖</w>
+<w corresp="src:tlaIBUBdzyY1YlMUUWLtINZpGJic68">𓆑</w>
+<w corresp="src:tlaIBUBd4Q8BNQDIUNxo8oEGNLEInc"><unclear>𓏲</unclear></w>
+<w corresp="src:tlaIBUBdWQ8lJf4r0bllFW8QHMkeO0"><unclear>𓌕𓂝𓈖</unclear></w>
+<w corresp="src:tlaIBUBd2OdQhz1qEsKj0B6Qjf5uvU"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd3vlBNEreUC6s4E1JysmXkQ"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBd1C0uSHF90AxhydAKD22XtY">
+<w corresp="src:tlaIBUBd1VQ4XegU0UBu1h0DUQ3jhg">𓐍𓂋𓀒</w>
+<gap reason="lost" />
+<w corresp="src:tlaIBUBd27SxXHWiUcirlYVwGeKrZc"><unclear>𓎛𓃀𓏏𓄹</unclear></w>
+<w corresp="src:tlaIBUBd5FONCrnzUdwl9I7NaWB32k">𓆑</w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBdyrIUQlV10mrkM1nFIQllAU">
+<gap reason="lost" />
+<w corresp="src:tlaIBUBd3tR0RCL00OxmInZ1BHfn1w">𓁷𓏤</w>
+<w corresp="src:tlaIBUBd3iYtkjn6k5RocG6936adBY"><unclear>𓂊</unclear></w>
+<w corresp="src:tlaIBUBdx1ii6ZZlEMJkMhgsxWrHfI"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<gap reason="lost" />
+<w corresp="src:tlaIBUBdWZGH5BeaUGFqhi8cTMWQDM">𓇓𓅱</w>
+<w corresp="src:tlaIBUBdyHLWKgWOUsbsqdyB2gYrlc">𓅓</w>
+<w corresp="src:tlaIBUBdxjkPpMFcEbEhsJQHHyKQf0"><unclear>𓈘𓈖𓃀</unclear></w>
+<w corresp="src:tlaIBUBdQAjXXnSdUNPoqwttzMYWX8"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+</s>
+<s corresp="src:tlaIBUBd9wUx3g3Wk2cpwJighspVI4">
+<w corresp="src:tlaIBUBdxb7oaB9w07wgAgHJ9A0p9I">𓂝𓈖</w>
+<w corresp="src:tlaIBUBdzjJVxHCDEWos3Pk4QuYtj4">𓀀</w>
+<gap reason="lost" />
+<w corresp="src:tlaIBUBd0AlL9A500jolCHD9mxfm90"><unclear>𓄦</unclear></w>
+<w corresp="src:tlaIBUBd6odcoNVUUKfp8EXZRimZLM">𓆑</w>
+<w corresp="src:tlaIBUBd71QtCYR7UKfvGPTN9BtYdU">𓌙𓅓𓀀</w>
+<w corresp="src:tlaIBUBd7Y0RWbLW0XFjVStrf9n8WM">𓎟</w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBd6Mzb4jk7Ep7p9n27rFNP2E">
+<w corresp="src:tlaIBUBd5XQp10PQUX8lZeRYbCPMvI"><unclear>𓂋𓈖</unclear></w>
+<w corresp="src:tlaIBUBdQrwH9uEl00WnEPWOyEyff0"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdx9GPwkmMUcyn75dZlUHVL8"><unclear>𓎛𓀁</unclear></w>
+<w corresp="src:tlaIBUBd3BuqyzFaktGpgnqBlIagIY">𓈖</w>
+<w corresp="src:tlaIBUBd3sn5YqOrkOiqdAo1hhhPII">𓏠𓈖𓏏𓏲𓅆</w>
+<w corresp="src:tlaIBUBd62zvWZpSEDupVWTuHkRT1A"><unclear>𓈘𓈇</unclear></w>
+<w corresp="src:tlaIBUBdQzQQlCv1kwZlm8c0JQahaE">𓆑</w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBdWktxtiRUENitNWNqCmwRGY">
+<w corresp="src:tlaIBUBd47H0rKYW0MAjEUJeNY2NL8"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd0QbXTYShUnApQo6W1FxX6g"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd9VRWoE2aEHqqQwKlC2IlFY"><unclear>𓅓𓈗𓈙𓇋𓀀</unclear></w>
+<w corresp="src:tlaIBUBdx3Ort3sIUTHiULXPiviF4E">𓂋𓂝𓈖</w>
+<w corresp="src:tlaIBUBd7Zq03J5z0jDkxSQDMIfI6M">𓆑</w>
+<w corresp="src:tlaIBUBdzzOLDzvo0h9gTVhw1faXGY">𓏲𓀀</w>
+<w corresp="src:tlaIBUBd9nq7QZI2kfJlwEoWp3ZBRA">𓂋</w>
+<w corresp="src:tlaIBUBd1JuRZV2GE8agaE1aICkbdw"><unclear>𓎛</unclear></w>
+<w corresp="src:tlaIBUBd1JQw1ht4UFAgMfhMejpCag"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+</s>
+<s corresp="src:tlaIBUBdxPsGZ6MwUM9uMqHax3rL9E">
+<w corresp="src:tlaIBUBd8ejl9WZXUhLpWsFJDnHSW4"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdyD1v13WQU8soQlKuVcQBM8"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdWJDvAZNMkWWqmoVVW3mW30"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd52guZZ0HUFru4OQeSgFvwM"><unclear>𓏛𓏥</unclear></w>
+<w corresp="src:tlaIBUBd5j6bvz3JEQPka0lKp5NH1M">𓆑</w>
+<w corresp="src:tlaIBUBdQjzclSwk0JWovAkE3gPEaI">𓇉𓄿𓈎𓂝𓈖</w>
+<w corresp="src:tlaIBUBdwY3OUZop0R8ieNFhfG4KlE">𓀀</w>
+<w corresp="src:tlaIBUBdxFkXnOXd0meuae078DQ19o"><unclear>𓏠𓈖𓏠𓈖𓏏𓃒</unclear></w>
+<w corresp="src:tlaIBUBd1RQiLW0uEsbpAxN62J1nf0"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+</s>
+<s corresp="src:tlaIBUBdQpO9WDNLEQwm3Frzm7nDpk">
+<gap reason="lost" />
+<w corresp="src:tlaIBUBd0iWH93ezEQWjh0SuHnPAHk">𓁹𓈖</w>
+<w corresp="src:tlaIBUBd1Yt9zy5wEM2sRmxBkQjuQs">𓀀</w>
+<w corresp="src:tlaIBUBd4QAyflwl0mRhShBW37eCME">𓋴𓏏</w>
+<w corresp="src:tlaIBUBdWgjIO4b6085kHZEN23u2VE">𓂋</w>
+<w corresp="src:tlaIBUBdWctoqGZgkUMmibM2KYX9AA">𓆑</w>
+</s>
+<s corresp="src:tlaIBUBdzIjAUK00ERTu9Wfv7HQP1M">
+<w corresp="src:tlaIBUBd226df1oQkGQgyptK5rDDBE">𓎁𓏏𓂝𓈖</w>
+<w corresp="src:tlaIBUBdylvXOgJvk6SqgXtCu7uITI">𓀀</w>
+<w corresp="src:tlaIBUBd2nhdjlz1UIAloMPJHv6x20">𓈖𓏏𓏏</w>
+<w corresp="src:tlaIBUBd50w7LCfR0kGrK3zfBF1vxg">𓅓</w>
+<w corresp="src:tlaIBUBdwQaPAIBrUZZrJSUTa2jjw0"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6V7m49So0HirDLYVUswJUU"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBd35UWiOPO0Alu25ngKG5nSM">
+<gap reason="lost" />
+<w corresp="src:tlaIBUBd4mTbOVReUtqr3ZTWlf5OWk">𓂋</w>
+<w corresp="src:tlaIBUBd8z8nfQlE0unmKwY8B5ka2o">𓋴𓏠𓈖𓐍𓏯𓏛</w>
+<w corresp="src:tlaIBUBdzqFMeNyakuyuroZV92FlXU">𓄖𓏲𓏭</w>
+<w corresp="src:tlaIBUBdxYfG1c10UfWiWlJwb5CaW4">𓂋</w>
+<w corresp="src:tlaIBUBd6BWisjAtkUrq9G8IQrcQn4">𓋴𓆑𓈖𓅪𓈖</w>
+<w corresp="src:tlaIBUBd76F8ohDJUiKk75hCuEvQKk">𓆑𓀀</w>
+</s>
+<s corresp="src:tlaIBUBd1QtfWcXT05erh5zqACSyhA">
+<w corresp="src:tlaIBUBdwKLwG69PEwqk7QonlMBwCE"><unclear>𓃀𓄲𓂻</unclear></w>
+<w corresp="src:tlaIBUBd04ETUR2Yk2tqO9begKuvWM">𓆑</w>
+<w corresp="src:tlaIBUBd88QAQp1O0ESix7LP5HzNbo">𓂝𓏤</w>
+<w corresp="src:tlaIBUBd0puTRKRKUculCpWJ17DMTs"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd3L85slnZU5juUQMhMqQ20w">𓅓</w>
+<w corresp="src:tlaIBUBd1haQ92UZkQAgpNsOPHMJ7A">𓎛𓀗𓏷𓀜𓈖</w>
+<w corresp="src:tlaIBUBd2Dmbv5uK0gfl0LqwZXkOS4">𓀀</w>
+<w corresp="src:tlaIBUBd1z80jfaTUO2g63mQvQRTzo">𓇾𓈇𓏤</w>
+<w corresp="src:tlaIBUBdWQiI7e1s0ZRoZo1tuA91AU">𓇋𓅓</w>
+<w corresp="src:tlaIBUBd4dDvTqPzUCJnM0EJhlzfG4">𓂋</w>
+<w corresp="src:tlaIBUBdQfvlP64W0uNm2GLpkUklu8">𓃀𓏲</w>
+<w corresp="src:tlaIBUBd9kh657HRkEln8v5F6n2LgQ"><unclear>𓏎</unclear></w>
+<w corresp="src:tlaIBUBd5lrBSWmMk5KofRUTjmT18c">𓆑</w>
+<w corresp="src:tlaIBUBdwLz8GLTWEweiliZLiC6EaA">𓇓𓏲</w>
+<w corresp="src:tlaIBUBdWdcwhegwkvourYqLYWKxt0">𓇋𓅓</w>
+</s>
+<s corresp="src:tlaIBUBd0WylIhBVEKPmC6k83Qthmw">
+<w corresp="src:tlaIBUBd1BY8zwRQ04bjlw5d6iX9hQ"><unclear>𓈐</unclear></w>
+<w corresp="src:tlaIBUBd777zP2O0kA7jooJhvdojf4"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd0WzUzhdy0isktAziLPLWdc"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBdyhNwmE9qEPNmEQsalqndWA"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd4s87hR5lEQfiAEWrXKIVbk"><unclear>𓄲𓈖𓂻</unclear></w>
+<w corresp="src:tlaIBUBd5Uc7ZnvfUD4m6GLsUTTZyA">𓊪𓈖</w>
+<w corresp="src:tlaIBUBd2JM5hPm4EQ7oWVcTSTcKmE">𓁹𓏏</w>
+<w corresp="src:tlaIBUBd9wHUTIy9EpWuPdKwbyEzmc"><unclear>𓊃𓐍</unclear></w>
+<w corresp="src:tlaIBUBd2LlMH9ESkyrinGOKWHbLzc"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd6IqTywEaUxrpcWiA6z9pfY">𓅓</w>
+<w corresp="src:tlaIBUBdw8Dc6ClKkMgpvt5WXo540s">𓊖𓏏𓏤</w>
+</s>
+<s corresp="src:tlaIBUBd67hkFXFbE7OqvwZKUGWsjU">
+<gap reason="lost" />
+<w corresp="src:tlaIBYCFsWBWVJmAEb6h62WitYgWRo"><note>Keine Entsprechung in Unicode für diese Graphien</note></w>
+<w corresp="src:tlaIBUBd1Z1WaUsm07drKsaHS7qaHA">𓏲𓂝𓂋𓏏𓂾𓂻𓏥</w>
+<w corresp="src:tlaIBUBd4jUshu3rUycm20GLjXz0iA">𓆑</w>
+<w corresp="src:tlaIBUBd2hswvXY90vRjVEgAC9IXrs">𓏏𓈖</w>
+<w corresp="src:tlaIBYCFpOPleCiqUOJh50FsZt5gSM"><note>Keine Entsprechung in Unicode für diese Graphien</note></w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBd4BRkkVY2EQVqTI9IhDI1NU">
+<gap reason="lost" />
+<w corresp="src:tlaIBUBdxAikW2FukaTtvjEzmSbwns"><unclear>𓀗𓏷𓏲𓀜</unclear></w>
+<w corresp="src:tlaIBUBd1o0W289rELaoQyz40wlCC8"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<w corresp="src:tlaIBUBd30k3DT8W0dAth4TuvoADKk">𓂋</w>
+<w corresp="src:tlaIBUBd4ZkCQX2lUQFqNQ67zeADYA">𓆓𓈖𓏌𓏲𓅪𓏥</w>
+<gap reason="lost" />
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBd3ZzKXQ1xk5wmWR69CENOoQ">
+<w corresp="src:tlaIBUBd4qKPVYQv0z3vUfUh6RIlw0">𓊵𓏏𓊪𓏛</w>
+<w corresp="src:tlaIBUBd2PH2NGk6UrBsNNh3D7Iqvg">𓈖</w>
+<w corresp="src:tlaIBUBdw0WP40sjkYCscMpT10WJUI">𓀀</w>
+<w corresp="src:tlaIBUBd8BgsTXmvErIsbCr6sqHd5w">𓇓𓏏𓈖𓅆</w>
+<w corresp="src:tlaIBUBdWwio7y1u0M8hM3Xy5AFWjo">𓈖</w>
+<w corresp="src:tlaIBUBdzAJiR1TzEr8sBl8ob5U22o"><unclear>𓆎</unclear></w>
+<gap reason="lost" />
+<gap reason="lost" />
+<w corresp="src:tlaIBUBd0FsNHeXQkkgiFEQIJDUVNg"><unclear><note>Keine Entsprechung in Unicode für W24-X1-N16-N23-Z1-B56</note></unclear></w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBdzgn75YqeESVlPs5KTSa3Pg">
+<w corresp="src:tlaIBUBdWRMqkE39Ur8unOiALBeogM"><unclear>𓄿</unclear></w>
+<w corresp="src:tlaIBUBd1AanfxXnkt5iBo3RblFy7k"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBd9iL12ZEV0GRj28lBLAnGqI">
+<w corresp="src:tlaIBUBd6Uo04YkiU9CnlcxSQQh6cs"><unclear>𓂾𓂾</unclear></w>
+<w corresp="src:tlaIBUBdzG0AURUhEiPlOQluQNSsBQ"><unclear><note>Keine Entsprechung in Unicode für diese Graphien</note></unclear></w>
+<gap reason="lost" />
+<w corresp="src:tlaIBUBd2uxly3Vs0wemmrtjUtgiLY">𓅓</w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBdQ8cmbR2xkK8qgCNKd1r4Ok">
+<w corresp="src:tlaIBUBdxzB9NKwzUL1rW72hsLLW7U">𓂋</w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBd1ib5Felc0wPiVyaAZYP1Qo">
+<w corresp="src:tlaIBUBd5K9Iv2BZUGlgAnNdhgbQyk">𓆓𓂧</w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBd5YD1bUkFEuJn3Ggqtm3Jek">
+<w corresp="src:tlaIBUBdz3lMUhrRk7chKpBoZ8M7Ok">𓁷𓂋𓏤</w>
+<w corresp="src:tlaIBUBd2kPFZB5aUDPpWBaaS6APvA">𓀀</w>
+<gap reason="lost" />
+</s>
+<s corresp="src:tlaIBUBd58h4hMBlEwzqLb4DuxHdGc">
+<w corresp="src:tlaIBUBd2wNDnYQOkTBp8oBnYRZGbg">𓈖𓏏𓏭</w>
+<gap reason="lost" />
+</s>
+</ab>
+</body>
+</text>
+</TEI>

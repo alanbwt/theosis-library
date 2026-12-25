@@ -1,0 +1,149 @@
+{
+ "viewingDirection": "left-to-right",
+ "metadata": [
+  {
+   "label": "Condition",
+   "value": "torn, holes"
+  },
+  {
+   "label": "Provenance",
+   "value": "Donated by Dr Solomon Schechter and his patron Dr Charles Taylor in 1898 as part of the Taylor-Schechter Genizah Collection"
+  },
+  {
+   "label": "Physical Location",
+   "value": "Cambridge University Library"
+  },
+  {
+   "label": "Extent",
+   "value": "2 leaves (bifolium). Leaf height: 19.5 cm, width: 34.8 cm."
+  },
+  {
+   "label": "Funding",
+   "value": "The digitisation of the Taylor-Schechter Cairo Genizah Collection has been sponsored by the <a target='_blank' class='externalLink' href='http://www.jewishmanuscripts.org/'>Jewish Manuscript Preservation Society<\/a>, the Friedberg Genizah Project Inc., and the <a target='_blank' class='externalLink' href='http://www.ahrc.ac.uk/Pages/default.aspx'>Arts and Humanities Research Council, UK<\/a>."
+  },
+  {
+   "label": "Abstract",
+   "value": "<p style='text-align: justify;'>Ben Sira 50:22-51:30, with verse divisions. The fragment derives from MS.B. F. 1v (at 51:12) has a decorated פ in the margin. <\/p>"
+  },
+  {
+   "label": "Persistent Identifier (ARK)",
+   "value": "<a href=\"https://resolver.ark.lib.cam.ac.uk/ark:/12090/cula/dmhvnhxzn\">ark:/12090/cula/dmhvnhxzn<\/a>"
+  },
+  {
+   "label": "Date of Creation",
+   "value": "10th century"
+  },
+  {
+   "label": "Title",
+   "value": "Apocrypha"
+  },
+  {
+   "label": "Author(s) of the Record",
+   "value": "CUL"
+  },
+  {
+   "label": "Material",
+   "value": "Paper"
+  },
+  {
+   "label": "Member of",
+   "value": "<ul class=\"collections\"><li><a href=\"/collections/genizah/1\">Cairo Genizah<\/a><\/li><\/ul>"
+  },
+  {
+   "label": "Classmark",
+   "value": "T-S 16.315"
+  },
+  {
+   "label": "Note(s)",
+   "value": "Belongs together with T-S 12.871, T-S NS 38a.1, T-S 16.312, T-S 16.313, T-S 16.314, Or. 1102.; Associated manuscripts: T-S 12.871 T-S NS 38a.1 T-S 16.312 T-S 16.313 T-S 16.314 Or. 1102"
+  },
+  {
+   "label": "Donor(s)",
+   "value": "Schechter, S. (Solomon), 1847-1915; Taylor, Charles, 1840-1908"
+  },
+  {
+   "label": "Subject(s)",
+   "value": "Cairo Genizah"
+  },
+  {
+   "label": "Language(s)",
+   "value": "Hebrew"
+  },
+  {
+   "label": "Layout",
+   "value": "18 lines + marginalia"
+  }
+ ],
+ "@type": "sc:Manifest",
+ "attribution": "Provided by Cambridge University Library. Cambridge University Library  This image may be used in accord with fair use and fair dealing provisions, including teaching and research. If you wish to reproduce it within publications or on the public web, please contact <a href='mailto:genizah@lib.cam.ac.uk'>genizah@lib.cam.ac.uk<\/a>.   This metadata is published free of restrictions, under the terms of the Creative Commons CC0 1.0 Universal Public Domain Dedication.",
+ "structures": [{
+  "canvases": [
+   "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00016-00315/canvas/1",
+   "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00016-00315/canvas/2"
+  ],
+  "@type": "sc:Range",
+  "@id": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00016-00315/range/DOCUMENT",
+  "label": "Apocrypha"
+ }],
+ "description": "<p style='text-align: justify;'>Ben Sira 50:22-51:30, with verse divisions. The fragment derives from MS.B. F. 1v (at 51:12) has a decorated פ in the margin. <\/p>",
+ "logo": "http://cudl.lib.cam.ac.uk/themeui/theme/images/logo.svg",
+ "@id": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00016-00315",
+ "label": "Apocrypha (T-S 16.315)",
+ "sequences": [{
+  "canvases": [
+   {
+    "images": [{
+     "resource": {
+      "@type": "dctypes:Image",
+      "service": {
+       "profile": "http://iiif.io/api/image/2/level1.json",
+       "@id": "https://images.lib.cam.ac.uk/iiif/MS-TS-00016-00315-000-00001.jp2",
+       "@context": "http://iiif.io/api/image/2/context.json"
+      },
+      "format": "image/jpg",
+      "width": 8964,
+      "@id": "https://images.lib.cam.ac.uk/iiif/MS-TS-00016-00315-000-00001.jp2",
+      "height": 5616
+     },
+     "@type": "oa:Annotation",
+     "motivation": "sc:painting",
+     "on": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00016-00315/canvas/1"
+    }],
+    "@type": "sc:Canvas",
+    "width": 8964,
+    "@id": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00016-00315/canvas/1",
+    "label": "1r",
+    "height": 5616
+   },
+   {
+    "images": [{
+     "resource": {
+      "@type": "dctypes:Image",
+      "service": {
+       "profile": "http://iiif.io/api/image/2/level1.json",
+       "@id": "https://images.lib.cam.ac.uk/iiif/MS-TS-00016-00315-000-00002.jp2",
+       "@context": "http://iiif.io/api/image/2/context.json"
+      },
+      "format": "image/jpg",
+      "width": 8964,
+      "@id": "https://images.lib.cam.ac.uk/iiif/MS-TS-00016-00315-000-00002.jp2",
+      "height": 5616
+     },
+     "@type": "oa:Annotation",
+     "motivation": "sc:painting",
+     "on": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00016-00315/canvas/2"
+    }],
+    "@type": "sc:Canvas",
+    "width": 8964,
+    "@id": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00016-00315/canvas/2",
+    "label": "1v",
+    "height": 5616
+   }
+  ],
+  "@type": "sc:Sequence",
+  "@id": "http://cudl.lib.cam.ac.uk/iiif/MS-TS-00016-00315/sequence",
+  "label": "Current Page Order"
+ }],
+ "@context": "http://iiif.io/api/presentation/2/context.json",
+ "seeAlso": "https://services.cudl.lib.cam.ac.uk/v1/metadata/tei/MS-TS-00016-00315/"
+}

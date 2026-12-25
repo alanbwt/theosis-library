@@ -1,0 +1,128 @@
+{
+  "collection": {
+    "key": "sinuhe",
+    "prefix": "verified-sinuhe-",
+    "label": "Story of Sinuhe",
+    "group": "Egypt",
+    "date_sort": -1900,
+    "author_name": "Papyri Berlin P 10499 and P 3022 (12th-13th Dynasty, c. 1850-1700 BCE)",
+    "source_url": "https://id.smb.museum/object/2048808",
+    "critical_edition": "Thesaurus Linguae Aegyptiae, ed. F. Feder (AED-TEI)",
+    "translator_name": "Alan H. Gardiner (1916)",
+    "original_lang_label": "Egyptian · TLA transliteration",
+    "original_lang_code": "egy",
+    "edition_label": "Hieroglyphic transcription (TLA, Unicode)",
+    "search_terms": "sinuhe sanehat berlin 3022 10499 ramesseum amenemhat senwosret sesostris retenu middle kingdom tale gardiner",
+    "description": "The Story of Sinuhe on the two Berlin papyri, as far as open photographs reach: the opening of the tale on the Ramesseum papyrus (lines R 1-30) and Sinuhe's audience with the king on the Berlin roll (lines B 263-282), with the TLA transliteration and hieroglyphs and Gardiner's English."
+  },
+  "texts": [
+    {
+      "id": "verified-sinuhe-opening-ramesseum",
+      "slug": "verified-sinuhe-opening-ramesseum",
+      "order": 1,
+      "title": "Story of Sinuhe: the opening (Ramesseum papyrus, lines R 1-30)",
+      "author_id": "pberlin-p-10499",
+      "language": "Egyptian",
+      "era": "Ancient Near East",
+      "tradition": "egyptian",
+      "category": "literature",
+      "date_approx": "c. 1800-1650 BCE (late Middle Kingdom copy)",
+      "century": -18,
+      "source": "Papyrus Berlin P 10499 verso (photograph: Staatliche Museen zu Berlin, Ägyptisches Museum und Papyrussammlung / Sandra Steiß) + TLA transliteration and hieroglyphs (AED-TEI, CC BY-SA 4.0) + A. H. Gardiner, Notes on the Story of Sinuhe (1916)",
+      "description": "The opening of the Story of Sinuhe, lines R 1-30 of the Ramesseum papyrus in Berlin: the death of Amenemhat I and Sinuhe's flight, page by page on the museum's photograph with the TLA text and Gardiner's English.",
+      "themes": [
+        "sinuhe",
+        "middle-kingdom",
+        "tale",
+        "egypt",
+        "papyrus",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "sinuhe/p10499-verso-page1-r001-006.jpg",
+            "caption": "pBerlin P 10499 verso, page 1, lines R 1-6"
+          },
+          {
+            "file": "sinuhe/p10499-verso-page2-r007-012.jpg",
+            "caption": "pBerlin P 10499 verso, page 2, lines R 7-12"
+          },
+          {
+            "file": "sinuhe/p10499-verso-page3-r013-018.jpg",
+            "caption": "pBerlin P 10499 verso, page 3, lines R 13-18"
+          },
+          {
+            "file": "sinuhe/p10499-verso-page4-r019-024.jpg",
+            "caption": "pBerlin P 10499 verso, page 4, lines R 19-24"
+          },
+          {
+            "file": "sinuhe/p10499-verso-page5-r025-030.jpg",
+            "caption": "pBerlin P 10499 verso, page 5, lines R 25-30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-sinuhe-audience-berlin-3022",
+      "slug": "verified-sinuhe-audience-berlin-3022",
+      "order": 2,
+      "title": "Story of Sinuhe: Sinuhe before the king (Berlin papyrus 3022, lines B 263-282)",
+      "author_id": "pberlin-p-3022",
+      "language": "Egyptian",
+      "era": "Ancient Near East",
+      "tradition": "egyptian",
+      "category": "literature",
+      "date_approx": "c. 1850-1800 BCE (12th Dynasty copy)",
+      "century": -19,
+      "source": "Papyrus Berlin P 3022, frame H (photograph: Staatliche Museen zu Berlin, Ägyptisches Museum und Papyrussammlung / Lisa Baylis; collotype in G. Möller, Hieratische Paläographie I, 1909) + TLA transliteration and hieroglyphs (AED-TEI, CC BY-SA 4.0) + A. H. Gardiner, Notes on the Story of Sinuhe (1916)",
+      "description": "Sinuhe's audience with the king and the song of the royal children, lines B 263-282 of the Berlin roll of the Story of Sinuhe, on two photographs of the papyrus with the TLA text and Gardiner's English.",
+      "themes": [
+        "sinuhe",
+        "middle-kingdom",
+        "tale",
+        "egypt",
+        "papyrus",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "sinuhe/p3022-frame-h-b263-282.jpg",
+            "caption": "pBerlin P 3022, frame H, lines B 263-282 (museum photograph)"
+          },
+          {
+            "file": "sinuhe/p3022-moeller-1909-taf6-b263-281.jpg",
+            "caption": "pBerlin P 3022, lines B 263-281 (Möller 1909, Tafel VI)"
+          }
+        ]
+      }
+    }
+  ],
+  "authors": [
+    {
+      "id": "pberlin-p-10499",
+      "name": "Papyrus Berlin P 10499 (Ramesseum papyrus A)",
+      "dates": "late Middle Kingdom (c. 1800-1650 BCE)",
+      "century": -18,
+      "era": "Ancient Near East",
+      "tradition": "egyptian",
+      "language": "Egyptian",
+      "bio": "Hieratic roll found in 1896 in a tomb under the Ramesseum at Thebes, with the Tale of the Eloquent Peasant on the front and the Story of Sinuhe on the back."
+    },
+    {
+      "id": "pberlin-p-3022",
+      "name": "Papyrus Berlin P 3022",
+      "dates": "12th Dynasty (c. 1850-1800 BCE)",
+      "century": -19,
+      "era": "Ancient Near East",
+      "tradition": "egyptian",
+      "language": "Egyptian",
+      "bio": "Hieratic roll of the 12th Dynasty in Berlin, the main copy of the Story of Sinuhe."
+    }
+  ]
+}

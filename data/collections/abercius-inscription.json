@@ -1,0 +1,69 @@
+{
+  "collection": {
+    "key": "abercius-inscription",
+    "prefix": "verified-abercius-inscription-",
+    "label": "Epitaph of Abercius",
+    "group": "Early Christian",
+    "date_sort": 200,
+    "author_name": "Abercius of Hieropolis (before AD 216)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Cippo_di_Abercio,_fine_II_-_inizi_III_sec._-FG5.jpg",
+    "critical_edition": "J. B. Lightfoot, The Apostolic Fathers II.1 (2nd ed. 1889), pp. 492-501",
+    "translator_name": "J. B. Lightfoot (1889)",
+    "original_lang_label": "Greek · letters on the stone (Lightfoot 1889)",
+    "original_lang_code": "grc",
+    "edition_label": "Restored verses · Lightfoot 1889",
+    "search_terms": "abercius avircius marcellus epitaph inscription hieropolis hierapolis phrygia vatican museo pio cristiano lateran ramsay lightfoot fish from the fountain ichthys pure virgin golden-robed queen rome seal paul eucharist",
+    "description": "The gravestone of Abercius of Hieropolis in Phrygia (before AD 216): the fragment in the Vatican in a photograph, the letters on the stone line by line, Lightfoot's restored verses 7-15 and his English."
+  },
+  "texts": [
+    {
+      "id": "verified-abercius-inscription-epitaph",
+      "slug": "verified-abercius-inscription-epitaph",
+      "order": 1,
+      "title": "Epitaph of Abercius: the fragment of the stone (verses 7-15)",
+      "author_id": "abercius",
+      "language": "Greek",
+      "era": "Apostolic",
+      "tradition": "christian",
+      "category": "inscription",
+      "date_approx": "before AD 216",
+      "century": 2,
+      "source": "Vatican Museums, Museo Pio Cristiano, the Abercius stone (photograph by Fabrizio Garrisi, Wikimedia Commons) + letters of the fragment, restored verses and English from J. B. Lightfoot, The Apostolic Fathers II.1 (1889), pp. 495-497",
+      "description": "The gravestone of Abercius, a Christian of Hieropolis in Phrygia, carved before AD 216: the surviving fragment in the Vatican with its 18 lines (Rome, the people with the seal, Paul, the fish from the fountain), Lightfoot's restored verses and his English.",
+      "themes": [
+        "abercius",
+        "epitaph",
+        "phrygia",
+        "rome",
+        "eucharist",
+        "ichthys",
+        "fish",
+        "early-church",
+        "greek",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "abercius-inscription/abercius-stone.jpg",
+            "caption": "The Abercius stone, Museo Pio Cristiano, Vatican Museums (photo: Fabrizio Garrisi, CC BY-SA 4.0)"
+          }
+        ]
+      }
+    }
+  ],
+  "authors": [
+    {
+      "id": "abercius",
+      "name": "Abercius of Hieropolis",
+      "dates": "died before AD 216",
+      "century": 2,
+      "era": "Apostolic",
+      "tradition": "christian",
+      "language": "Greek",
+      "bio": "A Christian of Hieropolis in Phrygia, by later tradition its bishop, who travelled to Rome and beyond the Euphrates and composed his own epitaph in his seventy-second year."
+    }
+  ]
+}

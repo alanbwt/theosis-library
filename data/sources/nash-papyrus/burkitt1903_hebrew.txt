@@ -1,0 +1,38 @@
+# Hebrew text of the Nash Papyrus (Cambridge University Library MS Or.233) as printed by
+# F. C. Burkitt, "The Hebrew Papyrus of the Ten Commandments", Jewish Quarterly Review 15 (1903),
+# pp. 394-395 ("Hebrew Text", lines 1-25). Transcribed by hand from the page images of the
+# archive.org copy (item jstor-1450625, leaves n4 and n5), line for line as printed.
+# Format: <line number>|<line in reading order, right to left>
+# [ ] = Burkitt's brackets round restored letters. U+05C4 after a letter = the dot Burkitt prints
+# above that letter (15 letters). ". . ." = dots as printed (line 1: three; line 25: six, followed in
+# the print by a blank space before the closing bracket). [Blank] = Burkitt's own word in line 21.
+# Printed as in Burkitt, not altered: line 12 ב[חמתך] (his translation has "[cattle,]", i.e. בהמתך);
+# line 18 תאנף (the papyrus and the Hebrew Bible have תנאף).
+# Method: tesseract (Hebrew model) on the two printed text blocks as a base; every line then read on
+# the page image at full size; second separate pass on strips enlarged 1.7 times (no change between
+# the two passes). Differences from the OCR base are listed in ocr_differences.txt.
+1|[. . . אנכי י]הׄוה אלהיך אשר [הוצא]תיך מארץ מ[צרים]
+2|[לוא יהיה ל]ך אלהים אחרים [על פ]ני לוא תעשה [לך פסל]
+3|[וכל תמונה] אשר בשמים ממעל ואשר בארץ [מתחת]
+4|[ואשר במי]ם מתחת לארץ לוא תשתחוה להם [ולוא]
+5|[תעבדם כי] אנכי יהוה אלהיך אל קנוא פק[ד עון]
+6|[אבות על בני]ם על שלשים ועל רבעים לשנאי [ועשה]
+7|[חסד לאלפים] לאהבי ולשמרי מצותי לוא תׄ[שא את]
+8|[שם יהוה א]להיך לשוא כי לוא ינקה יהוה [את אשר]
+9|[ישא את ש]מׄה לשוא זכור את יום השבת [לקדשו]
+10|[ששת ימי]םׄ תעבוד ועשית כל מלאכתך וביוםׄ [השביעי]
+11|[שבת ליהוה] אלהיך לוא תעשה בה כל מלאכהׄ [אתה]
+12|[ובנך ובתך] עבדך ואמתך שורך וחמרך וכל ב[חמתך]
+13|[וגרך אשר] בשעריך כי ששת ימים עשה י[הוה]
+14|[את השמי]ם ואת הארץ את הים ואת כל א[שר בם]
+15|וינחׄ [ביום] השביעי עלכן ברך יהוה את [יום]
+16|השביעי ויקדשיו כבד את אביך ואת אמ[ך למען]
+17|ייטב לך ולמען יאריכון ימיך על האדמה [אשר]
+18|יהוה אלהיך נתן לך לוא תאנף לוא תרצח לו[א]
+19|[תג]נב לוא תׄ[ע]נה ברעך עד שוא לוא תחמוד [את]
+20|[אשת רעך ל]וא תת[א]וה את ב[י]ת רעך שדׄ[הו ועבדו]
+21|[ואמתו וש]ורו וחמרו וכל אשר לרעך [Blank]
+22|[ואלה החק]ים והמשפטים אשר צוה משה אתׄ[בני]
+23|[ישראל] במדבר בצאתםׄ מארץ מצרים שמׄ[ע]
+24|[ישרא]ל יהוה אלהינו יהוה אחד הוא ואׄ[הבת]
+25|[את יהוה א]ל[היך בכ]לׄ לׄ[בבך . . . . . . ]

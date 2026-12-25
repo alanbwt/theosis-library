@@ -248,3 +248,17 @@ exceptions. "If there isn't a picture or scan of the primary source, don't inclu
     `build_all.sh`; do not commit, push or deploy; do not start or stop servers. Put the atlas block you
     propose (region, place with latitude and longitude if new, note, composed, copy, medium, cover, fit,
     focus) at the end of `docs/collections/<key>.md` for the integrator.
+
+19. **Access.** Take only what a site serves openly to an automated request. If a site answers with a bot
+    check or CAPTCHA, a login, a signed or tokenised viewer, HTTP 403 or 429, or its robots.txt disallows the
+    path, stop there: do not change headers, replay viewer handshakes or otherwise work around it. Observe
+    Retry-After in full. Another open copy of the same public-domain or openly licensed material is fine
+    (Internet Archive book scans, Wikimedia Commons, a library's IIIF service, a Wayback Machine capture of
+    a public-domain text): say in the doc which route you used. If no open route exists, the work is a gap.
+20. **Shared machine.** This computer runs other work at the same time. Run one heavy job at a time, keep
+    image batches to four workers or fewer, and never run the whole-library audit or checker: always
+    `--only <key>` / `check_collection.py <key>`. Do not leave background processes running when you finish.
+21. **Words the page does not carry.** Where the original text is an edition and the photographed page lacks
+    a word, line or verse that the edition prints (editor's supplements, lines the copyist skipped, parts
+    torn away), take those words out of both columns or mark them with the same short bracket in both, and
+    name them in `scan_note`. Count written lines against the edition on every page you can.

@@ -19,7 +19,7 @@ Usage:
   python3 scripts/audit_three_parts.py --json out.json   # full findings for review
   python3 scripts/audit_three_parts.py --only <collection-key>
 """
-import json, re, sys, os, glob, html, collections, unicodedata
+import json, re, sys, os, glob, html, collections, unicodedata, statistics
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -174,6 +174,14 @@ def image_info(rel):
     return info
 
 
+def unreleased_keys():
+    ready = set((ROOT / "data" / "collections_ready.txt").read_text().split())
+    return {f.stem for f in (ROOT / "data" / "collections").glob("*.json")} - ready
+
+
+UNRELEASED = unreleased_keys()
+
+
 def audit(only=None):
     colls = load_collections()
     hard, warn, notes = [], [], []
@@ -183,6 +191,10 @@ def audit(only=None):
         slug = d.get("slug") or f.stem
         code, key = lang_for(slug, colls)
         if only and key != only:
+            continue
+        # a collection still being built (registry file present, not yet in collections_ready.txt) is
+        # audited only when asked for by name: a builder's half-written entries must not fail the site build
+        if not only and key in UNRELEASED:
             continue
         P = per[key]
         P["entries"] += 1
@@ -270,6 +282,11 @@ def audit(only=None):
                     if ratio < lo or ratio > hi:
                         warn.append(where + (f"English is {ratio:.2f}x the original's length (possible misalignment)",))
                         P["len_ratio"] += 1
+            # for the collection-wide check below: English length against the letters that survive
+            surv = len(re.sub(r"[\s\.\[\]…\d#?!x]", "", o))
+            elen = len(BRACKET.sub("", t))          # editorial brackets are not translation
+            if surv > 0 and elen > 0:
+                RATIOS[key].append((elen / surv, elen, where))
             # a verse marked as not in the manuscript must not carry English
             ov = dict(VERSE.findall(s.get("original_text") or ""))
             ev = dict(VERSE.findall(s.get("text") or ""))
@@ -306,6 +323,25 @@ def audit(only=None):
     return per, hard, warn, notes
 
 
+BRACKET = re.compile(r"\[[^\[\]]{0,200}\]")
+RATIOS = collections.defaultdict(list)   # collection -> [(English chars per surviving original char, English chars, where)]
+
+
+def overrun_failures():
+    """A passage whose English is over three times its collection's usual length against the surviving
+    original says more than the photograph shows (a broken tablet beside the English of the whole)."""
+    out = []
+    for key, rows in RATIOS.items():
+        if len(rows) < 3:
+            continue
+        med = statistics.median(r[0] for r in rows)
+        for ratio, elen, where in rows:
+            if elen >= 250 and ratio > 3.0 * med:
+                out.append(where + (f"English runs {ratio / med:.1f}x past what survives of the original "
+                                    f"(collection norm {med:.2f}): trim it or do not show the passage",))
+    return out
+
+
 def main():
     only = None
     out = None
@@ -315,6 +351,7 @@ def main():
     if "--json" in a:
         out = a[a.index("--json") + 1]
     per, hard, warn, notes = audit(only)
+    hard += overrun_failures()
     tot = collections.Counter()
     for k, c in per.items():
         tot.update(c)

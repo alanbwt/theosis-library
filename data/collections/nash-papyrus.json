@@ -1,0 +1,87 @@
+{
+  "collection": {
+    "key": "nash-papyrus",
+    "prefix": "verified-nash-papyrus-",
+    "label": "Nash Papyrus",
+    "group": "Dead Sea Scrolls & Second Temple",
+    "date_sort": -150,
+    "author_name": "Nash Papyrus, Egypt (2nd century BCE)",
+    "source_url": "https://cudl.lib.cam.ac.uk/view/MS-OR-00233",
+    "critical_edition": "F. C. Burkitt, Jewish Quarterly Review 15 (1903)",
+    "translator_name": "F. C. Burkitt (1903)",
+    "original_lang_label": "Hebrew · Burkitt's text of the papyrus",
+    "original_lang_code": "hbo",
+    "edition_label": "",
+    "search_terms": "nash papyrus ten commandments decalogue shema hear o israel exodus 20 deuteronomy 5 deuteronomy 6 cambridge university library or.233 burkitt fayum pre-massoretic",
+    "description": "The Nash Papyrus (2nd century BCE): the Ten Commandments and the Shema on one sheet of papyrus from Egypt, line by line with F. C. Burkitt's 1903 Hebrew text and English and Cambridge University Library's colour and infrared photographs."
+  },
+  "texts": [
+    {
+      "id": "verified-nash-papyrus-decalogue-shema",
+      "slug": "verified-nash-papyrus-decalogue-shema",
+      "order": 1,
+      "title": "Nash Papyrus: the Ten Commandments and the Shema (Cambridge MS Or.233)",
+      "author_id": "nash-papyrus-scribe",
+      "language": "Hebrew",
+      "era": "Second Temple",
+      "tradition": "jewish",
+      "category": "sacred-text",
+      "date_approx": "middle of the 2nd century BCE (the papyrus)",
+      "century": -2,
+      "source": "Cambridge University Library MS Or.233, photographs from Cambridge Digital Library (CC BY-NC 4.0) + F. C. Burkitt's Hebrew text and English translation, Jewish Quarterly Review 15 (1903), public domain",
+      "description": "The Nash Papyrus (2nd century BCE), the oldest Hebrew copy of the Ten Commandments and the Shema known before the Dead Sea Scrolls, line by line with F. C. Burkitt's 1903 text and translation and photographs of the papyrus.",
+      "themes": [
+        "nash-papyrus",
+        "ten-commandments",
+        "decalogue",
+        "shema",
+        "exodus",
+        "deuteronomy",
+        "papyrus",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "nash-papyrus/or233-colour.jpg",
+            "caption": "Nash Papyrus, MS Or.233, the whole sheet in colour (Cambridge University Library)"
+          },
+          {
+            "file": "nash-papyrus/or233-infrared-lines-01-07.jpg",
+            "caption": "Nash Papyrus, lines 1-7, infrared (Cambridge University Library)"
+          },
+          {
+            "file": "nash-papyrus/or233-infrared-lines-08-12.jpg",
+            "caption": "Nash Papyrus, lines 8-12, infrared (Cambridge University Library)"
+          },
+          {
+            "file": "nash-papyrus/or233-infrared-lines-13-18.jpg",
+            "caption": "Nash Papyrus, lines 13-18, infrared (Cambridge University Library)"
+          },
+          {
+            "file": "nash-papyrus/or233-infrared-lines-19-21.jpg",
+            "caption": "Nash Papyrus, lines 19-21, infrared (Cambridge University Library)"
+          },
+          {
+            "file": "nash-papyrus/or233-infrared-lines-22-25.jpg",
+            "caption": "Nash Papyrus, lines 22-25, infrared (Cambridge University Library)"
+          }
+        ]
+      }
+    }
+  ],
+  "authors": [
+    {
+      "id": "nash-papyrus-scribe",
+      "name": "Scribe of the Nash Papyrus",
+      "dates": "2nd century BCE",
+      "century": -2,
+      "era": "Second Temple",
+      "tradition": "jewish",
+      "language": "Hebrew",
+      "bio": "The unnamed Jewish scribe in Egypt who wrote the Ten Commandments and the Shema on the sheet now called the Nash Papyrus."
+    }
+  ]
+}
