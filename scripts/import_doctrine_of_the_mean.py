@@ -75,11 +75,18 @@ MISBOUND = ("In this copy the first two leaves of the book are bound in the reve
 # What was seen on a photograph (key = section id) or in a paragraph (key = (unit, paragraph)).
 OBSERVED = {
     "c13l": MISBOUND, "c14r": MISBOUND, "c12l": MISBOUND, "c13r": MISBOUND, "c14l": MISBOUND,
+    "c16": "The lower outer corners of both leaves are torn away. On the right-hand page the last character of column 1 "
+           "(天) is lost. On the left-hand page the last four characters of column 8 (素富貴行) and the last three of "
+           "column 9 (夷狄素) are lost, and the 乎 above them is damaged. " + G.M.LOST_NOTE,
+    "c17": "On the left-hand page the lower outer corner is torn; the last character of column 9 (富) is damaged.",
     "c26": "The print passes from the last column of the right-hand page (…舟車所至人) straight to 隊凡有血氣者 at the top of "
            "the left-hand page: one whole column of paragraph 31.4, 力所通天之所覆地之所載日月所照霜露所 (eighteen characters), "
            "was left out when the blocks were cut. A reader has written the words in red in the inner margin of the "
            "left-hand page.",
 }
+
+# The characters named there as lost, bracketed in the Chinese: (page, column, characters).
+LOST = [((16, "R"), 1, "天"), ((16, "L"), 8, "素富貴行"), ((16, "L"), 9, "夷狄素")]
 
 
 def lab(p):
@@ -89,7 +96,7 @@ def lab(p):
 def config(args):
     cfg = {"key": KEY, "src": SRC, "budget": 20, "ref_name": "Doctrine of the Mean", "lab": lab, "ref": lab,
            "layout_note": LAYOUT_NOTE, "remark_note": REMARK_NOTE, "observed": OBSERVED, "en_html": G.en_html,
-           "left_out": LEFT_OUT}
+           "left_out": LEFT_OUT, "lost": LOST}
     cfg["zh"] = G.zh_units(SRC / "wikisource-zh" / "zhongyong-zhangju.wiki", range(2, 67, 2))
     cfg["en"] = G.legge_units(SRC, "mean", range(1, 7), EN_FIX, drops=EN_DROP)
     crops = G.crops_for(cfg, args)
@@ -124,7 +131,7 @@ def entry_json(cfg, b):
         "which keeps Legge's chapter and paragraph numbers (shown as superscripts, chapter.paragraph). Legge's chapter "
         "headings and footnotes are not included.",
         "The e-text was compared with the scan of the 1893 print. It spells in the American way (honor, labor, practice "
-        "as a verb) and departs from the print in six other places; all are put back to the print's reading (list in "
+        "as a verb) and departs from the print in seven other readings; all are put back to the print's reading (list in "
         "scripts/import_doctrine_of_the_mean.py). It uses double quotation marks where the print has single ones.",
         "Zhu Xi's remarks, which the print carries between the chapters, are not given in Chinese or in English: Legge "
         "translates them in his volume, but the e-text used here does not have them.",

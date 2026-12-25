@@ -1456,17 +1456,20 @@ def brenton(fname):
     """{chapter: {verse: text}}; '50a'-style sub-verses are appended to their verse."""
     if fname in _br:
         return _br[fname]
-    out, ch = {}, 0
+    out, ch, last = {}, 0, None
     for line in open(BRENTON / fname, encoding="utf-8"):
         m = re.match(r"\\c (\d+)", line)
         if m:
-            ch = int(m.group(1))
+            ch, last = int(m.group(1)), None
             out.setdefault(ch, {})
             continue
+        if re.match(r"\\(id|ide|h|toc\d|mt\d?|ms\d?|s\d?|cl|r|rem)\b", line):
+            continue
         parts = re.split(r"\\v (\d+)([a-z]?)\s*", line)
-        for i in range(1, len(parts), 3):
-            v = int(parts[i])
-            t = parts[i + 2]
+        # text before the first verse number continues the verse above (a paragraph break inside a verse)
+        segs = ([(last, parts[0])] if last else []) + [(int(parts[i]), parts[i + 2]) for i in range(1, len(parts), 3)]
+        for v, t in segs:
+            last = v
             t = re.sub(r"\\f\s.*?\\f\*", "", t)
             t = re.sub(r"\\x\s.*?\\x\*", "", t)
             t = re.sub(r"\\[a-z]+\d?\*?\s?", " ", t).strip()

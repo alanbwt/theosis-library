@@ -3488,7 +3488,9 @@ main li, main dd { overflow-wrap: break-word; }
     width: auto; max-width: none; min-height: 0; max-height: none; background: none;
     height: min(var(--box), calc((100vw - 2rem) / var(--ar)));
   }
-  .scan-strip .scan-thumb:not(:only-child) { max-width: none; height: min(var(--box), calc((82vw - 2rem) / var(--ar))); }
+  /* several photographs: a wide, thin one (a band of an inscription) is shown tall enough to read and scrolls sideways */
+  .scan-strip { align-items: center; }
+  .scan-strip .scan-thumb:not(:only-child) { max-width: none; height: min(var(--box), max(calc((82vw - 2rem) / var(--ar)), min(var(--box) * 0.7, calc(190vw / var(--ar))))); }
   .focus-scan.view-parallel-3 .scan-thumb { --box: 58vh; }
   .focus-original.view-parallel-3 .scan-thumb, .focus-translation.view-parallel-3 .scan-thumb { --box: 19vh; min-height: 0; }
 }

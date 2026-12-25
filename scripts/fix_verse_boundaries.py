@@ -19,6 +19,15 @@ PUB = ROOT / "translations" / "published"
 HE_STOOD = (" Verse 18 here is the opening clause of 13:1 in the King James Version, which follows later copies"
             " that read 'I stood'; this codex reads 'he stood', of the dragon.")
 
+JER_40 = ("Therefore, behold, the days come, saith the Lord, when they shall no more say, The Lord lives, who brought up"
+          " the house of Israel out of the land of Egypt; but The Lord lives, who has gathered the whole seed of Israel"
+          " from the north land, and from all the countries whither he had driven them out, and has restored them into"
+          " their own land.")
+BEL = ("<sup>41</sup>Who if they shall see one dumb that cannot speak, they bring him, and intreat Bel that he may speak,"
+       " as though he were able to understand.")
+SIMON = ("<sup>2:1</sup>Now was it that the high priest Simon bowed his knees over against the holy place, and spread out"
+         " his hands in reverent form, and uttered the following supplication:")
+
 # (entry id, section, operation, arguments)
 #   replace: text field, exact old string -> new string
 #   append:  text field, string added at the end
@@ -33,6 +42,37 @@ FIXES = [
     ("verified-sinaiticus-rev-12", "12.16-18", "note", (HE_STOOD,)),
     ("verified-sinaiticus-rev-13", "13.1-5", "replace",
      ("text", "<sup>1</sup>And I stood upon the sand of the sea, and saw a beast", "<sup>1</sup>and saw a beast")),
+
+    # ---- Septuagint in Codex Alexandrinus (Brenton's English)
+    # Isaiah 64:1 in the Greek is the second half of Brenton's 63:19.
+    ("verified-lxx-alexandrinus-isaiah-64", "64.1-8", "replace",
+     ("text", "<sup>1</sup>as wax melts before the fire;",
+      "<sup>63:19</sup>If thou wouldest open the heaven, trembling will take hold upon the mountains from thee, and they"
+      " shall melt, <sup>1</sup>as wax melts before the fire;")),
+    # Jeremiah 23:7-8 stands after verse 6 in this codex; Brenton prints it after verse 40.
+    ("verified-lxx-alexandrinus-jeremiah-23", "23.36-40", "replace",
+     ("text", "which shall not be forgotten. " + JER_40, "which shall not be forgotten.")),
+    ("verified-lxx-alexandrinus-jeremiah-23", "23.1-9", "replace",
+     ("text", "Josedec among the prophets. <sup>9</sup>", "Josedec among the prophets. <sup>7-8</sup>" + JER_40 + " <sup>9</sup>")),
+    # Epistle of Jeremiah: the sentence on Bel ends verse 40 in the Greek and opens verse 41 in the English.
+    ("verified-lxx-alexandrinus-epistle-of-jeremiah-1", "1.41-48", "replace", ("text", BEL + " <sup>42</sup>", "<sup>42</sup>")),
+    ("verified-lxx-alexandrinus-epistle-of-jeremiah-1", "1.33-40", "append", ("text", " " + BEL)),
+    # 3 Maccabees 2:1 (Simon kneels) is not in the Greek shown.
+    ("verified-lxx-alexandrinus-3maccabees-1", "1.25-29", "replace",
+     ("text", "to see the place defiled. " + SIMON, "to see the place defiled.")),
+    ("verified-lxx-alexandrinus-3maccabees-1", "1.25-29", "note",
+     (" Brenton's 2:1 (Simon the high priest kneels to pray) has no Greek in the text shown and is left out.",)),
+    # 1 Esdras 3: "and said" closes verse 8 and "and he said thus" closes verse 16 in the Greek.
+    ("verified-lxx-alexandrinus-1esdras-3", "3.1-8", "replace",
+     ("text", "under the pillow of king Darius;", "under the pillow of king Darius; and said that,")),
+    ("verified-lxx-alexandrinus-1esdras-3", "3.9-16", "replace",
+     ("text", "<sup>9</sup>and said that, when the king", "<sup>9</sup>when the king")),
+    ("verified-lxx-alexandrinus-1esdras-3", "3.9-16", "append", ("text", " <sup>18</sup>and he said thus,")),
+    ("verified-lxx-alexandrinus-1esdras-3", "3.17-23", "replace",
+     ("text", "<sup>18</sup>and he said thus, O ye men,", "<sup>18</sup>O ye men,")),
+    # Nehemiah 4:8: the last clause of the English has no Greek in the text shown.
+    ("verified-lxx-alexandrinus-nehemiah-4", "4.1-8", "replace",
+     ("text", "to fight against Jerusalem, and to destroy it utterly.", "to fight against Jerusalem.")),
 ]
 
 
@@ -41,7 +81,7 @@ def apply(sec, op, args):
     if op == "replace":
         field, old, new = args
         cur = sec.get(field) or ""
-        if old in cur:
+        if old in cur and not (old in new and new in cur):
             sec[field] = cur.replace(old, new, 1)
             return True
         if new in cur:

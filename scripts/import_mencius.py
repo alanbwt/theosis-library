@@ -125,12 +125,19 @@ OBSERVED = {
 }
 
 
+LOST_NOTE = "The characters in square brackets are lost on this copy and are supplied from the received text."
+
 # What was seen on a page as a whole: (paragraph it touches, sentence). Added to the section of that page and to
 # the section that holds the paragraph. 〓 in the print_form field of
 # column-heads.tsv = a cell that cannot be read on the photograph.
 PAGE_OBSERVED = {
-    (204, "L"): ((35, 6), "On frame 204, left-hand page, column 1, the two cells after 負而 are blank in this copy (written 〓〓 in these notes); the text shown has 逃遵 there."),
-    (207, "L"): ((6, 1), "On frame 207, left-hand page, column 6, a paper repair covers the two characters after ○孟子 (written 〓〓 in these notes; 曰舜 in the text shown)."),
+    (204, "L"): ((35, 6), "On frame 204, left-hand page, column 1, the two cells after 負而 are blank in this copy (written 〓〓 in these notes); the received text has 逃遵 there, in paragraph 35.6. " + LOST_NOTE),
+    (207, "L"): ((6, 1), "On frame 207, left-hand page, column 6, a paper repair covers the two characters after ○孟子 (written 〓〓 in these notes; 曰舜 in the received text of paragraph 6). " + LOST_NOTE),
+}
+# The characters named there, bracketed in the Chinese: part -> [(page, column, characters)].
+LOST = {
+    "7a": [((204, "L"), 1, "逃遵")],
+    "7b": [((207, "L"), 6, "曰舜")],
 }
 
 
@@ -140,6 +147,46 @@ def cj(s):
 
 def esc(s):
     return html.escape(s, quote=False)
+
+
+def lost_marks(cols, lost, pars, key):
+    """lost = [((frame, side), column, characters)], read on the photographs -> {id(par): set of character indexes}.
+    The characters
+    must close that column of the layout or stand in it once. key(par) gives the (chapter, blocks) of a paragraph."""
+    count, where = {}, {}
+    for ci, c in enumerate(cols):
+        for i, (ch, u, k) in enumerate(c.get("cells", ())):
+            if CJK.fullmatch(ch) and ch != "節":
+                p = next(p for p in pars if key(p)[0] == u and k in key(p)[1])
+                where[(ci, i)] = (p, count.get(id(p), 0))
+                count[id(p)] = count.get(id(p), 0) + 1
+    out = {}
+    for page, col, run in lost:
+        ci = next(i for i, c in enumerate(cols) if c["page"] == page and c["col"] == col)
+        s = "".join(c[0] for c in cols[ci]["cells"])
+        if not s.endswith(run) and s.count(run) != 1:
+            sys.exit(f"lost characters {run!r}: found {s.count(run)} times in frame {page} column {col}")
+        for i in range(s.rindex(run), s.rindex(run) + len(run)):
+            p, n = where[(ci, i)]
+            if cj(p["zh"])[n] != s[i]:
+                sys.exit(f"lost characters {run!r}: layout and text disagree")
+            out.setdefault(id(p), set()).add(n)
+    return out
+
+
+def bracketed(zh, marks):
+    """The paragraph with each run of lost characters in square brackets; the modern punctuation stays outside them."""
+    out, n, is_open = [], 0, False
+    for ch in zh:
+        lost = False
+        if CJK.fullmatch(ch):
+            lost = n in marks
+            n += 1
+        if lost != is_open:
+            out.append("[" if lost else "]")
+            is_open = lost
+        out.append(ch)
+    return "".join(out) + ("]" if is_open else "")
 
 
 # ---------------------------------------------------------------------------------------------------------
@@ -481,6 +528,8 @@ def build_part(part, heads, crops):
             sys.exit(f"{part['ref']} {p['ch']}.{p['par']}: not found in the layout")
         p["first"], p["last"] = first, last
 
+    marks = lost_marks(cols, LOST.get(part["id"], ()), pars, lambda p: (p["ch"], p["blocks"]))
+
     page_cols = {}
     for c in cols:
         page_cols.setdefault(c["page"], []).append(c)
@@ -553,7 +602,7 @@ def build_part(part, heads, crops):
         sections.append({
             "section": f"c{pg[0]}{pg[1].lower()}",
             "original_ref": f"Mencius {ref}; NDL 838-5 {page_label(pg)}",
-            "original_text": "".join(f"<p><sup>{label(p['ch'], p['par'], p['n'])}</sup>{esc(p['zh'])}</p>" for p in mine),
+            "original_text": "".join(f"<p><sup>{label(p['ch'], p['par'], p['n'])}</sup>{esc(bracketed(p['zh'], marks.get(id(p), ())))}</p>" for p in mine),
             "text": "".join(f"<p><sup>{label(p['ch'], p['par'], p['n'])}</sup>{p['en']}</p>" for p in mine),
             "scan_pages": [scan_rel(x) for x in span],
             "scan_note": " ".join(note),

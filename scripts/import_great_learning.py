@@ -78,10 +78,14 @@ def legge_units(src, prefix, nums, fixes, drops=(), first_heading=None):
                 if first_heading and h == first_heading and not units:
                     units.append([])
                     continue
-                mm = re.match(r"Chapter\s+([IVXL]+|\d+)\.?$", h)
+                mm = re.match(r"Chapter\s+([IVXL]+|\d+)\.?(\s*\(cont\.\))?$", h)
                 if not mm:
                     sys.exit(f"{prefix}{n:02d}: heading {h!r} not understood")
                 no = int(mm.group(1)) if mm.group(1).isdigit() else M.roman(mm.group(1))
+                if mm.group(2):                                  # the chapter goes on from the page before
+                    if no != want - 1:
+                        sys.exit(f"{prefix}{n:02d}: chapter {no} continued where {want - 1} was open")
+                    continue
                 if no != want:
                     sys.exit(f"{prefix}{n:02d}: chapter {no} where {want} was expected")
                 want += 1
@@ -260,6 +264,8 @@ def build(cfg):
             sys.exit(f"paragraph {cfg['lab'](p)}: not found in the layout")
         p["first"], p["last"] = first, last
 
+    marks = M.lost_marks(cols, cfg.get("lost", ()), pars, lambda p: (p["u"], (p["k"],)))
+
     page_cols = {}
     for c in cols:
         page_cols.setdefault(c["page"], []).append(c)
@@ -353,7 +359,7 @@ def build(cfg):
         sections.append({
             "section": u["id"],
             "original_ref": f"{cfg['ref_name']} {refs[0] if len(refs) == 1 else refs[0] + ' to ' + refs[-1]}; NDL 838-5 {u['label']}",
-            "original_text": "".join(f"<p><sup>{lab(p)}</sup>{esc(p['zh'])}</p>" for p in mine),
+            "original_text": "".join(f"<p><sup>{lab(p)}</sup>{esc(M.bracketed(p['zh'], marks.get(id(p), ())))}</p>" for p in mine),
             "text": "".join(f"<p><sup>{lab(p)}</sup>{cfg['en_html'](p['en'])}</p>" for p in mine),
             "scan_pages": [x["file"] for x in span],
             "scan_note": " ".join(note),
@@ -433,7 +439,32 @@ REMARK_NOTE = ("Zhu Xi's remarks belong to his edition, not to the old text; the
                "English given here.")
 
 # What was seen on a photograph (key = section id) or in a paragraph (key = (unit, paragraph)).
-OBSERVED = {}
+OBSERVED = {
+    "c4l": "The lower outer corner of the leaf is torn away and patched with blank paper: the last three characters of "
+           "column 8 (安安而) and the last four of column 9 (有終始知) are lost with it; the 能 above them in column 8 and "
+           "the 節 mark at the foot of column 7 are damaged. " + M.LOST_NOTE,
+    "c5r": "The lower outer corner of the leaf is torn away: the last two characters of column 1 (下者) and the last "
+           "character of column 2 (者) are lost with it; the 家 above it in column 2 and the last character of column 3 "
+           "(者) are damaged. " + M.LOST_NOTE,
+    "c6l": "The lower outer corner of the leaf is torn away and patched with blank paper: the last six characters of "
+           "column 7 (無訟乎無情者) and the last character of column 8 (本) are lost with it, as is most of Zhu Xi's remark "
+           "in column 9. " + M.LOST_NOTE,
+    "c7r": "The lower outer corner of the leaf is torn away; it takes the ends of two columns of Zhu Xi's remark, not "
+           "the main text.",
+    "c7l": "The lower outer corner of the leaf is torn away: the last two characters of column 9 (潤屋) are lost with "
+           "it, and the 富 above them is damaged. " + M.LOST_NOTE,
+    "c11l": "The lower outer corner of the leaf is torn away and patched with blank paper: the last character of "
+            "column 6 (人), the last two of column 7 (雖有) and the last character of column 8 (義) are lost with it; "
+            "the 小 above the tear in column 6 and the 以 above it in column 8 are damaged. " + M.LOST_NOTE,
+}
+# The characters named there as lost, bracketed in the Chinese: (page, column, characters).
+LOST = [
+    ((4, "L"), 8, "安安而"), ((4, "L"), 9, "有終始知"),
+    ((5, "R"), 1, "下者"), ((5, "R"), 2, "者"),
+    ((6, "L"), 7, "無訟乎無情者"), ((6, "L"), 8, "本"),
+    ((7, "L"), 9, "潤屋"),
+    ((11, "L"), 6, "人"), ((11, "L"), 7, "雖有"), ((11, "L"), 8, "義"),
+]
 
 
 def lab(p):
@@ -448,7 +479,7 @@ def ref(p):
 
 def config(args):
     cfg = {"key": KEY, "src": SRC, "budget": 20, "ref_name": "Great Learning", "lab": lab, "ref": ref,
-           "layout_note": LAYOUT_NOTE, "remark_note": REMARK_NOTE, "observed": OBSERVED, "en_html": en_html}
+           "layout_note": LAYOUT_NOTE, "remark_note": REMARK_NOTE, "observed": OBSERVED, "en_html": en_html, "lost": LOST}
     cfg["zh"] = zh_units(SRC / "wikisource-zh" / "daxue-zhangju.wiki", range(2, 23, 2))
     cfg["en"] = legge_units(SRC, "learning", range(1, 5), EN_FIX, first_heading="The Text of Confucius")
     crops = crops_for(cfg, args)
