@@ -1,0 +1,89 @@
+{
+  "collection": {
+    "key": "eloquent-peasant",
+    "prefix": "verified-eloquent-peasant-",
+    "label": "Tale of the Eloquent Peasant",
+    "group": "Egypt",
+    "date_sort": -1850,
+    "author_name": "Papyrus Berlin P 10499 recto (late Middle Kingdom, c. 1800-1650 BCE)",
+    "source_url": "https://id.smb.museum/object/606744",
+    "critical_edition": "Thesaurus Linguae Aegyptiae, ed. P. Dils (AED-TEI)",
+    "translator_name": "Alan H. Gardiner (1923)",
+    "original_lang_label": "Egyptian · TLA transliteration",
+    "original_lang_code": "egy",
+    "edition_label": "Hieroglyphic transcription (TLA, Unicode)",
+    "search_terms": "eloquent peasant khunanup khuninpu khun-anup beredte bauer berlin 10499 ramesseum rensi nemtynakht wadi natrun herakleopolis middle kingdom tale gardiner",
+    "description": "The Tale of the Eloquent Peasant as far as an open photograph of a papyrus reaches: the opening of the tale on the Ramesseum papyrus in Berlin (pages 1-7), with the TLA transliteration and hieroglyphs and Gardiner's English."
+  },
+  "texts": [
+    {
+      "id": "verified-eloquent-peasant-opening-ramesseum",
+      "slug": "verified-eloquent-peasant-opening-ramesseum",
+      "order": 1,
+      "title": "Tale of the Eloquent Peasant: the opening (Ramesseum papyrus, pages 1-7)",
+      "author_id": "pberlin-p-10499-recto",
+      "language": "Egyptian",
+      "era": "Ancient Near East",
+      "tradition": "egyptian",
+      "category": "literature",
+      "date_approx": "c. 1800-1650 BCE (late Middle Kingdom copy)",
+      "century": -18,
+      "source": "Papyrus Berlin P 10499 recto (photograph: Staatliche Museen zu Berlin, Ägyptisches Museum und Papyrussammlung / Sandra Steiß) + TLA transliteration and hieroglyphs (AED-TEI, CC BY-SA 4.0) + A. H. Gardiner, The Eloquent Peasant, Journal of Egyptian Archaeology 9 (1923)",
+      "description": "The opening of the Tale of the Eloquent Peasant on the Ramesseum papyrus in Berlin: the peasant, his list of goods and the trap by the riverside path, page by page on the museum's photograph with the TLA text and Gardiner's English.",
+      "themes": [
+        "eloquent-peasant",
+        "middle-kingdom",
+        "tale",
+        "egypt",
+        "papyrus",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "eloquent-peasant/p10499-recto-page1-r001-007.jpg",
+            "caption": "pBerlin P 10499 recto, page 1, lines 1,1-1,7 (R 1-7)"
+          },
+          {
+            "file": "eloquent-peasant/p10499-recto-page2-r008-014.jpg",
+            "caption": "pBerlin P 10499 recto, page 2, lines 2,1-2,7 (R 8-14)"
+          },
+          {
+            "file": "eloquent-peasant/p10499-recto-page3-r015-021.jpg",
+            "caption": "pBerlin P 10499 recto, page 3, lines 3,1-3,7 (R 15-21)"
+          },
+          {
+            "file": "eloquent-peasant/p10499-recto-page4-r022-028.jpg",
+            "caption": "pBerlin P 10499 recto, page 4, lines 4,1-4,7 (R 22-28)"
+          },
+          {
+            "file": "eloquent-peasant/p10499-recto-page5-r029-034.jpg",
+            "caption": "pBerlin P 10499 recto, page 5, lines 5,1-5,6 (R 29-34)"
+          },
+          {
+            "file": "eloquent-peasant/p10499-recto-page6-r035-041.jpg",
+            "caption": "pBerlin P 10499 recto, page 6, lines 6,1-6,7 (R 35-41)"
+          },
+          {
+            "file": "eloquent-peasant/p10499-recto-page7-r042-048.jpg",
+            "caption": "pBerlin P 10499 recto, page 7, lines 7,1-7,7 (R 42-48)"
+          }
+        ]
+      }
+    }
+  ],
+  "authors": [
+    {
+      "id": "pberlin-p-10499-recto",
+      "name": "Papyrus Berlin P 10499 (Ramesseum papyrus A), recto",
+      "dates": "late Middle Kingdom (c. 1800-1650 BCE)",
+      "century": -18,
+      "era": "Ancient Near East",
+      "tradition": "egyptian",
+      "language": "Egyptian",
+      "bio": "Hieratic roll found in 1896 in a tomb under the Ramesseum at Thebes, with the Tale of the Eloquent Peasant on the front and the Story of Sinuhe on the back."
+    }
+  ]
+}

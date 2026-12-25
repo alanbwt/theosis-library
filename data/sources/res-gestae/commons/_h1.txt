@@ -1,0 +1,28 @@
+HTTP/2 200 
+date: Fri, 25 Dec 2026 01:23:15 GMT
+server: mw-api-ext.codfw.main-798f4665c8-7747k
+x-content-type-options: nosniff
+x-search-id: 8iw7rq0ps84k255lk6q5a8w2o
+content-security-policy: default-src 'self'; script-src 'none'; object-src 'none'
+x-frame-options: DENY
+content-disposition: inline; filename=api-result.json
+cache-control: private, must-revalidate, max-age=0
+content-type: application/json; charset=utf-8
+age: 2
+accept-ranges: bytes
+x-cache: cp4046 miss, cp4046 pass
+x-cache-status: pass
+strict-transport-security: max-age=106384710; includeSubDomains; preload
+report-to: { "group": "wm_nel", "max_age": 604800, "endpoints": [{ "url": "https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0" }] }
+nel: { "report_to": "wm_nel", "max_age": 604800, "failure_fraction": 0.05, "success_fraction": 0.0}
+set-cookie: WMF-Last-Access=25-Dec-2026;Path=/;HttpOnly;secure;Expires=Tue, 26 Jan 2027 00:00:00 GMT
+x-client-ip: 2603:8003:4540:3d58:dcaa:ffae:9be:1e87
+vary: Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent
+set-cookie: GeoIP=US:CA:Santa_Monica:34.03:-118.47:v4; Path=/; secure; Domain=.wikimedia.org
+set-cookie: NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600
+set-cookie: WMF-Uniq=IKxGsrHQPm_CQwyTHLzHYwRBAAAAAFvdjUrbuma6EBUrNTRjZ3a-rsvUR_yMCiYY;Domain=commons.wikimedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Sat, 25 Dec 2027 00:00:00 GMT
+content-length: 1951
+x-request-id: 54ee5b09-8d4d-4faf-ab02-b02865d3ec14
+x-analytics: 
+server-timing: cache;desc="pass", host;desc="cp4046",co_id;desc="0A63972C228D395D191452B571CFE9763E1F038F"
+

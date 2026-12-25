@@ -37,6 +37,7 @@ GLYPHS = {
     "Aramaic": (U("PHOENICIAN LETTER BET", "PHOENICIAN LETTER YOD", "PHOENICIAN LETTER TAU", "PHOENICIAN LETTER DELT", "PHOENICIAN LETTER WAU", "PHOENICIAN LETTER DELT"), "'Noto Sans Phoenician'", "bytdwd", "house of David"),
     "Greek": ("λόγος", "'Cormorant Garamond'", "logos", "word"),
     "Latin": ("SOMNIVM", "'Cormorant Garamond'", "somnium", "dream"),
+    "Old Persian": (U("OLD PERSIAN SIGN DA", "OLD PERSIAN SIGN A", "OLD PERSIAN SIGN RA", "OLD PERSIAN SIGN YA", "OLD PERSIAN SIGN VA", "OLD PERSIAN SIGN U", "OLD PERSIAN SIGN SHA"), "'Noto Sans Old Persian'", "Dārayavauš", "Darius"),
     "Avestan": (U("AVESTAN LETTER A", "AVESTAN LETTER HE", "AVESTAN LETTER U", "AVESTAN LETTER RE", "AVESTAN LETTER A"), "'Noto Sans Avestan'", "ahura", "lord"),
     "Sanskrit": ("ऋग्वेद", "'Noto Serif Devanagari'", "ṛgveda", "knowledge in verse"),
     "Pali": ("ධම්මපද", "'Noto Serif Sinhala'", "dhammapada", "verses of the dhamma"),
@@ -49,7 +50,7 @@ GLYPHS = {
     "Old Norse": ("Vǫluspá", "'Cormorant Garamond'", "Vǫluspá", "the seeress's prophecy"),
 }
 SCRIPT_FONTS = ["Noto+Sans+Cuneiform", "Noto+Sans+Egyptian+Hieroglyphs", "Noto+Serif+Hebrew", "Noto+Sans+Phoenician",
-                "Noto+Sans+Avestan", "Noto+Serif+Devanagari", "Noto+Serif+Sinhala", "Noto+Sans+Brahmi", "Noto+Serif+TC",
+                "Noto+Sans+Avestan", "Noto+Sans+Old+Persian", "Noto+Serif+Devanagari", "Noto+Serif+Sinhala", "Noto+Sans+Brahmi", "Noto+Serif+TC",
                 "Noto+Sans+Coptic", "Noto+Serif+Ethiopic", "Noto+Sans+Syriac", "Noto+Naskh+Arabic"]
 
 # The wall in the hero: document covers, in this order; w2/h2 make a tile two cells wide/tall.

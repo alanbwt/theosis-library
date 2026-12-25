@@ -61,17 +61,20 @@ below. Nothing from ARIo appears in the entries.
 1. Old Persian is a syllabary of 36 signs with a slanting word divider. A rule-based converter turns Tolman's
    transliteration of each line into the sign sequence it stands for (C+a is the bare sign, long ā adds the
    a sign, i and u take the special consonant forms where they exist, and so on). Its output is identical to the
-   ARIo sign stream for XV, DE, DPa and the Behistun labels tested; the remaining differences in other texts are
-   Tolman's own 1908 readings, confirmed on his pages.
+   ARIo sign stream for XV, DE and DPa. It differs at two points in XPa (a word divider in line 8 and the extra
+   a of Hāxāmanišiya in line 10) and at one in XE (ahiyāyā in line 17); at all three the photograph shows what
+   Tolman printed. ARIo's CMa file could not be parsed, so CMa was checked on the photographs only.
 2. For each photograph the corners of the Old Persian text block were set and the image squared to them. The
    rulings between the rows were then measured on the squared image (brightness profile across the block) and
    are stored in the importer as `ys`. Van needed more: its rulings bend upward at the lower left of the
-   photograph, so five rulings were traced across the block and are stored as `curves`.
+   photograph, so five rulings were traced across the block and are stored as `curves`. XPa and the second
+   CMa photograph have even rows, so their blocks are divided equally; DPa and the first CMa photograph are
+   plain crops.
 3. Check sheets were made: every row of the photograph as a strip with Tolman's line, rendered in Old Persian
    signs, under it. Each row was compared sign by sign. What was read, and what is hidden or unreadable, is in
    each section's `scan_note`.
-4. Section images are the rows of the section's lines, squared to the rulings, with a margin of about a third of
-   a row. Nothing is upscaled; long side at most 2,000 px; JPEG quality 82.
+4. Section images are the rows of the section's lines, squared to the rulings, with a margin of a third of a row
+   or a little more, kept inside the photograph. Nothing is upscaled; long side at most 2,000 px; JPEG quality 82.
 
 Results of the reading:
 
@@ -83,8 +86,8 @@ Results of the reading:
 - **XPa**: all 20 lines read. The copy photographed has the line division of Tolman's main text.
 - **XE**: lines 1-20 read on Müller's photograph (line 1 dim) and lines 4-20 on Homan pedia's (lines 1-3 in
   shadow, line 2 readable when brightened). As at DE, the ledge hides the right part of line 20 (Haxāmanišiya).
-- **XV**: lines 1-22 read across the full width. Dry grass covers parts of lines 22-27 and a boulder hides line
-  27 after its first signs. Tolman printed the end of the text (from mām in line 25) in square brackets as
+- **XV**: lines 1-22 compared sign by sign with the check sheets and matched (the left half of line 1 is in
+  shadow). Dry grass covers parts of lines 22-27 and a boulder hides line 27 after its first signs. Tolman printed the end of the text (from mām in line 25) in square brackets as
   restored; the photograph shows signs standing there (line 25 m-a-m and the start of a-u-r-m-z-d-a).
 
 An earlier Van geometry (straight quad, equal rows) drifted by up to a row at the lower left. It was replaced

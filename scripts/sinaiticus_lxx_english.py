@@ -42,6 +42,11 @@ numberings differ is written out below, each with the reason:
   BEADS   hand pairings for places a rule cannot express
   CUTS    the few verses of the translation that are divided between two Greek verses which stand in
           different sections; the words are the translation's own, in its own order within each part
+Three books need a word more. 2 Esdras: Brenton prints its 23 chapters as Ezra (1-10) and Nehemiah (1-13);
+the two files are read as one book and Brenton's Nehemiah numbers are shown where they differ. Esther:
+both sides letter the verses of the additions alike (EXACT_LABELS), so those pair by the whole label.
+Lamentations: the preface, which the transcription numbers 1:0, is Brenton's bracketed preface.
+
 The differences were found by comparing the verse lists of every chapter, by aligning the King James
 Apocrypha with the Septuagint-numbered eBible text of the same words, and by the content check below.
 
@@ -56,7 +61,10 @@ One-to-one rule: a section never shows an English verse without Greek. A verse o
 codex does not have as first written is left out and named in the section's scan_note; a verse of the
 codex that the translation does not render keeps its Greek and gets a short bracketed marker in the
 English column. A Greek verse number under which the first hand wrote nothing (the verse was added by a
-later corrector) gets no English.
+later corrector) gets no English. The note gives the reason for a verse left out, read from the
+transcription: it stands only in a corrector's hand; or it falls in a gap in the surviving leaves (the
+next verse does not begin where the last one ends, or the book begins or breaks off there); or the text
+of the codex runs on without it.
 
 Where the translation's own verse number differs from the Greek verse number the English keeps the
 translation's number (as scripts/import_lxx_alexandrinus.py does) and the entry's introduction lists the
@@ -345,6 +353,13 @@ SUP = re.compile(r"<sup>([^<]+)</sup>")
 TAG = re.compile(r"<[^>]+>")
 NOTE_LEAD = " English column: "
 NOTE_RE = re.compile(r" English column: [^.]*\.")
+# An older sentence in two scan notes (Tobit 4, 4 Maccabees 7) that named verses "not present" by the
+# translation's number. The English column sentence now says what is left out, by content; the older
+# sentence is taken out so that a note does not give two different verse ranges.
+OLD_ABSENT_RE = re.compile(r" (?:Tobit|4 Maccabees) [\d:,\- ]+: not present in Codex Sinaiticus as transcribed by the "
+                           r"Codex Sinaiticus Project\. These verses are not in the Codex Sinaiticus Project "
+                           r"transcription\. The page shown, [^;]*; positions from the Codex Sinaiticus Project XML "
+                           r"transcription \(v1\.95\)\.")
 
 
 # --------------------------------------------------------------------------------------------------
@@ -451,11 +466,32 @@ def _positions(csp):
     return _pos[csp]
 
 
+def _adjacent(end, start):
+    """Does a verse that starts at `start` follow straight on a verse that ends at `end`? Positions are
+    (page order, column, line). Same or next line; or the top of the next column; or the top of the next
+    page, if that page is the next side of the same leaf or the first side of the next leaf."""
+    (p1, c1, l1), (p2, c2, l2) = end, start
+    if p1 == p2 and c1 == c2:
+        return 0 <= l2 - l1 <= 1
+    if p1 == p2 and c2 == c1 + 1:
+        return l2 == 1 and l1 >= 46
+    if p2 == p1 + 1 and c2 == 1 and l2 == 1 and l1 >= 46 and c1 in (2, 4):
+        ids = [pg["id"] for pg in xml_index()["pages"]]
+        m1, m2 = (re.match(r"Q(\d+)-(\d+)([rv])$", ids[x]) for x in (p1, p2))
+        if not (m1 and m2):
+            return True
+        (q1, f1, s1), (q2, f2, s2) = ((int(m.group(1)), int(m.group(2)), m.group(3)) for m in (m1, m2))
+        return ((q1, f1) == (q2, f2) and (s1, s2) == ("r", "v")) or \
+               (s1, s2) == ("v", "r") and ((q1 == q2 and f2 == f1 + 1) or (q2 == q1 + 1 and f2 == 1 and f1 == 8))
+    return False
+
+
 def gap_in_leaves(csp, c, upto, book=None):
-    """True if the codex has room for more text between the last verse of chapter c numbered <= upto and
-    the verse that follows it: the next verse does not begin on the same or the next line (or at the top
-    of the next column or page). The text that stood there is not transcribed: the leaf is damaged or gone.
-    Also true before the first surviving verse of a book, and after the last one of a book in BREAKS_OFF."""
+    """True if text is lost where the translation's verse c:upto would stand: the verse that follows in the
+    codex does not begin where the verse before it ends (the leaf is damaged or gone). Also true before the
+    first surviving verse of a book, and after the last one of a book in BREAKS_OFF. Where the chapter has
+    no verse before the place, the question is whether anything in the book ends just before the next
+    surviving verse."""
     pos = _positions(csp)
     if not any(k <= (c, upto) for k in pos):
         return bool(pos)
@@ -463,21 +499,12 @@ def gap_in_leaves(csp, c, upto, book=None):
     after = sorted(k for k in pos if k > (c, upto))
     if not after:
         return book in BREAKS_OFF
+    start = pos[after[0]][0]
     if not here:
-        return False
-    (p1, c1, l1), (p2, c2, l2) = pos[here[-1]][1], pos[after[0]][0]
-    if p1 == p2 and c1 == c2:
-        return not (0 <= l2 - l1 <= 1)
-    if p1 == p2 and c2 == c1 + 1:
-        return not (l2 == 1 and l1 >= 46)
-    if p2 == p1 + 1:
-        return not (c2 == 1 and l2 == 1 and l1 >= 46 and c1 in (2, 4))
-    return True
+        return not any(_adjacent(pos[k][1], start) for k in pos if k != after[0])
+    return not _adjacent(pos[here[-1]][1], start)
 
 
-# --------------------------------------------------------------------------------------------------
-# The translation, keyed by the Greek numbering
-# --------------------------------------------------------------------------------------------------
 def _num(label):
     return int(re.match(r"\d+", label).group(0))
 
@@ -759,6 +786,22 @@ def left_out(book, ch, used, d):
     return out + [it + (0,) for it in pending]
 
 
+def _letter_runs(labs):
+    """['22f', '22g', '22h', '35', '36'] -> '22f-22h and 35-36'."""
+    out, i = [], 0
+    while i < len(labs):
+        j = i
+        if labs[i].isdigit():
+            while j + 1 < len(labs) and labs[j + 1].isdigit() and int(labs[j + 1]) == int(labs[j]) + 1:
+                j += 1
+        else:
+            while j + 1 < len(labs) and not labs[j + 1].isdigit() and _num(labs[j + 1]) == _num(labs[i]):
+                j += 1
+        out.append(labs[i] if j == i else f"{labs[i]}-{labs[j]}")
+        i = j + 1
+    return out[0] if len(out) == 1 else ", ".join(out[:-1]) + " and " + out[-1]
+
+
 def ref_runs(labels, ch):
     """['11', '12', '11:1'] in chapter 10 -> '10:11-12 and 11:1' (each chapter named once)."""
     groups = []
@@ -818,7 +861,7 @@ def rebuild(book, ch, d):
                                       "english": [_shown(v, ch) for v in b["e"]]})
                         sec_renum = True
             sec["text"] = " ".join(parts)
-        note = NOTE_RE.sub("", sec.get("scan_note") or "")
+        note = OLD_ABSENT_RE.sub("", NOTE_RE.sub("", sec.get("scan_note") or ""))
         om = sec_omit.get(si)
         if om:
             labs = label_runs([own_label({"c": oc, "lab": ol}, ch) for oc, ol, _ in om])
@@ -881,6 +924,17 @@ def rebuild(book, ch, d):
         notes.append(f"The Greek keeps the verse numbers of the Codex Sinaiticus Project transcription and the "
                      f"English keeps the numbers of {short}. They differ here: {pairs}. Each Greek verse stands "
                      f"beside the English that renders it.")
+    moved = collections.OrderedDict()
+    for tv in translation(book)[0]:
+        if tv["c"] == ch and not tv["drop"] and tv["g"][0] != ch:
+            moved.setdefault(tv["g"][0], []).append(tv)
+    for gc, tvs in moved.items():
+        one = len(tvs) == 1
+        gnums = sorted({tv["g"][1] for tv in tvs} | {n for (c2, n), own in translation(book)[2].items()
+                                                      if c2 == gc and own in {(tv["c"], tv["lab"]) for tv in tvs}})
+        notes.append(f"Verse{'' if one else 's'} {_letter_runs([tv['lab'] for tv in tvs])} of {short} "
+                     f"render{'s' if one else ''} Greek {gc}:{fmt_runs(gnums)} and "
+                     f"{'is' if one else 'are'} shown with that chapter.")
     for run in STRADDLE.get((book, ch), ()):
         notes.append(f"At Greek verses {run} the two columns divide the verses at a slightly different point: "
                      f"words that end one verse in one column begin the next verse in the other.")

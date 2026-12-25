@@ -142,11 +142,15 @@ def original_html(heb, keys):
         for k in keys)
 
 
-def english_html(eng, keys):
+def english_html(eng, keys, plain=False):
+    """plain=True: the edition sets its whole translation in italic type; the <i> tags of the file are dropped."""
     out = []
     for i, k in enumerate(keys):
         joiner = "" if i == 0 else ("" if eng[keys[i - 1]].endswith("~") else "<br>")
-        out.append(f"{joiner}<sup>{k}</sup>{eng_html(eng[k])}")
+        t = eng[k]
+        if plain:
+            t = t.replace("<i>", "").replace("</i>", "")
+        out.append(f"{joiner}<sup>{k}</sup>{eng_html(t)}")
     return "".join(out)
 
 
@@ -154,11 +158,17 @@ def span(a, b):
     return [str(n) for n in range(a, b + 1)]
 
 
-def make_image(name, src, box):
-    """Crop a source photograph (box = fractions x0, y0, x1, y1), cap the long side, save as JPEG."""
+def make_image(name, src, box, turn=None):
+    """Crop a source photograph (box = fractions x0, y0, x1, y1), cap the long side, save as JPEG.
+
+    turn = (degrees, cx, cy): the photograph is first turned counter-clockwise by that angle about the
+    point (cx, cy) (fractions), so that rows which run downhill in the photograph lie level in the crop.
+    """
     dest = SCAN_DIR / f"{name}.jpg"
     im = Image.open(SRC / "photos" / src).convert("RGB")
     w, h = im.size
+    if turn:
+        im = im.rotate(turn[0], resample=Image.BICUBIC, center=(turn[1] * w, turn[2] * h))
     im = im.crop((round(box[0] * w), round(box[1] * h), round(box[2] * w), round(box[3] * h)))
     s = min(1.0, MAX_SIDE / max(im.size))
     if s < 1:
@@ -174,6 +184,7 @@ def make_image(name, src, box):
 PHOTOS = {
     "ahiram-a": ("National_Museum_of_Beirut_Ahiram_sarcophagus_inscription_2.jpg", "Onceinawhile, 2019", "CC BY-SA 4.0"),
     "ahiram-b": ("National_Museum_of_Beirut_Ahiram_sarcophagus_inscription_1.jpg", "Onceinawhile, 2019", "CC BY-SA 4.0"),
+    "ahiram-whole": ("Ahiram_Sarcophagus_1.JPG", "O. Mustafin, 2010", "public domain (released by the photographer)"),
     "kilamuwa": ("Pergamon_Museum_Kilamuwa_Stela_from_Sam_al_Zincirli_1583.jpg", "Dosseman, 2022", "CC BY-SA 4.0"),
     "bar-rakib": ("Bar_Rakib_Stele_I_KAI_216_.jpg",
                   "photographic plate in F. von Luschan and others, Ausgrabungen in Sendschirli, part 4 (Berlin 1911)",
@@ -390,8 +401,8 @@ ENTRIES.append(dict(
          "the second of these rows has, on the robe, the letters aleph, shin, resh, kaph one after another, the word that "
          "Cooke's line 10 has in second place. Lines 13 and 14 are short and do not cross the robe: line 13 is the letters on "
          "the ground level with the plain band of the hem, at the right and at the left of the figure, and line 14 is the "
-         "small group of letters below that at the right, beside the fringe. Cooke's page sets them the same way, line 13 as "
-         "two words and line 14 as a short line at the right."),
+         "small group of letters below that at the right, beside the fringe. Cooke prints line 13 as two words and line 14 as "
+         "a short line at the right."),
     ],
 ))
 
@@ -439,3 +450,345 @@ ENTRIES.append(dict(
          "the letters that cannot be read. Line numbers are Cooke's."),
     ],
 ))
+
+# ---- Nerab 2 ------------------------------------------------------------------------------------
+ENTRIES.append(dict(
+    slug="nerab-si-gabbar", order=5,
+    title="Si-gabbar, priest of Sahar at Nerab: the funerary stele (KAI 226)",
+    lang="Old Aramaic", author=("si-gabbar-of-nerab", "Si-gabbar, priest of Sahar at Nerab", "7th century BCE", -7,
+                                "Priest of the moon god Sahar at Nerab near Aleppo; on his gravestone he speaks of his long life and the children of the fourth generation who mourned him."),
+    date_approx="7th century BCE", century=-7,
+    heb="cooke065_nerab2_hebrew.txt", eng="cooke065_nerab2_english.txt",
+    ref="Nerab stele of Si-gabbar (KAI 226; Cooke no. 65)",
+    editor="Cooke 1903", translator="G. A. Cooke (1903)",
+    text_source=cooke_text_source(65, "pp. 189-190", "leaves n216-n217"), text_license=PD_COOKE,
+    eng_source=cooke_text_source(65, "p. 190", "leaf n217"), eng_license=PD_COOKE,
+    edition_url=COOKE,
+    object="Paris, Musée du Louvre, AO 3027: basalt funerary stele of Si-gabbar, priest of Sahar, from Nerab (Neirab) near Aleppo, "
+           "7th century BCE; Aramaic inscription of ten lines above a relief of the priest at table",
+    source="Musée du Louvre AO 3027 (photograph on Wikimedia Commons, CC BY-SA 4.0) + G. A. Cooke's 1903 text and translation (public domain)",
+    description="The Aramaic gravestone of Si-gabbar, priest of the moon god Sahar at Nerab near Aleppo (7th century BCE), who "
+                "tells of his good name, his long life and his burial without silver or bronze: Cooke's 1903 text and translation "
+                "with a photograph of the stele.",
+    themes=["nerab", "neirab", "aleppo", "old-aramaic", "funerary-stele", "sahar", "moon-god", "curse", "epitaph"],
+    intro=(
+        "<p>The second of the two priests' gravestones from Nerab (Neirab) near Aleppo, found in 1891 and now in the Louvre. "
+        "Below the inscription the priest <strong>Si-gabbar</strong> sits before a table of offerings with a cup in his hand, "
+        "and a servant stands facing him. The ten lines above are spoken by the dead man. For his righteousness before him, "
+        "Sahar gave him a good name and prolonged his days; on the day he died his mouth was not closed from words, and his "
+        "eyes saw children of the fourth generation, who wept for him. Nothing of silver or bronze was laid with him, only "
+        "his shroud, so that no one should have a reason to plunder his couch; and whoever does him injury, may Sahar, Nikal "
+        "and Nusk make his death miserable.</p>"
+        "<p>The text and the English are G. A. Cooke's (1903). Cooke takes the first letter of the inscription as the word "
+        "'of' and so calls the priest Agbar; the name is now read Si-gabbar.</p>"),
+    notes=[NOTE_COOKE_TEXT, NOTE_LATIN, NOTE_COOKE_ENG,
+           "The last word of line 5 runs over into line 6 on the stone (its final letter, yod, stands first in line 6). The lines are "
+           "left as the stone and Cooke divide them; his English puts 'They wept' at the end of line 5 and 'for me' at the head of line 6.",
+           "Cooke reads the priest's name Agbar; the form Si-gabbar used in the title is the one now usual. The long dash in line 9 "
+           "of the English is Cooke's."],
+    images=[
+        ("nerab2-stele", "nerab2", (0, 0, 1, 1), "Stele of Si-gabbar, Louvre AO 3027"),
+        ("nerab2-lines-01-05", "nerab2", (0.11, 0.03, 0.88, 0.203), "Si-gabbar stele, lines 1 to 5"),
+        ("nerab2-lines-06-10", "nerab2", (0.11, 0.203, 0.88, 0.375), "Si-gabbar stele, lines 6 to 10"),
+    ],
+    mapping="Ten rows of letters across the rounded top of the stele, above the relief, counted on the photograph; the tenth is "
+            "short, as line 10 is in Cooke's text. Two sections of five lines, each with its own close view.",
+    sections=[
+        (span(1, 5), ["nerab2-lines-01-05", "nerab2-stele"],
+         "The first image is the top of the stele, the second the whole stele. The inscription fills the rounded top above "
+         "the relief: ten rows of letters (counted on the photograph), reading right to left. Lines 1 to 5 are the five "
+         "highest rows, all in the first image. Row 1 is the shortest of them because it follows the curve of the top, and "
+         "rows 4 and 5 run the whole width, as in Cooke's text (15 letters in line 1, 21 and 23 in lines 4 and 5). Checked "
+         "on the image: row 1 begins at the right with the letter shin, the first letter of Cooke's line 1. Line numbers "
+         "are Cooke's, who prints the text line for line with the stone."),
+        (span(6, 10), ["nerab2-lines-06-10", "nerab2-stele"],
+         "The first image is the lower half of the inscribed field, the second the whole stele. Lines 6 to 10 are the five "
+         "lower rows of the ten, all in the first image, above the heads of the two figures. Lines 6 to 9 run the whole "
+         "width; line 10 is the short row at the bottom (three words in Cooke's text), standing clear of both edges."),
+    ],
+))
+
+# ---- Eshmunazar ---------------------------------------------------------------------------------
+ENTRIES.append(dict(
+    slug="eshmunazar-sidon", order=7,
+    title="Eshmunazar II, king of Sidon: the sarcophagus inscription (KAI 14)",
+    lang="Phoenician", author=("eshmunazar-ii-king-of-sidon", "Eshmunazar II, king of Sidon", "5th century BCE", -5,
+                               "King of Sidon, son of Tabnit and of Amashtart; he died young in the fourteenth year of his reign and was buried in an Egyptian sarcophagus inscribed with his epitaph."),
+    date_approx="5th century BCE", century=-5,
+    heb="cooke005_eshmunazar_hebrew.txt", eng="cooke005_eshmunazar_english.txt",
+    ref="Eshmunazar sarcophagus (KAI 14; CIS i 3; Cooke no. 5)",
+    editor="Cooke 1903", translator="G. A. Cooke (1903)",
+    text_source=cooke_text_source(5, "pp. 30-31", "leaves n57-n58"), text_license=PD_COOKE,
+    eng_source=cooke_text_source(5, "pp. 31-32", "leaves n58-n59"), eng_license=PD_COOKE,
+    edition_url=COOKE,
+    object="Paris, Musée du Louvre, AO 4806: sarcophagus of Eshmunazar II, king of Sidon (black stone, an Egyptian sarcophagus in the "
+           "shape of a mummy; found 1855 in the burial ground south-east of Sidon); Phoenician inscription of 22 lines on the lid, below the collar",
+    source="Musée du Louvre AO 4806, sarcophagus of Eshmunazar II (photographs on Wikimedia Commons, CC0 and CC BY 4.0) + "
+           "G. A. Cooke's 1903 text and translation (public domain)",
+    description="The 22-line Phoenician inscription on the sarcophagus of Eshmunazar II, king of Sidon: the dead king speaks, "
+                "curses whoever opens his coffin, and records the temples he and his mother built and the gift of Dor and Joppa: "
+                "Cooke's 1903 text and translation with photographs of the inscribed lid.",
+    themes=["eshmunazar", "sidon", "phoenician-inscription", "sarcophagus", "ashtart", "eshmun", "curse", "epitaph", "dor", "joppa", "sharon"],
+    intro=(
+        "<p>The sarcophagus of <strong>Eshmunazar II</strong>, king of Sidon, was found in 1855 in the burial ground south-east "
+        "of the city and has been in the Louvre since. It is an Egyptian mummy-shaped coffin of black stone. On the lid, below "
+        "the broad collar, twenty-two lines of Phoenician are cut with great care: the longest Phoenician inscription known "
+        "from the homeland.</p>"
+        "<p>The king speaks in the fourteenth year of his reign. He has been carried off before his time, an orphan, the son "
+        "of a widow, and lies in the coffin and the grave he made. He forbids every prince and every man to open his resting "
+        "place, to look for treasure in it, or to carry the coffin away, and he calls on the holy gods to cut off anyone who "
+        "does, root and fruit. Then he sets down what he and his mother Amashtart, priestess of Ashtart, did: they built the "
+        "houses of the gods of Sidon, and the lord of kings gave them Dor and Joppa, the rich corn lands in the plain of "
+        "Sharon, to belong to the Sidonians for ever. The warning is repeated at the end.</p>"
+        "<p>Eshmunazar was the son of the Tabnit whose sarcophagus is in Istanbul. Cooke discusses the date at length; the "
+        "king is now generally placed in the late sixth or the fifth century BCE.</p>"
+        "<p>The text and the English are G. A. Cooke's (1903). Each line of the stone is one numbered line here.</p>"),
+    notes=[NOTE_COOKE_TEXT,
+           "In line 1 the stone writes the number of the year twice, in words and in figures; Cooke prints the figures as signs, and they "
+           "are given here with the Phoenician number signs (one sign for ten and four strokes). The Latin line writes them 10+1+1+1 1.",
+           NOTE_LATIN, NOTE_COOKE_ENG,
+           "The lines of the stone often end in the middle of a word; text and English are left divided where the stone and Cooke divide them."],
+    images=[
+        ("eshmunazar-lid", "eshmunazar-lid", (0, 0, 1, 1), "Sarcophagus of Eshmunazar II, Louvre AO 4806: the head of the lid"),
+        ("eshmunazar-inscription", "eshmunazar", (0.07, 0.0, 0.93, 0.93), "Eshmunazar inscription, all 22 lines"),
+        # The rows of the lid run downhill to the right in the photograph, by a different amount in each part
+        # (measured: 0 degrees at row 1, 3 at row 8, 4.7 at row 14, 2.5 at row 22). Each close view is turned by
+        # the mean slope of its rows so that they lie level and no row is cut by the edge of the view.
+        ("eshmunazar-lines-01-08", "eshmunazar", (0.1790, 0.1448, 0.8110, 0.4331), "Eshmunazar inscription, lines 1 to 8",
+         (1.09, 0.4950, 0.2881)),
+        ("eshmunazar-lines-09-14", "eshmunazar", (0.1790, 0.4007, 0.8110, 0.6139), "Eshmunazar inscription, lines 9 to 14",
+         (3.71, 0.4950, 0.5073)),
+        ("eshmunazar-lines-15-22", "eshmunazar", (0.1880, 0.5837, 0.8020, 0.8117), "Eshmunazar inscription, lines 15 to 22",
+         (3.17, 0.4950, 0.7005)),
+    ],
+    mapping="Twenty-two rows of letters on the lid, counted on the photograph and checked against two features of Cooke's text: the "
+            "number signs in line 1 and the count of rows above and below the one row with a blank space (row 13). Six sections on three "
+            "close views (lines 1 to 8, 9 to 14, 15 to 22), each turned a few degrees so that its rows lie level.",
+    sections=[],   # filled below
+))
+
+ESH_COMMON = ("The first image is a close view of the lid, cut from the photograph of the whole inscription (the second image) "
+              "and turned a few degrees so that the rows lie level. The 22 lines are cut in even rows across the lid below the "
+              "collar, reading right to left (counted on the photograph: 22 rows). ")
+ENTRIES[-1]["sections"] = [
+    (span(1, 4), ["eshmunazar-lines-01-08", "eshmunazar-inscription", "eshmunazar-lid"],
+     ESH_COMMON + "This view holds rows 1 to 8 whole; the upper half of row 9 shows along its lower edge. Lines 1 to 4 are the "
+     "four highest rows. Checked on the image: in row 1, a little to the right of the middle, a level stroke is followed "
+     "on its left by three upright strokes close together and then one more, the figures 10, 3 and 1, where Cooke's line 1 "
+     "prints the figures for 14 after the words for 'fourteenth year'. The third image is the head of the sarcophagus: "
+     "row 1 of the inscription and the top of row 2 show at its lower edge, under the collar, with the same figures in row 1. "
+     "Line numbers are Cooke's, who prints the text line for line with the stone."),
+    (span(5, 8), ["eshmunazar-lines-01-08", "eshmunazar-inscription"],
+     ESH_COMMON + "This view holds rows 1 to 8 whole; lines 5 to 8 are the fifth to the eighth row from the top. The eighth is "
+     "the last whole row; what shows below it is the upper half of row 9. Checked on the image: row 8 ends at the left with "
+     "the round letter ayin, the last letter of Cooke's line 8."),
+    (span(9, 11), ["eshmunazar-lines-09-14", "eshmunazar-inscription"],
+     ESH_COMMON + "This view holds rows 9 to 14 whole. Along its upper edge the lower part of row 8 shows, and the last "
+     "letters of row 8, at the left end, are whole there; the lowest strip is the top of row 15. Lines 9 to 11 are the "
+     "first three whole rows: the first of them is the first row that runs the full width of the view."),
+    (span(12, 14), ["eshmunazar-lines-09-14", "eshmunazar-inscription"],
+     ESH_COMMON + "This view holds rows 9 to 14 whole; lines 12 to 14 are its three lowest whole rows. Checked on the image: "
+     "the middle one of these three, row 13 of the stone, has a stretch of blank stone a little to the left of its middle. "
+     "Twelve rows stand above that row and nine below it, on the photograph as in Cooke's text."),
+    (span(15, 18), ["eshmunazar-lines-15-22", "eshmunazar-inscription"],
+     ESH_COMMON + "This view holds rows 15 to 22, the last eight, whole; the lower half of row 14 shows along its upper edge. "
+     "Lines 15 to 18 are the four highest whole rows. The pale patch on the right is a chip in the stone at rows 16 and 17."),
+    (span(19, 22), ["eshmunazar-lines-15-22", "eshmunazar-inscription"],
+     ESH_COMMON + "This view holds rows 15 to 22 whole; lines 19 to 22 are the last four rows. Line 22 is the last row of the "
+     "inscription, with plain stone below it; it begins further in from the right-hand edge than the rows above."),
+]
+
+
+# ---- Ahiram -------------------------------------------------------------------------------------
+ENTRIES.append(dict(
+    slug="ahiram-byblos", order=1,
+    title="The sarcophagus of Ahiram, king of Byblos: the inscription on the lid (KAI 1)",
+    lang="Phoenician", author=("ahiram-son-king-of-byblos", "The son of Ahiram, king of Byblos", "c. 1000 BCE", -10,
+                               "King of Byblos who made the sarcophagus for his father Ahiram and had the warning cut on its lid."),
+    date_approx="c. 1000 BCE", century=-10,
+    heb="torrey_ahiram_hebrew.txt", eng="torrey_ahiram_english.txt", plain_english=True,
+    ref="Ahiram sarcophagus (KAI 1; Torrey 1925)",
+    editor="Torrey 1925", translator="C. C. Torrey (1925)",
+    text_source=f"C. C. Torrey, 'The Ahiram Inscription of Byblos', Journal of the American Oriental Society 45 (1925) 269-279, "
+                f"text on p. 270, copied from the page image ({TORREY25}, leaf n83) into data/sources/{KEY}/transcriptions/",
+    text_license=PD_TORREY25,
+    eng_source=f"C. C. Torrey, 'The Ahiram Inscription of Byblos', Journal of the American Oriental Society 45 (1925), "
+               f"translation on pp. 270-271, copied from the page images ({TORREY25}, leaves n83-n84) into "
+               f"data/sources/{KEY}/transcriptions/",
+    eng_license=PD_TORREY25,
+    edition_url=TORREY25,
+    object="Beirut, National Museum: limestone sarcophagus of Ahiram, king of Byblos, found 1923 in tomb V of the royal burial "
+           "ground of Byblos; Phoenician inscription in two lines, the second cut along the edge of the lid",
+    source="National Museum of Beirut, sarcophagus of Ahiram (photographs on Wikimedia Commons, CC BY-SA 4.0 and public domain) + "
+           "C. C. Torrey's 1925 text and translation (public domain)",
+    description="The warning cut along the lid of the sarcophagus of Ahiram, king of Byblos (about 1000 BCE), among the oldest "
+                "inscriptions in the Phoenician alphabet: Torrey's 1925 text and translation with photographs of the lid edge.",
+    themes=["ahiram", "byblos", "gebal", "phoenician-inscription", "sarcophagus", "alphabet", "curse", "epitaph"],
+    intro=(
+        "<p>The stone coffin of <strong>Ahiram</strong>, king of Byblos (Gebal), was found in 1923 in a shaft tomb of the royal "
+        "burial ground of Byblos and is in the National Museum of Beirut. It stands on four lions; on its sides the dead king "
+        "sits on a throne flanked by winged sphinxes while a procession brings offerings, and women mourn at the ends. Its "
+        "inscription is among the oldest connected texts in the Phoenician alphabet of twenty-two letters. It is generally "
+        "dated about 1000 BCE; the first editors put it in the thirteenth century because vases of Ramesses II lay in the tomb.</p>"
+        "<p>The inscription is in two lines on two different surfaces. The first, short line says that the king's son made "
+        "the coffin for his father when he laid him to rest. The second runs the whole length of the lid along its edge: a "
+        "warning to any king, governor or army commander who should come up against Byblos and uncover the coffin. His sceptre "
+        "shall be broken, his throne overturned, and peace shall leave Byblos.</p>"
+        "<p>Only the second line, the one on the lid, is given here, because the open photographs show that line and not the "
+        "first. Text and English are C. C. Torrey's, printed in 1925, two years after the find. The words on the stone are "
+        "separated by short upright strokes, which Torrey prints and which are kept here.</p>"),
+    notes=["The original is given as C. C. Torrey prints it in Hebrew square letters (1925). The upright strokes are the word "
+           "dividers of the stone as he prints them. Square brackets enclose a letter he supplies: in the fifth word he holds that "
+           "the stonecutter left out a kaph.",
+           NOTE_LATIN,
+           "Torrey prints no line numbers. He says the inscription is 'in two lines, the first ending with the word בעלם, the "
+           "second, on another surface of the sarcophagus, including all the remainder'; the number 2 here is that second line, "
+           "and the English is the second paragraph of his translation, which renders it. He sets his whole translation in italic "
+           "type; it is given here in upright type.",
+           "The second word is printed מלד in Torrey's article, a printer's slip for מלך; his translation has 'king'. It is "
+           "left as printed.",
+           "Torrey's reading was made from the first photographs of squeezes. Later study reads the last two words differently "
+           "(Torrey himself says the letter before the last 'might be either' of two letters), and reads the name of Ahiram's "
+           "son in line 1 as Ittobaal where Torrey restores Pilles-Baal."],
+    images=[
+        ("ahiram-lid-1", "ahiram-a", (0.48, 0.37, 1.0, 0.57), "Ahiram sarcophagus, lid edge: the beginning of the line, at the corner"),
+        ("ahiram-lid-2", "ahiram-a", (0.0, 0.37, 0.52, 0.57), "Ahiram sarcophagus, lid edge: second stretch of the line"),
+        ("ahiram-lid-3", "ahiram-b", (0.48, 0.325, 1.0, 0.525), "Ahiram sarcophagus, lid edge: third stretch of the line"),
+        ("ahiram-lid-4", "ahiram-b", (0.0, 0.325, 0.52, 0.525), "Ahiram sarcophagus, lid edge: the end of the line"),
+        ("ahiram-sarcophagus", "ahiram-whole", (0, 0, 1, 1), "Sarcophagus of Ahiram, National Museum of Beirut"),
+    ],
+    mapping="One line of letters along the edge of the lid, followed from its beginning at the corner to the broken end on two "
+            "overlapping photographs (four close views in reading order).",
+    sections=[
+        (["2"], ["ahiram-lid-1", "ahiram-lid-2", "ahiram-lid-3", "ahiram-lid-4", "ahiram-sarcophagus"],
+         "PLACEHOLDER"),
+    ],
+))
+
+# ---------------------------------------------------------------------------------------------
+def sec_label(keys):
+    return keys[0] if len(keys) == 1 else f"{keys[0]}-{keys[-1]}"
+
+
+def build(e):
+    heb = read_rows(e["heb"])
+    eng = read_rows(e["eng"])
+    files = {}
+    for name, photo, box, caption, *turn in e["images"]:
+        files[name] = (make_image(name, PHOTOS[photo][0], box, turn[0] if turn else None), photo, caption)
+    used_photos = []
+    for _, photo, _ in files.values():
+        if photo not in used_photos:
+            used_photos.append(photo)
+    sections = []
+    covered = []
+    for keys, names, note in e["sections"]:
+        for k in keys:
+            if k not in heb or k not in eng:
+                raise ValueError(f"{e['slug']}: line {k} missing in text or English")
+        covered += keys
+        lab = sec_label(keys)
+        sections.append({
+            "section": lab,
+            "original_ref": f"{e['ref']}, line{'s' if len(keys) > 1 else ''} {lab}",
+            "original_text": original_html(heb, keys),
+            "text": english_html(eng, keys, plain=e.get("plain_english", False)),
+            "scan_pages": [files[n][0] for n in names],
+            "scan_note": note,
+        })
+    if len(covered) != len(set(covered)):
+        raise ValueError(f"{e['slug']}: a line is in two sections")
+    slug = PREFIX + e["slug"]
+    src_parts = [f"{page_url(p)} ({PHOTOS[p][1]})" for p in used_photos]
+    lic_parts = []
+    for p in used_photos:
+        t = f"{PHOTOS[p][2]} ({PHOTOS[p][1]})"
+        if t not in lic_parts:
+            lic_parts.append(t)
+    entry = {
+        "id": slug, "slug": slug,
+        "title": e["title"],
+        "language": f"{e['lang']} (Hebrew square letters and transliteration, {e['editor']}) / English ({e['editor']})",
+        "source": e["source"],
+        "description": e["description"],
+        "introduction": e["intro"],
+        "translator_notes": e["notes"],
+        "translation": sections,
+        "verification": {
+            "scan_source": "Wikimedia Commons: " + "; ".join(src_parts),
+            "scan_license": "; ".join(lic_parts) + ", as stated on Commons",
+            "scan_manuscript": e["object"],
+            "scan_mapping": e["mapping"] + " Line numbers are the edition's, which prints the text line for line with the stone.",
+            "scan_mapping_urls": [page_url(p) for p in used_photos] + [e["edition_url"]],
+            "scan_local_paths": [files[n][0] for n in files],
+            "original_text_source": e["text_source"],
+            "original_text_license": e["text_license"],
+            "translation_source": e["eng_source"],
+            "translation_license": e["eng_license"],
+            "translator": e["translator"],
+            "verified_date": TODAY,
+        },
+    }
+    (PUB_DIR / f"{slug}.json").write_text(json.dumps(entry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    aid, aname, adates, acent, abio = e["author"]
+    row = {
+        "id": slug, "slug": slug, "order": 0, "title": e["title"], "author_id": aid,
+        "language": e["lang"], "era": "Ancient Near East", "tradition": "canaanite", "category": "inscription",
+        "date_approx": e["date_approx"], "century": e["century"],
+        "source": e["source"], "description": e["description"],
+        "themes": e["themes"] + ["verified"],
+        "is_first_translation": False, "status": "published",
+        "scans": {"pages": [{"file": files[n][0], "caption": files[n][2]} for n in files]},
+    }
+    author = {"id": aid, "name": aname, "dates": adates, "century": acent, "era": "Ancient Near East",
+              "tradition": "canaanite", "language": e["lang"], "bio": abio}
+    return row, author, len(sections), len(files), len(covered)
+
+
+def main():
+    SCAN_DIR.mkdir(parents=True, exist_ok=True)
+    for old in SCAN_DIR.glob("*.jpg"):
+        old.unlink()
+    for old in PUB_DIR.glob(f"{PREFIX}*.json"):
+        old.unlink()
+    rows, authors = [], []
+    total_s = total_i = 0
+    for i, e in enumerate(sorted(ENTRIES, key=lambda x: x["order"]), 1):
+        row, author, ns, ni, nl = build(e)
+        row["order"] = i
+        rows.append(row)
+        authors.append(author)
+        total_s += ns
+        total_i += ni
+        print(f"  {row['slug']}: {ns} sections, {nl} lines, {ni} images")
+    coll = {
+        "collection": {
+            "key": KEY, "prefix": PREFIX,
+            "label": "Phoenician & Aramaic Inscriptions",
+            "group": "Levant & Israel",
+            "date_sort": -1000,
+            "author_name": "Kings and priests of Byblos, Sidon, Sam'al and Nerab (c. 1000 to 300 BCE)",
+            "source_url": COOKE,
+            "critical_edition": "G. A. Cooke, A Text-Book of North-Semitic Inscriptions (1903); C. C. Torrey in the Journal of the "
+                                "American Oriental Society 35 (1917) and 45 (1925)",
+            "translator_name": "G. A. Cooke (1903); C. C. Torrey (1917, 1925)",
+            "original_lang_label": "Phoenician and Old Aramaic · Hebrew square letters (as the editions print them) and transliteration",
+            "original_lang_code": "phn",
+            "edition_label": "",
+            "search_terms": "phoenician aramaic inscriptions kai ahiram byblos kilamuwa kalamu bar-rakib bar-rekub zincirli samal "
+                            "nerab neirab sin-zer-ibni si-gabbar agbar tabnit tabnith eshmunazar sidon sarcophagus carpentras stele "
+                            "taba osiris cooke north-semitic torrey louvre istanbul beirut pergamon",
+            "description": "Royal and funerary inscriptions of the Phoenician cities and the Aramaean kingdoms of Syria, from the "
+                           "sarcophagus of Ahiram of Byblos to the gravestone of Taba in Egypt (about 1000 to 300 BCE). Each is shown "
+                           "line for line: a photograph of the stone, the text in Hebrew square letters as G. A. Cooke (1903) or "
+                           "C. C. Torrey (1917, 1925) prints it with a letter-for-letter transliteration, and their English.",
+        },
+        "texts": rows,
+        "authors": authors,
+    }
+    COLL.write_text(json.dumps(coll, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"{len(rows)} entries, {total_s} sections, {total_i} image files -> {COLL.relative_to(ROOT)}")
+
+
+if __name__ == "__main__":
+    main()

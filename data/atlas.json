@@ -372,6 +372,11 @@
    "name": "Elephantine",
    "lat": 24.085,
    "lon": 32.886
+  },
+  "persepolis": {
+   "name": "Persepolis",
+   "lat": 29.935,
+   "lon": 52.891
   }
  },
  "media": [
@@ -2477,6 +2482,26 @@
     0.5,
     0.4
    ]
+  },
+  "achaemenid-inscriptions": {
+   "region": "persia",
+   "place": "persepolis",
+   "note": "Carved at Pasargadae, Persepolis, Ganj Nameh near Hamadan and Van; the pin marks Persepolis",
+   "composed": [
+    -540,
+    -465
+   ],
+   "copy": [
+    -540,
+    -465
+   ],
+   "medium": "stone",
+   "cover": "achaemenid-inscriptions/cma-pasargadae-palace-s.jpg",
+   "fit": "cover",
+   "focus": [
+    0.5,
+    0.45
+   ]
   }
  },
  "sites": {
@@ -2582,6 +2607,44 @@
     "Sahasram",
     24.951,
     84.031
+   ]
+  ],
+  "achaemenid-inscriptions": [
+   [
+    "verified-achaemenid-inscriptions-cma-pasargadae",
+    "Pasargadae",
+    30.2,
+    53.18
+   ],
+   [
+    "verified-achaemenid-inscriptions-de-ganj-nameh",
+    "Ganj Nameh (Darius)",
+    34.76,
+    48.44
+   ],
+   [
+    "verified-achaemenid-inscriptions-dpa-persepolis-tachara",
+    "Persepolis, Tachara",
+    29.934,
+    52.89
+   ],
+   [
+    "verified-achaemenid-inscriptions-xpa-gate-of-all-nations",
+    "Persepolis, Gate of All Nations",
+    29.936,
+    52.89
+   ],
+   [
+    "verified-achaemenid-inscriptions-xe-ganj-nameh",
+    "Ganj Nameh (Xerxes)",
+    34.76,
+    48.44
+   ],
+   [
+    "verified-achaemenid-inscriptions-xv-van",
+    "Van citadel",
+    38.5,
+    43.34
    ]
   ]
  }

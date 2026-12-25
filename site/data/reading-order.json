@@ -32933,6 +32933,84 @@
     "prev": null,
     "next": null
   },
+  "verified-achaemenid-inscriptions-cma-pasargadae": {
+    "manuscript": "achaemenid-inscriptions",
+    "manuscript_label": "Achaemenid Royal Inscriptions",
+    "position": 1,
+    "total": 6,
+    "prev": null,
+    "next": {
+      "id": "verified-achaemenid-inscriptions-de-ganj-nameh",
+      "title": "Darius I at Ganj Nameh, Mount Alvand (DE)"
+    }
+  },
+  "verified-achaemenid-inscriptions-de-ganj-nameh": {
+    "manuscript": "achaemenid-inscriptions",
+    "manuscript_label": "Achaemenid Royal Inscriptions",
+    "position": 2,
+    "total": 6,
+    "prev": {
+      "id": "verified-achaemenid-inscriptions-cma-pasargadae",
+      "title": "Cyrus at Pasargadae: \"I am Cyrus the king, an Achaemenid\" (CMa)"
+    },
+    "next": {
+      "id": "verified-achaemenid-inscriptions-dpa-persepolis-tachara",
+      "title": "Darius I, Palace of Darius (Tachara) at Persepolis (DPa)"
+    }
+  },
+  "verified-achaemenid-inscriptions-dpa-persepolis-tachara": {
+    "manuscript": "achaemenid-inscriptions",
+    "manuscript_label": "Achaemenid Royal Inscriptions",
+    "position": 3,
+    "total": 6,
+    "prev": {
+      "id": "verified-achaemenid-inscriptions-de-ganj-nameh",
+      "title": "Darius I at Ganj Nameh, Mount Alvand (DE)"
+    },
+    "next": {
+      "id": "verified-achaemenid-inscriptions-xpa-gate-of-all-nations",
+      "title": "Xerxes I, Gate of All Nations at Persepolis (XPa)"
+    }
+  },
+  "verified-achaemenid-inscriptions-xpa-gate-of-all-nations": {
+    "manuscript": "achaemenid-inscriptions",
+    "manuscript_label": "Achaemenid Royal Inscriptions",
+    "position": 4,
+    "total": 6,
+    "prev": {
+      "id": "verified-achaemenid-inscriptions-dpa-persepolis-tachara",
+      "title": "Darius I, Palace of Darius (Tachara) at Persepolis (DPa)"
+    },
+    "next": {
+      "id": "verified-achaemenid-inscriptions-xe-ganj-nameh",
+      "title": "Xerxes I at Ganj Nameh, Mount Alvand (XE)"
+    }
+  },
+  "verified-achaemenid-inscriptions-xe-ganj-nameh": {
+    "manuscript": "achaemenid-inscriptions",
+    "manuscript_label": "Achaemenid Royal Inscriptions",
+    "position": 5,
+    "total": 6,
+    "prev": {
+      "id": "verified-achaemenid-inscriptions-xpa-gate-of-all-nations",
+      "title": "Xerxes I, Gate of All Nations at Persepolis (XPa)"
+    },
+    "next": {
+      "id": "verified-achaemenid-inscriptions-xv-van",
+      "title": "Xerxes I on the Rock of Van (XV)"
+    }
+  },
+  "verified-achaemenid-inscriptions-xv-van": {
+    "manuscript": "achaemenid-inscriptions",
+    "manuscript_label": "Achaemenid Royal Inscriptions",
+    "position": 6,
+    "total": 6,
+    "prev": {
+      "id": "verified-achaemenid-inscriptions-xe-ganj-nameh",
+      "title": "Xerxes I at Ganj Nameh, Mount Alvand (XE)"
+    },
+    "next": null
+  },
   "verified-adapa-standard-babylonian": {
     "manuscript": "adapa",
     "manuscript_label": "Adapa (cuneiform tablets)",
