@@ -35883,6 +35883,228 @@
     "prev": null,
     "next": null
   },
+  "verified-aeneid-mediceus-book-1": {
+    "manuscript": "aeneid-mediceus",
+    "manuscript_label": "Virgil, Aeneid (Codex Mediceus)",
+    "position": 1,
+    "total": 4,
+    "prev": null,
+    "next": {
+      "id": "verified-aeneid-mediceus-book-2",
+      "title": "Virgil, Aeneid 2: the wooden horse and the fall of Troy"
+    }
+  },
+  "verified-aeneid-mediceus-book-2": {
+    "manuscript": "aeneid-mediceus",
+    "manuscript_label": "Virgil, Aeneid (Codex Mediceus)",
+    "position": 2,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeneid-mediceus-book-1",
+      "title": "Virgil, Aeneid 1: the storm and the arrival at Carthage"
+    },
+    "next": {
+      "id": "verified-aeneid-mediceus-book-4",
+      "title": "Virgil, Aeneid 4: Dido"
+    }
+  },
+  "verified-aeneid-mediceus-book-4": {
+    "manuscript": "aeneid-mediceus",
+    "manuscript_label": "Virgil, Aeneid (Codex Mediceus)",
+    "position": 3,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeneid-mediceus-book-2",
+      "title": "Virgil, Aeneid 2: the wooden horse and the fall of Troy"
+    },
+    "next": {
+      "id": "verified-aeneid-mediceus-book-6",
+      "title": "Virgil, Aeneid 6: the descent to the underworld"
+    }
+  },
+  "verified-aeneid-mediceus-book-6": {
+    "manuscript": "aeneid-mediceus",
+    "manuscript_label": "Virgil, Aeneid (Codex Mediceus)",
+    "position": 4,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeneid-mediceus-book-4",
+      "title": "Virgil, Aeneid 4: Dido"
+    },
+    "next": null
+  },
+  "verified-aeschylus-agamemnon-1-310-the-beacon-and-the-sacrifice-at-aulis": {
+    "manuscript": "aeschylus-agamemnon",
+    "manuscript_label": "Aeschylus: Agamemnon",
+    "position": 1,
+    "total": 2,
+    "prev": null,
+    "next": {
+      "id": "verified-aeschylus-agamemnon-1067-1159-cassandra",
+      "title": "Aeschylus, Agamemnon 1067-1159: Cassandra before the palace"
+    }
+  },
+  "verified-aeschylus-agamemnon-1067-1159-cassandra": {
+    "manuscript": "aeschylus-agamemnon",
+    "manuscript_label": "Aeschylus: Agamemnon",
+    "position": 2,
+    "total": 2,
+    "prev": {
+      "id": "verified-aeschylus-agamemnon-1-310-the-beacon-and-the-sacrifice-at-aulis",
+      "title": "Aeschylus, Agamemnon 1-310: the watchman, the sacrifice at Aulis and the beacon from Troy"
+    },
+    "next": null
+  },
+  "verified-aeschylus-eumenides-1-298-delphi-and-the-flight-to-athens": {
+    "manuscript": "aeschylus-eumenides",
+    "manuscript_label": "Aeschylus: Eumenides",
+    "position": 1,
+    "total": 4,
+    "prev": null,
+    "next": {
+      "id": "verified-aeschylus-eumenides-299-596-the-binding-song-and-the-trial",
+      "title": "Aeschylus, Eumenides 299-596: the binding song of the Furies, Athena, and the opening of the trial"
+    }
+  },
+  "verified-aeschylus-eumenides-299-596-the-binding-song-and-the-trial": {
+    "manuscript": "aeschylus-eumenides",
+    "manuscript_label": "Aeschylus: Eumenides",
+    "position": 2,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeschylus-eumenides-1-298-delphi-and-the-flight-to-athens",
+      "title": "Aeschylus, Eumenides 1-298: the priestess at Delphi, the ghost of Clytaemestra, Orestes at Athens"
+    },
+    "next": {
+      "id": "verified-aeschylus-eumenides-597-787-the-verdict",
+      "title": "Aeschylus, Eumenides 597-787: the arguments, the founding of the Areopagus and the verdict"
+    }
+  },
+  "verified-aeschylus-eumenides-597-787-the-verdict": {
+    "manuscript": "aeschylus-eumenides",
+    "manuscript_label": "Aeschylus: Eumenides",
+    "position": 3,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeschylus-eumenides-299-596-the-binding-song-and-the-trial",
+      "title": "Aeschylus, Eumenides 299-596: the binding song of the Furies, Athena, and the opening of the trial"
+    },
+    "next": {
+      "id": "verified-aeschylus-eumenides-788-1047-the-furies-become-kindly",
+      "title": "Aeschylus, Eumenides 788-1047: Athena persuades the Furies; the procession"
+    }
+  },
+  "verified-aeschylus-eumenides-788-1047-the-furies-become-kindly": {
+    "manuscript": "aeschylus-eumenides",
+    "manuscript_label": "Aeschylus: Eumenides",
+    "position": 4,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeschylus-eumenides-597-787-the-verdict",
+      "title": "Aeschylus, Eumenides 597-787: the arguments, the founding of the Areopagus and the verdict"
+    },
+    "next": null
+  },
+  "verified-aeschylus-libation-bearers-10-282-the-tomb-and-the-lock-of-hair": {
+    "manuscript": "aeschylus-libation-bearers",
+    "manuscript_label": "Aeschylus: Libation Bearers",
+    "position": 1,
+    "total": 4,
+    "prev": null,
+    "next": {
+      "id": "verified-aeschylus-libation-bearers-283-552-the-lament-and-the-dream",
+      "title": "Aeschylus, Libation Bearers 283-552: the lament over Agamemnon and the dream of the snake"
+    }
+  },
+  "verified-aeschylus-libation-bearers-283-552-the-lament-and-the-dream": {
+    "manuscript": "aeschylus-libation-bearers",
+    "manuscript_label": "Aeschylus: Libation Bearers",
+    "position": 2,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeschylus-libation-bearers-10-282-the-tomb-and-the-lock-of-hair",
+      "title": "Aeschylus, Libation Bearers 10-282: the offerings at the tomb; Electra knows her brother"
+    },
+    "next": {
+      "id": "verified-aeschylus-libation-bearers-553-781-the-plan-and-the-stranger-at-the-door",
+      "title": "Aeschylus, Libation Bearers 553-781: the plan, the stranger at the door and the nurse"
+    }
+  },
+  "verified-aeschylus-libation-bearers-553-781-the-plan-and-the-stranger-at-the-door": {
+    "manuscript": "aeschylus-libation-bearers",
+    "manuscript_label": "Aeschylus: Libation Bearers",
+    "position": 3,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeschylus-libation-bearers-283-552-the-lament-and-the-dream",
+      "title": "Aeschylus, Libation Bearers 283-552: the lament over Agamemnon and the dream of the snake"
+    },
+    "next": {
+      "id": "verified-aeschylus-libation-bearers-782-1076-the-killings-and-the-furies",
+      "title": "Aeschylus, Libation Bearers 782-1076: the deaths of Aegisthus and Clytaemestra; Orestes sees the Furies"
+    }
+  },
+  "verified-aeschylus-libation-bearers-782-1076-the-killings-and-the-furies": {
+    "manuscript": "aeschylus-libation-bearers",
+    "manuscript_label": "Aeschylus: Libation Bearers",
+    "position": 4,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeschylus-libation-bearers-553-781-the-plan-and-the-stranger-at-the-door",
+      "title": "Aeschylus, Libation Bearers 553-781: the plan, the stranger at the door and the nurse"
+    },
+    "next": null
+  },
+  "verified-aeschylus-persians-1-252-the-elders-and-the-queens-dream": {
+    "manuscript": "aeschylus-persians",
+    "manuscript_label": "Aeschylus: Persians",
+    "position": 1,
+    "total": 4,
+    "prev": null,
+    "next": {
+      "id": "verified-aeschylus-persians-253-571-the-battle-of-salamis",
+      "title": "Aeschylus, Persians 253-571: the messenger tells of the battle of Salamis"
+    }
+  },
+  "verified-aeschylus-persians-253-571-the-battle-of-salamis": {
+    "manuscript": "aeschylus-persians",
+    "manuscript_label": "Aeschylus: Persians",
+    "position": 2,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeschylus-persians-1-252-the-elders-and-the-queens-dream",
+      "title": "Aeschylus, Persians 1-252: the elders of Susa and the dream of the queen"
+    },
+    "next": {
+      "id": "verified-aeschylus-persians-572-875-the-ghost-of-darius",
+      "title": "Aeschylus, Persians 572-875: the ghost of Darius"
+    }
+  },
+  "verified-aeschylus-persians-572-875-the-ghost-of-darius": {
+    "manuscript": "aeschylus-persians",
+    "manuscript_label": "Aeschylus: Persians",
+    "position": 3,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeschylus-persians-253-571-the-battle-of-salamis",
+      "title": "Aeschylus, Persians 253-571: the messenger tells of the battle of Salamis"
+    },
+    "next": {
+      "id": "verified-aeschylus-persians-876-1076-the-return-of-xerxes",
+      "title": "Aeschylus, Persians 876-1076: Xerxes comes home"
+    }
+  },
+  "verified-aeschylus-persians-876-1076-the-return-of-xerxes": {
+    "manuscript": "aeschylus-persians",
+    "manuscript_label": "Aeschylus: Persians",
+    "position": 4,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeschylus-persians-572-875-the-ghost-of-darius",
+      "title": "Aeschylus, Persians 572-875: the ghost of Darius"
+    },
+    "next": null
+  },
   "verified-aeschylus-prometheus-1-435-prometheus-chained": {
     "manuscript": "aeschylus-prometheus",
     "manuscript_label": "Aeschylus: Prometheus Bound",
@@ -35916,6 +36138,120 @@
     "prev": {
       "id": "verified-aeschylus-prometheus-436-525-the-gifts-of-prometheus",
       "title": "Aeschylus, Prometheus Bound 436-525: the arts Prometheus gave to mankind"
+    },
+    "next": null
+  },
+  "verified-aeschylus-seven-against-thebes-1-288-the-city-under-siege": {
+    "manuscript": "aeschylus-seven-against-thebes",
+    "manuscript_label": "Aeschylus: Seven Against Thebes",
+    "position": 1,
+    "total": 5,
+    "prev": null,
+    "next": {
+      "id": "verified-aeschylus-seven-against-thebes-289-500-the-first-four-gates",
+      "title": "Aeschylus, Seven Against Thebes 289-500: the fear of capture and the first four gates"
+    }
+  },
+  "verified-aeschylus-seven-against-thebes-289-500-the-first-four-gates": {
+    "manuscript": "aeschylus-seven-against-thebes",
+    "manuscript_label": "Aeschylus: Seven Against Thebes",
+    "position": 2,
+    "total": 5,
+    "prev": {
+      "id": "verified-aeschylus-seven-against-thebes-1-288-the-city-under-siege",
+      "title": "Aeschylus, Seven Against Thebes 1-288: Eteocles and the frightened women"
+    },
+    "next": {
+      "id": "verified-aeschylus-seven-against-thebes-501-684-the-last-gates-and-the-two-brothers",
+      "title": "Aeschylus, Seven Against Thebes 501-684: Amphiaraus, Polynices and the decision of Eteocles"
+    }
+  },
+  "verified-aeschylus-seven-against-thebes-501-684-the-last-gates-and-the-two-brothers": {
+    "manuscript": "aeschylus-seven-against-thebes",
+    "manuscript_label": "Aeschylus: Seven Against Thebes",
+    "position": 3,
+    "total": 5,
+    "prev": {
+      "id": "verified-aeschylus-seven-against-thebes-289-500-the-first-four-gates",
+      "title": "Aeschylus, Seven Against Thebes 289-500: the fear of capture and the first four gates"
+    },
+    "next": {
+      "id": "verified-aeschylus-seven-against-thebes-685-855-the-curse-fulfilled",
+      "title": "Aeschylus, Seven Against Thebes 685-855: the curse of Oedipus and the death of the brothers"
+    }
+  },
+  "verified-aeschylus-seven-against-thebes-685-855-the-curse-fulfilled": {
+    "manuscript": "aeschylus-seven-against-thebes",
+    "manuscript_label": "Aeschylus: Seven Against Thebes",
+    "position": 4,
+    "total": 5,
+    "prev": {
+      "id": "verified-aeschylus-seven-against-thebes-501-684-the-last-gates-and-the-two-brothers",
+      "title": "Aeschylus, Seven Against Thebes 501-684: Amphiaraus, Polynices and the decision of Eteocles"
+    },
+    "next": {
+      "id": "verified-aeschylus-seven-against-thebes-856-1084-the-lament-and-the-burial",
+      "title": "Aeschylus, Seven Against Thebes 856-1084: the lament and Antigone"
+    }
+  },
+  "verified-aeschylus-seven-against-thebes-856-1084-the-lament-and-the-burial": {
+    "manuscript": "aeschylus-seven-against-thebes",
+    "manuscript_label": "Aeschylus: Seven Against Thebes",
+    "position": 5,
+    "total": 5,
+    "prev": {
+      "id": "verified-aeschylus-seven-against-thebes-685-855-the-curse-fulfilled",
+      "title": "Aeschylus, Seven Against Thebes 685-855: the curse of Oedipus and the death of the brothers"
+    },
+    "next": null
+  },
+  "verified-aeschylus-suppliants-1-285-the-daughters-of-danaus-at-argos": {
+    "manuscript": "aeschylus-suppliants",
+    "manuscript_label": "Aeschylus: Suppliants",
+    "position": 1,
+    "total": 4,
+    "prev": null,
+    "next": {
+      "id": "verified-aeschylus-suppliants-286-489-the-king-must-choose",
+      "title": "Aeschylus, Suppliants 286-489: the plea for protection and the king who must choose"
+    }
+  },
+  "verified-aeschylus-suppliants-286-489-the-king-must-choose": {
+    "manuscript": "aeschylus-suppliants",
+    "manuscript_label": "Aeschylus: Suppliants",
+    "position": 2,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeschylus-suppliants-1-285-the-daughters-of-danaus-at-argos",
+      "title": "Aeschylus, Suppliants 1-285: the daughters of Danaus reach Argos"
+    },
+    "next": {
+      "id": "verified-aeschylus-suppliants-490-724-the-vote-of-argos",
+      "title": "Aeschylus, Suppliants 490-724: the hymn to Zeus, the vote of the people and the blessing of Argos"
+    }
+  },
+  "verified-aeschylus-suppliants-490-724-the-vote-of-argos": {
+    "manuscript": "aeschylus-suppliants",
+    "manuscript_label": "Aeschylus: Suppliants",
+    "position": 3,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeschylus-suppliants-286-489-the-king-must-choose",
+      "title": "Aeschylus, Suppliants 286-489: the plea for protection and the king who must choose"
+    },
+    "next": {
+      "id": "verified-aeschylus-suppliants-725-1073-the-egyptian-herald",
+      "title": "Aeschylus, Suppliants 725-1073: the Egyptian herald and the refuge in the city"
+    }
+  },
+  "verified-aeschylus-suppliants-725-1073-the-egyptian-herald": {
+    "manuscript": "aeschylus-suppliants",
+    "manuscript_label": "Aeschylus: Suppliants",
+    "position": 4,
+    "total": 4,
+    "prev": {
+      "id": "verified-aeschylus-suppliants-490-724-the-vote-of-argos",
+      "title": "Aeschylus, Suppliants 490-724: the hymn to Zeus, the vote of the people and the blessing of Argos"
     },
     "next": null
   },
@@ -41533,6 +41869,70 @@
     },
     "next": null
   },
+  "verified-epictetus-enchiridion-01-11-what-is-in-our-power": {
+    "manuscript": "epictetus-enchiridion",
+    "manuscript_label": "Epictetus: Handbook (Enchiridion)",
+    "position": 1,
+    "total": 5,
+    "prev": null,
+    "next": {
+      "id": "verified-epictetus-enchiridion-12-22-the-price-of-tranquillity",
+      "title": "Epictetus, Handbook (Enchiridion) 12-22: The price of tranquillity"
+    }
+  },
+  "verified-epictetus-enchiridion-12-22-the-price-of-tranquillity": {
+    "manuscript": "epictetus-enchiridion",
+    "manuscript_label": "Epictetus: Handbook (Enchiridion)",
+    "position": 2,
+    "total": 5,
+    "prev": {
+      "id": "verified-epictetus-enchiridion-01-11-what-is-in-our-power",
+      "title": "Epictetus, Handbook (Enchiridion) 1-11: What is in our power"
+    },
+    "next": {
+      "id": "verified-epictetus-enchiridion-23-30-honour-duties-and-counting-the-cost",
+      "title": "Epictetus, Handbook (Enchiridion) 23-30: Honour, duties and counting the cost"
+    }
+  },
+  "verified-epictetus-enchiridion-23-30-honour-duties-and-counting-the-cost": {
+    "manuscript": "epictetus-enchiridion",
+    "manuscript_label": "Epictetus: Handbook (Enchiridion)",
+    "position": 3,
+    "total": 5,
+    "prev": {
+      "id": "verified-epictetus-enchiridion-12-22-the-price-of-tranquillity",
+      "title": "Epictetus, Handbook (Enchiridion) 12-22: The price of tranquillity"
+    },
+    "next": {
+      "id": "verified-epictetus-enchiridion-31-39-the-gods-divination-and-conduct",
+      "title": "Epictetus, Handbook (Enchiridion) 31-39: The gods, divination and conduct"
+    }
+  },
+  "verified-epictetus-enchiridion-31-39-the-gods-divination-and-conduct": {
+    "manuscript": "epictetus-enchiridion",
+    "manuscript_label": "Epictetus: Handbook (Enchiridion)",
+    "position": 4,
+    "total": 5,
+    "prev": {
+      "id": "verified-epictetus-enchiridion-23-30-honour-duties-and-counting-the-cost",
+      "title": "Epictetus, Handbook (Enchiridion) 23-30: Honour, duties and counting the cost"
+    },
+    "next": {
+      "id": "verified-epictetus-enchiridion-40-53-the-two-handles-and-the-marks-of-progress",
+      "title": "Epictetus, Handbook (Enchiridion) 40-53: The two handles and the marks of progress"
+    }
+  },
+  "verified-epictetus-enchiridion-40-53-the-two-handles-and-the-marks-of-progress": {
+    "manuscript": "epictetus-enchiridion",
+    "manuscript_label": "Epictetus: Handbook (Enchiridion)",
+    "position": 5,
+    "total": 5,
+    "prev": {
+      "id": "verified-epictetus-enchiridion-31-39-the-gods-divination-and-conduct",
+      "title": "Epictetus, Handbook (Enchiridion) 31-39: The gods, divination and conduct"
+    },
+    "next": null
+  },
   "verified-eridu-genesis-cbs-10673": {
     "manuscript": "eridu-genesis",
     "manuscript_label": "Sumerian Flood Story (Eridu Genesis)",
@@ -41591,6 +41991,56 @@
     "position": 1,
     "total": 1,
     "prev": null,
+    "next": null
+  },
+  "verified-euripides-medea-1-270-the-nurse-and-the-women-of-corinth": {
+    "manuscript": "euripides-medea",
+    "manuscript_label": "Euripides: Medea",
+    "position": 1,
+    "total": 4,
+    "prev": null,
+    "next": {
+      "id": "verified-euripides-medea-271-625-creon-and-jason",
+      "title": "Euripides, Medea 271-625: Creon's sentence, the one day's grace, and the quarrel with Jason"
+    }
+  },
+  "verified-euripides-medea-271-625-creon-and-jason": {
+    "manuscript": "euripides-medea",
+    "manuscript_label": "Euripides: Medea",
+    "position": 2,
+    "total": 4,
+    "prev": {
+      "id": "verified-euripides-medea-1-270-the-nurse-and-the-women-of-corinth",
+      "title": "Euripides, Medea 1-270: the Nurse, the cries within, and Medea before the women of Corinth"
+    },
+    "next": {
+      "id": "verified-euripides-medea-626-1025-aegeus-and-the-gifts",
+      "title": "Euripides, Medea 626-1025: Aegeus, the plan, and the poisoned gifts"
+    }
+  },
+  "verified-euripides-medea-626-1025-aegeus-and-the-gifts": {
+    "manuscript": "euripides-medea",
+    "manuscript_label": "Euripides: Medea",
+    "position": 3,
+    "total": 4,
+    "prev": {
+      "id": "verified-euripides-medea-271-625-creon-and-jason",
+      "title": "Euripides, Medea 271-625: Creon's sentence, the one day's grace, and the quarrel with Jason"
+    },
+    "next": {
+      "id": "verified-euripides-medea-1026-1419-the-children-and-the-chariot",
+      "title": "Euripides, Medea 1026-1419: the children, the messenger, and the chariot of the Sun"
+    }
+  },
+  "verified-euripides-medea-1026-1419-the-children-and-the-chariot": {
+    "manuscript": "euripides-medea",
+    "manuscript_label": "Euripides: Medea",
+    "position": 4,
+    "total": 4,
+    "prev": {
+      "id": "verified-euripides-medea-626-1025-aegeus-and-the-gifts",
+      "title": "Euripides, Medea 626-1025: Aegeus, the plan, and the poisoned gifts"
+    },
     "next": null
   },
   "verified-exaltation-of-inana-ob": {
@@ -44035,6 +44485,154 @@
     "position": 1,
     "total": 1,
     "prev": null,
+    "next": null
+  },
+  "verified-lucretius-book-1-lines-1-651-nothing-from-nothing": {
+    "manuscript": "lucretius",
+    "manuscript_label": "Lucretius: On the Nature of Things",
+    "position": 1,
+    "total": 11,
+    "prev": null,
+    "next": {
+      "id": "verified-lucretius-book-1-lines-652-1117-the-infinite-universe",
+      "title": "On the Nature of Things, Book I (2): The Infinite Universe"
+    }
+  },
+  "verified-lucretius-book-1-lines-652-1117-the-infinite-universe": {
+    "manuscript": "lucretius",
+    "manuscript_label": "Lucretius: On the Nature of Things",
+    "position": 2,
+    "total": 11,
+    "prev": {
+      "id": "verified-lucretius-book-1-lines-1-651-nothing-from-nothing",
+      "title": "On the Nature of Things, Book I (1): Nothing Comes from Nothing"
+    },
+    "next": {
+      "id": "verified-lucretius-book-2-lines-1-574-the-motion-of-atoms",
+      "title": "On the Nature of Things, Book II (1): The Motion of Atoms"
+    }
+  },
+  "verified-lucretius-book-2-lines-1-574-the-motion-of-atoms": {
+    "manuscript": "lucretius",
+    "manuscript_label": "Lucretius: On the Nature of Things",
+    "position": 3,
+    "total": 11,
+    "prev": {
+      "id": "verified-lucretius-book-1-lines-652-1117-the-infinite-universe",
+      "title": "On the Nature of Things, Book I (2): The Infinite Universe"
+    },
+    "next": {
+      "id": "verified-lucretius-book-2-lines-575-1174-many-worlds",
+      "title": "On the Nature of Things, Book II (2): Many Worlds"
+    }
+  },
+  "verified-lucretius-book-2-lines-575-1174-many-worlds": {
+    "manuscript": "lucretius",
+    "manuscript_label": "Lucretius: On the Nature of Things",
+    "position": 4,
+    "total": 11,
+    "prev": {
+      "id": "verified-lucretius-book-2-lines-1-574-the-motion-of-atoms",
+      "title": "On the Nature of Things, Book II (1): The Motion of Atoms"
+    },
+    "next": {
+      "id": "verified-lucretius-book-3-lines-1-421-mind-and-soul",
+      "title": "On the Nature of Things, Book III (1): Mind and Soul"
+    }
+  },
+  "verified-lucretius-book-3-lines-1-421-mind-and-soul": {
+    "manuscript": "lucretius",
+    "manuscript_label": "Lucretius: On the Nature of Things",
+    "position": 5,
+    "total": 11,
+    "prev": {
+      "id": "verified-lucretius-book-2-lines-575-1174-many-worlds",
+      "title": "On the Nature of Things, Book II (2): Many Worlds"
+    },
+    "next": {
+      "id": "verified-lucretius-book-3-lines-422-1094-death-is-nothing-to-us",
+      "title": "On the Nature of Things, Book III (2): Death Is Nothing to Us"
+    }
+  },
+  "verified-lucretius-book-3-lines-422-1094-death-is-nothing-to-us": {
+    "manuscript": "lucretius",
+    "manuscript_label": "Lucretius: On the Nature of Things",
+    "position": 6,
+    "total": 11,
+    "prev": {
+      "id": "verified-lucretius-book-3-lines-1-421-mind-and-soul",
+      "title": "On the Nature of Things, Book III (1): Mind and Soul"
+    },
+    "next": {
+      "id": "verified-lucretius-book-4-lines-1-600-images-and-the-senses",
+      "title": "On the Nature of Things, Book IV (1): Images and the Senses"
+    }
+  },
+  "verified-lucretius-book-4-lines-1-600-images-and-the-senses": {
+    "manuscript": "lucretius",
+    "manuscript_label": "Lucretius: On the Nature of Things",
+    "position": 7,
+    "total": 11,
+    "prev": {
+      "id": "verified-lucretius-book-3-lines-422-1094-death-is-nothing-to-us",
+      "title": "On the Nature of Things, Book III (2): Death Is Nothing to Us"
+    },
+    "next": {
+      "id": "verified-lucretius-book-4-lines-601-1287-dreams-and-desire",
+      "title": "On the Nature of Things, Book IV (2): Dreams and Desire"
+    }
+  },
+  "verified-lucretius-book-4-lines-601-1287-dreams-and-desire": {
+    "manuscript": "lucretius",
+    "manuscript_label": "Lucretius: On the Nature of Things",
+    "position": 8,
+    "total": 11,
+    "prev": {
+      "id": "verified-lucretius-book-4-lines-1-600-images-and-the-senses",
+      "title": "On the Nature of Things, Book IV (1): Images and the Senses"
+    },
+    "next": {
+      "id": "verified-lucretius-book-5-lines-1-424-the-world-had-a-beginning",
+      "title": "On the Nature of Things, Book V (1): The World Had a Beginning"
+    }
+  },
+  "verified-lucretius-book-5-lines-1-424-the-world-had-a-beginning": {
+    "manuscript": "lucretius",
+    "manuscript_label": "Lucretius: On the Nature of Things",
+    "position": 9,
+    "total": 11,
+    "prev": {
+      "id": "verified-lucretius-book-4-lines-601-1287-dreams-and-desire",
+      "title": "On the Nature of Things, Book IV (2): Dreams and Desire"
+    },
+    "next": {
+      "id": "verified-lucretius-book-5-lines-425-927-sky-and-first-life",
+      "title": "On the Nature of Things, Book V (2): The Sky and the First Living Things"
+    }
+  },
+  "verified-lucretius-book-5-lines-425-927-sky-and-first-life": {
+    "manuscript": "lucretius",
+    "manuscript_label": "Lucretius: On the Nature of Things",
+    "position": 10,
+    "total": 11,
+    "prev": {
+      "id": "verified-lucretius-book-5-lines-1-424-the-world-had-a-beginning",
+      "title": "On the Nature of Things, Book V (1): The World Had a Beginning"
+    },
+    "next": {
+      "id": "verified-lucretius-book-5-lines-928-1457-the-first-human-beings",
+      "title": "On the Nature of Things, Book V (3): The First Human Beings"
+    }
+  },
+  "verified-lucretius-book-5-lines-928-1457-the-first-human-beings": {
+    "manuscript": "lucretius",
+    "manuscript_label": "Lucretius: On the Nature of Things",
+    "position": 11,
+    "total": 11,
+    "prev": {
+      "id": "verified-lucretius-book-5-lines-425-927-sky-and-first-life",
+      "title": "On the Nature of Things, Book V (2): The Sky and the First Living Things"
+    },
     "next": null
   },
   "verified-ludlul-tablet-i": {
@@ -54908,6 +55506,126 @@
     "prev": {
       "id": "verified-manetho-osarseph-josephus-apion-1-227-251",
       "title": "Manetho on Osarseph and the Lepers (Josephus, Against Apion 1.227-251)"
+    },
+    "next": null
+  },
+  "verified-marcus-aurelius-01-what-he-learned-from-others": {
+    "manuscript": "marcus-aurelius",
+    "manuscript_label": "Marcus Aurelius: Meditations (extracts)",
+    "position": 1,
+    "total": 9,
+    "prev": null,
+    "next": {
+      "id": "verified-marcus-aurelius-02-say-to-thyself-at-daybreak",
+      "title": "Marcus Aurelius, Meditations, book 2 (extracts): say to thyself at daybreak"
+    }
+  },
+  "verified-marcus-aurelius-02-say-to-thyself-at-daybreak": {
+    "manuscript": "marcus-aurelius",
+    "manuscript_label": "Marcus Aurelius: Meditations (extracts)",
+    "position": 2,
+    "total": 9,
+    "prev": {
+      "id": "verified-marcus-aurelius-01-what-he-learned-from-others",
+      "title": "Marcus Aurelius, Meditations, book 1 (extracts): what he learned from others"
+    },
+    "next": {
+      "id": "verified-marcus-aurelius-03-while-the-mind-is-still-clear",
+      "title": "Marcus Aurelius, Meditations, book 3 (extracts): while the mind is still clear"
+    }
+  },
+  "verified-marcus-aurelius-03-while-the-mind-is-still-clear": {
+    "manuscript": "marcus-aurelius",
+    "manuscript_label": "Marcus Aurelius: Meditations (extracts)",
+    "position": 3,
+    "total": 9,
+    "prev": {
+      "id": "verified-marcus-aurelius-02-say-to-thyself-at-daybreak",
+      "title": "Marcus Aurelius, Meditations, book 2 (extracts): say to thyself at daybreak"
+    },
+    "next": {
+      "id": "verified-marcus-aurelius-04-the-retreat-within",
+      "title": "Marcus Aurelius, Meditations, book 4 (extracts): the retreat within"
+    }
+  },
+  "verified-marcus-aurelius-04-the-retreat-within": {
+    "manuscript": "marcus-aurelius",
+    "manuscript_label": "Marcus Aurelius: Meditations (extracts)",
+    "position": 4,
+    "total": 9,
+    "prev": {
+      "id": "verified-marcus-aurelius-03-while-the-mind-is-still-clear",
+      "title": "Marcus Aurelius, Meditations, book 3 (extracts): while the mind is still clear"
+    },
+    "next": {
+      "id": "verified-marcus-aurelius-05-rising-for-a-man-s-work",
+      "title": "Marcus Aurelius, Meditations, book 5 (extracts): rising for a man's work"
+    }
+  },
+  "verified-marcus-aurelius-05-rising-for-a-man-s-work": {
+    "manuscript": "marcus-aurelius",
+    "manuscript_label": "Marcus Aurelius: Meditations (extracts)",
+    "position": 5,
+    "total": 9,
+    "prev": {
+      "id": "verified-marcus-aurelius-04-the-retreat-within",
+      "title": "Marcus Aurelius, Meditations, book 4 (extracts): the retreat within"
+    },
+    "next": {
+      "id": "verified-marcus-aurelius-06-providence-or-confusion",
+      "title": "Marcus Aurelius, Meditations, book 6 (extracts): providence or confusion"
+    }
+  },
+  "verified-marcus-aurelius-06-providence-or-confusion": {
+    "manuscript": "marcus-aurelius",
+    "manuscript_label": "Marcus Aurelius: Meditations (extracts)",
+    "position": 6,
+    "total": 9,
+    "prev": {
+      "id": "verified-marcus-aurelius-05-rising-for-a-man-s-work",
+      "title": "Marcus Aurelius, Meditations, book 5 (extracts): rising for a man's work"
+    },
+    "next": {
+      "id": "verified-marcus-aurelius-07-dig-within",
+      "title": "Marcus Aurelius, Meditations, book 7 (extracts): dig within"
+    }
+  },
+  "verified-marcus-aurelius-07-dig-within": {
+    "manuscript": "marcus-aurelius",
+    "manuscript_label": "Marcus Aurelius: Meditations (extracts)",
+    "position": 7,
+    "total": 9,
+    "prev": {
+      "id": "verified-marcus-aurelius-06-providence-or-confusion",
+      "title": "Marcus Aurelius, Meditations, book 6 (extracts): providence or confusion"
+    },
+    "next": {
+      "id": "verified-marcus-aurelius-08-a-bitter-cucumber",
+      "title": "Marcus Aurelius, Meditations, book 8 (extracts): a bitter cucumber"
+    }
+  },
+  "verified-marcus-aurelius-08-a-bitter-cucumber": {
+    "manuscript": "marcus-aurelius",
+    "manuscript_label": "Marcus Aurelius: Meditations (extracts)",
+    "position": 8,
+    "total": 9,
+    "prev": {
+      "id": "verified-marcus-aurelius-07-dig-within",
+      "title": "Marcus Aurelius, Meditations, book 7 (extracts): dig within"
+    },
+    "next": {
+      "id": "verified-marcus-aurelius-09-do-not-despise-death",
+      "title": "Marcus Aurelius, Meditations, book 9 (extracts): do not despise death"
+    }
+  },
+  "verified-marcus-aurelius-09-do-not-despise-death": {
+    "manuscript": "marcus-aurelius",
+    "manuscript_label": "Marcus Aurelius: Meditations (extracts)",
+    "position": 9,
+    "total": 9,
+    "prev": {
+      "id": "verified-marcus-aurelius-08-a-bitter-cucumber",
+      "title": "Marcus Aurelius, Meditations, book 8 (extracts): a bitter cucumber"
     },
     "next": null
   },
