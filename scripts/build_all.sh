@@ -3,6 +3,7 @@
 set -e
 cd "$(dirname "$0")/.."
 python3 scripts/integrate_collections.py
+python3 scripts/import_sinaiticus_ot_rest.py --no-fetch && python3 scripts/sinaiticus_lxx_english.py   # Sinaiticus Old Testament: English made from the Greek
 python3 scripts/sync_legacy_rows.py
 python3 scripts/fix_sinaiticus_apostolic.py  # Hermas + Barnabas in Sinaiticus: English cut to the Greek on the page
 python3 scripts/fix_brenton_paragraphs.py    # Brenton text after a paragraph break inside a verse

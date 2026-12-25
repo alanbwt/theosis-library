@@ -116,7 +116,8 @@ column 5), 脩 for 修 (19L column 4, 20R column 7, 20L column 2), 羣 for 群 (
   translates them in the 1893 volume; the e-text used does not carry them and the OCR of the print is too poor to
   quote from. Adding them needs Legge's renderings keyed in from the print.
 - **Torn corners.** Named in the note of section c16 (this is why the audit counts 1 section whose note admits a
-  missing part); the Chinese shown there is the received text:
+  missing part). In the Chinese column the lost characters are supplied from the received text inside square brackets
+  (`LOST` in the importer), and the note says so:
   - 16R column 1: the last character (天, end of the quotation 鳶飛戾天, 12.3) is lost.
   - 16L column 8: the last four characters (素富貴行, 14.2) are lost; column 9: the last three (夷狄素) are lost and the
     乎 above them is damaged.

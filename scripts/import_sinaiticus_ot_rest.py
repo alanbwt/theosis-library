@@ -32,7 +32,12 @@ side is held, the fixed start of the numbering takes the place of the first comp
 the copy's file name and the comparison figures are written to data/sources/sinaiticus-ot/image_log.json.
 Files are saved as JPEG, long side at most 2,000 px, quality 82. Requests are spaced by a pause; a
 refusal (HTTP 401, 403, 429) stops the run at once; when the host says it is busy (HTTP 5xx) the script
-waits and tries again, three times at most, then stops. A stopped run can simply be started again. No more than MAX_NEW_IMAGES files are ever created.
+waits and tries again, three times at most, then stops. A stopped run can simply be started again.
+The copy is an ordinary public git repository, so its files can also be had with one request instead of
+many: a shallow clone without blobs and a sparse checkout of images/uncompressed (git clone --depth 1
+--filter=blob:none --no-checkout, then git sparse-checkout). --copy-dir DIR tells the script to read the
+copy's files (NNN.jpg) from such a directory and not to go to the network at all; the comparison with
+the library's own images is made in the same way. No more than MAX_NEW_IMAGES files are ever created.
 
 Image ids (the Q.._.._X000 part of a file name) of folio sides not yet in the library are derived from
 the ids already known, by the place of the side among the sides of the same holding (British Library B,
@@ -54,6 +59,7 @@ Usage (from the repo root):
   python3 scripts/import_sinaiticus_ot_rest.py             # fetch what is missing, write the entries
   python3 scripts/import_sinaiticus_ot_rest.py --check     # report only; exit 1 if anything would change
   python3 scripts/import_sinaiticus_ot_rest.py --no-fetch  # write only entries whose photographs exist
+  python3 scripts/import_sinaiticus_ot_rest.py --copy-dir DIR   # take the copy's files from a local checkout
   python3 scripts/import_sinaiticus_ot_rest.py jer lam     # only these books
 Re-runnable and idempotent.
 """
@@ -100,6 +106,9 @@ TARGETS = collections.OrderedDict([
     ("gen", 8), ("num", 8), ("1chr", 8), ("2esd", 8), ("esth", 8), ("jer", 8), ("lam", 8), ("joel", 8),
     ("jonah", 5), ("zech", 8), ("ps", 5), ("prov", 8), ("job", 8)])
 REF_NAME = {"2esd": "2 Esdras"}
+# Verses of the codex that no public-domain English at hand renders: Brenton follows a Greek text without them.
+# Nothing is shown without all three parts, so both columns carry the same bracketed marker.
+NO_ENGLISH = {("2esd", 17, "68"): "horses and mules", ("2esd", 17, "69a"): "camels"}
 HOLDING = {"B": "BL", "L": "LUL", "P": "NLR", "C": "SC"}
 SURVIVAL = {"gen", "num", "1chr", "2esd", "lam"}
 
@@ -120,8 +129,9 @@ IMAGE_NOTE = ("Folio photographs by the Codex Sinaiticus Project. Files for foli
 # Folio sides, image ids, files
 # --------------------------------------------------------------------------------------------------
 class Folios:
-    def __init__(self, idx):
+    def __init__(self, idx, copy_dir=None):
         self.idx = idx
+        self.copy_dir = Path(copy_dir) if copy_dir else None
         self.pages = [p["id"] for p in idx["pages"]]
         self.order = {p: i for i, p in enumerate(self.pages)}
         self.src = {p["id"]: p["source"] for p in idx["pages"]}
@@ -222,12 +232,21 @@ class Folios:
         sd = (sum((p - m) ** 2 for p in px) / len(px)) ** 0.5 or 1.0
         return [(p - m) / sd for p in px]
 
+    def _copy(self, k):
+        """The copy's file for page number k: from the local checkout if one was given, else from the host."""
+        if self.copy_dir:
+            f = self.copy_dir / f"{k:03d}.jpg"
+            if not f.exists():
+                raise SystemExit(f"{f} is not in the local checkout of the copy")
+            return f.read_bytes()
+        return self._get(Q.MIRROR_URL.format(f"{k:03d}.jpg"))
+
     def _anchor_ok(self, pid):
         """Is the copy's file with this side's page number the same photograph as the library's image?"""
         from PIL import Image
         k = str(self.order[pid])
         if k not in self.log["anchors"]:
-            raw = self._get(Q.MIRROR_URL.format(f"{int(k):03d}.jpg"))
+            raw = self._copy(int(k))
             a, b = self._sig(Image.open(FOLIOS / self.files[pid])), self._sig(Image.open(io.BytesIO(raw)))
             c = sum(x * y for x, y in zip(a, b)) / len(a)
             self.log["anchors"][k] = {"page": pid, "library_file": self.files[pid], "copy_file": f"{int(k):03d}.jpg",
@@ -255,7 +274,7 @@ class Folios:
         before = max((p for p in held if self.order[p] < k), key=self.order.get, default=None)
         after = min((p for p in held if self.order[p] > k), key=self.order.get, default=None)
         im, src = None, None
-        if self._csp_up():
+        if not self.copy_dir and self._csp_up():
             iv = _load("import_verified")
             tmp = S.WORK / "tmp-folio.jpg"
             iv.csp_download_folio(self.ids[pid], zoom=4, dest_path=tmp)
@@ -267,7 +286,7 @@ class Folios:
             if after is None or not self._anchor_ok(after) or (before is not None and not self._anchor_ok(before)):
                 print(f"  {name}: the page order of the copy could not be confirmed here; not fetched")
                 return False
-            im = Image.open(io.BytesIO(self._get(Q.MIRROR_URL.format(f"{k:03d}.jpg")))).convert("RGB")
+            im = Image.open(io.BytesIO(self._copy(k))).convert("RGB")
             src = f"copy of the CSP photograph, images/uncompressed/{k:03d}.jpg"
         if max(im.size) > 2000:
             im.thumbnail((2000, 2000), Image.LANCZOS)
@@ -386,6 +405,8 @@ def build(book, ch, verses, F, idx):
             prev = secs[-1]["_last"]
             note += (f" Order: in the codex verse{'s' if len(labs) > 1 else ''} {S.label_runs(labs)} "
                      f"follow{'' if len(labs) > 1 else 's'} verse {prev}.")
+        part = [(l, f"[verse {l}, the count of the {NO_ENGLISH[(book, ch, l)]}, is in the codex but not in Brenton's "
+                    f"English, and is not shown]" if (book, ch, l) in NO_ENGLISH else t) for l, t in part]
         text = " ".join(f"<sup>{l}</sup>{t}" for l, t in part)
         greek_has_filler = greek_has_filler or ">" in text
         secs.append({"section": name, "original_ref": f"{ref} {ch}:{name.split('.', 1)[1]}", "original_text": text,
@@ -428,6 +449,9 @@ def build(book, ch, verses, F, idx):
         ("original_text_source", "Codex Sinaiticus Project transcription, TEI XML v1.95 (codexsinaiticus.org; "
                                  "github.com/itsee-birmingham/codex-sinaiticus)"),
         ("original_text_license", "CC BY-NC-SA 3.0"), ("primary_greek", "csp_transcription"),
+        ("translation_source", "L. C. L. Brenton, The Septuagint Version of the Old Testament (1844; 1851 edition), "
+                               "eBible.org eng-Brenton USFM, https://ebible.org/details.php?id=eng-Brenton"),
+        ("translation_license", "public domain (published 1851)"),
         ("verified_date", DATE), ("scan_local_paths", paths), ("scan_folio_ids", fids),
         ("scan_folio_ranges", [f"{fid} ({Q.folio_label(idx, p)}): {Q.page_range_text(idx, p)}"
                                for fid, p in zip(fids, all_pids)]),
@@ -451,9 +475,10 @@ def build(book, ch, verses, F, idx):
 def main():
     args = sys.argv[1:]
     check, no_fetch = "--check" in args, "--no-fetch" in args
-    books = [a for a in args if not a.startswith("--")] or list(TARGETS)
+    copy_dir = args[args.index("--copy-dir") + 1] if "--copy-dir" in args else None
+    books = [a for a in args if not a.startswith("--") and a != copy_dir] or list(TARGETS)
     idx = S.xml_index()
-    F = Folios(idx)
+    F = Folios(idx, copy_dir)
     todo, rows, totals = 0, [], collections.Counter()
     skipped = []
     for book in books:

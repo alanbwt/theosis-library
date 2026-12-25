@@ -35,6 +35,7 @@ GLYPHS = {
     "Hebrew": ("בְּרֵאשִׁית", "'Noto Serif Hebrew'", "bərēšīt", "in the beginning"),
     "Moabite": (U("PHOENICIAN LETTER MEM", "PHOENICIAN LETTER SHIN", "PHOENICIAN LETTER AIN"), "'Noto Sans Phoenician'", "mšʿ", "Mesha"),
     "Aramaic": (U("PHOENICIAN LETTER BET", "PHOENICIAN LETTER YOD", "PHOENICIAN LETTER TAU", "PHOENICIAN LETTER DELT", "PHOENICIAN LETTER WAU", "PHOENICIAN LETTER DELT"), "'Noto Sans Phoenician'", "bytdwd", "house of David"),
+    "Phoenician": (U("PHOENICIAN LETTER MEM", "PHOENICIAN LETTER LAMD", "PHOENICIAN LETTER KAF"), "'Noto Sans Phoenician'", "mlk", "king"),
     "Greek": ("λόγος", "'Cormorant Garamond'", "logos", "word"),
     "Latin": ("SOMNIVM", "'Cormorant Garamond'", "somnium", "dream"),
     "Old Persian": (U("OLD PERSIAN SIGN DA", "OLD PERSIAN SIGN A", "OLD PERSIAN SIGN RA", "OLD PERSIAN SIGN YA", "OLD PERSIAN SIGN VA", "OLD PERSIAN SIGN U", "OLD PERSIAN SIGN SHA"), "'Noto Sans Old Persian'", "Dārayavauš", "Darius"),
@@ -68,7 +69,7 @@ WALL = [("enki-and-ninhursag", "h2"), ("p52", ""), ("daodejing", "h2"), ("rosett
         ("shipwrecked-sailor", ""), ("homeric-hymns", "h2"), ("sinaiticus", ""), ("instructions-of-shuruppak", ""), ("anzu", ""),
         ("aeschylus-prometheus", ""), ("papyrus-westcar", "h2"), ("clement", ""), ("cicero-dream-of-scipio", ""), ("virgil", "")]
 
-MEDIUM_COVER = {"clay": "enki-and-ninhursag", "stone": "rosetta-stone", "metal": "orphic-gold-tablets", "papyrus": "p46",
+MEDIUM_COVER = {"clay": "enki-and-ninhursag", "stone": "rosetta-stone", "bone": "oracle-bones", "metal": "orphic-gold-tablets", "papyrus": "p46",
                 "silk": "daodejing", "scroll": "1qisaa", "codex": "parisino-petropolitanus", "folio": "bhagavad-gita", "print": "shijing"}
 
 DEMOS = [  # (tab label, entry id, section, layer heading for the original)
@@ -162,7 +163,7 @@ def home(d, n_entries, n_sections, langs):
         cs = [c for c in d["colls"] if c["lang"] == lg]
         g = GLYPHS.get(lg, ("", "inherit", "", ""))
         oldest = min(cs, key=lambda c: mid(c["composed"]))
-        rtl = ' dir="rtl"' if lg in ("Hebrew", "Moabite", "Aramaic", "Syriac", "Arabic") else ""
+        rtl = ' dir="rtl"' if lg in ("Hebrew", "Moabite", "Aramaic", "Phoenician", "Syriac", "Arabic") else ""
         n_ch = len([ch for ch in g[0] if not unicodedata.combining(ch)])
         fs = "" if n_ch <= 5 else ("font-size:1.95rem;" if n_ch <= 7 else "font-size:1.45rem;")
         lang_rows.append(f'''<a class="v-lang v-reveal" href="/library/?lang={quote(lg)}"><span class="v-lang-g" style="font-family:{g[1]}, serif;{fs}"{rtl} lang="und">{g[0]}</span>

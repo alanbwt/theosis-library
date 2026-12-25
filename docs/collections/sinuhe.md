@@ -75,8 +75,11 @@ All seven images were opened and checked after the build.
 - Gardiner translated "an eclectic text". In R 1-30 the one place where it leaves the papyrus is the clause
   in lines 13-14, which has no English; the section note says so. If that is not acceptable, the section
   R 13-18 would have to go.
-- In B 276 the TLA text adds several words in angle brackets (editor's additions, not on the papyrus).
-  Gardiner's English renders the line without them. Noted in the section.
+- In B 276 the TLA text puts several words in angle brackets. "hrw pn nfr" is taken from another copy and is
+  neither on this papyrus nor in Gardiner's English. "mṯn" is a different matter: the photograph shows a word
+  in that place, Gardiner (Notes, p. 107, cached as leaf 112) prints it as the reading of B, and his "this
+  sheikh" translates it. The TLA text is kept as published and the section note says this. The bracketed words
+  in B 263 and B 269 are not on the papyrus.
 - The museum states two different licences for the P 10499 photograph (see Sources). Both are recorded.
 - The date of P 10499: the museum says 12th Dynasty (variant 12th-13th), the TLA 13th/14th Dynasty. Both
   are in the entry.

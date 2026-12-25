@@ -2,10 +2,12 @@
 """
 import_eloquent_peasant.py -- the Tale of the Eloquent Peasant as far as an open photograph of a papyrus
 reaches and can be tied to its lines: the opening of the tale on the Ramesseum papyrus (pBerlin P 10499
-recto, pages 1 to 7 = lines R 1-48 of the older count).
+recto, pages 1 to 7 = lines R 1-48 of the older count), and the ninth petition with the start of the
+conclusion on the roll B2 (pBerlin P 3025, lines 91-125).
 
 Collection key: eloquent-peasant
-  verified-eloquent-peasant-opening-ramesseum    pages 1-7    7 sections (one per page of the papyrus)
+  verified-eloquent-peasant-opening-ramesseum          pages 1-7       7 sections (one per page of the papyrus)
+  verified-eloquent-peasant-ninth-petition-berlin-3025 lines 91-125    3 sections (one per cut of the photographs)
 
 Chain of evidence
 -----------------
@@ -44,6 +46,22 @@ Chain of evidence
             under data/sources/eloquent-peasant/gardiner1923_pages/) and is kept in this file (GARDINER); the
             importer checks it word by word against the archive.org OCR text and stops if a word of the
             transcription has no counterpart there beyond the recorded OCR misreadings.
+
+Second entry (B2)
+-----------------
+SCAN     SMB photographs of P 3025, frames D and E (digital assets 2675794 and 2675824, photo Sandra Steiss):
+         29 and 28 upright columns, read from right to left, without numbers. Tied to the lines of B2 by eye:
+         * frame D has one column that opens in red, the seventh from its left edge, and that column closes
+           with nine strokes and a round sign: line 91, "Then this peasant came to make petition to him a
+           ninth time" (the seventh and eighth petitions open in line 21 and in the middle of line 50);
+         * counted from it, line 72 has the four like groups of "nfr", line 81 three times the basket (=k),
+           line 82 again three times, line 94 the basket at its foot;
+         * frame E goes on with line 98: the basket stands at the foot of 106 and 107, the field sign
+           (of sxtj, peasant) in 117, 118, 123 and 124, the water signs in 119, two reeds and legs open 122, the eye 124.
+         Frame D is thus lines 69-97 and frame E lines 98-125.
+ENGLISH  Gardiner 1923, pp. 20-21. From the ninth petition on he translates B2 and prints its line numbers in
+         his margin (B 2, 91; 95; 100; 105; 110; 115; 120; 125). Lines 69-90 of B2 are not built, because
+         there his English follows the roll B1, whose wording differs.
 
 Usage:  python3 scripts/import_eloquent_peasant.py
 """
@@ -87,6 +105,11 @@ JEA_PAGE = f"https://archive.org/details/{JEA_ITEM}/page/n17/mode/1up"
 JEA_OCR = f"https://archive.org/download/{JEA_ITEM}/{JEA_DOC}_djvu.txt"
 JEA_LEAF = (f"{IA_IIIF}{JEA_ITEM}%2f{JEA_DOC}_jp2.zip%2f{JEA_DOC}_jp2%2f{JEA_DOC}_" "{:04d}.jp2/full/max/0/default.jpg")
 
+EID2 = PREFIX + "ninth-petition-berlin-3025"
+TLA_B2 = "TTH5MM5DPRBI5MM2U5M5YT3RME"
+MD_D = "https://smb.museum-digital.de/object/279329"
+MD_E = "https://smb.museum-digital.de/object/279330"
+JEA_PAGE20 = f"https://archive.org/details/{JEA_ITEM}/page/n30/mode/1up"
 PHOTO = "photos/smb-asset-454246-P10499-PlA-C-recto.jpg"
 
 # pages of the recto of P 10499 on the SMB photograph (left, top, right, bottom in its 9416 x 1181 pixels)
@@ -325,7 +348,7 @@ def words(s):
     return re.findall(r"[a-zA-Z0-9]+", s.lower())
 
 
-def check_against_ocr(mine):
+def check_against_ocr(mine, first, last, allowed):
     """Every word of the transcription must be in the OCR text in order, apart from OCR_MISREADINGS."""
     ocr = source("jea9_1923_djvu.txt", JEA_OCR, "text").read_text(encoding="utf-8", errors="replace")
     toks = words(ocr)
@@ -337,12 +360,12 @@ def check_against_ocr(mine):
                 return k
         raise RuntimeError(f"OCR anchor not found: {seq}")
 
-    ka = find(words("There was once a man whose name was"))
-    kb = find(words("brought to him straightway"), ka)
-    win = toks[ka:kb + 4]
+    ka = find(words(first))
+    kb = find(words(last), ka)
+    win = toks[ka:kb + len(words(last))]
     sm = difflib.SequenceMatcher(None, mt, win, autojunk=False)
     bad = sorted(w for op, i1, i2, _, _ in sm.get_opcodes() if op in ("replace", "delete") for w in mt[i1:i2])
-    if bad != sorted(OCR_MISREADINGS):
+    if bad != sorted(allowed):
         raise RuntimeError("Gardiner: transcription words without a counterpart in the OCR text differ from "
                            f"the recorded list: {bad}")
 
@@ -369,7 +392,12 @@ def build_scans():
     assert recto.size == (9416, 1181), recto.size
     for name, box in PAGES.values():
         save(recto.crop(box), name)
-    for leaf in (17, 18):
+    for asset, frame, name, x0, x1 in B2_CUTS:
+        im = Image.open(io.BytesIO(source(f"photos/smb-asset-{asset}-P3025-{frame}.jpg", f"{SMB_ASSET}{asset}",
+                                          "jpeg").read_bytes()))
+        assert im.size == {"D": (4005, 1181), "E": (3951, 1181)}[frame], im.size
+        save(im.crop((x0, 0, x1, 1140)), name)
+    for leaf in (17, 18, 30, 31):
         source(f"gardiner1923_pages/leaf{leaf:04d}.jpg", JEA_LEAF.format(leaf), "jpeg")
 
 
@@ -377,9 +405,191 @@ BRACKETS = ("Signs restored by the editor are in square brackets, signs the scri
             "signs written in error in braces, damaged signs in half brackets.")
 
 
+# ---------------------------- B2: the ninth petition ----------------------
+# (digital asset, frame, file, left, right): cuts in the pixels of the photograph
+B2_CUTS = [
+    (2675794, "D", "p3025-frame-d-l091-097.jpg", 0, 1060),
+    (2675824, "E", "p3025-frame-e-l098-110.jpg", 1975, 3951),
+    (2675824, "E", "p3025-frame-e-l111-125.jpg", 0, 2010),
+]
+B2_MARK = "<em>[line 126, not on this photograph]</em>"
+# (first line, last line, English, note). Gardiner 1923, pp. 20-21, typed from the page images; footnote and margin
+# numbers and the heading "Conclusion" left out.
+B2_SECTIONS = [
+    (91, 97,
+     "<p>Then this peasant came to make petition to him a ninth time, and said: \u201cO high steward, my lord! The "
+     "tongue of men is their stand-balance. The balance it is which searches out deficiencies. Deal punishment upon "
+     "him who should be punished, and none shall resemble thy rectitude ......falsehood, its business (?) is settled "
+     "(?). Truth returneth confronting it (?). Truth is the wealth (?) of falsehood; it causes to flourish (?), it is "
+     "not......ed.</p>",
+     "The left end of the museum\u2019s photograph of frame D: seven columns, read from right to left. "
+     "The first opens in red with {l91red}, \u2018Then this peasant came\u2019, and closes "
+     "with nine strokes and a round sign, \u2018a ninth time\u2019; it is the only column of the frame that opens in red. "
+     "The papyrus has no line numbers: the other columns were counted from this one. The dots are Gardiner\u2019s, for "
+     "words he did not translate (lines 95 and 97)."),
+    (98, 110,
+     "<p>If falsehood walk (abroad), it strayeth, it doth not cross in the ferry-boat, it maketh no progress (?). As "
+     "for him who grows rich through it, he hath no children, he hath no heirs upon earth. He who sails with it (for "
+     "a cargo), reaches not land, his boat does not moor at its city.</p><p>\u201cBe not heavy, who are not light; do "
+     "not lag, who dost not haste. Be not partial; do not listen to \u27e8thy\u27e9 heart. Veil not thy face from one "
+     "whom thou knowest. Be not blind to one whom thou hast beheld. Rebuff not him who puts a claim upon thee. "
+     "Forsake thou this sluggishness, in order that thy maxim \u2018Do (good) unto him who does (good) to "
+     "thee\u2019 may be reported, yea in the hearing of all mankind, and in order that (?) a man may invoke (thee) "
+     "concerning his own right cause. A sluggard has no yesterday; one deaf to justice has no companion; the "
+     "rapacious man has no holiday.</p>",
+     "The right half of the museum\u2019s photograph of frame E: thirteen columns, 98 at the right edge. "
+     "Frame E carries on where frame D ends. Checked on the photograph: the basket sign (=k, "
+     "\u2018thou\u2019, \u2018thy\u2019) stands at the foot of the ninth and tenth columns, as in lines 106 ({l106}) and 107 "
+     "({l107}). The last clause ends with the first words of line 111, {l111}, \u2018the rapacious man\u2019, on the next "
+     "picture."),
+    (111, 125,
+     "<p>He against whom accusation is brought (?) becomes a poor man, and the poor man will be a petitioner; the "
+     "enemy becomes a slayer (?). Behold, I make petition to thee, and thou hearest it not. I will go and make "
+     "petition on thy behalf to Anubis.\u201d</p><p>Then the high steward Rensi, the son of Meru, caused two "
+     "apparitors to go and bring him back. And this peasant was afraid, thinking that it was being done in order to "
+     "punish him for this speech which he had spoken.</p><p>And this peasant said: \u201cThe approach of a thirsty "
+     "man to the waters, the reaching of a suckling\u2019s lips after milk, such is a death which has been desired to "
+     "be seen in its coming, when his death comes tardily to him.\u201d</p><p>But the high steward Rensi, the son of "
+     "Meru, said: \u201cFear not, peasant. Behold, thou shalt arrange to live (?) with me.\u201d</p><p>And this "
+     "peasant said (?): \u201cAm I to live saying \u2018Let me eat of thy bread and drink " + B2_MARK + "</p>",
+     "The left half of the museum\u2019s photograph of frame E: fifteen columns, 125 at the left edge. "
+     "Checked on the photograph: the field sign of {sxtj}, \u2018peasant\u2019, stands in lines 117, 118, 123 "
+     "and 124, the water signs in 119, and line 122 opens with two reeds and a pair of legs ({l122}). Line 121 is "
+     "damaged by a crack. The first words of line 111 are translated at the end of the previous section. Frame E stops "
+     "in the middle of the peasant\u2019s question; its end, \u2018(of) thy (beer)\u2019 to eternity?\u2019, is line 126, and "
+     "a marker stands for it in both columns."),
+]
+# (misread letters and diacritics; every word was read on the page images)
+B2_OCR_MISREADINGS = ["be", "him", "live", "meru", "meru", "o", "was", "when", "who"]
+
+
+def b2_lines():
+    """{line: [(translit, word_id) | None]} for B2; the Amherst scraps before line 1 are skipped."""
+    ab = parse_tei(source(f"aedtei/{TLA_B2}.xml", AED_RAW + f"{TLA_B2}.xml", "tei")).find(f".//{T}body/{T}ab")
+    out, cur = {}, [None]
+
+    def walk(e):
+        tag = e.tag.replace(T, "")
+        if tag == "lb":
+            m = re.fullmatch(r"\[(?:B2, )?(\d+)\]", e.get("n"))
+            assert m or e.get("n").startswith("[Amherst"), e.get("n")
+            cur[0] = int(m.group(1)) if m else None
+            if m:
+                assert cur[0] not in out, cur[0]
+                out[cur[0]] = []
+        elif tag in ("w", "gap"):
+            if cur[0]:
+                out[cur[0]].append((render_word(e), e.get(XID)) if tag == "w" else None)
+        else:
+            for c in e:
+                walk(c)
+
+    for c in ab:
+        walk(c)
+    assert sorted(out) == list(range(1, 143))
+    return out
+
+
+def b2_entry():
+    lines, hiero = b2_lines(), tla_hiero(TLA_B2)
+
+    def q(n, i, j):
+        return " ".join(w[0] for w in lines[n][i:j] if w)
+
+    quotes = {"l91red": q(91, 0, 3), "l106": q(106, len(lines[106]) - 2, None), "l107": q(107, len(lines[107]) - 2, None),
+              "l111": q(111, 0, 3), "sxtj": q(117, 1, 2), "l122": q(122, 0, 1)}
+    assert q(91, 0, 1) == "jwi\u032f.jn" and quotes["sxtj"] == "s\u1e2b,tj" and q(125, 0, 1) == "\u02bfn\u1e2b".replace("\u02bf", "\ua725"), quotes
+    secs = []
+    for (a, b, eng, note), cut in zip(B2_SECTIONS, B2_CUTS):
+        egy, hie = [], []
+        for n in range(a, b + 1):
+            ws = lines[n]
+            egy.append(f"<sup>{n}</sup>" + " ".join(w[0] if w else '<span class="lacuna">[\u2026]</span>' for w in ws))
+            hie.append(f"<sup>{n}</sup>" + " ".join((hiero.get(w[1]) or f"<em>{w[0]}</em>") if w else
+                                                    '<span class="lacuna">[\u2026]</span>' for w in ws))
+        if b == 125:
+            egy.append(B2_MARK)
+            hie.append(B2_MARK)
+        secs.append({
+            "section": f"B2 {a}-{b}",
+            "original_ref": f"pBerlin P 3025, frame {cut[1]}, lines {a}-{b} (B2 {a}-{b}); Gardiner 1923, p. "
+                            f"{'20' if a == 91 else '20-21' if a == 98 else '21'}",
+            "original_text": "<br>".join(egy), "edition_text": "<br>".join(hie), "text": eng,
+            "scan_pages": [f"{KEY}/{cut[2]}"], "scan_note": note.format(**quotes),
+        })
+    intro = (
+        "<p>The peasant has come before the high steward Rensi eight times and has had no answer. In his ninth and "
+        "last petition he speaks of the tongue as a balance and of falsehood as a bad cargo, and ends by saying that "
+        "he will take his plea to Anubis, god of the dead. Rensi sends two men to bring him back. The peasant expects "
+        "to be punished; Rensi tells him not to be afraid.</p>"
+        "<p>The passage is given from the Berlin papyrus P 3025, known as B2, a 12th Dynasty roll written in upright "
+        "columns that are read from right to left. It is the copy that keeps the end of the tale. The Berlin museum "
+        "has photographs of two of its frames online: frame D, with lines 69-97, and frame E, with lines 98-125. "
+        "Given here are lines 91-125. For lines 69-90, the eighth petition, Gardiner\u2019s English follows another "
+        "roll (P 3023, or B1), and no open photograph was found of the last lines, 126-142, in which the petitions "
+        "are read out and judgment is given.</p>"
+        "<p>The Egyptian is the transliteration of the Thesaurus Linguae Aegyptiae (edition by Peter Dils), numbered "
+        "by the lines of the papyrus. " + BRACKETS + " The hieroglyphic transcription is the TLA\u2019s. The English "
+        "is Alan Gardiner\u2019s of 1923; from the ninth petition on he translates this roll and prints its line numbers "
+        "in his margin.</p>")
+    return {
+        "id": EID2, "slug": EID2,
+        "title": "Tale of the Eloquent Peasant: the ninth petition (Berlin papyrus 3025, lines 91-125)",
+        "language": "Egyptian (transliteration and hieroglyphs) / English",
+        "source": "Papyrus Berlin P 3025 (photographs: Staatliche Museen zu Berlin, \u00c4gyptisches Museum und "
+                  "Papyrussammlung / Sandra Stei\u00df) + TLA transliteration and hieroglyphs (AED-TEI, CC BY-SA 4.0) + "
+                  "A. H. Gardiner, The Eloquent Peasant, Journal of Egyptian Archaeology 9 (1923)",
+        "description": "The peasant\u2019s last petition to the high steward Rensi, and how he is called back, on the "
+                       "Berlin roll B2, with the TLA text and Gardiner\u2019s English.",
+        "introduction": intro,
+        "translator_notes": [
+            "Gardiner calls the first part of the petition \u2018exceedingly obscure\u2019. The dots and (?) are his own; "
+            "round brackets mark words he adds for the sense, angle brackets a word he supplies.",
+            "His footnote numbers, the line numbers of his margin and his heading \u2018Conclusion\u2019 (before "
+            "\u2018Then the high steward Rensi\u2019, line 115) are left out. \u2018Be not heavy, who are not light\u2019 "
+            "stands as printed.",
+            "In lines 124-125 the papyrus has the words for \u2018caused to live\u2019; Gardiner takes them as a slip for "
+            "\u2018said\u2019, hence his \u2018said (?)\u2019.",
+        ],
+        "translation": secs,
+        "verification": {
+            "scan_source": "Staatliche Museen zu Berlin, \u00c4gyptisches Museum und Papyrussammlung, P 3025, frames D "
+                           "and E (digital assets 2675794 and 2675824, photo Sandra Stei\u00df): "
+                           f"{MD_D} and {MD_E} ; images {SMB_ASSET}2675794 and {SMB_ASSET}2675824",
+            "scan_license": "CC BY-NC-SA as stated on the museum\u2019s records at smb.museum-digital.de "
+                            "(\u00c4gyptisches Museum und Papyrussammlung, Staatliche Museen zu Berlin / Sandra "
+                            "Stei\u00df)",
+            "scan_manuscript": "Berlin, \u00c4gyptisches Museum und Papyrussammlung, P 3025 (copy B2 of the Eloquent "
+                               "Peasant), 12th Dynasty; frames D and E, lines 91-125",
+            "scan_mapping": "Checked by eye on the museum\u2019s photographs against the TLA text. The papyrus and the "
+                            "records give no line numbers. Frame D has 29 columns, and one of them, the seventh from the "
+                            "left, opens in red and closes with nine strokes: line 91, the opening of the ninth petition. "
+                            "The columns counted from it agree with the text: line 72 has the repeated groups of the word "
+                            "nfr, line 81 three baskets (=k), line 94 a basket at its foot. Frame E has 28 columns and "
+                            "goes on with line 98: baskets at the foot of 106 and 107, the field sign of \u2018peasant\u2019 in 117, 118, 123 "
+                            "and 124, water signs in 119, two reeds and legs at the head of 122.",
+            "scan_mapping_urls": [MD_D, MD_E, AED_BLOB + f"{TLA_B2}.xml", JEA_PAGE20],
+            "scan_local_paths": [f"{KEY}/{c[2]}" for c in B2_CUTS],
+            "original_text_source": "Thesaurus Linguae Aegyptiae, Der beredte Bauer (Version B2), pBerlin P 3025, edition "
+                                    "by Peter Dils; TLA database extract (urn:nbn:de:kobv:b4-opus4-29190) via AED-TEI "
+                                    f"(S. D. Schweitzer), commit {AED_COMMIT[:8]}: {AED_BLOB}{TLA_B2}.xml",
+            "original_text_license": "CC BY-SA 4.0 (BBAW / SAW Leipzig, Thesaurus Linguae Aegyptiae; AED-TEI)",
+            "translation_source": "Alan H. Gardiner, The Eloquent Peasant, Journal of Egyptian Archaeology 9 (1923), pp. "
+                                  "5-25, Ninth Petition and Conclusion, pp. 20-21; typed from the page images of the "
+                                  f"archive.org copy: {JEA_PAGE20}",
+            "translation_license": "public domain (published 1923)",
+            "translator": "Alan H. Gardiner (1923)",
+            "verified_date": TODAY,
+        },
+    }
+
+
 def main():
     build_scans()
-    check_against_ocr(GARDINER)
+    check_against_ocr(GARDINER, "There was once a man whose name was", "brought to him straightway",
+                      OCR_MISREADINGS)
+    check_against_ocr(" ".join(re.sub(r"<[^>]+>", " ", b[2].replace(B2_MARK, "")) for b in B2_SECTIONS), "Then this peasant came to make "
+                      "petition to him a ninth time", "of thy bread and drink", B2_OCR_MISREADINGS)
     (SRC / "gardiner1923_transcription.txt").write_text(
         "Alan H. Gardiner, The Eloquent Peasant, Journal of Egyptian Archaeology 9 (1923), pp. 7-8: the\n"
         "Introductory Narrative as far as the end of line R 48 of the TLA count.\n"
@@ -446,10 +656,11 @@ def main():
         "seven long lines, four narrow columns with the list of goods (one article to a line), and two pages of "
         "seven lines in a larger hand. Formulas such as 'And this peasant said' are written in red, and their "
         "places on the pages were used to tie each page to its lines.</p>"
-        "<p>The rest of the tale is not given. The eighth page is on the same photograph, but from its fourth "
+        "<p>The ninth petition is given in a second entry, from the Berlin roll P 3025. The rest of the tale is "
+        "not given. The eighth page is on the same photograph, but from its fourth "
         "line Gardiner's English follows the other Berlin roll, whose wording differs; no open photograph of "
-        "the later pages of this roll was found, and the photographs of the two main Berlin rolls of the tale "
-        "(P 3023 and P 3025) could not be tied to line numbers.</p>"
+        "the later pages of this roll was found, and no open photograph was found of the main Berlin "
+        "roll, P 3023.</p>"
         "<p>The Egyptian is the transliteration of the Thesaurus Linguae Aegyptiae (edition by Peter Dils), "
         "numbered by page and line of the papyrus. " + BRACKETS + " The hieroglyphic transcription is the "
         "TLA's. The English is Alan Gardiner's translation of 1923. Gardiner does not divide by line; the notes "
@@ -523,6 +734,9 @@ def main():
     PUB.mkdir(parents=True, exist_ok=True)
     (PUB / f"{EID}.json").write_text(json.dumps(entry, indent=2, ensure_ascii=False), encoding="utf-8")
 
+    entry2 = b2_entry()
+    (PUB / f"{EID2}.json").write_text(json.dumps(entry2, indent=2, ensure_ascii=False), encoding="utf-8")
+
     coll = {
         "collection": {
             "key": KEY,
@@ -530,18 +744,18 @@ def main():
             "label": "Tale of the Eloquent Peasant",
             "group": "Egypt",
             "date_sort": -1850,
-            "author_name": "Papyrus Berlin P 10499 recto (late Middle Kingdom, c. 1800-1650 BCE)",
+            "author_name": "Papyri Berlin P 10499 and P 3025 (Middle Kingdom, c. 1850-1650 BCE)",
             "source_url": SMB_OBJ,
             "critical_edition": "Thesaurus Linguae Aegyptiae, ed. P. Dils (AED-TEI)",
             "translator_name": "Alan H. Gardiner (1923)",
             "original_lang_label": "Egyptian \u00b7 TLA transliteration",
             "original_lang_code": "egy",
             "edition_label": "Hieroglyphic transcription (TLA, Unicode)",
-            "search_terms": "eloquent peasant khunanup khuninpu khun-anup beredte bauer berlin 10499 ramesseum "
+            "search_terms": "eloquent peasant khunanup khuninpu khun-anup beredte bauer berlin 10499 3025 ramesseum "
                             "rensi nemtynakht wadi natrun herakleopolis middle kingdom tale gardiner",
             "description": "The Tale of the Eloquent Peasant as far as an open photograph of a papyrus reaches: "
-                           "the opening of the tale on the Ramesseum papyrus in Berlin (pages 1-7), with the TLA "
-                           "transliteration and hieroglyphs and Gardiner's English.",
+                           "the opening on the Ramesseum papyrus in Berlin (pages 1-7) and the ninth petition on the "
+                           "Berlin roll P 3025 (lines 91-125), with the TLA transliteration and hieroglyphs and Gardiner's English.",
         },
         "texts": [{
             "id": EID, "slug": EID, "order": 1, "title": entry["title"], "author_id": "pberlin-p-10499-recto",
@@ -554,6 +768,16 @@ def main():
                 {"file": f"{KEY}/{PAGES[p][0]}",
                  "caption": f"pBerlin P 10499 recto, page {p}, lines {p},1-{p},{PAGE_LINES[p][0]} "
                             f"(R {PAGE_LINES[p][1]}-{PAGE_LINES[p][1] + PAGE_LINES[p][0] - 1})"} for p in PAGES]},
+        }, {
+            "id": EID2, "slug": EID2, "order": 2, "title": entry2["title"], "author_id": "pberlin-p-3025",
+            "language": "Egyptian", "era": "Ancient Near East", "tradition": "egyptian", "category": "literature",
+            "date_approx": "c. 1850-1800 BCE (12th Dynasty copy)", "century": -19,
+            "source": entry2["source"], "description": entry2["description"],
+            "themes": ["eloquent-peasant", "middle-kingdom", "tale", "justice", "egypt", "papyrus", "verified"],
+            "is_first_translation": False, "status": "published",
+            "scans": {"pages": [{"file": f"{KEY}/{c[2]}",
+                                 "caption": f"pBerlin P 3025, frame {c[1]}, lines {b[0]}-{b[1]}"}
+                                for c, b in zip(B2_CUTS, B2_SECTIONS)]},
         }],
         "authors": [
             {"id": "pberlin-p-10499-recto", "name": "Papyrus Berlin P 10499 (Ramesseum papyrus A), recto",
@@ -561,11 +785,16 @@ def main():
              "tradition": "egyptian", "language": "Egyptian",
              "bio": "Hieratic roll found in 1896 in a tomb under the Ramesseum at Thebes, with the Tale of the "
                     "Eloquent Peasant on the front and the Story of Sinuhe on the back."},
+            {"id": "pberlin-p-3025", "name": "Papyrus Berlin P 3025", "dates": "12th Dynasty (c. 1850-1800 BCE)",
+             "century": -19, "era": "Ancient Near East", "tradition": "egyptian", "language": "Egyptian",
+             "bio": "Hieratic roll of the 12th Dynasty in Berlin, copy B2 of the Tale of the Eloquent Peasant, which "
+                    "keeps the end of the tale."},
         ],
     }
     COLL.parent.mkdir(parents=True, exist_ok=True)
     COLL.write_text(json.dumps(coll, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"wrote {EID}: {len(secs)} sections; {len(PAGES)} images; {COLL.relative_to(ROOT)}")
+    print(f"wrote {EID}: {len(secs)} sections, {EID2}: {len(B2_SECTIONS)} sections; "
+          f"{len(PAGES) + len(B2_CUTS)} images; {COLL.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

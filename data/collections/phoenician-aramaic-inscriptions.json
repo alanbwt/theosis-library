@@ -5,22 +5,22 @@
     "label": "Phoenician & Aramaic Inscriptions",
     "group": "Levant & Israel",
     "date_sort": -1000,
-    "author_name": "Kings and priests of Byblos, Sidon, Sam'al and Nerab (c. 1000 to 300 BCE)",
+    "author_name": "Kings and priests of Byblos, Sam'al, Hamath, Nerab, Sidon and Tema (c. 1000 to 300 BCE)",
     "source_url": "https://archive.org/details/textbookofnorths00cook",
-    "critical_edition": "G. A. Cooke, A Text-Book of North-Semitic Inscriptions (1903); C. C. Torrey in the Journal of the American Oriental Society 35 (1917) and 45 (1925)",
-    "translator_name": "G. A. Cooke (1903); C. C. Torrey (1917, 1925)",
+    "critical_edition": "G. A. Cooke, A Text-Book of North-Semitic Inscriptions (1903); C. C. Torrey (1917, 1925) and W. F. Albright (1947) in the Journal of the American Oriental Society; M. Lidzbarski, Ephemeris III (1912)",
+    "translator_name": "G. A. Cooke (1903); C. C. Torrey (1917, 1925); W. F. Albright (1947)",
     "original_lang_label": "Phoenician and Old Aramaic · Hebrew square letters (as the editions print them) and transliteration",
     "original_lang_code": "phn",
     "edition_label": "",
-    "search_terms": "phoenician aramaic inscriptions kai ahiram byblos kilamuwa kalamu bar-rakib bar-rekub zincirli samal nerab neirab sin-zer-ibni si-gabbar agbar tabnit tabnith eshmunazar sidon sarcophagus carpentras stele taba osiris cooke north-semitic torrey louvre istanbul beirut pergamon",
-    "description": "Royal and funerary inscriptions of the Phoenician cities and the Aramaean kingdoms of Syria, from the sarcophagus of Ahiram of Byblos to the gravestone of Taba in Egypt (about 1000 to 300 BCE). Each is shown line for line: a photograph of the stone, the text in Hebrew square letters as G. A. Cooke (1903) or C. C. Torrey (1917, 1925) prints it with a letter-for-letter transliteration, and their English."
+    "search_terms": "phoenician aramaic inscriptions kai ahiram byblos kilamuwa kalamu bar-rakib bar-rekub zincirli samal nerab neirab sin-zer-ibni si-gabbar agbar tabnit tabnith eshmunazar sidon sarcophagus carpentras stele taba osiris cooke north-semitic torrey albright louvre istanbul beirut pergamon yehimilk shipitbaal elibaal zakkur zakar hamath luash hazrek yehawmilk yehaumilk gebal baalat tema tayma teima salm salm-shezeb arabia",
+    "description": "Royal, building and funerary inscriptions of the Phoenician cities and the Aramaean kingdoms of Syria, from the sarcophagus of Ahiram of Byblos to the gravestone of Taba in Egypt (about 1000 to 300 BCE). Each is shown line for line: a photograph of the stone, the text in Hebrew square letters as a named edition prints it, with a letter-for-letter transliteration, and the English of G. A. Cooke (1903), C. C. Torrey (1917, 1925) or W. F. Albright (1947)."
   },
   "texts": [
     {
       "id": "verified-phoenician-aramaic-inscriptions-ahiram-byblos",
       "slug": "verified-phoenician-aramaic-inscriptions-ahiram-byblos",
       "order": 1,
-      "title": "The sarcophagus of Ahiram, king of Byblos: the inscription on the lid (KAI 1)",
+      "title": "The sarcophagus of Ahiram, king of Byblos: the inscription (KAI 1)",
       "author_id": "ahiram-son-king-of-byblos",
       "language": "Phoenician",
       "era": "Ancient Near East",
@@ -29,7 +29,7 @@
       "date_approx": "c. 1000 BCE",
       "century": -10,
       "source": "National Museum of Beirut, sarcophagus of Ahiram (photographs on Wikimedia Commons, CC BY-SA 4.0 and public domain) + C. C. Torrey's 1925 text and translation (public domain)",
-      "description": "The warning cut along the lid of the sarcophagus of Ahiram, king of Byblos (about 1000 BCE), among the oldest inscriptions in the Phoenician alphabet: Torrey's 1925 text and translation with photographs of the lid edge.",
+      "description": "The sarcophagus of Ahiram, king of Byblos (about 1000 BCE), with one of the oldest inscriptions in the Phoenician alphabet: his son's dedication and the warning on the lid. Torrey's 1925 text and translation with photographs of both lines.",
       "themes": [
         "ahiram",
         "byblos",
@@ -45,6 +45,18 @@
       "status": "published",
       "scans": {
         "pages": [
+          {
+            "file": "phoenician-aramaic-inscriptions/ahiram-rim-1.jpg",
+            "caption": "Ahiram sarcophagus, rim of the coffin: the right-hand half of line 1, where it begins"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/ahiram-rim-2.jpg",
+            "caption": "Ahiram sarcophagus, rim of the coffin: the left-hand half of line 1, to its end"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/ahiram-end.jpg",
+            "caption": "Sarcophagus of Ahiram, end view, 1936 (left half of a stereo photograph)"
+          },
           {
             "file": "phoenician-aramaic-inscriptions/ahiram-lid-1.jpg",
             "caption": "Ahiram sarcophagus, lid edge: the beginning of the line, at the corner"
@@ -69,9 +81,173 @@
       }
     },
     {
+      "id": "verified-phoenician-aramaic-inscriptions-yehimilk-byblos",
+      "slug": "verified-phoenician-aramaic-inscriptions-yehimilk-byblos",
+      "order": 2,
+      "title": "Yehimilk, king of Byblos: the building inscription (KAI 4)",
+      "author_id": "yehimilk-king-of-byblos",
+      "language": "Phoenician",
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "category": "inscription",
+      "date_approx": "mid-10th century BCE",
+      "century": -10,
+      "source": "Building inscription of Yehimilk from Byblos (photographic plate, on Wikimedia Commons) + W. F. Albright's 1947 text and translation (public domain)",
+      "description": "Seven lines of tenth-century Phoenician in which Yehimilk, king of Byblos, says that he restored the ruined temples and asks the gods of Byblos for long life: Albright's 1947 text and translation with a photograph of the stone.",
+      "themes": [
+        "yehimilk",
+        "byblos",
+        "gebal",
+        "phoenician-inscription",
+        "building-inscription",
+        "baal-shamem",
+        "temple",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "phoenician-aramaic-inscriptions/yehimilk.jpg",
+            "caption": "Building inscription of Yehimilk, king of Byblos, lines 1 to 7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-phoenician-aramaic-inscriptions-shipitbaal-byblos",
+      "slug": "verified-phoenician-aramaic-inscriptions-shipitbaal-byblos",
+      "order": 3,
+      "title": "Shipitbaal, king of Byblos: the wall inscription (KAI 7)",
+      "author_id": "shipitbaal-king-of-byblos",
+      "language": "Phoenician",
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "category": "inscription",
+      "date_approx": "end of the 10th century BCE",
+      "century": -10,
+      "source": "National Museum of Beirut, inscription of Shipitbaal (photograph on Wikimedia Commons, CC BY-SA 4.0) + W. F. Albright's 1947 text and translation (public domain)",
+      "description": "Five lines on a stone block from Byblos: Shipitbaal, son of Elibaal, son of Yehimilk, built a wall for the Lady of Byblos and asks her for long life. Albright's 1947 text and translation with a photograph of the stone.",
+      "themes": [
+        "shipitbaal",
+        "byblos",
+        "gebal",
+        "phoenician-inscription",
+        "building-inscription",
+        "baalat-gebal",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "phoenician-aramaic-inscriptions/shipitbaal-inscription.jpg",
+            "caption": "Shipitbaal inscription, lines 1 to 5"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/shipitbaal-block.jpg",
+            "caption": "The inscribed block of Shipitbaal, National Museum of Beirut"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-phoenician-aramaic-inscriptions-kilamuwa-samal",
+      "slug": "verified-phoenician-aramaic-inscriptions-kilamuwa-samal",
+      "order": 4,
+      "title": "Kilamuwa, king of Sam'al: the palace inscription (KAI 24)",
+      "author_id": "kilamuwa-king-of-samal",
+      "language": "Phoenician",
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "category": "inscription",
+      "date_approx": "c. 825 BCE",
+      "century": -9,
+      "source": "Berlin, Vorderasiatisches Museum, orthostat of Kilamuwa from Zincirli (photograph on Wikimedia Commons, CC BY-SA 4.0) + M. Lidzbarski's 1912 text and C. C. Torrey's 1917 translation (both public domain)",
+      "description": "Sixteen lines of Phoenician in raised letters: Kilamuwa, king of Sam'al, tells how his forefathers accomplished nothing and he became father, mother and brother to his people. Lidzbarski's 1912 text, Torrey's 1917 translation and a photograph of the slab.",
+      "themes": [
+        "kilamuwa",
+        "kalamu",
+        "samal",
+        "zincirli",
+        "phoenician-inscription",
+        "palace-inscription",
+        "assyria",
+        "curse",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "phoenician-aramaic-inscriptions/kilamuwa-orthostat.jpg",
+            "caption": "Orthostat of Kilamuwa, king of Sam'al, Berlin"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/kilamuwa-lines-01-08.jpg",
+            "caption": "Kilamuwa inscription, lines 1 to 8"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/kilamuwa-lines-09-16.jpg",
+            "caption": "Kilamuwa inscription, lines 9 to 16"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-phoenician-aramaic-inscriptions-zakkur-hamath",
+      "slug": "verified-phoenician-aramaic-inscriptions-zakkur-hamath",
+      "order": 5,
+      "title": "Zakkur, king of Hamath and Luash: the stele from Tell Afis, front (KAI 202)",
+      "author_id": "zakkur-king-of-hamath",
+      "language": "Old Aramaic",
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "category": "inscription",
+      "date_approx": "c. 800 BCE",
+      "century": -8,
+      "source": "Musée du Louvre AO 8185 (photographs on Wikimedia Commons, CC BY-SA 2.0 FR and CC0) + C. C. Torrey's 1917 text and translation (public domain)",
+      "description": "The front of the Aramaic stele of Zakkur, king of Hamath: besieged by Bar-Hadad of Damascus and a league of kings, he prayed to Baalshamin, who answered him through seers. Torrey's 1917 text and translation with photographs of the inscribed face.",
+      "themes": [
+        "zakkur",
+        "zakar",
+        "hamath",
+        "hazrek",
+        "bar-hadad",
+        "aram",
+        "old-aramaic",
+        "baalshamin",
+        "seers",
+        "prophecy",
+        "siege",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "phoenician-aramaic-inscriptions/zakkur-stele.jpg",
+            "caption": "Stele of Zakkur, Louvre AO 8185"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/zakkur-lines-01-07.jpg",
+            "caption": "Zakkur stele, lines 1 to 7"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/zakkur-lines-08-17.jpg",
+            "caption": "Zakkur stele, lines 8 to 17"
+          }
+        ]
+      }
+    },
+    {
       "id": "verified-phoenician-aramaic-inscriptions-bar-rakib-samal",
       "slug": "verified-phoenician-aramaic-inscriptions-bar-rakib-samal",
-      "order": 2,
+      "order": 6,
       "title": "Bar-Rakib, king of Sam'al: the building inscription (KAI 216)",
       "author_id": "bar-rakib-king-of-samal",
       "language": "Old Aramaic",
@@ -101,6 +277,10 @@
             "caption": "Orthostat of Bar-Rakib with the building inscription (plate of 1911)"
           },
           {
+            "file": "phoenician-aramaic-inscriptions/bar-rakib-orthostat.jpg",
+            "caption": "The same orthostat in the museum, Istanbul (photograph of 2014)"
+          },
+          {
             "file": "phoenician-aramaic-inscriptions/bar-rakib-lines-01-11.jpg",
             "caption": "Bar-Rakib inscription, lines 1 to 11"
           },
@@ -114,7 +294,7 @@
     {
       "id": "verified-phoenician-aramaic-inscriptions-nerab-sin-zer-ibni",
       "slug": "verified-phoenician-aramaic-inscriptions-nerab-sin-zer-ibni",
-      "order": 3,
+      "order": 7,
       "title": "Sin-zer-ibni, priest of Sahar at Nerab: the funerary stele (KAI 225)",
       "author_id": "sin-zer-ibni-of-nerab",
       "language": "Old Aramaic",
@@ -157,48 +337,9 @@
       }
     },
     {
-      "id": "verified-phoenician-aramaic-inscriptions-tabnit-sidon",
-      "slug": "verified-phoenician-aramaic-inscriptions-tabnit-sidon",
-      "order": 4,
-      "title": "Tabnit, king of Sidon: the sarcophagus inscription (KAI 13)",
-      "author_id": "tabnit-king-of-sidon",
-      "language": "Phoenician",
-      "era": "Ancient Near East",
-      "tradition": "canaanite",
-      "category": "inscription",
-      "date_approx": "c. 500 BCE",
-      "century": -6,
-      "source": "Istanbul Archaeology Museums, sarcophagus of Tabnit (photograph on Wikimedia Commons, CC BY-SA 3.0) + G. A. Cooke's 1903 text and translation (public domain)",
-      "description": "The eight-line Phoenician epitaph of Tabnit, priest of Ashtart and king of Sidon, cut at the foot of the Egyptian sarcophagus in which he was buried: Cooke's 1903 text and translation with a photograph of the inscribed lines.",
-      "themes": [
-        "tabnit",
-        "sidon",
-        "phoenician-inscription",
-        "sarcophagus",
-        "ashtart",
-        "curse",
-        "epitaph",
-        "verified"
-      ],
-      "is_first_translation": false,
-      "status": "published",
-      "scans": {
-        "pages": [
-          {
-            "file": "phoenician-aramaic-inscriptions/tabnit-foot.jpg",
-            "caption": "Tabnit sarcophagus, foot of the lid: hieroglyphs above, the eight Phoenician lines below"
-          },
-          {
-            "file": "phoenician-aramaic-inscriptions/tabnit-inscription.jpg",
-            "caption": "Tabnit inscription, lines 1 to 8"
-          }
-        ]
-      }
-    },
-    {
       "id": "verified-phoenician-aramaic-inscriptions-nerab-si-gabbar",
       "slug": "verified-phoenician-aramaic-inscriptions-nerab-si-gabbar",
-      "order": 5,
+      "order": 8,
       "title": "Si-gabbar, priest of Sahar at Nerab: the funerary stele (KAI 226)",
       "author_id": "si-gabbar-of-nerab",
       "language": "Old Aramaic",
@@ -241,9 +382,48 @@
       }
     },
     {
+      "id": "verified-phoenician-aramaic-inscriptions-tabnit-sidon",
+      "slug": "verified-phoenician-aramaic-inscriptions-tabnit-sidon",
+      "order": 9,
+      "title": "Tabnit, king of Sidon: the sarcophagus inscription (KAI 13)",
+      "author_id": "tabnit-king-of-sidon",
+      "language": "Phoenician",
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "category": "inscription",
+      "date_approx": "c. 500 BCE",
+      "century": -6,
+      "source": "Istanbul Archaeology Museums, sarcophagus of Tabnit (photograph on Wikimedia Commons, CC BY-SA 3.0) + G. A. Cooke's 1903 text and translation (public domain)",
+      "description": "The eight-line Phoenician epitaph of Tabnit, priest of Ashtart and king of Sidon, cut at the foot of the Egyptian sarcophagus in which he was buried: Cooke's 1903 text and translation with a photograph of the inscribed lines.",
+      "themes": [
+        "tabnit",
+        "sidon",
+        "phoenician-inscription",
+        "sarcophagus",
+        "ashtart",
+        "curse",
+        "epitaph",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "phoenician-aramaic-inscriptions/tabnit-foot.jpg",
+            "caption": "Tabnit sarcophagus, foot of the lid: hieroglyphs above, the eight Phoenician lines below"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/tabnit-inscription.jpg",
+            "caption": "Tabnit inscription, lines 1 to 8"
+          }
+        ]
+      }
+    },
+    {
       "id": "verified-phoenician-aramaic-inscriptions-eshmunazar-sidon",
       "slug": "verified-phoenician-aramaic-inscriptions-eshmunazar-sidon",
-      "order": 6,
+      "order": 10,
       "title": "Eshmunazar II, king of Sidon: the sarcophagus inscription (KAI 14)",
       "author_id": "eshmunazar-ii-king-of-sidon",
       "language": "Phoenician",
@@ -296,9 +476,111 @@
       }
     },
     {
+      "id": "verified-phoenician-aramaic-inscriptions-yehawmilk-byblos",
+      "slug": "verified-phoenician-aramaic-inscriptions-yehawmilk-byblos",
+      "order": 11,
+      "title": "Yehawmilk, king of Byblos: the stele for the Lady of Byblos (KAI 10)",
+      "author_id": "yehawmilk-king-of-byblos",
+      "language": "Phoenician",
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "category": "inscription",
+      "date_approx": "c. 450 BCE",
+      "century": -5,
+      "source": "Musée du Louvre AO 22368 (heliogravure plate of the Corpus Inscriptionum Semiticarum, 1881, public domain; photograph on Wikimedia Commons, CC BY-SA 4.0) + G. A. Cooke's 1903 text and translation (public domain)",
+      "description": "The fifteen-line Phoenician stele of Yehawmilk, king of Byblos (about 450 BCE), who made a bronze altar, gold work and a portico for the Lady of Byblos because she heard his voice: Cooke's 1903 text and translation with the plate of the Corpus Inscriptionum Semiticarum.",
+      "themes": [
+        "yehawmilk",
+        "byblos",
+        "gebal",
+        "phoenician-inscription",
+        "baalat-gebal",
+        "dedication",
+        "altar",
+        "persian-period",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "phoenician-aramaic-inscriptions/yehawmilk-stele.jpg",
+            "caption": "Stele of Yehawmilk, Louvre AO 22368"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/yehawmilk-lines-01-04.jpg",
+            "caption": "Yehawmilk stele, lines 1 to 4 (plate of 1881)"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/yehawmilk-lines-05-09.jpg",
+            "caption": "Yehawmilk stele, lines 5 to 9 (plate of 1881)"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/yehawmilk-lines-10-15.jpg",
+            "caption": "Yehawmilk stele, lines 10 to 15 (plate of 1881)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-phoenician-aramaic-inscriptions-tema-stele",
+      "slug": "verified-phoenician-aramaic-inscriptions-tema-stele",
+      "order": 12,
+      "title": "The Tema stele: Salm-shezeb, priest of Salm of Hajam (KAI 228)",
+      "author_id": "tema-stele-salm-shezeb",
+      "language": "Aramaic",
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "category": "inscription",
+      "date_approx": "5th century BCE",
+      "century": -5,
+      "source": "Musée du Louvre AO 1505 (heliogravure plate of the Corpus Inscriptionum Semiticarum, public domain; photograph on Wikimedia Commons, CC0) + G. A. Cooke's 1903 text and translation (public domain)",
+      "description": "The Aramaic stele from the oasis of Tema in Arabia: the gods of Tema grant Salm-shezeb and his descendants a priesthood and a yearly income of palms. Cooke's 1903 text and translation with the plate of the Corpus Inscriptionum Semiticarum.",
+      "themes": [
+        "tema",
+        "tayma",
+        "arabia",
+        "aramaic",
+        "salm",
+        "priesthood",
+        "grant",
+        "date-palms",
+        "curse",
+        "persian-period",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "phoenician-aramaic-inscriptions/tema-stele.jpg",
+            "caption": "The Tema stele, Louvre AO 1505"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/tema-lines-01-11.jpg",
+            "caption": "Tema stele, front, lines 1 to 11 (plate of the Corpus)"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/tema-lines-12-17.jpg",
+            "caption": "Tema stele, front, lines 12 to 17 (plate of the Corpus)"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/tema-lines-18-23.jpg",
+            "caption": "Tema stele, front, lines 18 to 23 (plate of the Corpus)"
+          },
+          {
+            "file": "phoenician-aramaic-inscriptions/tema-side.jpg",
+            "caption": "Tema stele, side: the priest before the altar, with his name"
+          }
+        ]
+      }
+    },
+    {
       "id": "verified-phoenician-aramaic-inscriptions-carpentras-stele",
       "slug": "verified-phoenician-aramaic-inscriptions-carpentras-stele",
-      "order": 7,
+      "order": 13,
       "title": "The Carpentras stele: epitaph of Taba, worshipper of Osiris (KAI 269)",
       "author_id": "carpentras-stele-taba",
       "language": "Aramaic",
@@ -347,6 +629,46 @@
       "bio": "King of Byblos who made the sarcophagus for his father Ahiram and had the warning cut on its lid."
     },
     {
+      "id": "yehimilk-king-of-byblos",
+      "name": "Yehimilk, king of Byblos",
+      "dates": "mid-10th century BCE",
+      "century": -10,
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "language": "Phoenician",
+      "bio": "King of Byblos who recorded his building and repair of temples; Elibaal and Shipitbaal were his descendants."
+    },
+    {
+      "id": "shipitbaal-king-of-byblos",
+      "name": "Shipitbaal, king of Byblos",
+      "dates": "late 10th century BCE",
+      "century": -10,
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "language": "Phoenician",
+      "bio": "King of Byblos, son of Elibaal; his inscription records a wall he built for the Lady of Byblos."
+    },
+    {
+      "id": "kilamuwa-king-of-samal",
+      "name": "Kilamuwa, king of Sam'al",
+      "dates": "c. 825 BCE",
+      "century": -9,
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "language": "Phoenician",
+      "bio": "King of Sam'al (Zincirli), son of Hayya, who set up a Phoenician inscription at the entrance of his palace."
+    },
+    {
+      "id": "zakkur-king-of-hamath",
+      "name": "Zakkur, king of Hamath and Luash",
+      "dates": "c. 800 BCE",
+      "century": -8,
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "language": "Old Aramaic",
+      "bio": "King of Hamath and Luash in Syria, who set up a stele to thank Baalshamin for saving him from a league of kings."
+    },
+    {
       "id": "bar-rakib-king-of-samal",
       "name": "Bar-Rakib, king of Sam'al",
       "dates": "c. 730 BCE",
@@ -367,16 +689,6 @@
       "bio": "Priest of the moon god Sahar at Nerab near Aleppo; his gravestone carries his image and a curse on anyone who moves it."
     },
     {
-      "id": "tabnit-king-of-sidon",
-      "name": "Tabnit, king of Sidon",
-      "dates": "c. 500 BCE",
-      "century": -6,
-      "era": "Ancient Near East",
-      "tradition": "canaanite",
-      "language": "Phoenician",
-      "bio": "Priest of Ashtart and king of Sidon, father of Eshmunazar II; his epitaph is cut on the sarcophagus in which he was buried."
-    },
-    {
       "id": "si-gabbar-of-nerab",
       "name": "Si-gabbar, priest of Sahar at Nerab",
       "dates": "7th century BCE",
@@ -387,6 +699,16 @@
       "bio": "Priest of the moon god Sahar at Nerab near Aleppo; on his gravestone he speaks of his long life and the children of the fourth generation who mourned him."
     },
     {
+      "id": "tabnit-king-of-sidon",
+      "name": "Tabnit, king of Sidon",
+      "dates": "c. 500 BCE",
+      "century": -6,
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "language": "Phoenician",
+      "bio": "Priest of Ashtart and king of Sidon, father of Eshmunazar II; his epitaph is cut on the sarcophagus in which he was buried."
+    },
+    {
       "id": "eshmunazar-ii-king-of-sidon",
       "name": "Eshmunazar II, king of Sidon",
       "dates": "5th century BCE",
@@ -395,6 +717,26 @@
       "tradition": "canaanite",
       "language": "Phoenician",
       "bio": "King of Sidon, son of Tabnit and of Amashtart; he died young in the fourteenth year of his reign and was buried in an Egyptian sarcophagus inscribed with his epitaph."
+    },
+    {
+      "id": "yehawmilk-king-of-byblos",
+      "name": "Yehawmilk, king of Byblos",
+      "dates": "c. 450 BCE",
+      "century": -5,
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "language": "Phoenician",
+      "bio": "King of Byblos in the Persian period, who dedicated a bronze altar, gold work and a portico to the Lady of Byblos."
+    },
+    {
+      "id": "tema-stele-salm-shezeb",
+      "name": "Stele of Salm-shezeb, priest at Tema",
+      "dates": "5th century BCE",
+      "century": -5,
+      "era": "Ancient Near East",
+      "tradition": "canaanite",
+      "language": "Aramaic",
+      "bio": "Priest of the god Salm of Hajam in the oasis of Tema in Arabia; the stele records the grant made to him and his descendants."
     },
     {
       "id": "carpentras-stele-taba",

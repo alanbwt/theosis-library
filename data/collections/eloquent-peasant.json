@@ -5,15 +5,15 @@
     "label": "Tale of the Eloquent Peasant",
     "group": "Egypt",
     "date_sort": -1850,
-    "author_name": "Papyrus Berlin P 10499 recto (late Middle Kingdom, c. 1800-1650 BCE)",
+    "author_name": "Papyri Berlin P 10499 and P 3025 (Middle Kingdom, c. 1850-1650 BCE)",
     "source_url": "https://id.smb.museum/object/606744",
     "critical_edition": "Thesaurus Linguae Aegyptiae, ed. P. Dils (AED-TEI)",
     "translator_name": "Alan H. Gardiner (1923)",
     "original_lang_label": "Egyptian · TLA transliteration",
     "original_lang_code": "egy",
     "edition_label": "Hieroglyphic transcription (TLA, Unicode)",
-    "search_terms": "eloquent peasant khunanup khuninpu khun-anup beredte bauer berlin 10499 ramesseum rensi nemtynakht wadi natrun herakleopolis middle kingdom tale gardiner",
-    "description": "The Tale of the Eloquent Peasant as far as an open photograph of a papyrus reaches: the opening of the tale on the Ramesseum papyrus in Berlin (pages 1-7), with the TLA transliteration and hieroglyphs and Gardiner's English."
+    "search_terms": "eloquent peasant khunanup khuninpu khun-anup beredte bauer berlin 10499 3025 ramesseum rensi nemtynakht wadi natrun herakleopolis middle kingdom tale gardiner",
+    "description": "The Tale of the Eloquent Peasant as far as an open photograph of a papyrus reaches: the opening on the Ramesseum papyrus in Berlin (pages 1-7) and the ninth petition on the Berlin roll P 3025 (lines 91-125), with the TLA transliteration and hieroglyphs and Gardiner's English."
   },
   "texts": [
     {
@@ -72,6 +72,48 @@
           }
         ]
       }
+    },
+    {
+      "id": "verified-eloquent-peasant-ninth-petition-berlin-3025",
+      "slug": "verified-eloquent-peasant-ninth-petition-berlin-3025",
+      "order": 2,
+      "title": "Tale of the Eloquent Peasant: the ninth petition (Berlin papyrus 3025, lines 91-125)",
+      "author_id": "pberlin-p-3025",
+      "language": "Egyptian",
+      "era": "Ancient Near East",
+      "tradition": "egyptian",
+      "category": "literature",
+      "date_approx": "c. 1850-1800 BCE (12th Dynasty copy)",
+      "century": -19,
+      "source": "Papyrus Berlin P 3025 (photographs: Staatliche Museen zu Berlin, Ägyptisches Museum und Papyrussammlung / Sandra Steiß) + TLA transliteration and hieroglyphs (AED-TEI, CC BY-SA 4.0) + A. H. Gardiner, The Eloquent Peasant, Journal of Egyptian Archaeology 9 (1923)",
+      "description": "The peasant’s last petition to the high steward Rensi, and how he is called back, on the Berlin roll B2, with the TLA text and Gardiner’s English.",
+      "themes": [
+        "eloquent-peasant",
+        "middle-kingdom",
+        "tale",
+        "justice",
+        "egypt",
+        "papyrus",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "eloquent-peasant/p3025-frame-d-l091-097.jpg",
+            "caption": "pBerlin P 3025, frame D, lines 91-97"
+          },
+          {
+            "file": "eloquent-peasant/p3025-frame-e-l098-110.jpg",
+            "caption": "pBerlin P 3025, frame E, lines 98-110"
+          },
+          {
+            "file": "eloquent-peasant/p3025-frame-e-l111-125.jpg",
+            "caption": "pBerlin P 3025, frame E, lines 111-125"
+          }
+        ]
+      }
     }
   ],
   "authors": [
@@ -84,6 +126,16 @@
       "tradition": "egyptian",
       "language": "Egyptian",
       "bio": "Hieratic roll found in 1896 in a tomb under the Ramesseum at Thebes, with the Tale of the Eloquent Peasant on the front and the Story of Sinuhe on the back."
+    },
+    {
+      "id": "pberlin-p-3025",
+      "name": "Papyrus Berlin P 3025",
+      "dates": "12th Dynasty (c. 1850-1800 BCE)",
+      "century": -19,
+      "era": "Ancient Near East",
+      "tradition": "egyptian",
+      "language": "Egyptian",
+      "bio": "Hieratic roll of the 12th Dynasty in Berlin, copy B2 of the Tale of the Eloquent Peasant, which keeps the end of the tale."
     }
   ]
 }

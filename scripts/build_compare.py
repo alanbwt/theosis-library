@@ -138,6 +138,9 @@ def main():
                 continue  # the Greek shown is a printed edition, not this manuscript's own text
             if prefix in ("verified-lxx-alexandrinus-", "verified-sinaiticus-") and "Numbering:" in d.get("introduction", ""):
                 continue  # verse numbers differ from the Hebrew; a verse-number table would mislead
+            is_kjv = "King James" in d.get("language", "") or "KJV" in ((d.get("verification") or {}).get("translation_source") or "")
+            if prefix not in ("verified-lxx-alexandrinus-", "verified-sinaiticus-"):
+                is_kjv = True
             book, ch0 = bc
             lang[wname] = "hbo" if prefix in ("verified-leningrad-", "verified-1qisaa-") else "grc"
             ch_o = ch_e = ch0
@@ -159,7 +162,7 @@ def main():
                         data[(book, c)][wname][v] = (t, s.get("scan_pages") or [], s.get("section"), tid)
                     entries[(book, c)][wname].add(tid)
                 for c, v, t in ev:
-                    if prefix != "verified-lxx-alexandrinus-" and not t.startswith("["):  # Brenton is not the KJV; a marker is not a verse
+                    if is_kjv and prefix != "verified-lxx-alexandrinus-" and not t.startswith("["):  # Brenton is not the KJV; a marker is not a verse
                         kjv[(book, c)].setdefault(v, t)
     OUT.mkdir(parents=True, exist_ok=True)
     for old in OUT.glob("*.html"):

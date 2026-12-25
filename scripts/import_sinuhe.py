@@ -222,8 +222,13 @@ B_SECTIONS = [
      "papyrus: 263 beside the first line, 265 beside the third and 270 beside the eighth (on both the museum "
      "photograph and M\u00f6ller's plate), 275 and 276 beside the last two (clear on M\u00f6ller's plate). "
      "Gardiner follows the Berlin roll here. His sentence 'Behold, I am in thy presence' begins with the first "
-     "word of line 263, and 'the Pedti born in Ti-muri' ends line 276. In line 276 the words in angle brackets "
-     "are additions of the TLA editor and are not written on the papyrus."),
+     "word of line 263, and 'the Pedti born in Ti-muri' ends line 276. Angle brackets in the "
+     "Egyptian mark what the TLA editor supplies: \u1e25m =f in line 263 and the whole clause \u1e0fd.jn =sn \u1e2bft "
+     "\u1e25m =f in line 269 are not on the papyrus, and Gardiner's English for 269 has no words for them. In line "
+     "276 hrw pn nfr ('this beautiful day') comes from another copy and is neither on this papyrus nor in the "
+     "English; but a word does stand on the papyrus between the first sign and 'son of', although the TLA has it in "
+     "angle brackets too: m\u1e6fn, which Gardiner (p. 107) prints as the reading of this roll and translates 'this "
+     "sheikh'."),
     ("B277-282", 277, 282, "He fled through fear of thee;", "to wait upon him.",
      "The vertical columns in the left half of frame H, read from right to left. Checked on the images: the "
      "museum photograph shows six columns (277-282); M\u00f6ller's plate of 1909 shows five (277-281, the "
@@ -407,7 +412,7 @@ def build_scans():
     plate = Image.open(io.BytesIO(source(PHOTO_M, MOELLER_URL, "jpeg").read_bytes())).rotate(-90, expand=True)
     w, h = plate.size
     save(plate.crop((int(w * 0.035), int(h * 0.06), int(w * 0.985), int(h * 0.92))), M_FILE)
-    for leaf in (174, 175, 181):
+    for leaf in (112, 174, 175, 181):
         source(f"gardiner1916_pages/leaf{leaf:04d}.jpg", GARDINER_LEAF.format(leaf), "jpeg")
 
 

@@ -180,7 +180,7 @@ BONES = [
             "no": 147, "page": 57,
             "zh": "己卯貞告于父丁",
             "en": "On the day <em>chi-mao</em> took an omen as to an announcement to Father Ting.",
-            "where": "己卯貞告 runs down the middle of the bone, 于父 stands in a short column to its right, and 丁 to the right of 于. Checked against Hopkins's facsimile no. 147, which has the same arrangement. Hopkins reads the date and the charge as one sentence; under Yingcang 1957 " + LEXICON + " lists 己卯 and 貞告于父丁 as separate items.",
+            "where": "己卯貞告 runs down the left side of the bone, 于父 stands in a short column to its right, and 丁 to the right of 于. Checked against Hopkins's facsimile no. 147, which has the same arrangement. Hopkins reads the date and the charge as one sentence; under Yingcang 1957 " + LEXICON + " lists 己卯 and 貞告于父丁 as separate items.",
         }],
     },
     {
@@ -207,7 +207,7 @@ BONES = [
             "no": 139, "page": 56,
             "zh": "己亥貞其祠于祖乙",
             "en": "On the day <em>chi-hai</em> took an omen as to the sacrifice to Tsu I.",
-            "where": "Upper middle of the piece, in large graphs. Three columns read from right to left: 己亥, then 貞其 and the sacrifice graph that Hopkins printed as 祠, with 乙 at the foot of that column, then 于祖. Checked against Hopkins's facsimile no. 139, which shows the same three columns. Under Yingcang 2402 " + LEXICON + " transcribes the sacrifice graph as 餗.",
+            "where": "Upper middle of the piece, in large graphs. Three columns read from right to left: 己亥, then 貞其 and the sacrifice graph that Hopkins printed as 祠, then 于祖乙. Checked against Hopkins's facsimile no. 139, which shows the same three columns. Under Yingcang 2402 " + LEXICON + " transcribes the sacrifice graph as 餗.",
         }],
     },
     {
@@ -235,7 +235,7 @@ BONES = [
             "no": 111, "page": 54,
             "zh": "戊申卜貞王徙于邵往來無災",
             "en": "On the day <em>mou-shên</em> took an omen as to the king moving to Shao: nothing harmful in going or returning.",
-            "where": "The bone carries a run of charges about the king going to this place on successive days, and its surface is stained. Of this charge 申, 卜 and 貞 can be made out in the left-hand column above the crack and 王 below it, with the place-name graph to the right of 王. The match rests on the bone number and on Hopkins's facsimile no. 111: the Cambridge finding list equates CUL 269 with Hopkins's H 469 and Yingcang 2557, and under Yingcang 2557 " + LEXICON + " lists a charge dated 戊申 about the king going to this place, the third of five on the bone.",
+            "where": "The bone carries a run of charges about the king's going on successive days, one above the other, and its surface is stained. This charge fills the photograph from the top down to the graphs just under the crack. Three columns read from left to right: 戊申卜貞 with 王 directly under the crack; then the verb Hopkins printed as 徙, 于 and the large place-name graph, which the crack crosses; then 往來無災 (無 written 亡) down the right-hand edge. 申 is faint; the rest can be followed. The next charge, dated 丁未, begins below. Hopkins's facsimile no. 111 has the same graphs in the same order, the place name with its large oval foot included, but sets them out in two columns, not three. The bone number agrees: under Yingcang 2557, which the Cambridge finding list equates with CUL 269, " + LEXICON + " lists a charge dated 戊申 about the king going to this place, the third of five on the bone and the only one in that catalogue with these opening words.",
         }],
     },
     {
@@ -262,22 +262,16 @@ BONES = [
     {
         "slug": "cul-0360", "cul": 360, "h": "689", "ying": "2560", "period": "V", "ark": "zm9zjz8ws",
         "material": "bone", "detail": (0.0, 0.44, 0.5, 0.80),
-        "shows": "obverse; the photograph is cut to the left-hand edge of the bone below its middle, where these two inscriptions stand in small fine graphs",
-        "title": "Oracle Bone CUL 360: The King Moving, the King Hunting",
-        "themes": ["king", "journeys", "hunting"],
-        "about": "Two charges, on the days dinghai and renwu, about the king going out and the king hunting: nothing harmful in going or returning.",
+        "shows": "obverse; the photograph is cut to the left-hand edge of the bone below its middle, where this inscription stands in small fine graphs",
+        "title": "Oracle Bone CUL 360: The King Moving",
+        "themes": ["king", "journeys"],
+        "about": "A charge on the day dinghai about the king going out: nothing harmful in going or returning.",
         "sections": [
             {
                 "no": 112, "page": 54,
                 "zh": "丁亥卜貞王徙往來無災",
                 "en": "On the day <em>ting-hai</em> took an omen as to the king moving: nothing harmful in going or returning.",
-                "where": "The upper of the two inscriptions at this edge. Three short columns read from right to left: 丁亥卜貞, then 王徙往, then 來無災. Checked against Hopkins's facsimile no. 112, which shows the same three columns. Under Yingcang 2560 " + LEXICON + " lists three charges of this kind and marks the rest of the carving on the bone as forged (其餘偽刻); some of that larger carving shows at the right of the photograph.",
-            },
-            {
-                "no": 113, "page": 54,
-                "zh": "壬午卜貞王田往來無災",
-                "en": "On the day <em>jên-wu</em> took an omen as to the king hunting: nothing harmful in going or returning.",
-                "where": "The lower of the two inscriptions at this edge, directly under the last. Three short columns read from right to left: 壬午卜貞, then 王田往來, then 無災. Checked against Hopkins's facsimile no. 113, which shows the same three columns.",
+                "where": "Upper left of the photograph. Three short columns read from right to left: 丁亥卜貞, then 王徙往, then 來無災. Checked against Hopkins's facsimile no. 112, which shows the same three columns. Under Yingcang 2560 " + LEXICON + " lists three charges of this kind and marks the rest of the carving on the bone as forged (其餘偽刻); some of that larger carving shows at the right of the photograph. Directly under this inscription stands another, dated 壬午 (Hopkins no. 113). It is not given here, because its last two graphs lie round the edge of the bone, out of sight in the photograph.",
             },
         ],
     },
@@ -338,7 +332,7 @@ def build_entry(b, order):
         "finding list of the collection places it in %s. Lionel Charles Hopkins (1854-1952) collected it in China and left it "
         "with the rest of his collection to Cambridge University Library.</p>"
         "<p>The Chinese shown here is not a modern edition. It is the transcription into modern characters that Hopkins printed in 1915, "
-        "eleven years after the first book on the bones appeared, in a list of sentences copied from his own specimens, and the English "
+        "twelve years after the first book on the bones appeared, in a list of sentences copied from his own specimens, and the English "
         "is the translation he printed beside it. Hopkins gave no specimen numbers. The bone was found through the Cambridge finding list "
         "and a search of the published transcriptions of the British collections, and the inscription was then checked by eye on the "
         "photograph against the facsimile Hopkins drew of it. His “took an omen” stands for the opening words of a divination charge. "

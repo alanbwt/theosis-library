@@ -669,7 +669,7 @@ body.vault a.v-btn { color: var(--v-ink); }
   .lib-facet-k { width: 100%; }
   .vgrid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.7rem; }
   .vcard-d { display: none; }
-  .v-langs { grid-template-columns: repeat(2, 1fr); }
+  .v-langs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .v-lang { min-height: 150px; padding: 1rem 0.85rem; }
   .v-lang-g { font-size: 1.9rem; }
   .v-media { grid-template-columns: repeat(2, 1fr); gap: 0.7rem; }

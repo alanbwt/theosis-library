@@ -91,7 +91,8 @@ column 2 (10.15, mid-column, seen in passing and not in a note).
   too poor to quote from. Adding them needs Legge's renderings keyed in from the print.
 - **Torn corners.** The lower outer corners of the first leaves are torn away, some patched with blank paper. The
   characters affected are named in the notes of these five sections (this is why the audit counts 5 sections whose
-  note admits a missing part); the Chinese shown there is the received text:
+  note admits a missing part). In the Chinese column the lost characters are supplied from the received text inside
+  square brackets (`LOST` in the importer), and each note says so:
 
   | Page | Lost | Damaged |
   |---|---|---|

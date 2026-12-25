@@ -21,9 +21,18 @@ Status: partial. Chapters 1 to 64 are complete (the last word and a half of chap
 
 The 1891 autotype facsimile (22 plates) was also found (archive.org `athnainpoliteiaa00aris`, second edition, June 1891). It was not used: the Library's photographs are in colour, sharper, and public domain by the Library's own statement. The facsimile numbers 37 columns where the Berlin edition and the Library's discs number 36 (its columns 33 to 35 are Berlin 33 and 34).
 
-**Greek.** F. G. Kenyon, *Aristotelis Atheniensium Respublica* (Oxford Classical Texts, 1920), digital text of the Perseus Digital Library, `tlg0086.tlg003.perseus-grc2` (CC BY-SA 4.0). The importer cleans the encoding slips of the digital file and nothing else: parentheses and quotation marks written as stray signs, a question mark standing for the dot under a doubtful letter, and Kenyon's column marks, which came into the file as a stray iota. Angle brackets are words Kenyon adds; square brackets words he would delete. The fragments printed after chapter 69 are not on the papyrus and are not used.
+**Greek.** F. G. Kenyon, *Aristotelis Atheniensium Respublica* (Oxford Classical Texts, 1920), digital text of the Perseus Digital Library, `tlg0086.tlg003.perseus-grc2` (CC BY-SA 4.0). The importer cleans the encoding slips of the digital file and nothing else: parentheses and quotation marks written as stray signs, a question mark standing for the dot under a doubtful letter, and Kenyon's column marks, which came into the file as a stray iota. One line-end hyphen left in the file (48.1, δη- μοσίῳ) is also closed. Angle brackets are words Kenyon adds; double brackets ⟦ ⟧ (two places, 16.10 and 18.2) words he would delete; single square brackets are letters lost on the papyrus (see the next section). The fragments printed after chapter 69 are not on the papyrus and are not used.
 
-**English.** Sir Frederic G. Kenyon's translation as revised for *The Works of Aristotle translated into English*, ed. W. D. Ross, vol. X (Oxford: Clarendon Press, 1920). Public domain (1920; first edition 1891). The text is the Project Gutenberg transcription (ebook 26095). It was compared word by word, by program, with the OCR of the scanned Oxford volume (archive.org `worksofaristotle0000wdro_f0a6`). The transcription drops or misprints a word in a number of places; 31 corrections are applied by the importer (`PG_FIXES`), each one checked against the print: for example "All loans [were] secured", "the Eleven, and [the Exchequer] Clerks", "Athenion" for "Anthemion", "Athens" for "Athena" in the story of Phye, "pubic" for "public", "for [ten?] years", "the [ninth] prytany". One sentence that the transcription places in chapter 69 ("Each juror receives two ballots ...") is a footnote in the print and is removed. Kenyon's footnotes are omitted. Square brackets in the English are Kenyon's.
+**English.** Sir Frederic G. Kenyon's translation as revised for *The Works of Aristotle translated into English*, ed. W. D. Ross, vol. X (Oxford: Clarendon Press, 1920). Public domain (1920; first edition 1891). The text is the Project Gutenberg transcription (ebook 26095). It was compared word by word, by program, with the OCR of the scanned Oxford volume (archive.org `worksofaristotle0000wdro_f0a6`). The transcription drops or misprints a word in a number of places; 31 corrections are applied by the importer (`PG_FIXES`), each one checked against the print: for example "All loans [were] secured", "the Eleven, and [the Exchequer] Clerks", "Athenion" for "Anthemion", "Athens" for "Athena" in the story of Phye, "pubic" for "public", "for [ten?] years", "the [ninth] prytany". One sentence that the transcription places in chapter 69 ("Each juror receives two ballots ...") is a footnote in the print and is removed. Kenyon's footnotes are omitted. Seven square brackets in the English are Kenyon's own ([They were tried], [Strategi], [Hipparchi], [= removal of burdens], [=Thirds], [ten?], [ninth]); all others mark lost words.
+
+## What the papyrus has lost
+
+The Oxford text prints restored letters without any mark. Kenyon's Berlin edition of 1903 encloses them in square brackets, and shows that whole words are gone in columns 1 to 6, 11, 20, 22 and 25 to 31, and in column 35. The first draft disclosed this only for columns 31 and 35.
+
+- **Greek.** The Berlin brackets were read on the page images of that edition (images n17 to n96 of `p2respublicaathe03aris`) and are set on the same letters of the Oxford text (`BERLIN_MARKS` in the importer, which stops if a passage is not found and checks that only brackets are added). Every word found to have lost more than half its letters is marked, and most smaller gaps. For columns 7 to 19, 23 and 24, where gaps are few, not every Berlin page was opened: a program compared the Berlin OCR with the Oxford text and the places it raised were then looked at. A gap whose brackets the OCR missed could remain unmarked there.
+- **English.** Where a word that has lost more than half its letters has an English word of its own, that English is in square brackets (`ENGLISH_MARKS`). Lost articles and particles with no English word are listed in `NO_ENGLISH`. The importer stops if any lost word is in neither list. These brackets are this library's; no word of Kenyon's English is changed.
+- **Notes.** Each section note names the words of which more than half is lost.
+- **Where the two editions fill a gap differently** (48.4, 48.5, 55.1, 63.2, 64.3) the Oxford words stand and the note says what the Berlin edition prints.
 
 ## How the columns were mapped
 
@@ -38,8 +47,8 @@ Column 10 holds only 25 lines of the Aristotle: the lower half of that stretch o
 ## Gaps and why
 
 - **Columns 32 to 34 (chapter 64.5 end to 68.2) are not built.** On column 32 the ink is too faded for me to read its first and last lines on the photograph, so the mapping could not be confirmed by eye. Columns 33 and 34 survive as strips; a large share of Kenyon's text there is restoration (part of it from the lexicographers), the Oxford Greek marks 20 gaps in chapter 67, and the English passes over the broken part of that chapter. Rule 12 applies.
-- **The last word and a half of chapter 64** (-του εἰληχός) stand at the head of column 32. The Greek of column 31 stops at ἑκάσ-; the English gives the closing sentence whole. This is the one section whose note the audit lists as admitting a missing part.
-- **Columns 31 and 35** are on the damaged fourth roll: the papyrus is in pieces with small breaks. The Oxford text prints the letters Kenyon supplies in those breaks without brackets (the Berlin edition marks each). The section notes say so. If the integrator prefers a stricter line, these two sections and column 36 can be dropped by removing the `roll-4` entry from `ROLLS` in the importer; columns 1 to 30 (chapters 1 to 63) stand on their own.
+- **The last word and a half of chapter 64** (-του εἰληχός) stand at the head of column 32. The Greek of column 31 stops at ἑκάσ-; the English gives the closing sentence whole, with "on which the lot has fallen" in brackets.
+- **Columns 31 and 35** are on the damaged fourth roll, with a break running down through most of the lines. 34 of about 250 words in each are lost or mostly lost; those words are bracketed in both columns. If a stricter line is wanted, the `roll-4` entry can be removed from `ROLLS` and its columns from `BOX`; columns 1 to 30 stand on their own.
 - The opening of the work was already missing when the papyrus was written; column 1 begins in mid-sentence.
 
 ## Open questions
@@ -50,8 +59,10 @@ Column 10 holds only 25 lines of the Aristotle: the lower half of that stretch o
 
 ## Checks
 
+- Second reader, 2026-12-24: 19 of the 33 pictures (columns 1, 3, 5, 8, 10, 12, 14, 16, 19, 20, 22, 24, 25, 27, 28, 30, 31, 35, 36) were looked at again and the legible first and last lines matched to the Greek. No column was misplaced. The picture of column 35 cut off its line ends; it is now wider and shows them.
+
 - `python3 scripts/check_collection.py aristotle-athenian-constitution`: `aristotle-athenian-constitution: 4 entries, 33 sections, 0 hard failures, 0 warnings`
-- `python3 scripts/audit_three_parts.py --only aristotle-athenian-constitution`: `HARD FAILURES 0   warnings 0   sections whose note admits a missing part 1`
+- `python3 scripts/audit_three_parts.py --only aristotle-athenian-constitution`: `HARD FAILURES 0   warnings 0   sections whose note admits a missing part 19` (the count is of notes, not failures: 19 section notes say that letters are lost in breaks, and that of column 31 also says that it stops a word and a half before the end of chapter 64)
 
 ## Proposed atlas block (for the integrator)
 

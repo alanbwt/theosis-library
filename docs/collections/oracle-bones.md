@@ -1,8 +1,8 @@
 # oracle-bones: Shang oracle bone inscriptions (Cambridge, Hopkins Collection)
 
-- **Status:** partial. 9 entries (one per bone), 11 sections (one per inscription), 9 image files. The brief asked for 20 to 40 bones; the three parts could be met honestly for 9.
+- **Status:** partial. 9 entries (one per bone), 10 sections (one per inscription), 9 image files. The brief asked for 20 to 40 bones; the three parts could be met honestly for 9.
 - **Photographs:** Cambridge University Library, Hopkins Collection, from the Cambridge Digital Library IIIF image service (`images.lib.cam.ac.uk/iiif/MS-CHI-BONES-CUL-NNNNN-000-00001.jp2`, the obverse). Licence as stated in every record: images CC BY-NC 4.0. Each frame is cut to the bone by the importer (the black cloth and the scale bar are removed). Where the inscription is small on a large or long bone the photograph is cut to the part that holds it, as the spec allows: CUL 4, 180, 269, 271, 360 and 605 are such details, CUL 82, 347 and 375 show the whole face. Long side at most 2,000 px, quality 82, nothing enlarged. The boxes used are in `data/sources/oracle-bones/photos/bone-boxes.json` and `regions.tsv`.
-- **Chinese and English:** L. C. Hopkins, "The Archives of an Oracle", Journal of the Royal Asiatic Society 1915, pp. 49-61, sentences 111, 112, 113, 117, 118, 121, 135, 139, 140, 145 and 147, each with his transcription into modern characters and his English. Public domain (1915; Hopkins died 1952). Read from the page images of the Internet Archive scan `in.ernet.dli.2015.70562` (saved in `data/sources/oracle-bones/jras-pages/`), not from the OCR. His romanisation and his notes are left out. Brackets and asterisks in the Chinese are his.
+- **Chinese and English:** L. C. Hopkins, "The Archives of an Oracle", Journal of the Royal Asiatic Society 1915, pp. 49-61, sentences 111, 112, 117, 118, 121, 135, 139, 140, 145 and 147, each with his transcription into modern characters and his English. Public domain (1915; Hopkins died 1952). Read from the page images of the Internet Archive scan `in.ernet.dli.2015.70562` (saved in `data/sources/oracle-bones/jras-pages/`), not from the OCR. His romanisation and his notes are left out. Brackets and asterisks in the Chinese are his.
 - **Mapping:** Hopkins printed no specimen numbers, so the bones had to be found.
   1. Each sentence was searched in the full-text search of the Academia Sinica lexicon database of pre-Qin inscriptions (`inscription.asdc.sinica.edu.tw`, the catalogue of British collections, Yingcang). That database is all rights reserved and was used as a finding aid only; none of its text is published here beyond single readings quoted in notes.
   2. The Yingcang number was turned into the Cambridge number through the library's finding list (Wayback copy, parsed to `data/sources/oracle-bones/cul-finding-list.json`).
@@ -16,6 +16,7 @@
 - **Cambridge Digital Library has no translations.** The lead in the brief did not hold: of 693 records only CUL 1 has a transcription and none has English, only a theme word.
 - **Topics not covered:** war, childbirth, the ten-day week formula, and an eclipse or date record. No public-domain or openly licensed English keyed to a photographed bone was found for any of them. The eclipse bone CUL 1 is photographed and transcribed by Cambridge but has no open English.
 - **Hopkins sentences left out:**
+  - 113 (CUL 360, under no. 112): bone and inscription confirmed, but its last two graphs (無災, "nothing harmful") lie round the edge of the bone and are not visible in either Cambridge photograph, front or back. Cut in the second review.
   - 144 獲鹿三 (CUL 368, found and confirmed): three characters, under the audit's floor of four letters for an original.
   - 141 (same bone as 140): Hopkins's day and his 月 differ from the later transcription.
   - 142, 143 (the ten-day formula): Hopkins read the word for the ten-day week as 有, so his English misses the sense.
@@ -27,13 +28,14 @@
 
 ## Unsure
 
-- CUL 269 (no. 111): the surface is stained. Part of the inscription is legible on the photograph; the match rests mainly on the bone number and on Hopkins's facsimile. The scan note says so.
+- CUL 269 (no. 111): the graphs of the charge can be followed on the photograph in three columns (申 is faint) and agree in order with Hopkins's facsimile, but he drew them in two columns. The bone number supports the match and no other bone in the Yingcang catalogue has this opening.
+- Second review, 2026-12-24: all nine photographs and all ten sentences were opened again and compared with Hopkins's printed text (pp. 54-57) and plate. Corrected then: the column descriptions of no. 139 and no. 147, the note on no. 111, and no. 113 removed.
 - `era` is set to "Axial Age" to follow the other China collections; the fixed list has no era that fits the late Shang.
 - The audit prints one warning ("English may not be English") on a short section; the English is Hopkins's.
 
 ## Checks
 
-- `python3 scripts/check_collection.py oracle-bones`: `oracle-bones: 9 entries, 11 sections, 0 hard failures, 4 warnings` (four originals under ten characters, as the inscriptions are).
+- `python3 scripts/check_collection.py oracle-bones`: `oracle-bones: 9 entries, 10 sections, 0 hard failures, 4 warnings` (four originals under ten characters, as the inscriptions are).
 - `python3 scripts/audit_three_parts.py --only oracle-bones`: `HARD FAILURES 0   warnings 1   sections whose note admits a missing part 0`.
 
 ## Rebuild

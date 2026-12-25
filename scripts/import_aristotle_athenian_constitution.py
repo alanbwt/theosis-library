@@ -67,7 +67,7 @@ BOX = {
     24: ("8", 3456, 320, 3770, 935),
     25: ("9", 1560, 2100, 3360, 6230), 26: ("9", 3360, 2100, 5510, 6230), 27: ("9", 5500, 2100, 7830, 6230),
     28: ("9", 7830, 2100, 9950, 6230), 29: ("9", 9950, 2100, 12064, 6230), 30: ("9", 12064, 2100, 14300, 6230),
-    31: ("a", 315, 540, 850, 1580), 35: ("a", 2490, 540, 2945, 1580), 36: ("a", 2930, 540, 3585, 1130),
+    31: ("a", 315, 540, 850, 1580), 35: ("a", 2490, 540, 2985, 1580), 36: ("a", 2930, 540, 3585, 1130),
 }
 COLUMNS = sorted(BOX)
 
@@ -251,6 +251,8 @@ def split_greek():
             oct_marks.add(k)
         elif not intag and c.isalpha():
             k += 1
+    assert S.count("τῷ δη- μοσίῳ") == 1                      # a line-end hyphen left in the digital file (48.1)
+    S = S.replace("τῷ δη- μοσίῳ", "τῷ δημοσίῳ")
     S = re.sub(r" {2,}", " ", S.replace("‖", ""))
     S = re.sub(r"\s+([,.·;)”⟩])", r"\1", S)
     L, P = letters_index(S)
@@ -425,6 +427,363 @@ def split_english():
 
 
 # ---------------------------------------------------------------------------------------------------------
+# 3b. What the papyrus has lost. The Oxford text prints restored letters without a mark; Kenyon's Berlin
+#     edition of 1903 encloses them in square brackets. The brackets below were read on the page images of the
+#     Berlin edition (archive.org p2respublicaathe03aris, images n17 to n96) and are set on the same letters of
+#     the Oxford text. Only brackets are added; no letter is changed.
+# ---------------------------------------------------------------------------------------------------------
+BERLIN_MARKS = {
+    1: ("[καθ]ίστασαν|διὰ [βίου]|[δε]καέτειαν|[πολ]εμαρχία|ὅθε[ν κ]αὶ|μετε[πέ]μψαντο|τ[οῦ ἄ]ρ[χ]οντος|"
+        "[ταύ]την|Κοδ[ρι]δ[ῶν]|ἁπλῶ[ς]|θ[εσ]μοθέται|αἱρουμέ[νων]|ἀμφι[σ]βητ[ού]ντων|πολεμαρ[χ]ήσας|"
+        "[ἅπ]αντες|[κρίν]ειν"),
+    2: ("διε[γγ]υᾶν|πρὸ[ς τὴν τῶν] Ἀρεοπαγιτῶν|[φύ]σει|[ἠ]λάσατε|τα[ῦτʼ] ἔσεται|φι[λαργυρ]ίαν|δ[ανε]ίζειν|"
+        "τιν[ες]|διαβάλλ[ει]ν|[γν]ωρίμω[ν]|β[ουλ]όμενοι|πιθ[ανώ]τερος|ε[ἰκ]ὸς|[ὥ]στʼ|ἀπεχ[θέ]σθαι|ἱπ[πέα]|"
+        "τὰς μὲ[ν ἄλλ]ας ἀρχάς"),
+    3: ("δια[τελ]οῦσιν|[Σόλ]ων|Ἀ[ρεί]ῳ [πάγῳ βου]λὴ|[ἐν]ια[υτ]ὸν [διατάξα]σα|[ἐκ] δὲ [τῆς] φυ[λῆ]ς|"
+        "δαπ[άνας]|πολλαχο[ῦ γέ]γραπται|ἀργυρ[ίο]υ|β[ου]λὴν|ἐπὶ [τὸ] νομοφυλακεῖν|[ζη]μιοῦν|"
+        "π[ρ]όφασιν διʼ ὃ [τὸ ἐ]κτ[ίν]εσθαι|θέντ[ος]|εἰσα[γγ]ελ[ία]ς|[ἀγα]πῶντας|μ[ὴ]|"
+        "[περὶ τὰ]ς ἀρχὰς τ[οῦ]τον|τιμωρ[εῖ]ν|δικαστή[ριον] ἔφε[σι]ς|γεγράφθ[αι το]ὺς|[πο]λλὰς|"
+        "δικαστήρ[ιον]|[ὁ] δῆ[μος κ]ύριος|[δ]ίκ[αιον]|[ἀπο]κοπὴν"),
+    4: ("τ[ὸ] νόμισμα|[αἱ τ]ρεῖς|ε[ἰπ]ὼν|[ἥ]ξει|μ[ικ]ρ[ὸ]ν παραλλάξ[ειν]|βέ[λτι]στα|λοξ[ὸν ὀ]φθαλμοῖσʼ|"
+        "ἄ[λλ]α δʼ ο[ὐ]|[ῥέζ]ειν|πιεί[ρ]ας|[πάλιν] δὲ|ἀπ[οκ]οπῆς|χ[ρε]ῶν|τρομευμέν[ους]|[κ]ακοφραδής|"
+        "ἐναντίο[ισι]ν"),
+    5: ("στ[άσ]ιν|ἔδοξ[εν]|διὰ [τὴν] πρὸς|ἀφ[ῃ]ρημένοι|μετὰ τὴν [τῶν] τυράννων|ἀνδρειό[τε]ρος|τυραν[νίδι]|"
+        "[οὐκ ἔ]πειθεν|μὲν [οὖν ο]ὐδὲν"),
+    6: ("καὶ [χρόνον προσηγό]ρευεν μικρόν|τ[ὰ ὅπ]λα καὶ [κατα]κλείσαντες|αὐ[τὸς]|ἀ[πό]ροις|σχολάζω[σι]ν|"
+        "[Ὑμ]ηττῷ|παντελῶ[ς π]έτρας|φιλερ[γ]ίαν|[ἐ]θρ[ύλλο]υν ὡς [ἡ]|Κρόν[ου]|διαδε[ξα]μένων|"
+        "ἦ[ν] τῶν ε[ἰρη]μένων|ἄλλο[ις] ἐβ[ούλ]ετο|[κ]αί [ποτ]ε|ἀπο[λο]γησόμενος|[τῇ ἀρ]χ[ῇ] καὶ [ὅ]τʼ|"
+        "προσ[ή]γετο"),
+    11: ("παρανομούσαις δὲ οὐ συγχω[ρ]ῶν|κι[νήσα]ντες|το[ῦ Ἀναφλ]υ[σ]τίου"),
+    17: ("[Δ]ημάρετον"),
+    20: ("ἀνάδαστο[ν]|[κατο]ικήσαντας|Ξε[ναι]νέτου|ὕστε[ρο]ν|τὴν [νῦν] οὖσαν|π[ο]λιτείαν|ταύτη[ν]"),
+    21: ("[ἄν]δρας|[δ]ημόταις|δ[οκ]ιμάζει|δόξ[ῃ]|[κ]ατὰ φυλὰς|χειροτ[ο]νεῖ|τροφ[ὴν]"),
+    22: ("δίκ[η]ν|πρό[φ]ασις|ἐπικλή[ρου]|διε[ξ]ελθόντων|[χ]ειροτονοῦσι|κἄν τ[ι]ς ὑποσχόμενός|"
+        "[ὑπὲρ] ὧν ἂν βούληται"),
+    25: ("ἐξ αὑ[τῆς]|[ἀπ]οφαίνει|κλη[ροῦτα]ι|νόμ[ον (ἔτι γὰρ ὁ] νόμος|παραλαμβάνου[σι]|χρ[ήματ]α|φ[υ]λῆς|"
+        "[μ]ισθοῦσι|ἐναντίον τῆς [βουλῆς]|ἔ[τη] πεπραμένα|ἐναν[τίον τῆς] βουλῆς|ἐνιαυτ[ὸ]ν|[ὅσου] ἂν|"
+        "πρ[υτ]ανείαν|[ἐ]νιαυτοῦ|[ἐπ]ὶ τῆς|γρα[φ]έντα|πωλ[οῦσιν. ἔστι] δὲ τῶν|"
+        "γραμματεί[οις λε]λε[υ]κωμένοις|ἐπὶ τῆς [θ] πρυτανείας|πρυ[τ]ανείας|κ[ατὰ] τὰς|[κατα]βολή|"
+        "καθελ[ὼν] ἀπ[ὸ τῶν]|καταβληθ[ῆν]αι κ[αὶ ἀ]παλειφθῆναι|προεξαλει[φθῇ]|[εἰσὶ] δʼ ἀποδέκται|"
+        "[γρα]μματεῖα|ἐναντίον τ[ῆς βουλῆς]|τ[ῷ δη]μοσίῳ|διπλά[σιον ἀ]νάγκη τὸ [ἐλλ]ειφθὲν|"
+        "εἰσπράτ[τειν ἡ βο]υλὴ|[κυ]ρία|π[άσα]ς|εἰσ[φέρου]σι|προ[τιθ]έασιν|μερισμ[ὸν ἢ ἄρ]χοντα|"
+        "ἀδικ[εῖν. κ]ληροῦσι|τ[αῖς ἀρ]χαῖς|φυ[λῆς ἑ]κάστης|ταῖς ἀ[γορ]αῖς|βούλ[ηταί]|ἡ[μερῶν ἀφʼ] ἧς|"
+        "δ[η]μο[σί]α[ν]|τό [θʼ αὑτο]ῦ|ἐ[πιγραψ]άμενος|ἀν[ακρίνα]ς|δήμ[ους τοῖς]|θεσμοθέτα[ις]|"
+        "[ταύτην τὴν]|δικαστ[αί, τοῦτο κύ]ριόν|καλ[ὸν ἵππον ἔχ]ων|δυναμ[ένοις ἀκολ]ουθεῖν|"
+        "γνάθ[ο]ν [ἐπιβ]άλλει|προ[δ]ρ[όμους οἵ]τινες"),
+    26: ("[ὁμολογῶ]σι|δι[κ]αστήριον|δ[η]μόσια|εἰσάγ[ον]τες|κύρι[οι]|πρότερ[ον] μὲν ἦσαν|ὀλιγαρχία[ν]"),
+    27: ("δ[ικά]ζε[ι]ν|[ἐ]ὰν μὴ δύνωνται|το[ῖ]ς|τι[ν]ὰ ἐν ἐκείνῳ|ἐπωνύμ[ου]|ἄρξ[αντ]ας|ἐχ[ει]ροτόνουν|"
+        "προξενί[αι]ς|κύ[ρι]ος|[οἳ] τά τε μ[αν]τευτὰ|μάντε[ων]|[καὶ τ]ὰς πεντετηρίδας|"
+        "ε[ἰσὶ δ]ὲ πεντετηρίδες μία μ[ὲν ἡ εἰ]ς|ἑπ[τ]ετηρὶς|[δʼ Ἡράκλε]ια|τετάρτη [δʼ] Ἐλευσ[ίν]ια|"
+        "Πα[ν]αθήναια|ἐγγίγνε[ται. νῦν] δὲ πρόσκειται [καὶ Ἡ]φαίσ[τια]|Πει[ραι]έα|Σαλαμ[ῖνι]|τοὔ[ν]ομα|"
+        "εἰ[ρη]μένων|[πράξε]ων|[εἴρ]ηται· [νῦν]|βασιλ[έ]α|β[ουλ]ῇ|ἄρχοντ[ες]|ἄ[ρ]χοντες|ὅντ[ινʼ]|"
+        "δοκιμ[α]σίας"),
+    28: ("[καὶ] τὰ τέλη|κ[ά]λει|ἀπ[ο]δοκιμάσαι|ἐφʼ ο[ὗ]|μ[έρ]ει|εἰσ[άγει, ἐά]ν τις ἢ λελῃτουργη[κέ]ν[αι]|"
+        "λῃτουρ[γίαν, ἢ ἀ]τελὴς εἶναι λελῃτ[ου]ργ[ηκὼς ἑ]τέραν|"
+        "αὐτῷ [τῆς ἀτελ]είας μὴ ἐξεληλυθό[των, ἢ τὰ] ἔτη|παι[σὶν χορ]ηγοῦντα|τετταρά[κον]τα|"
+        "ἀρχ[ι]θέω[ρον τῷ]|ἐπιμελεῖτ[αι τῆς τ]ε|μ[εγά]λων|κ[αὶ τὰ] εἰς|αὑτῶ[ν] ἀνήλι[σ]κον|"
+        "φυλῆ[ς ἑκ]άστης|ἐπιμελ[εῖτα]ι|τῶ[ν Διο]νυσίων|δ[ὲ καὶ] δίκαι|[γο]νέων|δ[ι]ώκειν|"
+        "κακώσε[ως (αὗτ]αι|κατὰ [τῶν] ἐπιτρόπων καὶ|[αὗται κατὰ τῶν] ἐπιτρό[π]ων|"
+        "τὰ [ὑπάρχοντα ἀ]πολλύν[αι]|κοινὰ [τὰ ὄντα νέμεσθαι]|ἐπι[τρ]οπῆς κατάστασιν|"
+        "εἰς [ἐμφανῶν κατάστασ]ιν|ἐπίτρ[οπ]ον|ἐπι[δικασίαι. ἐπιμελεῖτ]αι|[ὀρφ]ανῶν|"
+        "τελευτ[ήσαντος τοῦ ἀνδ]ρὸς σκή[πτω]νται|ἐπιβάλ[λειν ἢ εἰσάγειν εἰς] τὸ δικα[στή]ριον|"
+        "ἐπικλ[ήρων, ἕως ἄν τις τετταρ]ακαιδε[κέ]τις|λαμβάν[ει. καὶ τοὺς ἐπιτρόπους]|[δι]δῶσι|"
+        "καὶ ὁ [μὲν ἄρχων ἐπιμελεῖτ]αι τούτ[ων· ὁ] δὲ βασιλεὺς|"
+        "ἐπιμελεῖτ[αι μετὰ τῶν ἐπιμελητῶν ὧ]ν ὁ δῆμ[ος χ]ειροτονεῖ|"
+        "ἕνα δʼ [ἐξ Εὐμολπιδῶν, ἕνα] δʼ ἐκ Κηρ[ύκω]ν|ἐστι [πομπή τε καὶ ἀγών. τ]ὴν μὲν οὖν πο[μπ]ὴν"),
+    29: ("φόν[ου]|τούτ[ῳ] ἐπὶ|ταῦ[τʼ ἐφέται]|δικάζο[υ]σιν|ἱερ[ῷ]|ν[όμος]|ἀπο[σ]τασίου|ἀπροστασ[ί]ου|"
+        "οὗ[τ]οι|εἴ [τ]ου|θαν[ά]τῳ"),
+    30: ("ἔλα[ιον]|ἑαυ[τοῦ]|[Ἄρε]ιον|πάλι[ν]|κ[η]ρῦξαι|ταξ[ι]άρχους|διελόμ[ενοι]|το[ῦ] Ἄμμωνος|"
+        "Ἑκ[ατ]ομβαιῶνα|[κ]ληρ[οῦ]σ[ιν]|θεσμο[θετῶν τῆς]|ε[ἰς] τὰ δικαστ[ή]ρια|κληρ[ωτήρι]α|δ[ύο τ]ῇ φυλῇ|"
+        "κιβώτι[α, εἰς ἃ ἐ]μβάλλεται|ἔ[ξοδον]|ἐγ[γ]έγραπται|τι[ς] δικάζῃ|εἰσάγετ[αι]|προστιμῶ[σι]ν|"
+        "δεδέσ[θαι]|τ[ὸ δικ]αστήριον|γράμ[μα]τι|ἕκαστ[ον]|δικ[α]στήριον"),
+    31: ("[κιβώ]τια τὰ δέ[κ]α κ[εῖται ἐ]ν τ[ῷ ἔμ]προσθεν [τ]ῆς|[κ]αθʼ|ἐπιγέ[γρ]απται|στο[ι]χεῖα|"
+        "μέχρι [τοῦ]|ἐ[π]ειδὰν|τ[ὰ] πιν[ά]κια|κιβώτι[ον]|ἐπι[γεγρα]μμένον|γράμ[μα]|"
+        "ὅπ[ε]ρ ἐπ[ὶ τῷ π]ινακίῳ ἐστὶν α[ὐτ]ῷ|στοιχείω[ν]|[δια]σείσαντος|ὑ[πη]ρέτου|[θεσμο]θέτης|"
+        "ἑκάσ[τ]ου|κιβωτίο[υ πιν]άκιον|οὗτο[ς]|ἐμ[πήκτ]ης|πινάκια [τὰ ἐκ το]ῦ|κανονίδα [ἐφʼ ἧς τὸ α]ὐτὸ|"
+        "[κιβωτίο]υ|[κληροῦται δʼ] οὗτος|ἐμπ[ηγνύων]|κανονίδες [πέντε ἐ]ν|ὅ[ταν δὲ] ἐμβάλῃ|"
+        "κληρ[οῖ κατὰ κ]ληρωτήριον|χα[λκοῖ, μέ]λανες|δέ[ῃ λαχεῖν]|ἐμβάλλον[ται λε]υκοί|[μέλ]ανες|ἐ[ξαιρῇ]|"
+        "κ[ῆρυξ]|[ἀριθμό]ν|ὑπακ[ού]σας ἕλ[κ]ει [βάλανο]ν|αὐτή[ν]|[ἀνέχ]ων|δ[εί]κνυσιν πρῶ[τον μὲν]|"
+        "ἄρχω[ν ἐπειδ]ὰν|α[ὐ]το[ῦ εἰς τὸ κ]ιβώτιον|ἐπιγεγραμ[μέν]ον|βαλ[άνῳ, ἵ]νʼ|[οἷο]ν ἂν βούληται|"
+        "[εἰς] δικαστήριον|πα[ράκει]ται|ὅσαπερ [ἂν μ]έλλῃ|πληρωθήσεσθα[ι, ἔχο]ντα|"
+        "ἂν [ᾖ τὸ] τοῦ δικαστηρίου"),
+    35: ("[γ]ὰρ|ἵ[να] ψηφί[ζωντ]αι|[γὰ]ρ|σ[ύ]μβολον [οὐδεν]ὶ|ἀμφ[ο]ρεῖς [δύο κεί]μενοι|"
+        "χ[α]λκοῦς, [ὁ δὲ ξύ]λινος|[ὅ]πως μὴ λ[άθ]ῃ ὑπο[β]άλλων [τις ψή]φους|δικαστα[ί]|[χαλκοῦ]ς|"
+        "ξύλ[ι]νος|ἔχω[ν] ὁ χαλ[κοῦς ἐ]πίθημα διερρινημένο[ν]|αὐ[τ]ὴν [μόνη]ν|[ὁ] αὐτὸς [ἐμβάλλ]ῃ|"
+        "μέλ[λ]ωσιν [οἱ δικα]σταί|ἐ[π]ισκή[πτων]ται|[ο]ὐ γὰρ [ἔστιν]|διαψη[φίζεσ]θαι|τε[τρυπη]μένη|"
+        "λ[έγο]ν[τ]ος, ἡ δ[ὲ] πλή[ρης το]ῦ|λα[βόμενος]|πιέ[ζ]ων τὸν [αὐλίσκον]|[τ]οῖς ἀ[γωνιζο]μένοις|"
+        "τετρυπημέ[ν]ον [οὔτε τ]ὸ|κυ[ρία]ν εἰς [τὸν χαλ]κοῦν|ἄκυρο[ν] εἰς [τὸν ξύλ]ινον|διε[ψηφισ]μένοι|"
+        "[τὸν ἀ]μφορέα|ἐ[ξ]ερῶσι|ἄβα[κα τρ]υπήματα|ὅ[σ]αιπερ|ψῆ[φοι]|εὐαρίθμη[τοι ὦσι]ν|[τρ]υπητὰ|"
+        "[τοῖς ἀν]τι[δί]κ[οι]ς|οἱ δ[ὲ]|[ε]ἰλη[χότες] δια[ριθμοῦσιν]|[ἐ]πὶ τοῦ ἄβακος, [χωρὶ]ς μὲ[ν τὰ]ς|"
+        "χω[ρὶς δὲ τὰς τε]τρυπ|[ἀριθ]μὸν|διώ[κον]τος|φ[εύ]γον[τος τ]ὰς|γένη[ται, οὗ]τος|ὁ φ[εύ]γων|"
+        "ἔ[π]ειτα"),
+}
+# Where the words of the two editions differ inside a gap, the brackets stand on the Oxford words.
+DIFFER = {
+    25: "At 48.5 the Berlin edition fills the gap as ἀναγνούς (‘having read’), which the English follows, where the Oxford text prints ἀνακρίνας; at 48.4 it leaves the gap in ἀγοραῖς (‘market’) unfilled.",
+    27: "At 55.1 the Berlin edition fills the gap as πάντων where the Oxford text prints πράξεων.",
+    30: "At 63.2 the Berlin edition fills the gap as εἴσοδον, which the English follows, where the Oxford text prints ἔξοδον.",
+    31: "At 64.3 the Berlin edition fills the gap as ἐξέλῃ where the Oxford text prints ἐξαιρῇ.",
+}
+# Greek words of which more than half is lost = the English words that render them, bracketed ("3:" = the
+# rendering stands in the English of column 3). NO_ENGLISH: lost words with no English word of their own.
+ENGLISH_MARKS = {
+    1: [
+        'βίου=for [life], but subsequently',
+        'κρίνειν=power to [decide] cases',
+    ],
+    2: [
+        'ταῦτʼ=not have [all] at your will',
+        "φιλαργυρίαν='the [love of wealth] and an",
+        'ἱππέα=[Knights], Zeugitae',
+        'ἄλλας=3:The [various] magistracies',
+    ],
+    3: [
+        "Σόλων=Such was [Solon's] legislation",
+        'Ἀρείῳ πάγῳ βουλὴ=the [Council of Areopagus] summoned',
+        'διατάξασα=and [appointed] them for the year',
+        'δαπάνας=receipts and [expenditure]. Hence',
+        'περὶ=his legislation [concerning] the',
+        'δῆμος=in the hands of [the people]. This',
+        'δίκαιον=for [we must] judge',
+    ],
+    4: [
+        'πάλιν=[Once more] he speaks of',
+    ],
+    5: [
+        'οὐκ=proved [fruitless], and',
+    ],
+    6: [
+        'χρόνον προσηγόρευεν=He [spoke] for a short [time], until',
+        'αὐτὸς=while he would [himself] for',
+        'ἐθρύλλουν=often [spoken of proverbially] as',
+        'ποτε=[Once] he was summoned',
+        'ἀρχῇ=he held [power] long',
+    ],
+    11: [
+        'Ἀναφλυστίου=Pythodorus of [Anaphlystus]; but',
+    ],
+    20: [
+        'νῦν=exists at the [present] day',
+    ],
+    22: [
+        'ὑπὲρ=to the people [concerning] any',
+    ],
+    25: [
+        'αὑτῆς=from [its own] members. The Council also inspects',
+        'κληροῦται=ten in number, [elected by lot], one from each tribe. According',
+        'ἔτι=is [still] in force',
+        'χρήματα=together with the [money], in',
+        'βουλῆς=presence of the [Council], and grant',
+        'ἔτη=for [ten?] [years]. They',
+        'ὅσου=the [amount] paid',
+        'ἐπὶ=pay [in] the ninth',
+        'πωλοῦσιν=too [come within their province]',
+        'καὶ=be paid [and] struck',
+        'εἰσὶ=[There are] ten Receivers-General',
+        'βουλῆς=presence of the [Council] in',
+        'πάσας=receive [all] the instalments',
+        'ἢ=part of [either] a',
+        'φυλῆς=from each [tribe], with two',
+        'ἀγοραῖς=ordinary [market] hours',
+        'ἡμερῶν ἀφʼ=within three [days of] his',
+        'αὑτοῦ=tablet [his own] name',
+        'ἀνακρίνας=after [reading] it',
+        'ταύτην=accounts of [this] magistrate',
+        'ἵππον=has a good [horse] is',
+        'προδρόμους=service as [scouts],',
+    ],
+    26: [
+        'ὁμολογῶσι=if they [plead guilty] they',
+    ],
+    27: [
+        'οἳ=for Sacrifices, [who] offer',
+        'καὶ=sacrifices [and] administer',
+        'εἰσὶ=[There are] the following quadrennial',
+        'εἰς=first that [of] Delos',
+        'Ἡράκλεια=thirdly the [Heracleia], fourthly',
+        'νῦν=has [now] been added',
+        'πράξεων=powers are [those] which',
+        'νῦν=[At the present day] six',
+        'βουλῇ=of all by the [Council] of',
+    ],
+    28: [
+        'καὶ=parents well, [and] pays',
+        'εἰσάγει ἐάν=and [reports] any excuses that are tendered, [if] any',
+        'ἢ=this burden, [or] that',
+        'ἢ=yet expired, [or] that',
+        'τῷ=the mission [for the] thirty-oar',
+        'καὶ=in the Assembly, [and] used',
+        'καὶ=The suits [and] indictments',
+        'αὗται=ward of state ([these] lie',
+        'αὗται κατὰ=estate ([these] too lie [against] the',
+        'ὑπάρχοντα=his own [property] through',
+        'ὄντα νέμεσθαι=refuses to [divide property] in',
+        'ἐμφανῶν κατάστασιν=for [granting inspection of property to which another party lays claim]; for',
+        'ἐπιδικασίαι=for [determining disputes as to] inheritances',
+        'ἐπιμελεῖται=also [has the care of] orphans',
+        'τελευτήσαντος=on the [death] of their',
+        'ἢ εἰσάγειν εἰς=charge, [or to bring the case before] the',
+        'ἕως=state [until] they reach',
+        'καὶ ἐπιτρόπους=mortgages on them; [and] if [the guardians] fail',
+        'ἄρχων ἐπιμελεῖται=Such are the [duties] of the [Archon].',
+        'μετὰ ἐπιμελητῶν=mysteries, [in conjunction with the Superintendents of Mysteries]. The',
+        'ἐξ Εὐμολπιδῶν ἕνα=Athenians, one [from the Eumolpidae], and [one] from',
+        'πομπή καὶ ἀγών=consists of [a procession and a contest].',
+    ],
+    29: [
+        'ἐφέται=tried by the [Ephetae] on',
+        'νόμος=is it even [lawful] for',
+    ],
+    30: [
+        'κληροῦσιν=law-courts are [chosen by lot] by',
+        'εἰς=ten entrances [into] the',
+        'δύο=lots are drawn, [two] for',
+        'ἔξοδον=the side of each [entrance];',
+        'εἰς ἃ=other chests, [in which] are',
+    ],
+    31: [
+        'κιβώτια κεῖται=The ten [chests] above mentioned [are placed] in',
+        'ἐκ=tickets [out of] his',
+        'ἐφʼ ἧς=bar [which bears] the',
+        'κιβωτίου=as that on the [chest].',
+        'κληροῦται=He is [chosen by lot], lest',
+        'ἐμπηγνύων=if the [Ticket-hanger] were',
+        'πέντε=There are [five] of',
+        'ὅταν=[Then] the Archon casts',
+        'κατὰ=room [by] room',
+        'χαλκοῖ=made of [brass], coloured',
+        'λαχεῖν=jurors [required], so',
+        'ἐξαιρῇ=As the Archon [draws out] the dice',
+        'κῆρυξ=the [crier] calls',
+        'ἀριθμόν=included [among those selected].',
+        'βάλανον=draws a [counter] from',
+        'ἀνέχων=and [holding it out] with',
+        'ἐπειδὰν=and he, [when] he',
+        'εἰς=of the juror [into] the',
+        'οἷον=not into [one] chosen',
+        'εἰς=his choice [into] any',
+    ],
+    35: [
+        'ἵνα=This is [to ensure that] all',
+        'γὰρ οὐδενὶ=shall vote; [since no one] can',
+        'δύο=[Two] urns, one',
+        'ὁ δὲ=of brass and [the other] of',
+        'τις=so that no [one] may surreptitiously',
+        'χαλκοῦς=The [brazen] urn is',
+        'χαλκοῦς=and the [brazen] urn has',
+        'μόνην=to take [only] one',
+        'ἐμβάλλῃ=no one may [put in] two',
+        'ἔστιν=no protest [can be] received',
+        'λαβόμενος=the juror, [taking] his',
+        'αὐλίσκον=over [the stem] so',
+        'οὔτε=either the pierced [or] the solid ballot',
+        'ψῆφοι=as there are [ballot balls], so',
+        'ὦσιν=pierced or solid, [may be] plainly',
+        'εἰληχότες διαριθμοῦσιν=the officials [assigned] to the taking of the votes [tell them off] on',
+        'χωρὶς χωρὶς=the solid [in one place] and the pierced [in another], and',
+        'ἀριθμὸν=announces the [numbers] of',
+        'φεύγοντος=the solid for the [defendant]. Whichever',
+    ],
+}
+NO_ENGLISH = {
+    1: 'τοῦ',
+    2: 'τὴν τῶν',
+    3: 'ἐκ τῆς τὸ τὸ τὰς ὁ',
+    4: 'αἱ',
+    5: 'τὴν τῶν οὖν',
+    6: 'τῇ ἡ',
+    25: 'γὰρ ὁ τῆς ἔστι θ κατὰ τῶν τῆς ἡ ταῖς θʼ τοῖς τὴν τοῦτο',
+    27: 'μὲν ἡ δʼ δʼ καὶ',
+    28: 'τῆς τὰ τῆς τὰ τῶν τῶν τὰ τοῦ ἄν τις τοὺς μὲν ὁ τῶν τε',
+    30: 'τῆς',
+    31: 'τοῦ τῷ τὰ τοῦ τὸ δʼ δὲ μὲν τὸ ἂν ᾖ τὸ',
+    35: 'ὁ οἱ τοῦ τὸν τὸν τὸν τοῖς ἀντιδίκοις τὰς δὲ τὰς',
+}
+FORCED_LOST = {(25, "ἀγοραῖς")}   # three letters of seven, but the Berlin edition does not venture the word
+
+
+def lost_words(piece):
+    """Words of a bracketed piece of Greek of which more than half the letters stand inside [ ]."""
+    out, w, n, lost, inside = [], "", 0, 0, False
+    for c in re.sub(r"<[^>]+>", " ", piece) + " ":
+        if c in "[]":
+            inside = c == "["
+        elif c.isalpha() or c in "ʼ\u0323":
+            w += c
+            n += c.isalpha()
+            lost += c.isalpha() and inside
+        else:
+            if n and lost * 2 > n:
+                out.append(w)
+            w, n, lost = "", 0, 0
+    return out
+
+
+def mark_greek(n, g):
+    g = g.replace("[", "⟦").replace("]", "⟧")      # Kenyon's own mark for words he would delete
+    L, P = letters_index(g)
+    before, after, cur = set(), set(), 0
+    for frag in BERLIN_MARKS.get(n, "").split("|"):
+        if not frag:
+            continue
+        k = nrm(frag)
+        i = L.find(k, cur)
+        assert i >= 0, f"column {n}: Berlin fragment not found: {frag}"
+        inside, j, start = False, i, None
+        for c in frag:
+            if c == "[":
+                start = j
+            elif c == "]":
+                run = list(range(start, j))
+                for a, q in enumerate(run):
+                    # a bracket closes and opens again round a tag (section number, line break)
+                    if a == 0 or "<" in g[P[run[a - 1]]:P[q]]:
+                        before.add(P[q])
+                        if a:
+                            after.add(P[run[a - 1]])
+                after.add(P[run[-1]])
+            elif c.isalpha():
+                j += 1
+        assert j == i + len(k)
+        cur = j
+    out = ""
+    for p, c in enumerate(g):
+        out += ("[" if p in before else "") + c
+        if p in after:
+            out += "]"
+    out = re.sub(r"\](ʼ)", r"\1]", out)
+    out = re.sub(r"\]([\u0300-\u036f]+)", r"\1]", out)
+    assert out.replace("[", "").replace("]", "") == g, n
+    assert out.count("[") == out.count("]")
+    return out
+
+
+def mark_losses(G, E):
+    """Bracket the lost letters in the Greek and the renderings of lost words in the English."""
+    lost = {}
+    for n in COLUMNS:
+        G[n]["greek"] = mark_greek(n, G[n]["greek"])
+        ws = lost_words(G[n]["greek"]) + [w for m, w in FORCED_LOST if m == n]
+        named = NO_ENGLISH.get(n, "").split()
+        for item in ENGLISH_MARKS.get(n, []):
+            words, phrase = item.split("=", 1)
+            named += words.split()
+            m = re.match(r"(\d+):", phrase)
+            target = int(m.group(1)) if m else n
+            phrase = phrase[m.end():] if m else phrase
+            plain = phrase.replace("[ten?]", "\ue000").replace("[", "").replace("]", "").replace("\ue000", "[ten?]")
+            assert E[target].count(plain) == 1, f"column {target}: English phrase {plain!r} found {E[target].count(plain)} times"
+            E[target] = E[target].replace(plain, phrase)
+        a, b = sorted(map(nrm, ws)), sorted(map(nrm, named))
+        assert a == b, (n, [w for w in a if a.count(w) > b.count(w)], [w for w in b if b.count(w) > a.count(w)])
+        lost[n] = ws
+    a = "of the courts on which the lot has fallen."          # εἰληχός is on column 32, which is not shown
+    assert E[31].count(a) == 1
+    E[31] = E[31].replace(a, "of the courts [on which the lot has fallen].")
+    return lost
+
+
+# ---------------------------------------------------------------------------------------------------------
 # 4. What was read on the photographs (2026-12-24), column by column. Unaccented, as the letters stand.
 # ---------------------------------------------------------------------------------------------------------
 DISC_READ = {3, 4, 5, 6, 7, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 25, 26, 27, 28, 29, 35, 36}
@@ -479,12 +838,11 @@ STRADDLE = {
     28: "The first word of the question (τίς) stands at the foot of column 27.",
     29: "The column begins inside the word πέμπουσιν; ‘The procession is ordered’ stands with column 28.",
     30: "The column begins inside the word κεκτημένος; ‘has been paid’, at the end of the English of column 29, renders ἀποτίνει in this column's first line.",
-    31: "The last word and a half of chapter 64 (-του εἰληχός) stand at the head of column 32, which is not shown; the English gives the closing sentence of the chapter whole.",
+    31: "The last word and a half of chapter 64 (-του εἰληχός) stand at the head of column 32, which is not shown; the English gives the closing sentence of the chapter whole, with the words for εἰληχός, ‘on which the lot has fallen’, in square brackets because this picture does not carry them.",
     36: "The column begins inside the word πάλιν; ἔπειτα πά- stands at the foot of column 35.",
 }
-ROLL4_NOTE = ("This column is on the damaged fourth roll: the papyrus is in pieces with small breaks between them. "
-              "Kenyon's Oxford text, shown here, prints the letters he supplies in those breaks without brackets "
-              "(his Berlin edition of 1903 marks each one); a dot under a letter marks a doubtful reading.")
+ROLL4_NOTE = ("This column is on the damaged fourth roll: the papyrus is in pieces, and a break runs down through "
+              "most of its lines.")
 
 ROLLS = [
     {"slug": "roll-1", "n": 1, "cols": list(range(1, 12)), "chapters": "1-29",
@@ -515,12 +873,13 @@ def build():
     urls = make_images()
     G = split_greek()
     E = split_english()
+    lost = mark_losses(G, E)
     sections = {}
     for n in COLUMNS:
         g = G[n]
         f = BOX[n][0]
         plain = re.sub(r"<[^>]+>", " ", g["greek"])
-        plain = re.sub(r"[⟨⟩\[\]()“”]", "", plain)
+        plain = re.sub(r"[⟨⟩⟦⟧\[\]()“”]", "", plain)
         words = plain.split()
         first_w = " ".join(words[:5])
         last_w = " ".join(words[-5:])
@@ -536,6 +895,14 @@ def build():
         note.append(f"The English is cut at the phrase nearest the column break and begins ‹{' '.join(eng_plain.split()[:6])}›.")
         if n in STRADDLE:
             note.append(STRADDLE[n])
+        if n in BERLIN_MARKS:
+            t = "The papyrus has small breaks here. Square brackets in the Greek enclose letters that are lost and that Kenyon supplied; his Berlin edition marks them."
+            if lost[n]:
+                t += (f" Words of which more than half is lost: {', '.join(lost[n])}. Where such a word has its own English word, "
+                      "this library has set that English in square brackets too.")
+            note.append(t)
+        if n in DIFFER:
+            note.append(DIFFER[n])
         if n in (31, 35):
             note.append(ROLL4_NOTE)
         ref = g["first"] if g["first"] == g["last"] else f"{g['first']}-{g['last']}"
@@ -588,14 +955,20 @@ def build():
             "translator_notes": [
                 "Greek: F. G. Kenyon, Aristotelis Atheniensium Respublica (Oxford Classical Texts, 1920), via the Perseus "
                 "Digital Library. It is an edited text: spelling and accents are the editor's, and the papyrus itself is "
-                "written without word division or accents. Angle brackets ⟨ ⟩ enclose words Kenyon adds, square brackets "
+                "written without word division or accents. Angle brackets ⟨ ⟩ enclose words Kenyon adds, double brackets ⟦ ⟧ "
                 "words he would delete, and a dot under a letter marks a doubtful reading. Small numbers are chapter and "
                 "section.",
+                "Losses: square brackets [ ] in the Greek enclose letters lost in breaks of the papyrus and supplied by the editor. "
+                "The Oxford text prints them without a mark; the brackets here are taken from Kenyon's Berlin edition of 1903, read on its "
+                "page images. Every word of which more than half is lost is marked, and most smaller gaps; a few gaps of a letter or two "
+                "inside a legible word, and those where the two editions read differently, are not.",
                 "English: Sir Frederic G. Kenyon's translation as revised for The Works of Aristotle translated into "
                 "English, vol. X (Oxford, 1920), from the Project Gutenberg transcription, corrected in "
                 f"{len(PG_FIXES) + len(PG_FIXES_ALL)} places against the scanned Oxford volume (dropped words and misprints of the "
-                "transcription; the list is in the importer). Square brackets in the English are Kenyon's own: they mark "
-                "words he supplies or a Greek term; his footnotes are omitted. Small numbers are chapters.",
+                "transcription; the list is in the importer). In the English, square brackets enclose the rendering of "
+                "words that are lost on the papyrus and restored by the editor; these were set by this library and change no word. Seven "
+                "brackets are Kenyon's own: [They were tried], [Strategi], [Hipparchi], [= removal of burdens], [=Thirds], [ten?] and [ninth]. "
+                "His footnotes are omitted. Small numbers are chapters.",
                 "Each section is one column. The English is cut at the phrase nearest each column break; where Kenyon's "
                 "word order differs from the Greek, a few words at a break belong to the neighbouring column, and the "
                 "note under the picture says so.",

@@ -12,14 +12,50 @@
     "original_lang_label": "Ancient Greek · Jebb",
     "original_lang_code": "grc",
     "edition_label": "",
-    "search_terms": "bacchylides ode odes epinician victory ode dithyramb hieron syracuse croesus heracles meleager theseus minos ceos keos lyric papyrus jebb kenyon pindar simonides",
-    "description": "Three poems of Bacchylides read column by column on the papyrus roll that gave him back to the world in 1897 (British Library Papyrus 733, 2nd century CE): Ode 3 and Ode 5 for Hieron of Syracuse, and Ode 17, Theseus and the Athenian youths and maidens."
+    "search_terms": "bacchylides ode odes epinician victory ode dithyramb hieron syracuse croesus heracles meleager theseus minos aegeus argeius lachon ceos keos lyric papyrus jebb kenyon pindar simonides",
+    "description": "Six poems of Bacchylides read column by column on the papyrus roll that gave him back to the world in 1897 (British Library Papyrus 733, 2nd century CE): Odes 3 and 5 for Hieron of Syracuse, the short Odes 2 and 6 for boy victors from Ceos, and the two Theseus poems, Odes 17 and 18."
   },
   "texts": [
     {
+      "id": "verified-bacchylides-ode-2",
+      "slug": "verified-bacchylides-ode-2",
+      "order": 1,
+      "title": "Bacchylides, Ode 2: For Argeius of Ceos, Boxing Victory at the Isthmus",
+      "author_id": "bacchylides",
+      "language": "Ancient Greek",
+      "era": "Classical",
+      "tradition": "greek",
+      "category": "literature",
+      "date_approx": "5th century BCE (composition); papyrus 2nd century CE",
+      "century": -5,
+      "source": "British Library Papyrus 733 (the Library's photographs, IIIF) + Jebb's Greek (Cambridge 1905, Perseus) + Jebb's English (Cambridge 1905)",
+      "description": "Bacchylides, Ode 2 (14 verses), read on the papyrus roll that preserves it (British Library Papyrus 733, 2nd century CE), with Greek and English.",
+      "themes": [
+        "bacchylides",
+        "lyric poetry",
+        "argeius",
+        "ceos",
+        "isthmus",
+        "victory ode",
+        "papyrus",
+        "greek",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "bacchylides/ode-02-col-02.jpg",
+            "caption": "British Library, Papyrus 733, column 2, middle of the column"
+          }
+        ]
+      }
+    },
+    {
       "id": "verified-bacchylides-ode-3",
       "slug": "verified-bacchylides-ode-3",
-      "order": 1,
+      "order": 2,
       "title": "Bacchylides, Ode 3: For Hieron of Syracuse, Chariot Victory at Olympia (468 BCE)",
       "author_id": "bacchylides",
       "language": "Ancient Greek",
@@ -29,7 +65,7 @@
       "date_approx": "468 BCE (composition); papyrus 2nd century CE",
       "century": -5,
       "source": "British Library Papyrus 733 (the Library's photographs, IIIF) + Jebb's Greek (Cambridge 1905, Perseus) + Jebb's English (Cambridge 1905)",
-      "description": "Bacchylides, Ode 3 (98 verses), column by column on the papyrus roll that preserves it (British Library Papyrus 733, 2nd century CE), with Greek and English.",
+      "description": "Bacchylides, Ode 3 (98 verses), read on the papyrus roll that preserves it (British Library Papyrus 733, 2nd century CE), with Greek and English.",
       "themes": [
         "bacchylides",
         "lyric poetry",
@@ -67,7 +103,7 @@
     {
       "id": "verified-bacchylides-ode-5",
       "slug": "verified-bacchylides-ode-5",
-      "order": 2,
+      "order": 3,
       "title": "Bacchylides, Ode 5: For Hieron of Syracuse, Horse-Race Victory at Olympia (476 BCE)",
       "author_id": "bacchylides",
       "language": "Ancient Greek",
@@ -77,7 +113,7 @@
       "date_approx": "476 BCE (composition); papyrus 2nd century CE",
       "century": -5,
       "source": "British Library Papyrus 733 (the Library's photographs, IIIF) + Jebb's Greek (Cambridge 1905, Perseus) + Jebb's English (Cambridge 1905)",
-      "description": "Bacchylides, Ode 5 (200 verses), column by column on the papyrus roll that preserves it (British Library Papyrus 733, 2nd century CE), with Greek and English.",
+      "description": "Bacchylides, Ode 5 (200 verses), read on the papyrus roll that preserves it (British Library Papyrus 733, 2nd century CE), with Greek and English.",
       "themes": [
         "bacchylides",
         "lyric poetry",
@@ -126,9 +162,45 @@
       }
     },
     {
+      "id": "verified-bacchylides-ode-6",
+      "slug": "verified-bacchylides-ode-6",
+      "order": 4,
+      "title": "Bacchylides, Ode 6: For Lachon of Ceos, Foot-Race Victory at Olympia (452 BCE)",
+      "author_id": "bacchylides",
+      "language": "Ancient Greek",
+      "era": "Classical",
+      "tradition": "greek",
+      "category": "literature",
+      "date_approx": "452 BCE (composition); papyrus 2nd century CE",
+      "century": -5,
+      "source": "British Library Papyrus 733 (the Library's photographs, IIIF) + Jebb's Greek (Cambridge 1905, Perseus) + Jebb's English (Cambridge 1905)",
+      "description": "Bacchylides, Ode 6 (16 verses), read on the papyrus roll that preserves it (British Library Papyrus 733, 2nd century CE), with Greek and English.",
+      "themes": [
+        "bacchylides",
+        "lyric poetry",
+        "lachon",
+        "ceos",
+        "olympia",
+        "victory ode",
+        "papyrus",
+        "greek",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "bacchylides/ode-06-col-12.jpg",
+            "caption": "British Library, Papyrus 733, column 12, lower part of the column"
+          }
+        ]
+      }
+    },
+    {
       "id": "verified-bacchylides-ode-17",
       "slug": "verified-bacchylides-ode-17",
-      "order": 3,
+      "order": 5,
       "title": "Bacchylides, Ode 17: Theseus, or the Athenian Youths and Maidens",
       "author_id": "bacchylides",
       "language": "Ancient Greek",
@@ -138,7 +210,7 @@
       "date_approx": "5th century BCE (composition); papyrus 2nd century CE",
       "century": -5,
       "source": "British Library Papyrus 733 (the Library's photographs, IIIF) + Jebb's Greek (Cambridge 1905, Perseus) + Jebb's English (Cambridge 1905)",
-      "description": "Bacchylides, Ode 17 (132 verses), column by column on the papyrus roll that preserves it (British Library Papyrus 733, 2nd century CE), with Greek and English.",
+      "description": "Bacchylides, Ode 17 (132 verses), read on the papyrus roll that preserves it (British Library Papyrus 733, 2nd century CE), with Greek and English.",
       "themes": [
         "bacchylides",
         "lyric poetry",
@@ -174,6 +246,51 @@
           {
             "file": "bacchylides/ode-17-col-36.jpg",
             "caption": "British Library, Papyrus 733, column 36, top of the column"
+          }
+        ]
+      }
+    },
+    {
+      "id": "verified-bacchylides-ode-18",
+      "slug": "verified-bacchylides-ode-18",
+      "order": 6,
+      "title": "Bacchylides, Ode 18: Theseus (Aegeus and the Chorus)",
+      "author_id": "bacchylides",
+      "language": "Ancient Greek",
+      "era": "Classical",
+      "tradition": "greek",
+      "category": "literature",
+      "date_approx": "5th century BCE (composition); papyrus 2nd century CE",
+      "century": -5,
+      "source": "British Library Papyrus 733 (the Library's photographs, IIIF) + Jebb's Greek (Cambridge 1905, Perseus) + Jebb's English (Cambridge 1905)",
+      "description": "Bacchylides, Ode 18 (60 verses), read on the papyrus roll that preserves it (British Library Papyrus 733, 2nd century CE), with Greek and English.",
+      "themes": [
+        "bacchylides",
+        "lyric poetry",
+        "theseus",
+        "aegeus",
+        "athens",
+        "dialogue",
+        "dithyramb",
+        "papyrus",
+        "greek",
+        "verified"
+      ],
+      "is_first_translation": false,
+      "status": "published",
+      "scans": {
+        "pages": [
+          {
+            "file": "bacchylides/ode-18-col-36.jpg",
+            "caption": "British Library, Papyrus 733, column 36, lower part of the column"
+          },
+          {
+            "file": "bacchylides/ode-18-col-37.jpg",
+            "caption": "British Library, Papyrus 733, column 37"
+          },
+          {
+            "file": "bacchylides/ode-18-col-38.jpg",
+            "caption": "British Library, Papyrus 733, column 38, top of the column"
           }
         ]
       }

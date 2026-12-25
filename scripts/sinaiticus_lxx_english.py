@@ -14,16 +14,15 @@ A. Old Testament books whose Greek is the Septuagint and whose English was the K
    Testament (1844; 1851 edition, public domain), eBible.org eng-Brenton USFM
    (data/sources/ebible-eng-Brenton/), a translation of the Greek Septuagint.
 
-B. The books of the Septuagint that have no Hebrew counterpart in the King James Bible: Tobit, Judith,
-   Wisdom, Sirach and 1 Maccabees (English: King James Version Apocrypha, eBible.org eng-kjv USFM) and
-   4 Maccabees (English as printed with Brenton's Septuagint, eBible.org eng-Brenton USFM). The named
-   translation stays; the column is rebuilt so that it holds only verses the codex carries, each beside
-   the Greek verse it renders.
+B. Tobit. Codex Sinaiticus carries the longer Greek form of the book; the King James Apocrypha, which stood here
+   before, translates the shorter form. The English is now D. C. Simpson's translation of the Sinaiticus text (in
+   R. H. Charles, The Apocrypha and Pseudepigrapha of the Old Testament, vol. 1, Oxford 1913, public domain),
+   transcribed from the page images: data/sources/sinaiticus-ot/tobit-simpson-1913.txt, one line per Greek verse.
 
-   Tobit: Codex Sinaiticus carries the longer Greek form of the book and the King James Apocrypha
-   translates the shorter form. The two forms tell the same story verse by verse, so each Greek verse
-   stands beside the parallel verse of the shorter form; the wording differs, and every Tobit entry
-   says so in its introduction ("Recension"). See docs/collections/sinaiticus-ot.md.
+C. The other books of the Septuagint that have no Hebrew counterpart in the King James Bible: Judith, Wisdom,
+   Sirach and 1 Maccabees (English: King James Version Apocrypha, eBible.org eng-kjv USFM) and 4 Maccabees
+   (English as printed with Brenton's Septuagint, eBible.org eng-Brenton USFM). The named translation stays; the
+   column is rebuilt so that it holds only verses the codex carries, each beside the Greek verse it renders.
 
 In every entry the sections, the Greek, the photographs and the page notes are left as they are. Only the
 English column, the fields that name the translation, the numbering notes, and one sentence at the end of
@@ -126,16 +125,17 @@ BOOKS = {
     "eccl": (28, "Ecclesiastes", "brenton", f"{BR}/22-ECCeng-Brenton.usfm"),
     "song": (29, "Song of Songs", "brenton", f"{BR}/23-SNGeng-Brenton.usfm"),
     "job": (32, "Job", "brenton", f"{BR}/19-JOBeng-Brenton.usfm"),
-    # B. Septuagint books outside the Hebrew canon: the named translation stays
-    "tobit": (10, "Tobit", "kjva", f"{KJ}/41-TOBeng-kjv.usfm"),
+    # B. Tobit: Simpson; C. the other Septuagint books outside the Hebrew canon: the named translation stays
+    "tobit": (10, "Tobit", "simpson", "sinaiticus-ot/tobit-simpson-1913.txt"),
     "judith": (11, "Judith", "kjva", f"{KJ}/42-JDTeng-kjv.usfm"),
     "1macc": (12, "1 Maccabees", "kjva", f"{KJ}/52-1MAeng-kjv.usfm"),
     "4macc": (13, "4 Maccabees", "brenton4", f"{BR}/59-4MAeng-Brenton.usfm"),
     "wisdom": (30, "Wisdom of Solomon", "kjva", f"{KJ}/45-WISeng-kjv.usfm"),
     "sirach": (31, "Sirach", "kjva", f"{KJ}/46-SIReng-kjv.usfm"),
 }
-SHORT = {"brenton": "Brenton", "kjva": "the King James Apocrypha", "brenton4": "Brenton's Septuagint"}
+SHORT = {"brenton": "Brenton", "simpson": "Simpson", "kjva": "the King James Apocrypha", "brenton4": "Brenton's Septuagint"}
 NO_RENDER = {"brenton": "Brenton's English has no rendering of this verse",
+             "simpson": "Simpson's English has no rendering of this verse",
              "kjva": "The King James Apocrypha has no rendering of this verse",
              "brenton4": "Brenton's Septuagint has no rendering of this verse"}
 
@@ -174,6 +174,7 @@ RULES = {
         [(24, f"22{l}", (30, i + 1)) for i, l in enumerate(_PROV30)]
         + [(24, (35, 53), (30, "-20")), (24, (54, 62), (31, "-53"))]
         # Septuagint 20:9a-9c are the Hebrew's 20:20-22, which the transcription numbers 20:20-22
+        + [(15, "6", None)]
         + [(20, "9a", (20, 20)), (20, "9b", (20, 21)), (20, "9c", (20, 22))]
     ),
     # Brenton 115:4a is the Septuagint's 115:5 ("I will pay my vows ... all his people"), a verse the codex omits
@@ -223,20 +224,6 @@ RULES = {
         (36, "2", (36, 1)), (36, (3, 10), (36, "-1")), (36, "11", (36, 10)), (36, (12, 16), (36, "-1")),
         (36, "17", (36, (16, 17))), (36, "26", (36, (26, 27))),
     ],
-    # Tobit: the King James Apocrypha translates the shorter Greek form; the verses below are the
-    # parallels of the longer form in the codex (see the module docstring)
-    "tobit": [
-        (4, "6", (4, (6, 7))), (4, (7, 18), None),       # the codex passes from 4:7 to 4:19
-        (5, (9, 22), (5, "+1")),
-        (6, (6, 9), (6, "+1")), (6, "10", (6, 11)), (6, "11", (6, 12)), (6, "12", (6, (12, 13))),
-        (6, (13, 15), (6, "+1")), (6, "16", (6, 17)), (6, "17", (6, (17, 19))),
-        (7, "7", (7, 6)), (7, "8", (7, (7, 9))), (7, "9", (7, 10)), (7, "15", (7, 14)), (7, (16, 18), (7, "-1")),
-        (9, "3", (9, 4)),
-        (10, "7", (10, (7, 8))), (10, "8", (10, 9)), (10, "12", (10, (12, 13))),
-        (11, "17", (11, (17, 18))), (11, "18", (11, 19)),
-        (13, (7, 9), None),                              # the codex passes from 13:7 to 13:11
-        (14, "8", (14, 9)),
-    ],
 }
 
 # --------------------------------------------------------------------------------------------------
@@ -245,6 +232,18 @@ RULES = {
 # A verse is divided only at a stop in the translation's own punctuation; no word is changed or moved.
 # --------------------------------------------------------------------------------------------------
 CUTS = {
+    ("judith", 10, "8"): "to the exaltation of Jerusalem.",
+    ("prov", 15, "5"): "is more prudent.",
+    ("prov", 31, "24"): "to the Chananites:",
+    ("2esd", 18, "1"): "were settled in their cities;",
+    ("jer", 33, "9"): "Thou shalt surely die,",
+    ("jer", 13, "8"): "came to me, saying,",
+    ("jonah", 2, "7"): "to the clefts of the mountains;",
+    ("ps", 64, "6"): "Thou art wonderful in righteousness.",
+    ("ps", 9, "30"): "when he draws him after him:",
+    ("ps", 18, "6"): "In the sun he has set his tabernacle;",
+    ("ps", 48, "11"): "When he shall see wise men dying,",
+    ("ps", 87, "6"): "free among the dead,",
     ("isa", 3, "9"): "has been brought low,",
     ("jer", 10, "5"): "that they may not move;",
     ("ps", 52, "5"): "they have not called upon God.",
@@ -263,11 +262,6 @@ CUTS = {
     ("sirach", 23, "16"): "the third will bring wrath:",
     ("sirach", 39, "17"): "they shall all be sought out:",
     ("sirach", 41, "22"): "and come not near her bed;",
-    ("tobit", 1, "16"): "alms to my brethren,",
-    ("tobit", 5, "8"): "Go and tarry not.",
-    ("tobit", 6, "5"): "they did eat it:",
-    ("tobit", 11, "1"): "and blessed Raguel and Edna his wife,",
-    ("tobit", 13, "14"): "they shall rejoice in thy peace:",
 }
 
 # --------------------------------------------------------------------------------------------------
@@ -277,6 +271,11 @@ CUTS = {
 # --------------------------------------------------------------------------------------------------
 BEADS = {
     # ---- a clause that the translation prints with the neighbouring verse, across a section boundary
+    ("judith", 10): [(["8"], [(10, "8", 1)]), (["9"], [(10, "8", 2), (10, "9")])],
+    # Brenton's 15:5 ends with the Septuagint's second form of 15:6, the only form the codex has
+    ("prov", 15): [(["5"], [(15, "5", 1)]), (["6"], [(15, "5", 2)])],
+    # Numbers 6:27 stands in the codex directly after 6:23
+    ("num", 6): [(["23"], [(6, "23"), (6, "27")])],
     ("isa", 3): [(["8"], [(3, "8"), (3, "9", 1)]), (["9"], [(3, "9", 2)])],
     ("ps", 52): [(["5"], [(52, "5", 1)]), (["6"], [(52, "5", 2), (52, "6")])],
     ("ps", 91): [(["15"], [(91, "15", 1)]), (["16"], [(91, "15", 2), (91, "16")])],
@@ -294,7 +293,6 @@ BEADS = {
     ("sirach", 20): [(["16"], [(20, "16", 1)]), (["17"], [(20, "16", 2), (20, "17")])],
     ("sirach", 23): [(["16"], [(23, "16", 1)]), (["17"], [(23, "16", 2), (23, "17")])],
     ("sirach", 39): [(["16"], [(39, "16"), (39, "17", 1)]), (["17"], [(39, "17", 2)])],
-    ("tobit", 1): [(["16"], [(1, "16", 1)]), (["17"], [(1, "16", 2), (1, "17")])],
     # ---- other hand pairings
     # In the codex the verses stand 1-4, 9, 5, 11 (the Hebrew's 6-8 and 10 are not in the Septuagint).
     # Brenton follows that order and numbers it 4, 5, 9, 9a: his 5 is the end of Greek 4 and the start of
@@ -311,20 +309,30 @@ BEADS = {
     ("esth", 5): [(["1r"], [(5, "1e")])],
     # 2 Esdras 17:68-69: the codex has horses and mules (68), asses (69b) and camels (69a), in the order
     # 69b, 68, 69a. Brenton has the asses only (his verse 69).
-    ("2esd", 17): [(["69b"], [(17, "69")]), (["69a"], [])],
+    # 17:73 ends in the codex with the words that open Brenton's Nehemiah 8:1.
+    ("2esd", 17): [(["69b"], [(17, "69")]), (["69a"], []), (["73"], [(17, "73"), (18, "1", 1)])],
+    ("2esd", 18): [(["1"], [(18, "1", 2)])],
+    # Jeremiah 33:8 ends in the codex with the words that open Brenton's verse 9.
+    ("jer", 33): [(["8"], [(33, "8"), (33, "9", 1)]), (["9"], [(33, "9", 2)])],
+    # Psalms: the codex ends 9:31's line, 18:5, 48:10 and 87:5 one clause away from Brenton's division.
+    ("ps", 9): [(["30"], [(9, "30", 1)]), (["31"], [(9, "30", 2), (9, "31")])],
+    ("ps", 18): [(["5"], [(18, "5"), (18, "6", 1)]), (["6"], [(18, "6", 2)])],
+    ("ps", 48): [(["10"], [(48, "10"), (48, "11", 1)]), (["11"], [(48, "11", 2)])],
+    ("ps", 87): [(["5"], [(87, "5"), (87, "6", 1)]), (["6"], [(87, "6", 2)])],
+    ("ps", 64): [(["5"], [(64, "5"), (64, "6", 1)]), (["6"], [(64, "6", 2)])],
+    # Jeremiah 13:9 opens in the codex with "Thus saith the Lord", which closes Brenton's verse 8.
+    ("jer", 13): [(["8"], [(13, "8", 1)]), (["9"], [(13, "8", 2), (13, "9")])],
+    # Jonah 2:6 ends in the codex with the clefts of the mountains, which open Brenton's verse 7.
+    ("jonah", 2): [(["6"], [(2, "6"), (2, "7", 1)]), (["7"], [(2, "7", 2)])],
+    # Proverbs 31:24-28: Brenton's verse 24 also renders Greek 25; his 25 and 26 are Greek 26 and 27; his 27
+    # and 28 together are Greek 28.
+    ("prov", 31): [(["24"], [(31, "24", 1)]), (["25"], [(31, "24", 2)]), (["26"], [(31, "25")]),
+                   (["27"], [(31, "26")]), (["28"], [(31, "27"), (31, "28")])],
     ("obad", 1): [(["1"], [(1, "1"), (1, "2")]), (["2", "3"], [(1, "3")])],
     # KJV 41:18-22 divide the list of things to be ashamed of differently from the Greek 41:18-25
     ("sirach", 41): [(["18", "19", "20", "21", "22", "23"], [(41, "18"), (41, "19"), (41, "20"), (41, "21")]),
                      (["24"], [(41, "22", 1)]), (["25"], [(41, "22", 2)]),
                      (["26"], [(41, "23")]), (["27"], [(41, "24")])],
-    ("tobit", 5): [(["8"], [(5, "8", 1)]), (["9"], [(5, "8", 2)])],
-    ("tobit", 6): [(["5"], [(6, "5", 1)]), (["6"], [(6, "5", 2)])],
-    ("tobit", 10): [(["14"], [(11, "1", 1)])],
-    ("tobit", 11): [(["1"], [(11, "1", 2)])],
-    ("tobit", 13): [(["6", "7"], [(13, "6")]), (["11", "12"], [(13, "10")]), (["13"], [(13, "11")]),
-                    (["14"], [(13, "12")]), (["15"], [(13, "13"), (13, "14", 1)]),
-                    (["16"], [(13, "14", 2), (13, "15")]), (["17"], [(13, "16"), (13, "17")]),
-                    (["18"], [(13, "18")])],
 }
 
 # --------------------------------------------------------------------------------------------------
@@ -334,12 +342,83 @@ BEADS = {
 # which is not divided. The entry says so. (book, chapter) -> [Greek verse run, ...]
 # --------------------------------------------------------------------------------------------------
 STRADDLE = {
-    ("isa", 19): ["24-25"], ("isa", 24): ["15-16"], ("isa", 34): ["10-11"], ("isa", 37): ["2-3"],
-    ("isa", 44): ["8-9"], ("isa", 53): ["10-11"], ("hab", 3): ["3-4", "5-6", "6-7"], ("zeph", 3): ["12-13"],
-    ("mal", 3): ["6-7", "9-10"], ("job", 19): ["2-3"],
-    ("4macc", 16): ["11-12"], ("wisdom", 17): ["17-18"],
-    ("sirach", 38): ["7-8", "33-34"], ("sirach", 46): ["5-6"], ("sirach", 51): ["10-12"],
-    ("tobit", 5): ["4-5"], ("tobit", 7): ["4-5", "11-12"], ("tobit", 8): ["9-10"], ("tobit", 13): ["1-2"],
+    ("isa", 19): ["24-25"],
+    ("isa", 24): ["15-16"],
+    ("isa", 34): ["10-11"],
+    ("isa", 37): ["2-3"],
+    ("isa", 44): ["8-9"],
+    ("isa", 53): ["10-11"],
+    ("hab", 3): ["3-4", "5-6", "6-7"],
+    ("zeph", 3): ["12-13"],
+    ("mal", 3): ["6-7", "9-10"],
+    ("job", 19): ["2-3"],
+    ("jer", 34): ["18-19"],
+    ("jer", 39): ["13-14"],
+    ("ps", 48): ["9-10"],
+    ("ps", 39): ["10-11"],
+    ("4macc", 16): ["11-12"],
+    ("wisdom", 17): ["17-18"],
+    ("sirach", 38): ["7-8", "33-34"],
+    ("sirach", 46): ["5-6"],
+    ("sirach", 51): ["10-12"],
+    ("gen", 22): ["21-23"],
+    ("1macc", 9): ["66-67"],
+    ("2esd", 10): ["3-4"],
+    ("4macc", 17): ["21-22"],
+    ("4macc", 18): ["18-19"],
+    ("isa", 10): ["22-23"],
+    ("job", 3): ["1-2"],
+    ("job", 12): ["5-6"],
+    ("job", 18): ["11-12", "19-20"],
+    ("job", 38): ["26-27"],
+    ("jer", 49): ["15-16"],
+    ("prov", 3): ["3-4"],
+    ("prov", 5): ["2-3"],
+    ("prov", 16): ["26-27"],
+    ("prov", 22): ["17-18"],
+    ("prov", 23): ["7-8", "30-31"],
+    ("prov", 31): ["3-4"],
+    ("ps", 16): ["3-4", "7-8"],
+    ("ps", 33): ["17-18"],
+    ("ps", 43): ["21-22"],
+    ("ps", 58): ["13-14"],
+    ("ps", 70): ["18-19"],
+    ("ps", 89): ["11-12", "14-15"],
+    ("ps", 94): ["7-8"],
+    ("ps", 101): ["7-8"],
+    ("ps", 105): ["28-29"],
+    ("ps", 138): ["4-5"],
+    ("ps", 145): ["7-9"],
+    ("song", 6): ["6-7"],
+    ("wisdom", 2): ["14-15"],
+    ("wisdom", 3): ["12-13", "17-18"],
+    ("wisdom", 4): ["14-15", "18-19"],
+    ("wisdom", 5): ["3-4"],
+    ("wisdom", 12): ["3-6"],
+    ("wisdom", 18): ["15-16"],
+    ("judith", 6): ["2-3"],
+    ("1macc", 11): ["69-70"],
+    ("1macc", 14): ["14-15", "26-27"],
+    ("sirach", 40): ["4-5"],
+    ("sirach", 41): ["3-4"],
+    ("sirach", 43): ["17-18"],
+    ("sirach", 47): ["23-24"],
+    ("sirach", 48): ["15-16"],
+    ("gen", 24): ["18-19"],
+    ("prov", 24): ["9-10"],
+    ("wisdom", 10): ["19-20"],
+}
+
+# --------------------------------------------------------------------------------------------------
+# Greek verses where the codex has words that the translation does not render (a repeated clause, a
+# doublet, a heading for a speaker in the Song). The library writes no English of its own, so the Greek
+# stands alone and the entry says so. (book, chapter) -> [Greek verse, ...]
+# --------------------------------------------------------------------------------------------------
+GREEK_MORE = {
+    ("1chr", 11): ["8"], ("1chr", 12): ["4"], ("2esd", 17): ["33"], ("esth", 9): ["19"], ("isa", 17): ["8"],
+    ("jer", 16): ["17"], ("jer", 28): ["42"], ("jer", 36): ["11"], ("job", 9): ["7"], ("judith", 1): ["7"],
+    ("judith", 9): ["10"], ("ps", 15): ["9"], ("ps", 69): ["2"], ("ps", 138): ["23"], ("sirach", 30): ["16"],
+    ("sirach", 44): ["13"], ("wisdom", 3): ["18"], ("wisdom", 10): ["19"],
 }
 
 # --------------------------------------------------------------------------------------------------
@@ -348,6 +427,67 @@ STRADDLE = {
 # --------------------------------------------------------------------------------------------------
 UNPAIRED = {}
 UNPAIRED_MARKER = "The English for these verses could not be matched to the Greek and is not shown"
+
+# --------------------------------------------------------------------------------------------------
+# Tobit: D. C. Simpson's English of the codex's own (longer) form
+# --------------------------------------------------------------------------------------------------
+SIMPSON_URL = "https://archive.org/details/apocryphapseudep01charuoft"
+SIMPSON_FIELDS = {
+    "language": "Greek (Codex Sinaiticus) / English (Simpson)",
+    "source": "Codex Sinaiticus folio + transcription (codexsinaiticus.org) + D. C. Simpson's English translation of the Sinaiticus text of Tobit (1913)",
+    "translation_source": ("D. C. Simpson, The Book of Tobit, in R. H. Charles (ed.), The Apocrypha and Pseudepigrapha of the "
+                           f"Old Testament in English, vol. 1 (Oxford, 1913), pp. 202-241; transcribed from the page images at {SIMPSON_URL}"),
+    "translation_license": "public domain (published 1913)",
+    "translator": "D. C. Simpson (1913)",
+    "li": ("<li><strong>English translation:</strong> D. C. Simpson, The Book of Tobit, in R. H. Charles (ed.), The "
+           "Apocrypha and Pseudepigrapha of the Old Testament in English, vol. 1 (Oxford, 1913), pp. 202-241, public "
+           "domain. Simpson translates the text of Codex Sinaiticus itself. Transcribed from the page images of the "
+           "book.</li>"),
+    "desc": "English: D. C. Simpson's translation of the Sinaiticus text of Tobit (Oxford, 1913, public domain).",
+    "recension": ("<p><strong>Recension:</strong> Tobit survives in two Greek forms. Codex Sinaiticus is the main Greek "
+                  "witness to the <em>longer</em> form (GII); Codex Vaticanus and Codex Alexandrinus have the "
+                  "<em>shorter</em> form (GI), which the King James Apocrypha translates. The English here is Simpson's "
+                  "translation of the longer form.</p>"
+                  "<p><strong>Signs in the English:</strong> Words between ‹ › are not in the codex: Simpson added them "
+                  "from other witnesses. Words in heavy type are places where he corrected the codex. Words in italics "
+                  "are supplied for the sense. Empty square brackets show where he left out words that the codex has. "
+                  "The notes to each section give the reading of the codex where the difference matters.</p>"),
+}
+SIMPSON_NUMBERING = ("The verse numbers in both columns are those of the Codex Sinaiticus Project transcription. Simpson's "
+                     "own numbers differ from them in places; his words are unchanged and are divided where the Greek "
+                     "verses divide.")
+# (chapter, section) -> what a reader of that section must know. One sentence each, no full stop inside.
+SIMPSON_NOTES = {
+    (2, "2.11-14"): "for the words in heavy type in verse 12 the codex has a phrase that Simpson takes to be corrupt",
+    (4, "4.1-8"): ("the codex passes from verse 7 straight to the middle of verse 19, so verses 8-18 are on neither side; "
+                   "for verses 6-7 Simpson follows Codex Vaticanus, and the codex itself speaks in the plural, of those who do the truth and "
+                   "prosper in their works"),
+    (4, "4.17-21"): ("the codex has nothing of verses 17-18 or of the first part of verse 19; in verse 19 the codex reads "
+                     "simply that the Lord will give them good counsel, and Simpson has fitted the words to the text of Codex "
+                     "Vaticanus"),
+    (5, "5.1-8"): ("in verse 6 the codex says that Gabael lives in Ecbatana, where Simpson corrects to Rages, and the end of "
+                   "the verse, from the second mention of Rages, was written by a scribe of the codex over earlier "
+                   "writing that can no longer be read"),
+    (6, "6.11-15"): "in verse 13, where Simpson first has Rages, the codex has the name Raguel",
+    (11, "11.1-5"): "in verse 4 the codex has the Lord where Simpson corrects to the dog",
+    (11, "11.11-15"): ("the empty brackets in verse 14 stand for two phrases of the codex that Simpson leaves out, upon us and "
+                       "and blessed are all the angels"),
+    (11, "11.16-19"): "in verse 19 the codex has the plural, his cousins, and the brackets mark Simpson's change",
+    (13, "13.1-5"): ("the clause after the dots in verse 5 stands in Simpson's verse 6, between When ye turn unto him and With "
+                     "your whole heart, and is printed here because the Greek has it in verse 5"),
+    (13, "13.6-10"): ("the dots in verse 6 mark the clause printed with verse 5; the codex passes from verse 7 straight to verse "
+                      "11, so verses 8-10 are on neither side"),
+    (13, "13.11-15"): "in verse 11 the codex reads and again thy tabernacle shall be builded",
+    (13, "13.16-18"): "in verse 17 the codex has a word for the city where Simpson reads again",
+    (14, "14.1-5"): "in verse 4 the codex says of the brethren that they will all be reckoned, where Simpson corrects to a sentence about God",
+    (14, "14.6-10"): ("the empty brackets in verse 9 stand for the words righteousness and, which the codex has; the numbering "
+                      "of the transcription has no verse 8, whose words stand in verse 9"),
+    (14, "14.11-15"): "in verse 15 the codex names Ahikar as king of Media, where Simpson corrects to Nebuchadnezzar",
+}
+# Tobit 5:6: the first hand is erased and scribe S1 wrote the end of the verse; the entry's Greek broke off in the
+# middle of S1's words. They are completed from the transcription.
+TOBIT_5_6 = ("κεινται γαρ εν τω", "κεινται γαρ εν τω ορει εκβατανα εν μεϲω τω πεδιω")
+
 
 SUP = re.compile(r"<sup>([^<]+)</sup>")
 TAG = re.compile(r"<[^>]+>")
@@ -385,6 +525,15 @@ def usfm(rel):
         _usfm[rel] = out
         return out
     out, ch, cur = collections.OrderedDict(), 0, None
+    if rel.endswith(".txt"):                  # Simpson: one line per Greek verse, "c:v words"
+        for line in (SRC / rel).read_text(encoding="utf-8").splitlines():
+            m = re.match(r"(\d+):(\d+) (.+)$", line)
+            if m:
+                t = re.sub(r"_([^_]+)_", r"<em>\1</em>", m.group(3).strip())
+                t = re.sub(r"\*([^*]+)\*", r"<strong>\1</strong>", t)
+                out.setdefault(int(m.group(1)), collections.OrderedDict())[m.group(2)] = t
+        _usfm[rel] = out
+        return out
     for line in (SRC / rel).read_text(encoding="utf-8").splitlines():
         m = re.match(r"\\c (\d+)", line)
         if m:
@@ -530,6 +679,64 @@ def _rule_target(book, c, lab):
     return "default"
 
 
+TRIMS_FILE = WORK / "english-trims.txt"
+TRIM_SIGN = "[…]"
+_trims = None
+
+
+def trims():
+    """{(book, own chapter, own label): ('D' | 'K', [span, ...])} from data/sources/sinaiticus-ot/english-trims.txt."""
+    global _trims
+    if _trims is None:
+        _trims = {}
+        for line in TRIMS_FILE.read_text(encoding="utf-8").splitlines():
+            if not line.strip() or line.startswith("#"):
+                continue
+            m = re.match(r"(\S+) (\d+):(\w+) ([DK]) (.+)$", line)
+            if not m or (m.group(1), int(m.group(2)), m.group(3)) in _trims:
+                raise SystemExit(f"{TRIMS_FILE.name}: cannot read, or a second line for the same verse: {line}")
+            _trims[(m.group(1), int(m.group(2)), m.group(3))] = (m.group(4), m.group(5).split(" / "))
+    return _trims
+
+
+def trimmed(book, c, lab, text):
+    """The verse without the words that have no Greek on the page: D names the words left out, K the words
+    kept. A span is quoted from the verse, or given as 'first words .. last words'. Nothing is reworded; every
+    place where words are left out carries the sign […]."""
+    if (book, c, lab) not in trims():
+        return text
+    how, spans = trims()[(book, c, lab)]
+    runs, at = [], 0
+    for sp in spans:
+        a, _, z = sp.partition(" .. ")
+        i = text.find(a, at)
+        j = text.find(z, i + len(a)) + len(z) if z else i + len(a)
+        if i < 0 or j < i + len(a):
+            raise SystemExit(f"{TRIMS_FILE.name}: {book} {c}:{lab}: these words are not in the verse: {sp}")
+        runs.append((i, j))
+        at = j
+    if how == "D":
+        keep, at = [], 0
+        for i, j in runs:
+            keep.append((at, i))
+            at = j
+        keep.append((at, len(text)))
+    else:
+        keep = runs
+    out, at = "", 0
+    for i, j in keep:
+        piece = text[i:j].strip()
+        if not re.search(r"\w", piece):
+            continue
+        if re.search(r"\w", text[at:i]):
+            out += f" {TRIM_SIGN}"
+        out += (" " if out else "") + piece
+        at = j
+    if re.search(r"\w", text[at:]):
+        out += f" {TRIM_SIGN}"
+    return out.strip()
+
+
 _tr = {}
 _by_label = {}
 _BOOK = [None]          # the book being rebuilt (own_label needs it for 2 Esdras)
@@ -549,6 +756,7 @@ def translation(book):
         for lab, text in vs.items():
             if not text:
                 continue
+            text = trimmed(book, c, lab, text)
             tgt = _rule_target(book, c, lab)
             v = {"c": c, "lab": lab, "text": text, "g": None, "drop": False}
             if tgt is None:
@@ -568,7 +776,7 @@ def translation(book):
 
 def verse_part(book, c, lab, part=0):
     """One verse of the translation, or part 1 / 2 of a verse named in CUTS."""
-    text = usfm(BOOKS[book][3])[c][lab]
+    text = trimmed(book, c, lab, usfm(BOOKS[book][3])[c][lab])
     if part:
         cut = CUTS[(book, c, lab)]
         at = text.find(cut) + len(cut)
@@ -680,8 +888,9 @@ def pair_entry(book, ch, d):
                                  f"is printed in an earlier section; divide the verse (CUTS) or pair by hand")
             beads.append({"g": [g], "e": [], "mk": "NORENDER"})
         out.append(beads)
+    present = {(c, f"{n}{suf}") for sec in d["translation"] for _, c, n, suf, body in greek_verses(sec, ch) if plain(body)}
     for (c, vlab) in hand:
-        if c != ch and not any(gc == c for beads in out for b in beads for _, gc, _ in b["g"]):
+        if (c, vlab) not in present:
             continue
         for v in by.get((c, _num(vlab)), []):
             if book in EXACT_LABELS:
@@ -827,6 +1036,10 @@ def rebuild(book, ch, d):
     csp, title, kind, rel = BOOKS[book]
     short = SHORT[kind]
     secs = d["translation"]
+    if book == "tobit" and ch == 5:
+        for sec in secs:
+            if TOBIT_5_6[1] not in sec["original_text"]:
+                sec["original_text"] = sec["original_text"].replace(*TOBIT_5_6)
     paired, used = pair_entry(book, ch, d)
     has_greek = any(b["g"] for beads in paired for b in beads)
     omitted = left_out(book, ch, used, d) if has_greek else []
@@ -875,7 +1088,12 @@ def rebuild(book, ch, d):
             else:
                 why = f"{'have' if many else 'has'} no Greek in the codex as first written and {'are' if many else 'is'} left out"
             note = note.rstrip() + f"{NOTE_LEAD}verse{'s' if many else ''} {labs} of {short} {why}."
+        if kind == "simpson" and (ch, str(sec["section"])) in SIMPSON_NOTES:
+            note = note.rstrip() + f"{NOTE_LEAD}{SIMPSON_NOTES[(ch, str(sec['section']))]}."
         sec["scan_note"] = note
+        if kind == "simpson":
+            labs = [l for l, _, _, _, body in greek_verses(sec, ch) if plain(body)]
+            sec["original_ref"] = f"Tobit {ch}:{label_runs(labs)}"
         if kind == "kjva" and sec.get("original_ref"):
             ref = re.sub(r"\s*\(KJV [^)]*\)", "", sec["original_ref"])
             if sec_renum and shown:
@@ -884,7 +1102,7 @@ def rebuild(book, ch, d):
     # ---- entry-level fields
     v = d["verification"]
     intro = d.get("introduction", "")
-    intro = re.sub(r"<p><strong>Numbering:</strong>.*?</p>", "", intro, flags=re.S)
+    intro = re.sub(r"<p><strong>(?:Numbering|Words without Greek):</strong>.*?</p>", "", intro, flags=re.S)
     notes = []
     if book == "ps":
         heb, heb_pretty = hebrew_psalm(ch)
@@ -938,6 +1156,16 @@ def rebuild(book, ch, d):
     for run in STRADDLE.get((book, ch), ()):
         notes.append(f"At Greek verses {run} the two columns divide the verses at a slightly different point: "
                      f"words that end one verse in one column begin the next verse in the other.")
+    more = GREEK_MORE.get((book, ch), [])
+    if more:
+        notes.append(f"In Greek verse{'s' if len(more) > 1 else ''} {label_runs(more)} the codex has words that {short} "
+                     f"does not render; they stand in the Greek column only.")
+    if book == "song":
+        if re.search(r"νυμφ|νεανιδεϲ", " ".join(x.get("original_text") or "" for x in d["translation"])):
+            notes.append("The codex has headings among the verses that name or describe the speakers (the bride, the "
+                         "bridegroom, the maidens); Brenton does not have them, and they stand in the Greek column only.")
+        # the first importer wrote that only the end of the book survives; all eight chapters are in the codex
+        intro = re.sub(r"<p><strong>Survival:</strong> Only the end of Song of Songs.*?</p>", "", intro, flags=re.S)
     if norender:
         notes.append(f"{short[0].upper() + short[1:]} has no rendering of Greek verse{'s' if len(norender) > 1 else ''} "
                      f"{label_runs(norender)}; the Greek is shown and the English column says so.")
@@ -950,7 +1178,28 @@ def rebuild(book, ch, d):
             why = why.format(s="" if many else "s", them="them" if many else "it", have="have" if many else "has")
             notes.append(f"Verse{'s' if many else ''} {label_runs([own_label({'c': oc, 'lab': ol}, ch) for oc, ol in om])} "
                          f"of {short} {why} {'are' if many else 'is'} left out of the English column.")
+    if kind == "simpson":
+        F = SIMPSON_FIELDS
+        notes.append(SIMPSON_NUMBERING)
+        intro = re.sub(r"<li><strong>English translation:</strong>.*?</li>", lambda m: F["li"], intro, flags=re.S)
+        intro = re.sub(r"<p><strong>Signs in the English:</strong>.*?</p>", "", intro, flags=re.S)
+        intro = re.sub(r"<p><strong>Recension:</strong>.*?</p>", lambda m: F["recension"], intro, flags=re.S)
+        d["language"], d["source"] = F["language"], F["source"]
+        d["description"] = re.sub(r"with the Project's verbatim transcription of the Greek and the English of King James "
+                                  r"Version Apocrypha \(1611; 1769 text\)\.",
+                                  lambda m: "with the Project's verbatim transcription of the Greek. " + F["desc"],
+                                  d.get("description", ""))
+        v["translation_source"], v["translation_license"], v["translator"] = (
+            F["translation_source"], F["translation_license"], F["translator"])
+    cut_here = [own_label(e, ch) for beads in paired for b in beads for e in b["e"] if TRIM_SIGN in e["text"]]
+    if cut_here:
+        many = len(set(cut_here)) > 1
+        # its own label: "Numbering:" keeps a chapter out of the Compare tables, and this is not about numbers
+        intro += (f"<p><strong>Words without Greek:</strong> The sign {TRIM_SIGN} in the English of verse{'s' if many else ''} "
+                     f"{label_runs(list(dict.fromkeys(cut_here)))} marks words of {short} that have no Greek here: the codex as "
+                     f"first written does not have them, or the leaf is damaged and they are lost.</p>")
     if notes:
+        intro = re.sub(r"<p><strong>Numbering:</strong>.*?</p>", "", intro, flags=re.S)
         intro += "<p><strong>Numbering:</strong> " + " ".join(notes) + "</p>"
     if kind == "brenton":
         F = BRENTON_FIELDS
@@ -966,7 +1215,7 @@ def rebuild(book, ch, d):
             F["translation_source"], F["translation_license"], F["translator"])
         v.pop("versification_note", None)
     d["introduction"] = intro
-    for k in ("english_renumbering", "english_left_out", "english_pairing"):
+    for k in ("english_renumbering", "english_left_out", "english_words_left_out", "english_pairing"):
         v.pop(k, None)
     if table:
         v["english_renumbering"] = table
@@ -975,10 +1224,13 @@ def rebuild(book, ch, d):
                                   "why": {"corr": "in the codex only in a later corrector's hand",
                                           "lost": "falls in a gap in the surviving leaves",
                                           "none": "not in the codex as first written"}[k]} for oc, ol, k, _ in omitted]
+    if cut_here:
+        v["english_words_left_out"] = list(dict.fromkeys(cut_here))
     v["english_pairing"] = ("scripts/sinaiticus_lxx_english.py: each Greek verse beside the verse(s) of the named "
                             "translation that render it; verses of the translation without Greek in the codex left out")
     stats = {"markers": markers, "omitted": len(omitted), "renumbered": len(renum),
-             "kjv_left": int(kind == "brenton" and bool(re.search(r"King James|KJV", dump(d))))}
+             "kjv_left": int((kind == "brenton" and bool(re.search(r"King James|KJV", dump(d))))
+                             or (kind == "simpson" and bool(re.search(r"KJV|King James (Version|translat)", dump(d)))))}
     return d, stats
 
 
@@ -1183,7 +1435,7 @@ def main():
                   f"verses of the translation left out {s['omitted']:3}  renumbered {s['renumbered']:3}")
     left = sum(stats[b]["kjv_left"] for b in books)
     if left:
-        print(f"ERROR: {left} entries switched to Brenton still name the King James Version somewhere")
+        print(f"ERROR: {left} entries switched to Brenton or Simpson still name the King James Version somewhere")
     print(f"sinaiticus_lxx_english: {changed} of {total} entries {'would change' if check else 'changed'}"
           + (" (check only)" if check else ""))
     sys.exit(2 if left else (1 if (check and changed) else 0))

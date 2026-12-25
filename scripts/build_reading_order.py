@@ -38,8 +38,8 @@ NT_ORDER = [
 
 # Sinaiticus OT order (as it appears in the LXX/Sinaiticus arrangement).
 OT_ORDER = [
-    "tobit", "judith", "1macc", "4macc",
-    "isa", "jer",
+    "gen", "num", "1chr", "2esd", "esth", "tobit", "judith", "1macc", "4macc",
+    "isa", "jer", "lam",
     "joel", "obad", "jonah", "nahum", "hab",
     "zeph", "hag", "zech", "mal",
     "ps", "prov", "eccl", "song", "wisdom", "sirach", "job",

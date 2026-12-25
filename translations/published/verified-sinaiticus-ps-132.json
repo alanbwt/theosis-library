@@ -1,0 +1,53 @@
+{
+  "id": "verified-sinaiticus-ps-132",
+  "title": "Psalm 132 (Septuagint) = Psalm 133 (Hebrew numbering)",
+  "slug": "verified-sinaiticus-ps-132",
+  "language": "Greek (Codex Sinaiticus) / English (Brenton)",
+  "source": "Codex Sinaiticus folio + transcription (codexsinaiticus.org) + Brenton's English translation of the Septuagint (1851)",
+  "description": "Psalm 132 in the Septuagint numbering (Psalm 133 in the Hebrew numbering). Both the manuscript page scan AND the Greek text are taken directly from Codex Sinaiticus (4th century AD) via the Codex Sinaiticus Project (codexsinaiticus.org). The Greek transcription preserves the actual uncial forms, lunate sigma, nomina sacra abbreviations, and lectional marks of the manuscript. Folio sides: fol. 124v. English: L. C. L. Brenton's translation of the Septuagint (1851, public domain), from the eBible.org text.",
+  "introduction": "<p>This entry meets the strict three-criteria standard of the Theosis Library, with the manuscript text drawn directly from the same source as the scan:</p><ol><li><strong>Manuscript scan:</strong> The actual folio of Codex Sinaiticus containing this passage, photographed by the Codex Sinaiticus Project (codexsinaiticus.org). Folio sides: fol. 124v.</li><li><strong>Original text:</strong> The verbatim transcription of the Sinaiticus manuscript from the Codex Sinaiticus Project, preserving uncial forms, lunate sigma, nomina sacra as the scribe contracted them (e.g. θϲ = θεός, κϲ = κύριος; the overline is not reproduced), and scribal marks. Only what the first hand wrote is given; a verse added by a later corrector is left out.</li><li><strong>English translation:</strong> Sir Lancelot C. L. Brenton, The Septuagint Version of the Old Testament (1844; 1851 edition), a translation of the Greek Septuagint, public domain, from the eBible.org text. Each Greek verse stands beside Brenton's English of the same Septuagint verse.</li></ol><p><strong>Line fillers:</strong> the sign &gt; in the Greek is a mark the Codex Sinaiticus Project transcribes as a diple: a small wedge the scribe wrote at the end of a line, usually to fill out a short line. It is not part of the text. Line breaks are not shown here, so where a word runs over a line end the mark can stand inside the word (for example ζητει&gt;τε, where the line ends after ζητει).</p><p><strong>Numbering:</strong> Codex Sinaiticus and Brenton's English both follow the Septuagint Psalter, in which this is Psalm 132. In the Hebrew Psalter, which most English Bibles follow, it is Psalm 133. Verse numbers are those of the Septuagint in both columns: where the psalm has a title, the title is verse 1 (or verses 1 and 2).</p>",
+  "translation": [
+    {
+      "section": "132.1-3",
+      "original_ref": "Psalm 132 (LXX) : 1-3  =  Psalm 133 (Hebrew numbering)",
+      "original_text": "<sup>1</sup>ωδη των αναβαθμων τω δαδ ϊδου δη τι καλον η τι τερπνον η το κατοικειν αδελφουϲ επι το αυτο <sup>2</sup>ωϲ μυρον επι κεφαλην το καταβαινον επι πωγωνα τον πωγωνα τον ααρων το καταβαινων επι την ωαν του ενδυματοϲ αυτου <sup>3</sup>ωϲ δροϲοϲ αερμων η καταβαινουϲα επι τα ορη ϲιων οτι εκει ενετιλατο κϲ την ευλογιαν και ζωην εωϲ του αιωνοϲ",
+      "text": "<sup>1</sup>A Song of Degrees. See now! what is so good, or what so pleasant, as for brethren to dwell together? <sup>2</sup>It is as ointment on the head, that ran down to the beard, even the beard of Aaron; that ran down to the fringe of his clothing. <sup>3</sup>As the dew of Aermon, that comes down on the mountains of Sion: for there the Lord commanded the blessing, even life for ever.",
+      "scan_pages": [
+        "sinaiticus-folios/ps-133-Q63_5v_B256.jpg"
+      ],
+      "scan_note": "fol. 124v (Q63_5v_B256), col. 1, lines 1-14. Page, column and line from the Codex Sinaiticus Project XML transcription (v1.95)."
+    }
+  ],
+  "translator_notes": [],
+  "verification": {
+    "scan_source": "Codex Sinaiticus Project (codexsinaiticus.org)",
+    "scan_license": "CC BY-NC-SA 3.0 (academic/scholarly use)",
+    "scan_folio_id": "Q63_5v_B256",
+    "scan_local_path": "sinaiticus-folios/ps-133-Q63_5v_B256.jpg",
+    "csp_book_number": 26,
+    "original_text_source": "Codex Sinaiticus Project transcription, TEI XML v1.95 (codexsinaiticus.org; github.com/itsee-birmingham/codex-sinaiticus)",
+    "original_text_license": "CC BY-NC-SA 3.0",
+    "primary_greek": "csp_transcription",
+    "translation_source": "L. C. L. Brenton, The Septuagint Version of the Old Testament (1844; 1851 edition), eBible.org eng-Brenton USFM, https://ebible.org/details.php?id=eng-Brenton",
+    "translation_license": "public domain (published 1851)",
+    "verified_date": "2026-12-24",
+    "scan_local_paths": [
+      "sinaiticus-folios/ps-133-Q63_5v_B256.jpg"
+    ],
+    "scan_folio_ids": [
+      "Q63_5v_B256"
+    ],
+    "scan_folio_ranges": [
+      "Q63_5v_B256 (fol. 124v): Psalms, 132:1 - 135:11"
+    ],
+    "section_folios_verified": true,
+    "section_folios_source": "csp_xml_v1.95",
+    "section_folios_note": "Each section links every folio side that carries any of its verses, in codex order. Page, column and line of every verse are taken from the Codex Sinaiticus Project transcription in TEI XML (version 1.95, ITSEE, University of Birmingham, github.com/itsee-birmingham/codex-sinaiticus), which marks each page, column and line break of the manuscript; a verse counts on a page only if some of its letters are on that page.",
+    "section_folios_checked_date": "2026-12-24",
+    "versification_fixed": true,
+    "lxx_psalm_numbering_fixed": true,
+    "imported_by": "scripts/import_sinaiticus_ot_rest.py",
+    "hebrew_psalm": "133",
+    "english_pairing": "scripts/sinaiticus_lxx_english.py: each Greek verse beside the verse(s) of the named translation that render it; verses of the translation without Greek in the codex left out"
+  }
+}

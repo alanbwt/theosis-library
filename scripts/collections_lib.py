@@ -72,7 +72,7 @@ SHELF_NOTES = {
 LEGACY = [
     {"key": "sinaiticus", "prefix": "verified-sinaiticus-", "label": "Codex Sinaiticus", "group": "New Testament", "date_sort": 350,
      "dates": "c. 330-360 AD", "language": "Greek",
-     "critical_edition": "Codex Sinaiticus Project transcription; Tischendorf 8th ed. for comparison", "translator_name": "King James Version (1611); Brenton; Lightfoot",
+     "critical_edition": "Codex Sinaiticus Project transcription; Tischendorf 8th ed. for comparison", "translator_name": "King James Version (1611); Brenton (1851); Simpson (Tobit, 1913); Lightfoot",
      "description": "The oldest complete New Testament, with much of the Greek Old Testament, the Epistle of Barnabas and the Shepherd of Hermas. Every chapter on its own folio from the Codex Sinaiticus Project."},
     {"key": "vaticanus", "prefix": "verified-vaticanus-", "label": "Codex Vaticanus", "group": "New Testament", "date_sort": 325,
      "dates": "c. 300-350 AD", "language": "Greek",

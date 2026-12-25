@@ -382,6 +382,21 @@
    "name": "Zou (Zoucheng)",
    "lat": 35.405,
    "lon": 116.973
+  },
+  "yinxu": {
+   "name": "Yinxu (Anyang)",
+   "lat": 36.127,
+   "lon": 114.316
+  },
+  "gusu": {
+   "name": "Gusu (Suzhou)",
+   "lat": 31.299,
+   "lon": 120.585
+  },
+  "ceos": {
+   "name": "Iulis, Ceos (Kea)",
+   "lat": 37.639,
+   "lon": 24.342
   }
  },
  "media": [
@@ -396,6 +411,12 @@
    "label": "Stone",
    "plural": "Stelae, walls, rocks and pillars",
    "desc": "Carved to last: royal stelae, pyramid walls, rock faces and pillars."
+  },
+  {
+   "key": "bone",
+   "label": "Bone & shell",
+   "plural": "Oracle bones and shells",
+   "desc": "Ox shoulder blades and turtle shells cut with questions for the Shang kings' ancestors, the oldest Chinese writing we have."
   },
   {
    "key": "metal",
@@ -2567,6 +2588,186 @@
     0.5,
     0.35
    ]
+  },
+  "oracle-bones": {
+   "region": "china",
+   "place": "yinxu",
+   "note": "Cut for the diviners of the last Shang kings at Yin, near Anyang",
+   "composed": [
+    -1250,
+    -1050
+   ],
+   "copy": [
+    -1250,
+    -1050
+   ],
+   "medium": "bone",
+   "cover": "oracle-bones/cul-0375-obverse.jpg",
+   "fit": "contain",
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  "sunzi": {
+   "region": "china",
+   "place": "gusu",
+   "note": "By tradition Sunzi served the king of Wu, whose capital was at Suzhou",
+   "composed": [
+    -500,
+    -300
+   ],
+   "copy": [
+    1606,
+    1614
+   ],
+   "medium": "print",
+   "cover": "sunzi/ndl-2532203-003l.jpg",
+   "fit": "cover",
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  "sinuhe": {
+   "region": "egypt",
+   "place": "thebes",
+   "note": "The Ramesseum papyrus was found in a tomb under the Ramesseum at Thebes",
+   "composed": [
+    -1950,
+    -1850
+   ],
+   "copy": [
+    -1850,
+    -1650
+   ],
+   "medium": "papyrus",
+   "cover": "sinuhe/p3022-frame-h-b263-282.jpg",
+   "fit": "cover",
+   "focus": [
+    0.7,
+    0.4
+   ]
+  },
+  "eloquent-peasant": {
+   "region": "egypt",
+   "place": "thebes",
+   "note": "The Ramesseum papyrus was found in a tomb under the Ramesseum at Thebes; the find place of P 3025 is not recorded by the museum",
+   "composed": [
+    -1900,
+    -1800
+   ],
+   "copy": [
+    -1976,
+    -1650
+   ],
+   "medium": "papyrus",
+   "cover": "eloquent-peasant/p10499-recto-page7-r042-048.jpg",
+   "fit": "cover",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  "dispute-with-ba": {
+   "region": "egypt",
+   "place": "thebes",
+   "note": "Said to come from the tombs of Thebes (sale catalogue of the d'Athanasi collection, 1837)",
+   "composed": [
+    -1950,
+    -1800
+   ],
+   "copy": [
+    -1853,
+    -1806
+   ],
+   "medium": "papyrus",
+   "cover": "dispute-with-ba/p3024-colour-l126-140.jpg",
+   "fit": "cover",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  "phoenician-aramaic-inscriptions": {
+   "region": "levant",
+   "place": "byblos",
+   "note": "Four of the thirteen inscriptions were set up at Byblos; the others come from Sidon, Sam'al, Nerab, Tell Afis, Tema and Egypt",
+   "composed": [
+    -1000,
+    -300
+   ],
+   "copy": [
+    -1000,
+    -300
+   ],
+   "medium": "stone",
+   "cover": "phoenician-aramaic-inscriptions/kilamuwa-orthostat.jpg",
+   "fit": "cover",
+   "focus": [
+    0.45,
+    0.3
+   ]
+  },
+  "bacchylides": {
+   "region": "greece",
+   "place": "ceos",
+   "note": "Bacchylides was a native of Iulis on Ceos; the papyrus roll was found in Egypt",
+   "composed": [
+    -485,
+    -450
+   ],
+   "copy": [
+    100,
+    200
+   ],
+   "medium": "papyrus",
+   "cover": "bacchylides/ode-05-col-08.jpg",
+   "fit": "cover",
+   "focus": [
+    0.45,
+    0.2
+   ]
+  },
+  "aristotle-athenian-constitution": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Written in Aristotle's school at Athens; the papyrus was copied in Egypt",
+   "composed": [
+    -330,
+    -322
+   ],
+   "copy": [
+    78,
+    100
+   ],
+   "medium": "papyrus",
+   "cover": "aristotle-athenian-constitution/col-14.jpg",
+   "fit": "cover",
+   "focus": [
+    0.5,
+    0.12
+   ]
+  },
+  "thucydides": {
+   "region": "greece",
+   "place": "athens",
+   "note": "Thucydides of Athens; the war he records was fought between Athens and Sparta",
+   "composed": [
+    -431,
+    -400
+   ],
+   "copy": [
+    901,
+    1000
+   ],
+   "medium": "codex",
+   "cover": "thucydides/laur-plut-69-2-f078v.jpg",
+   "fit": "cover",
+   "focus": [
+    0.6,
+    0.3
+   ]
   }
  },
  "sites": {
@@ -2710,6 +2911,44 @@
     "Van citadel",
     38.5,
     43.34
+   ]
+  ],
+  "phoenician-aramaic-inscriptions": [
+   [
+    "verified-phoenician-aramaic-inscriptions-ahiram-byblos",
+    "Byblos",
+    34.119,
+    35.646
+   ],
+   [
+    "verified-phoenician-aramaic-inscriptions-kilamuwa-samal",
+    "Sam'al (Zincirli)",
+    37.103,
+    36.679
+   ],
+   [
+    "verified-phoenician-aramaic-inscriptions-zakkur-hamath",
+    "Tell Afis",
+    35.985,
+    36.799
+   ],
+   [
+    "verified-phoenician-aramaic-inscriptions-nerab-sin-zer-ibni",
+    "Nerab (Al-Nayrab)",
+    36.17,
+    37.23
+   ],
+   [
+    "verified-phoenician-aramaic-inscriptions-eshmunazar-sidon",
+    "Sidon",
+    33.56,
+    35.37
+   ],
+   [
+    "verified-phoenician-aramaic-inscriptions-tema-stele",
+    "Tema (Tayma)",
+    27.63,
+    38.54
    ]
   ]
  }

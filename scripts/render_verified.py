@@ -298,6 +298,15 @@ def main():
             source_url = "https://codexsinaiticus.org/"
             critical_edition = "Tischendorf 8th edition (1869) / Codex Sinaiticus transcription"
             translator_name = "King James Version (1611)"
+            _en = pub.get("language", "").split("/ English", 1)[-1]
+            if "Brenton" in _en:
+                translator_name = "L. C. L. Brenton, from the Septuagint (1851)"
+            elif "Simpson" in _en:
+                translator_name = "D. C. Simpson, from the Sinaiticus text (1913)"
+            elif "Lightfoot" in _en:
+                translator_name = "J. B. Lightfoot (1891)"
+            elif "Apocrypha" in _en:
+                translator_name = "King James Version Apocrypha (1611)"
             # OT side uses the CSP verbatim transcription, NT side uses Tischendorf.
             is_ot = meta.get("era") == "Old Testament"
             uses_csp = is_ot or pub.get("verification", {}).get("primary_greek") == "csp_transcription"

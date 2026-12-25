@@ -1,39 +1,39 @@
 {
  "summary": {
   "gen": {
-   "verses": 0,
-   "listed": 0
+   "verses": 73,
+   "listed": 15
   },
   "num": {
-   "verses": 0,
-   "listed": 0
+   "verses": 216,
+   "listed": 10
   },
   "1chr": {
-   "verses": 0,
-   "listed": 0
+   "verses": 283,
+   "listed": 7
   },
   "2esd": {
-   "verses": 0,
-   "listed": 0
+   "verses": 434,
+   "listed": 16
   },
   "esth": {
-   "verses": 0,
-   "listed": 0
+   "verses": 252,
+   "listed": 14
   },
   "isa": {
    "verses": 1289,
-   "listed": 24
+   "listed": 18
   },
   "jer": {
-   "verses": 269,
-   "listed": 0
+   "verses": 1293,
+   "listed": 9
   },
   "lam": {
-   "verses": 0,
+   "verses": 43,
    "listed": 0
   },
   "joel": {
-   "verses": 52,
+   "verses": 73,
    "listed": 0
   },
   "obad": {
@@ -41,8 +41,8 @@
    "listed": 0
   },
   "jonah": {
-   "verses": 38,
-   "listed": 4
+   "verses": 48,
+   "listed": 2
   },
   "nahum": {
    "verses": 47,
@@ -54,66 +54,992 @@
   },
   "zeph": {
    "verses": 53,
-   "listed": 1
+   "listed": 0
   },
   "hag": {
    "verses": 38,
-   "listed": 4
+   "listed": 3
   },
   "zech": {
-   "verses": 198,
-   "listed": 7
+   "verses": 211,
+   "listed": 5
   },
   "mal": {
    "verses": 55,
-   "listed": 1
+   "listed": 0
   },
   "ps": {
-   "verses": 672,
-   "listed": 4
+   "verses": 2529,
+   "listed": 14
   },
   "prov": {
-   "verses": 860,
-   "listed": 12
+   "verses": 891,
+   "listed": 8
   },
   "eccl": {
    "verses": 221,
-   "listed": 2
+   "listed": 0
   },
   "song": {
    "verses": 117,
-   "listed": 5
+   "listed": 4
   },
   "job": {
-   "verses": 990,
-   "listed": 20
+   "verses": 1052,
+   "listed": 27
   },
   "tobit": {
-   "verses": 222,
-   "listed": 16
+   "verses": 221,
+   "listed": 11
   },
   "judith": {
    "verses": 326,
-   "listed": 9
+   "listed": 8
   },
   "1macc": {
    "verses": 924,
-   "listed": 17
+   "listed": 16
   },
   "4macc": {
-   "verses": 474,
-   "listed": 49
+   "verses": 472,
+   "listed": 44
   },
   "wisdom": {
    "verses": 435,
-   "listed": 13
+   "listed": 11
   },
   "sirach": {
    "verses": 1347,
-   "listed": 36
+   "listed": 25
   }
  },
  "listed": [
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-gen-21",
+   "section": "21.26-34",
+   "greek": "26",
+   "english": [
+    "26"
+   ],
+   "score": 1.54,
+   "best_neighbour": 2.07,
+   "neighbour": "21:27",
+   "greek_text": "αβιμελεχ ουκ εγνω τιϲ εποιηϲεν το πραγμα τουτο · ουδε ϲυ μοι απηγγειλαϲ ουδε εγω ηκουϲα αλλ η̣ ϲη ›μερον",
+   "english_text": "And Abimelech said to him, I know not who has done this thing to thee, neither didst thou tell it me, neither heard I it but only to-day.",
+   "neighbour_english": "And Abraam took sheep and calves, and gave them to Abimelech, and both made a covenant."
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-gen-22",
+   "section": "22.1-14",
+   "greek": "12",
+   "english": [
+    "12"
+   ],
+   "score": 0.47,
+   "best_neighbour": 0.46,
+   "neighbour": "22:16",
+   "greek_text": "θν ϲου και ουκ εφει",
+   "english_text": "And he said, Lay not thine hand upon the child, neither do anything to him, for now I know that thou fearest God, and for my sake thou hast not spared thy beloved son.",
+   "neighbour_english": "saying, I have sworn by myself, says the Lord, because thou hast done this thing, and on my account hast not spared thy "
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-gen-22",
+   "section": "22.15-24",
+   "greek": "22",
+   "english": [
+    "22"
+   ],
+   "score": 0.83,
+   "best_neighbour": 1.73,
+   "neighbour": "22:23",
+   "greek_text": "και τον χαζαδ ˙ και̣ τον αζαυ και τον φαλδαϲ και τον ϊε̣δλαφ και τον βαθουηλ",
+   "english_text": "Azav and Phaldes, and Jeldaph, and Bathuel, and Bathuel begot Rebecca;",
+   "neighbour_english": "these are eight sons, which Melcha bore to Nachor the brother of Abraam."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-gen-22",
+   "section": "22.15-24",
+   "greek": "23",
+   "english": [
+    "23"
+   ],
+   "score": 2.32,
+   "best_neighbour": 2.74,
+   "neighbour": "22:22",
+   "greek_text": "βαθ̣ουη̣λ δε̣ εγεννη̣ϲεν την ρε̣βεκκαν · οκτω ουτοι ϋϊοι . ουϲ ετεκεν μελ̣χα τω ναχωρ τω αδελφω αβρααμ ·",
+   "english_text": "these are eight sons, which Melcha bore to Nachor the brother of Abraam.",
+   "neighbour_english": "Azav and Phaldes, and Jeldaph, and Bathuel, and Bathuel begot Rebecca;"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-gen-23",
+   "section": "23.1-11",
+   "greek": "10",
+   "english": [
+    "10"
+   ],
+   "score": 2.41,
+   "best_neighbour": 2.84,
+   "neighbour": "23:14",
+   "greek_text": "εφρω δε εκαθητο εν μεϲω των υϊων χ̣ετ αποκριθειϲ δε εφρων ο χετταιοϲ π̣ροϲ αβρααμ ειπεν ακουοντων τω̣ν υιων χετ · και παντων των ειϲπορευομενων π̣υ ωϲ",
+   "english_text": "Now Ephron was sitting in the midst of the children of Chet, and Ephron the Chettite answered Abraam and spoke in the hearing of the sons of Chet, and of all who entered ",
+   "neighbour_english": "But Ephron answered Abraam, saying,"
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-gen-23",
+   "section": "23.1-11",
+   "greek": "11",
+   "english": [
+    "11"
+   ],
+   "score": 0.29,
+   "best_neighbour": 0.63,
+   "neighbour": "23:8",
+   "greek_text": "πολιτων μου δεδω",
+   "english_text": "Attend to me, my lord, and hear me, I give to thee the field and the cave which is in it; I have given it thee before all my countrymen; bury thy dead.",
+   "neighbour_english": "And Abraam spoke to them, saying, If ye have it in your mind that I should bury my dead out of my sight, hearken to me, "
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-gen-23",
+   "section": "23.13-20",
+   "greek": "13",
+   "english": [
+    "13"
+   ],
+   "score": 0.38,
+   "best_neighbour": 0.31,
+   "neighbour": "23:11",
+   "greek_text": "μου εκ̣ει",
+   "english_text": "And he said in the ears of Ephron before the people of the land, Since thou art on my side, hear me; take the price of the field from me, and I will bury my dead there.",
+   "neighbour_english": "Attend to me, my lord, and hear me, I give to thee the field and the cave which is in it; I have given it thee before al"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-gen-23",
+   "section": "23.13-20",
+   "greek": "16",
+   "english": [
+    "16"
+   ],
+   "score": 0.97,
+   "best_neighbour": 2.78,
+   "neighbour": "23:14",
+   "greek_text": "και̣ ηκουϲ̣εν αβραα̣μ του εφρων και α̣π̣ε̣κατεϲτη",
+   "english_text": "And Abraam hearkened to Ephron, and Abraam rendered to Ephron the money, which he mentioned in the ears of the sons of Chet, four hundred didrachms of silver approved wit",
+   "neighbour_english": "But Ephron answered Abraam, saying,"
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-gen-24",
+   "section": "24.9-17",
+   "greek": "9",
+   "english": [
+    "9"
+   ],
+   "score": 0.18,
+   "best_neighbour": 0.28,
+   "neighbour": "24:8",
+   "greek_text": "ματοϲ τ̣ο̣υτου",
+   "english_text": "And the servant put his hand under the thigh of his master Abraam, and swore to him concerning this matter.",
+   "neighbour_english": "And if the woman should not be willing to come with thee into this land, thou shalt be clear from my oath, only carry no"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-gen-24",
+   "section": "24.9-17",
+   "greek": "14",
+   "english": [
+    "14"
+   ],
+   "score": 1.65,
+   "best_neighbour": 2.31,
+   "neighbour": "24:17",
+   "greek_text": "και εϲται η παρθενοϲ η αν εγω ειπω · επικλεινον μοι την ϋδριαν ϲου ϊνα πιω · και ειπη μ̣ο̣ι̣ πιε . και ταϲ καμηλου̣ϲ ϲου ποτιω",
+   "english_text": "And it shall be, the virgin to whomsoever I shall say, Incline thy water-pot, that I may drink, and she shall say, Drink thou, and I will give thy camels drink, until the",
+   "neighbour_english": "And the servant ran up to meet her, and said, Give me a little water to drink out of thy pitcher;"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-gen-24",
+   "section": "24.9-17",
+   "greek": "16",
+   "english": [
+    "16"
+   ],
+   "score": 1.35,
+   "best_neighbour": 2.23,
+   "neighbour": "24:17",
+   "greek_text": "την ϋδριαν αυτηϲ και ανεβη",
+   "english_text": "And the virgin was very beautiful in appearance, she was a virgin, a man had not known her; and she went down to the well, and filled her water-pot, and came up.",
+   "neighbour_english": "And the servant ran up to meet her, and said, Give me a little water to drink out of thy pitcher;"
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-gen-24",
+   "section": "24.18-27",
+   "greek": "20",
+   "english": [
+    "20"
+   ],
+   "score": 0.56,
+   "best_neighbour": 1.54,
+   "neighbour": "24:18",
+   "greek_text": "κ̣αι εϲπευϲεν και",
+   "english_text": "And she hasted, and emptied the water-pot into the trough, and ran to the well to draw again, and drew water for all the camels.",
+   "neighbour_english": "and she said, Drink, Sir; and she hasted, and let down the pitcher upon her arm, and gave him to drink, till he ceased d"
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-gen-24",
+   "section": "24.18-27",
+   "greek": "23",
+   "english": [
+    "23"
+   ],
+   "score": 0.42,
+   "best_neighbour": 0.4,
+   "neighbour": "24:24",
+   "greek_text": "παρα τω πατρι",
+   "english_text": "And he asked her, and said, Whose daughter art thou? Tell me if there is room for us to lodge with thy father.",
+   "neighbour_english": "And she said to him, I am the daughter of Bathuel the son of Melcha, whom she bore to Nachor."
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-gen-24",
+   "section": "24.30-39",
+   "greek": "36",
+   "english": [
+    "36"
+   ],
+   "score": 0.49,
+   "best_neighbour": 0.37,
+   "neighbour": "24:38",
+   "greek_text": "αυτω οϲα ην αυτω",
+   "english_text": "And Sarrha my master's wife bore one son to my master after he had grown old; and he gave him whatever he had.",
+   "neighbour_english": "But thou shalt go to the house of my father, and to my tribe, and thou shalt take thence a wife for my son."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-gen-24",
+   "section": "24.40-46",
+   "greek": "40",
+   "english": [
+    "40"
+   ],
+   "score": 2.04,
+   "best_neighbour": 2.6,
+   "neighbour": "24:38",
+   "greek_text": "και ειπεν μοι ˙ κϲ ω ευηρεϲτηϲα ενωπιον αυτου · αυτοϲ αποϲτελει τον αγγελον αυτου μετα ϲου · και ευοδωϲει την οδον ϲου · και λημψη γυναικα › τω υϊω μο",
+   "english_text": "And he said to me, The Lord God to whom I have been acceptable in his presence, himself shall send out his angel with thee, and shall prosper thy journey, and thou shalt ",
+   "neighbour_english": "But thou shalt go to the house of my father, and to my tribe, and thou shalt take thence a wife for my son."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-num-5",
+   "section": "5.26-30",
+   "greek": "28",
+   "english": [
+    "28"
+   ],
+   "score": 1.28,
+   "best_neighbour": 2.15,
+   "neighbour": "5:29",
+   "greek_text": "εαν δε μη μ̣ιανθη η γυνη και καθαρα ῆ και κ̣αθαρ̣α η αθωοϲ εϲται και εκϲπερματιει ϲπερ̣μα",
+   "english_text": "But if the woman have not been polluted, and be clean, then shall she be guiltless and shall conceive seed.",
+   "neighbour_english": "This is the law of jealousy, wherein a married woman should happen to transgress, and be defiled;"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-num-16",
+   "section": "16.7-14",
+   "greek": "14",
+   "english": [
+    "14"
+   ],
+   "score": 2.0,
+   "best_neighbour": 2.45,
+   "neighbour": "16:13",
+   "greek_text": "ει και ειϲ γη ρεουϲαν γαλα και μελι ειϲηγαγεϲ ημαϲ και εδωκαϲ ημιν κληρον αγρου και αμπελωναϲ : τουϲ οφθαλμουϲ των ανθρωπων εκεινων αν εξεκοψαϲ ουκ αν",
+   "english_text": "Thou art a prince, and hast thou brought us into a land flowing with milk and honey, and hast thou given us an inheritance of land and vineyards? wouldest thou have put o",
+   "neighbour_english": "Is it a little thing that thou hast brought us up to a land flowing with milk and honey, to kill us in the wilderness, a"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-num-16",
+   "section": "16.23-30",
+   "greek": "26",
+   "english": [
+    "26"
+   ],
+   "score": 1.71,
+   "best_neighbour": 2.44,
+   "neighbour": "16:23",
+   "greek_text": "και ελαληϲεν προϲ την ϲυναγωγην λεγω αποϲχιϲθητε απο των ϲκλ̣ηνω̣ των ανθρωπων των ϲκληρων τουτων και μη απτεϲθαι απο παντω ων εϲτιν αυτοιϲ μη ϲυναπολ",
+   "english_text": "And he spoke to the congregation, saying, Separate yourselves from the tents of these stubborn men, and touch nothing that belongs to them, lest ye be consumed with them ",
+   "neighbour_english": "And the Lord spoke to Moses, saying,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-num-17",
+   "section": "17.1-8",
+   "greek": "3",
+   "english": [
+    "3"
+   ],
+   "score": 1.92,
+   "best_neighbour": 2.4,
+   "neighbour": "17:2",
+   "greek_text": "τα πυρια τω αμαρτωλων τουτων εν ταιϲ ψυχαιϲ αυτων και ποιηϲον αυτα λεπιδαϲ ελαταϲ επιθεμα τω θυϲιαϲτηριω οτι προϲηνεχθηϲαν εναντι κυ και ηγιαϲθηϲαν κα",
+   "english_text": "of these sinners against their own souls, and do thou make them beaten plates a covering to the altar, because they were brought before the Lord and hallowed; and they be",
+   "neighbour_english": "and to Eleazar the son of Aaron the priest, Take up the brazen censers out of the midst of the men that have been burnt,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-num-17",
+   "section": "17.1-8",
+   "greek": "6",
+   "english": [
+    "6"
+   ],
+   "score": 2.18,
+   "best_neighbour": 2.99,
+   "neighbour": "17:9",
+   "greek_text": "και εγογγυϲαν ο̣ι υϊοι ιϲλ τη αυριο επι μωϋϲην και ααρων λεγοντεϲ αποκτεινατε το λαον κυ ·",
+   "english_text": "And the children of Israel murmured the next day against Moses and Aaron, saying, Ye have killed the people of the Lord.",
+   "neighbour_english": "And the Lord spoke to Moses and Aaron, saying,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-num-17",
+   "section": "17.1-8",
+   "greek": "7",
+   "english": [
+    "7"
+   ],
+   "score": 2.37,
+   "best_neighbour": 2.8,
+   "neighbour": "17:9",
+   "greek_text": "και εγενετο εν τω επιϲτρεφεϲθαι την επιϲυναγωγην επι μωϋϲη και ααρων και ωρμηϲαν επι τηϲ̣ ϲκηνηϲ του μαρτυριου και τηνδε αυτην εκαλυψεν η νεφελη και ω",
+   "english_text": "And it came to pass when the congregation combined against Moses and Aaron, that they ran impetuously to the tabernacle of witness; and the cloud covered it, and the glor",
+   "neighbour_english": "And the Lord spoke to Moses and Aaron, saying,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-num-17",
+   "section": "17.9-16",
+   "greek": "11",
+   "english": [
+    "11"
+   ],
+   "score": 2.12,
+   "best_neighbour": 2.8,
+   "neighbour": "17:9",
+   "greek_text": "και ειπεν μωυ̇ϲηϲ προϲ ααρων λαβε το πυρειον και επιθεϲ επ αυτο πυρ απο του θυϲιαϲτηριου και επιβαλαι επ αυτο θυμιαμα και απενεγκαι το ταχοϲ ειϲ την π",
+   "english_text": "And Moses said to Aaron, Take a censer, and put on it fire from the altar, and put incense on it, and carry it away quickly into the camp, and make atonement for them; fo",
+   "neighbour_english": "And the Lord spoke to Moses and Aaron, saying,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-num-17",
+   "section": "17.9-16",
+   "greek": "12",
+   "english": [
+    "12"
+   ],
+   "score": 2.48,
+   "best_neighbour": 3.07,
+   "neighbour": "17:9",
+   "greek_text": "και ελαβεν ααρω καθαπερ ελαληϲεν αυτω μωυϲηϲ και εδραμεν ειϲ την ϲυναγωγην και ηδη ενηρκτο η θραυϲιϲ εν τω λαω και επελαβε το θυμιαμα και εξϊλαϲατο πε",
+   "english_text": "And Aaron took as Moses spoke to him, and ran among the congregation, for already the plague had begun among the people; and he put on incense, and made an atonement for ",
+   "neighbour_english": "And the Lord spoke to Moses and Aaron, saying,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-num-20",
+   "section": "20.9-16",
+   "greek": "9",
+   "english": [
+    "9"
+   ],
+   "score": 1.98,
+   "best_neighbour": 2.5,
+   "neighbour": "20:7",
+   "greek_text": "και ελαβεν μωϋϲηϲ την ραβδον την απεναντι κυ καθα ϲυνεταξεν κϲ ·",
+   "english_text": "And Moses took his rod which was before the Lord, as the Lord commanded.",
+   "neighbour_english": "And the Lord spoke to Moses, saying,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-num-25",
+   "section": "25.9-18",
+   "greek": "18",
+   "english": [
+    "18"
+   ],
+   "score": 1.82,
+   "best_neighbour": 2.23,
+   "neighbour": "25:17",
+   "greek_text": "οτι εχθραινουϲιν αυτοι ϋμιν · εν δολιοτητι οϲα δολιουϲιν υμαϲ δια φοϲγωρ · και δια χαϲβει θυγατερα αρχοντοϲ μαδιαμ · αδελφην αυτων · την πεπληγυιαν εν",
+   "english_text": "for they are enemies to you by the treachery wherein they ensnare you through Phogor, and through Chasbi their sister, daughter of a prince of Madiam, who was smitten in ",
+   "neighbour_english": "Plague the Madianites as enemies, and smite them,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-1chr-10",
+   "section": "10.1-8",
+   "greek": "3",
+   "english": [
+    "3"
+   ],
+   "score": 1.2,
+   "best_neighbour": 1.75,
+   "neighbour": "10:2",
+   "greek_text": "και εβαρυνθη ο πολεμοϲ επι ϲαουλ και ευρο αυτουϲ οι τοξοται εν τοιϲ τοξοιϲ κ(αι) πονοιϲ και επονεϲεν απο των τοξων",
+   "english_text": "And the battle prevailed against Saul, and the archers hit him with bows and arrows, and they were wounded of the bows.",
+   "neighbour_english": "And the Philistines pursued after Saul, and after his sons; and the Philistines smote Jonathan, and Aminadab, and Melchi"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-1chr-11",
+   "section": "11.25-32",
+   "greek": "28",
+   "english": [
+    "28"
+   ],
+   "score": 2.3,
+   "best_neighbour": 2.88,
+   "neighbour": "11:30",
+   "greek_text": "ωραι υιοϲ εκγηϲ ο θεκω αβιεζερ ο αναθωθει ·",
+   "english_text": "Ora the son of Ekkis the Thecoite, Abiezer the Anathothite,",
+   "neighbour_english": "Marai the Netophathite, Chthaod the son of Nooza the Netophathite,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-1chr-14",
+   "section": "14.1-8",
+   "greek": "5",
+   "english": [
+    "5"
+   ],
+   "score": 1.95,
+   "best_neighbour": 2.87,
+   "neighbour": "14:7",
+   "greek_text": "και βααρ και εκταε και ελειφαλετ ʼ",
+   "english_text": "and Baar, and Elisa, and Eliphaleth,",
+   "neighbour_english": "and Elisamae, and Eliade, and Eliphala."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-1chr-14",
+   "section": "14.1-8",
+   "greek": "7",
+   "english": [
+    "7"
+   ],
+   "score": 1.86,
+   "best_neighbour": 2.9,
+   "neighbour": "14:5",
+   "greek_text": "και ελειϲαμαε και βαλεγδαε και ενφαλετ ʼ",
+   "english_text": "and Elisamae, and Eliade, and Eliphala.",
+   "neighbour_english": "and Baar, and Elisa, and Eliphaleth,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-1chr-15",
+   "section": "15.17-24",
+   "greek": "19",
+   "english": [
+    "19"
+   ],
+   "score": 2.05,
+   "best_neighbour": 2.47,
+   "neighbour": "15:16",
+   "greek_text": "και οι ψαλτωδοι αιμαν αϲαβ και λιθαν εν κυμβαλοιϲ χαλκοιϲ του ακουϲθηναι και ποιηϲαι ·",
+   "english_text": "And the singers, Æman, Asaph, and Æthan, with brazen cymbals to make a sound to be heard.",
+   "neighbour_english": "And David said to the chiefs of the Levites, Set your brethren the singers with musical instruments, lutes, harps, and c"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-1chr-18",
+   "section": "18.9-17",
+   "greek": "10",
+   "english": [
+    "10"
+   ],
+   "score": 2.02,
+   "best_neighbour": 2.56,
+   "neighbour": "18:9",
+   "greek_text": "και απεϲτιλεν τον ϊδουραμ υιον αυτου προϲ τον βαϲιλεα δαδ του ερωτηϲαι αυτο τα ειϲ ειρηνην και του ευλογηϲαι αυτο ϋπερ ου επολεμηϲεν τον αδραζαρ και ε",
+   "english_text": "And he sent Aduram his son to king David to ask how he was, and to congratulate him because he had fought against Adraazar, and smitten him; for Thoa was the enemy of Adr",
+   "neighbour_english": "And Thoa king of Emath heard that David had smitten the whole force of Adraazar king of Suba."
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-1chr-19",
+   "section": "19.9-17",
+   "greek": "13",
+   "english": [
+    "13"
+   ],
+   "score": 0.54,
+   "best_neighbour": 0.31,
+   "neighbour": "19:12",
+   "greek_text": "και κϲ το αγαθον ποιηϲαι",
+   "english_text": "Be of good courage, and let us be strong, for our people, and for the cities of our God: and the Lord shall do what is good in his eyes.",
+   "neighbour_english": "And he said, If the Syrian should prevail against me, then shalt thou deliver me: and if the children of Ammon should pr"
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-2esd-10",
+   "section": "10.17-24",
+   "greek": "19",
+   "english": [
+    "19"
+   ],
+   "score": 0.48,
+   "best_neighbour": 0.48,
+   "neighbour": "10:17",
+   "greek_text": "και εδωκεν χειρα αυτων",
+   "english_text": "And they pledged themselves to put away their wives, and offered a ram of the flock for a trespass-offering because of their trespass.",
+   "neighbour_english": "And they made an end with all the men who had taken strange wives by the first day of the first month."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-2esd-10",
+   "section": "10.33-40",
+   "greek": "39",
+   "english": [
+    "39"
+   ],
+   "score": 2.45,
+   "best_neighbour": 3.0,
+   "neighbour": "10:41",
+   "greek_text": "και ϲελεμεια και ναθαν και αδειαμ",
+   "english_text": "and Selemia, and Nathan, and Adaia,",
+   "neighbour_english": "Ezriel, and Selemia, and Samaria,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-2esd-13",
+   "section": "13.1-9",
+   "greek": "4",
+   "english": [
+    "4"
+   ],
+   "score": 1.61,
+   "best_neighbour": 2.04,
+   "neighbour": "13:6",
+   "greek_text": "και επι θυραϲ αυτω κατεϲχεν απο ραμωθ ʼ ϋϊου ουρια · ϋϊου ακωϲ · και επι χειρα αυτω κατεϲχεν μοϲολλαμ ʼ · ϋϊοϲ βαραχιου ϋϊου μαϲεζεβηλ · και επι χειρα",
+   "english_text": "And next to them the order reached to Ramoth the son of Uria, the son of Accos, and next to them Mosollam son of Barachias the son of Mazebel took his place: and next to ",
+   "neighbour_english": "And Joida the son of Phasec, and Mesulam son of Basodia, repaired the old gate; they covered it in, and set up its doors"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-2esd-17",
+   "section": "17.9-16",
+   "greek": "14",
+   "english": [
+    "14"
+   ],
+   "score": 2.05,
+   "best_neighbour": 2.7,
+   "neighbour": "17:13",
+   "greek_text": "ϋϊοι ζαθου · ω οκτα κοϲιοι εξηκοντα :",
+   "english_text": "The children of Zacchu, seven hundred and sixty.",
+   "neighbour_english": "The children of Zathuia, eight hundred and forty-five."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-2esd-17",
+   "section": "17.17-24",
+   "greek": "21",
+   "english": [
+    "21"
+   ],
+   "score": 2.09,
+   "best_neighbour": 2.56,
+   "neighbour": "17:22",
+   "greek_text": "ϋϊοι ατηρ · τω εζεκια · ενενηκοντα οκτω :",
+   "english_text": "The children of Ater, the son of Ezekias, ninety-eight.",
+   "neighbour_english": "The children of Esam, three hundred and twenty-eight."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-2esd-17",
+   "section": "17.49-56",
+   "greek": "49",
+   "english": [
+    "49"
+   ],
+   "score": 1.33,
+   "best_neighbour": 2.34,
+   "neighbour": "17:47",
+   "greek_text": "υϊοι γαναν υϊοι γαδηλ ʼ",
+   "english_text": "the children of Anan, the children of Gadel, the children of Gaar,",
+   "neighbour_english": "the children of Kiras, the children of Asuia, the children of Phadon,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-2esd-17",
+   "section": "17.49-56",
+   "greek": "54",
+   "english": [
+    "54"
+   ],
+   "score": 1.16,
+   "best_neighbour": 2.34,
+   "neighbour": "17:51",
+   "greek_text": "υϊοι βαϲαλωθ ʼ υϊοι μεειδα υϊοι αδαϲαν",
+   "english_text": "the children of Basaloth, the children of Mida, the children of Adasan,",
+   "neighbour_english": "the children of Gezam, the children of Ozi, the children of Phese,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-2esd-17",
+   "section": "17.65-69b",
+   "greek": "67",
+   "english": [
+    "67"
+   ],
+   "score": 2.35,
+   "best_neighbour": 2.77,
+   "neighbour": "17:69b",
+   "greek_text": "παρεξ ʼ δουλων παιδιϲκων αυτω ουτοι επτακιχιλιοι τριακοϲιοι τριακοντα επτα · και αδοντεϲ και αδουϲαι διακοϲιοι τεϲϲαρακοντα πεντε :",
+   "english_text": "besides their men-servants and their maid-servants: these were seven thousand three hundred and thirty seven: and the singing-men and singing-women, two hundred and forty",
+   "neighbour_english": "Two thousand seven hundred asses."
+  },
+  {
+   "kind": "no_english",
+   "id": "verified-sinaiticus-2esd-17",
+   "section": "17.68-73",
+   "greek": "68",
+   "english": [],
+   "score": null,
+   "best_neighbour": 3.06,
+   "neighbour": "17:69b",
+   "greek_text": "ϊπποι επτακοϲιοι τριακοντα εξ : ημιονοι διακοϲιοι τεϲϲερακοντα πεντε :",
+   "english_text": "",
+   "neighbour_english": "Two thousand seven hundred asses."
+  },
+  {
+   "kind": "no_english",
+   "id": "verified-sinaiticus-2esd-17",
+   "section": "17.68-73",
+   "greek": "69a",
+   "english": [],
+   "score": null,
+   "best_neighbour": 2.32,
+   "neighbour": "17:69b",
+   "greek_text": "καμηλοι τετρακοϲιοι τριακοντα πεντε :",
+   "english_text": "",
+   "neighbour_english": "Two thousand seven hundred asses."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-2esd-20",
+   "section": "20.1-8",
+   "greek": "2",
+   "english": [
+    "1"
+   ],
+   "score": 1.84,
+   "best_neighbour": 2.42,
+   "neighbour": "20:3",
+   "greek_text": "και επι τω ϲφραγιζοντων νεεμιαϲ ϋϊοϲ αχελια · και ϲεδεκιαϲ ·",
+   "english_text": "And over them that sealed were Neemias the Artasastha, son of Achalia, and Zedekias,",
+   "neighbour_english": "the son of Araea, and Azaria, and Jeremia,"
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-2esd-20",
+   "section": "20.17-24",
+   "greek": "20",
+   "english": [
+    "19"
+   ],
+   "score": -0.04,
+   "best_neighbour": -0.03,
+   "neighbour": "20:21",
+   "greek_text": "αρει φαναθωθ βωναϊ",
+   "english_text": "Ariph, Anathoth, Nobai,",
+   "neighbour_english": "Megaphes, Mesullam, Ezir,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-2esd-21",
+   "section": "21.9-17",
+   "greek": "14",
+   "english": [
+    "14"
+   ],
+   "score": 1.94,
+   "best_neighbour": 2.54,
+   "neighbour": "21:18",
+   "greek_text": "και αδελφοι αυτου δυνατοι παραταξεωϲ εκατο εικοϲι οκτω : και επιϲκοποϲ βαζιηλ ʼ",
+   "english_text": "and his brethren, mighty men of war, a hundred and twenty-eight: and their overseer was Badiel son of one of the great men.",
+   "neighbour_english": "two hundred and eighty-four."
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-2esd-21",
+   "section": "21.18-27",
+   "greek": "27",
+   "english": [
+    "27"
+   ],
+   "score": -0.01,
+   "best_neighbour": 0.07,
+   "neighbour": "21:36",
+   "greek_text": "και εν βηρϲαβεε ·",
+   "english_text": "and in Bersabee:",
+   "neighbour_english": "And of the Levites there were divisions to Juda and to Benjamin."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-2esd-22",
+   "section": "22.1-11",
+   "greek": "2",
+   "english": [
+    "2"
+   ],
+   "score": 1.42,
+   "best_neighbour": 2.58,
+   "neighbour": "22:3",
+   "greek_text": "αρεια μαλουχ ·",
+   "english_text": "Amaria, Maluch,",
+   "neighbour_english": "Sechenia."
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-2esd-22",
+   "section": "22.12-26",
+   "greek": "14",
+   "english": [
+    "14"
+   ],
+   "score": -0.15,
+   "best_neighbour": 0.71,
+   "neighbour": "22:11",
+   "greek_text": "τω μαλουχ ʼ ·",
+   "english_text": "to Amaluch, Jonathan; to Sechenia, Joseph;",
+   "neighbour_english": "and Jodae begot Jonathan, and Jonathan begot Jadu."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-esth-1",
+   "section": "1.8-15",
+   "greek": "8",
+   "english": [
+    "8"
+   ],
+   "score": 1.52,
+   "best_neighbour": 1.96,
+   "neighbour": "1:7",
+   "greek_text": "ο δε ποτοϲ ουτοϲ κατα προκιμενον νομο εγενετο · ουτω δε ηθεληϲεν ο βαϲιλευϲ · και επεταξε τοιϲ οικονομοιϲ ποιηϲαι το θελημα αυτου και των ανθρωπων :",
+   "english_text": "And this banquet was not according to the appointed law; but so the king would have it: and he charged the stewards to perform his will and that of the company.",
+   "neighbour_english": "gold and silver cups, and a small cup of carbuncle set out of the value of thirty thousand talents, abundant and sweet w"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-esth-2",
+   "section": "2.1-8",
+   "greek": "1",
+   "english": [
+    "1"
+   ],
+   "score": 1.7,
+   "best_neighbour": 2.19,
+   "neighbour": "2:4",
+   "greek_text": "και μετα τουϲ λογουϲ τουτουϲ εκοπαϲεν ο βαϲιλευϲ του θυμου · και ουκετι εμνηϲθη τηϲ αϲτιν μνημονευων οια ελαληϲαν και ωϲ κατεκριναν αυτην ·",
+   "english_text": "And after this the king's anger was pacified, and he no more mentioned Astin, bearing in mind what she had said, and how he had condemned her.",
+   "neighbour_english": "And let the woman who shall please the king be queen instead of Astin. And the thing pleased the king; and he did so."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-esth-3",
+   "section": "3.13d-15",
+   "greek": "13e",
+   "english": [
+    "13e"
+   ],
+   "score": 1.57,
+   "best_neighbour": 2.12,
+   "neighbour": "3:13g",
+   "greek_text": "διειληφοτεϲ ουν τοδε το εθνοϲ μονωτατον εν αντιπαραγωγη παντι δια παντοϲ ανθρωπων κεινουμενο διαγωγην νομω ξενιζουϲα παραλλαϲϲον και δυϲνοουν τοιϲ ημε",
+   "english_text": "Having then conceived that this nation alone of all others is continually set in opposition to every man, introducing as a change a foreign code of laws, and injuriously ",
+   "neighbour_english": "that the people aforetime and now ill-disposed to us having been violently consigned to death in one day, may hereafter "
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-esth-3",
+   "section": "3.13d-15",
+   "greek": "13g",
+   "english": [
+    "13g"
+   ],
+   "score": 1.49,
+   "best_neighbour": 2.07,
+   "neighbour": "3:13e",
+   "greek_text": "οπωϲ οι παλαι και νυν δυϲμενειϲ εν ημερα μια βια βιαιωϲ τον αδην κατελθοντεϲ ειϲ τον μετεπειτα χρονον ευϲταθη και αταραχον παρεχωϲι ημιν δια τελουϲ τα",
+   "english_text": "that the people aforetime and now ill-disposed to us having been violently consigned to death in one day, may hereafter secure to us continually a well constituted and qu",
+   "neighbour_english": "Having then conceived that this nation alone of all others is continually set in opposition to every man, introducing as"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-esth-4",
+   "section": "4.1-9",
+   "greek": "9",
+   "english": [
+    "9"
+   ],
+   "score": 1.55,
+   "best_neighbour": 2.31,
+   "neighbour": "4:12",
+   "greek_text": "ειϲελθων δε ο αχθραθαιοϲ ελαληϲεν εϲθηρ ʼ πανταϲ τουϲ λογουϲ τουτουϲ ·",
+   "english_text": "So Achrathæus went in and told her all these words.",
+   "neighbour_english": "And Achrathæus reported to Mardochæus all the words of Esther."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-esth-4",
+   "section": "4.10-17",
+   "greek": "13",
+   "english": [
+    "13"
+   ],
+   "score": 1.89,
+   "best_neighbour": 2.98,
+   "neighbour": "4:10",
+   "greek_text": "και ειπεν μαρδοχαιοϲ προϲ αχθραθαιον · πορευθητι και ειπον αυτη εϲθηρ ʼ μη ειπηϲ ϲεαυτη οτι ϲωθηϲη μονη εν τη βαϲιλεια παρα πανταϲ τουϲ ϊουδαιουϲ ·",
+   "english_text": "Then Mardochæus said to Achrathæus, Go, and say to her, Esther, say not to thyself that thou alone wilt escape in the kingdom, more than all the other Jews.",
+   "neighbour_english": "And Esther said to Achrathæus, Go to Mardochæus, and say,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-esth-5",
+   "section": "5.1-2",
+   "greek": "1a",
+   "english": [
+    "1a"
+   ],
+   "score": 1.26,
+   "best_neighbour": 2.19,
+   "neighbour": "5:1d",
+   "greek_text": "και εγενηθη επιφανηϲ επικαλεϲαμενη τον παντων εποπτην θν · και ϲωτηρα ˙ παρελαβε το δυο αβραϲ · και τη μεν μια επηριδετο ωϲ τρυφερευομενη · η δε ετερα",
+   "english_text": "And being splendidly arrayed, and having called upon God the Overseer and Preserver of all things, she took her two maids, and she leaned upon one, as a delicate female, ",
+   "neighbour_english": "And having raised his face resplendent with glory, he looked with intense anger: and the queen fell, and changed her col"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-esth-5",
+   "section": "5.1-2",
+   "greek": "1d",
+   "english": [
+    "1d"
+   ],
+   "score": 1.44,
+   "best_neighbour": 2.16,
+   "neighbour": "5:1a",
+   "greek_text": "και το προϲωπον αυτου πεπληρωμενη δοξη εν ακμη θυμου και επεϲεν η βαϲιλιϲϲα και μετεβαλε το χρωμα αυτηϲ εν εκδυϲει · και κατεπεκυψεν επι την κεφαλην τ",
+   "english_text": "And having raised his face resplendent with glory, he looked with intense anger: and the queen fell, and changed her colour as she fainted; and she bowed herself upon the",
+   "neighbour_english": "And being splendidly arrayed, and having called upon God the Overseer and Preserver of all things, she took her two maid"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-esth-6",
+   "section": "6.1-8",
+   "greek": "6",
+   "english": [
+    "6"
+   ],
+   "score": 1.59,
+   "best_neighbour": 2.33,
+   "neighbour": "6:7",
+   "greek_text": "ειπεν δε ο βαϲιλευϲ τω αμαν · τι ποιηϲω τω ανθρωπω ον εγω θελω δοξαϲαι ειπεν δε αυτω αμαν τινα θελει ο βαϲιλευϲ δοξαϲαι ει μη εμε :",
+   "english_text": "And the king said to Aman, What shall I do to the man whom I wish to honour? And Aman said within himself, Whom would the king honour but myself?",
+   "neighbour_english": "and he said to the king, As for the man whom the king wishes to honour,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-esth-8",
+   "section": "8.12x-17",
+   "greek": "17",
+   "english": [
+    "17"
+   ],
+   "score": 1.48,
+   "best_neighbour": 2.18,
+   "neighbour": "8:14",
+   "greek_text": "κατα πολιν και χωρα · ου αν εξετεθη το το προϲταγμα και πολλοι των εθνω περιετεμοντο και εν ϊουδαϊζον και δια τον φοβο των ϊουδαιων ˙",
+   "english_text": "in every city and province wherever the ordinance was published: wherever the proclamation took place, the Jews had joy and gladness, feasting and mirth: and many of the ",
+   "neighbour_english": "So the horsemen went forth with haste to perform the king's commands; and the ordinance was also published in Susa."
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-esth-9",
+   "section": "9.1-9",
+   "greek": "7",
+   "english": [
+    "7"
+   ],
+   "score": 0.37,
+   "best_neighbour": 0.26,
+   "neighbour": "9:6",
+   "greek_text": "τον τε φαρϲαννεϲταϊ · και αδελφων · και φιαγα ·",
+   "english_text": "both Pharsannes, and Delphon and Phasga,",
+   "neighbour_english": "And in the city Susa the Jews slew five hundred men:"
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-esth-9",
+   "section": "9.1-9",
+   "greek": "8",
+   "english": [
+    "8"
+   ],
+   "score": -0.01,
+   "best_neighbour": 0.09,
+   "neighbour": "9:7",
+   "greek_text": "και φαρααθα ˙ και βαρεα · και ϲαρβαχα",
+   "english_text": "and Pharadatha, and Barea, and Sarbaca,",
+   "neighbour_english": "both Pharsannes, and Delphon and Phasga,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-esth-9",
+   "section": "9.10-17",
+   "greek": "14",
+   "english": [
+    "14"
+   ],
+   "score": 1.72,
+   "best_neighbour": 2.17,
+   "neighbour": "9:13",
+   "greek_text": "και επεϲτρεψεν ˙ ουτω γενεϲθαι και επεθηκε τοιϲ ϊουδαιοιϲ των ϋϊων αμαν κρεμαϲαι ·",
+   "english_text": "And he permitted it to be so done; and he gave up to the Jews of the city the bodies of the sons of Aman to hang.",
+   "neighbour_english": "And Esther said to the king, Let it be granted to the Jews so to treat them to-morrow as to hang the ten sons of Aman."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-esth-9",
+   "section": "9.26-32",
+   "greek": "31",
+   "english": [
+    "31"
+   ],
+   "score": 1.37,
+   "best_neighbour": 1.92,
+   "neighbour": "9:29",
+   "greek_text": "και μαρδοχαιοϲ οϲα εποιηϲεν το τε ϲτερεωμα τηϲ επιϲτοληϲ και εϲθηρ ʼ η βαϲιλιϲϲα εϲτηϲαν εαυτοιϲ καθ εαυτω και τοτε ϲτηϲαντεϲ κατα τηϲ ϋγιαϲ αυτων και",
+   "english_text": "And Mardochæus and Esther the queen appointed a fast for themselves privately, even at that time also having formed their plan against their own health.",
+   "neighbour_english": "And queen Esther, the daughter of Aminadab, and Mardochæus the Jew, wrote all that they had done, and the confirmation o"
+  },
   {
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-isa-2",
@@ -122,8 +1048,8 @@
    "english": [
     "19"
    ],
-   "score": 2.16,
-   "best_neighbour": 2.6,
+   "score": 2.2,
+   "best_neighbour": 2.63,
    "neighbour": "2:21",
    "greek_text": "ειϲενηγκανταιϲ ειϲ τα ϲπηλεα · και ειϲ τα ϲχιϲμαϲ των πετρω · και ειϲ ταϲ τρωγλαϲ τηϲ γηϲ · απο προϲωπου του φοβου κυ · και απο τηϲ δοξηϲ τηϲ ϊϲχυοϲ α",
    "english_text": "having carried them into the caves, and into the clefts of the rocks, and into the caverns of the earth, for fear of the Lord, and by reason of the glory of his might, wh",
@@ -137,8 +1063,8 @@
    "english": [
     "20"
    ],
-   "score": 1.12,
-   "best_neighbour": 1.58,
+   "score": 1.07,
+   "best_neighbour": 1.57,
    "neighbour": "3:19",
    "greek_text": "και την ϲυνθεϲι του κοϲμου τηϲ δοξηϲ αυτων · και τουϲ κλιδωναϲ και τα ενωτια ·",
    "english_text": "and the array of glorious ornaments, and the armlets, and the bracelets, and the wreathed work, and the finger-rings, and the ornaments for the right hand, and the ear-ri",
@@ -152,8 +1078,8 @@
    "english": [
     "21"
    ],
-   "score": 0.72,
-   "best_neighbour": 1.69,
+   "score": 0.65,
+   "best_neighbour": 1.43,
    "neighbour": "3:24",
    "greek_text": "και τα περιπορφυρα · και τα μεϲοπορφυρα ·",
    "english_text": "and the garments with scarlet borders, and the garments with purple grounds,",
@@ -167,8 +1093,8 @@
    "english": [
     "4"
    ],
-   "score": 2.09,
-   "best_neighbour": 2.63,
+   "score": 2.08,
+   "best_neighbour": 2.62,
    "neighbour": "5:2",
    "greek_text": "τι ποιηϲω τω αμπελωνι μου ετι · και ουκ αιποιηϲα αυτω · διοτι εμινα του ποιηϲε ϲταφυλην . εποιηϲεν δε ακανθαϲ ·",
    "english_text": "What shall I do any more to my vineyard, that I have not done to it? Whereas I expected it to bring forth grapes, but it has brought forth thorns.",
@@ -176,48 +1102,18 @@
   },
   {
    "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-isa-6",
-   "section": "6.6-10",
-   "greek": "10",
+   "id": "verified-sinaiticus-isa-10",
+   "section": "10.17-24",
+   "greek": "20",
    "english": [
-    "10"
+    "20"
    ],
-   "score": 1.42,
-   "best_neighbour": 1.84,
-   "neighbour": "6:9",
-   "greek_text": "επαχυνθη γαρ η καρδια του λαου τουτου · και τοιϲ ωϲιν βαρεωϲ ηκουϲαν · και τουϲ οφθαλμουϲ αυτω εκαμμυϲαν · μηποτε ιδωϲιν τοιϲ οφθαλμοιϲ και τοιϲ ωϲιν ",
-   "english_text": "For the heart of this people has become gross, and their ears are dull of hearing, and their eyes have they closed; lest they should see with their eyes, and hear with th",
-   "neighbour_english": "Ye shall hear indeed, but ye shall not understand; and ye shall see indeed, but ye shall not perceive."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-isa-8",
-   "section": "8.1-8",
-   "greek": "1",
-   "english": [
-    "1"
-   ],
-   "score": 1.97,
-   "best_neighbour": 2.39,
-   "neighbour": "8:3",
-   "greek_text": "και ειπεν κϲ προϲ με · λαβε ϲαυτω τομον καινου μεγαλου · και γραψον εκει γραφιδι ανου · του οξεωϲ προνομην ποιηϲε ϲκυλων · παρεϲτιν γαρ ˙",
-   "english_text": "And the Lord said to me, Take to thyself a volume of a great new book, and write in it with a man's pen concerning the making a rapid plunder of spoils; for it is near at",
-   "neighbour_english": "And I went in to the prophetess; and she conceived, and bore a son. And the Lord said to me, Call his name, Spoil quickl"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-isa-15",
-   "section": "15.1-5",
-   "greek": "2",
-   "english": [
-    "2"
-   ],
-   "score": 1.65,
-   "best_neighbour": 2.2,
-   "neighbour": "15:1",
-   "greek_text": "λυπιϲθε εφ εαυτοιϲ · απολιται γαρ · δαιβηδων · ὁυ ο βωμοϲ ϋμω εκι αναβηϲεϲθε κλεειν . επι ναβαυ τηϲ μωαβιτιδοϲ · ολολυζετε · επι παϲηϲ κεφαληϲ φαλακρω",
-   "english_text": "Grieve for yourselves; for even Debon, where your altar is, shall be destroyed: thither shall ye go up to weep, over Nabau of the land of Moab: howl ye: baldness shall be",
-   "neighbour_english": "The Word against the Land of Moab. By night the land of Moab shall be destroyed; for by night the wall of the land of Mo"
+   "score": 2.02,
+   "best_neighbour": 2.47,
+   "neighbour": "10:21",
+   "greek_text": "και εϲτε εν τη ημερα εκεινη · ουκαιτι προϲτεθηϲεται το καταλιφθεν ιηλ · και οι ϲωθεντεϲ του ϊακωβʼ ουκετι μη πεποιτεϲ ωϲιν επι τουϲ αδικηϲανταϲ αυτουϲ",
+   "english_text": "And it shall come to pass in that day that the remnant of Israel shall no more join themselves with, and the saved of Jacob shall no more trust in, them that injured them",
+   "neighbour_english": "And the remnant of Jacob shall trust on the mighty God."
   },
   {
    "kind": "neighbour_fits_better",
@@ -227,12 +1123,27 @@
    "english": [
     "5"
    ],
-   "score": 1.55,
-   "best_neighbour": 2.37,
+   "score": 1.51,
+   "best_neighbour": 1.98,
    "neighbour": "15:8",
    "greek_text": "η καρδια τηϲ μωαβιτιδοϲ · βοα εν εαυτη ωϲ ϲηγωρʼ δαμαλιϲ γαρ εϲτιν τριετηϲ · επι δε τηϲ αναβαϲεωϲ τηϲ λουειθʼ · προϲ ϲε κλεοντεϲ αναβηϲονται τη οδω αρ",
    "english_text": "The heart of the region of Moab cries within her to Segor; for it is as a heifer of three years old: and on the ascent of Luith they shall go up to thee weeping by the wa",
    "neighbour_english": "For the cry has reached the border of the region of Moab, even of Agalim; and her howling has gone as far as the well of"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-isa-19",
+   "section": "19.9-16",
+   "greek": "13",
+   "english": [
+    "13"
+   ],
+   "score": 1.6,
+   "best_neighbour": 2.01,
+   "neighbour": "19:11",
+   "greek_text": "εξελιπον οι αρχονταιϲ τανεωϲ · και υ̇ψωθηϲαν οι αρχονταιϲ μεμφεωϲ · και πλανηϲουϲιν αιγυπτον κατα φυλαϲ ·",
+   "english_text": "The princes of Tanis have failed, and the princes of Memphis are lifted up with pride, and they shall cause Egypt to wander by tribes.",
+   "neighbour_english": "And the princes of Tanis shall be fools: as for the king's wise counsellors, their counsel shall be turned into folly: h"
   },
   {
    "kind": "neighbour_fits_better",
@@ -242,57 +1153,12 @@
    "english": [
     "11"
    ],
-   "score": 2.0,
-   "best_neighbour": 2.48,
+   "score": 1.99,
+   "best_neighbour": 2.47,
    "neighbour": "24:8",
    "greek_text": "ολολυζετε περι του οινου πανταχη · πεπαυτε παϲα ευφροϲυνη τηϲ γηϲ ·",
    "english_text": "There is a howling for the wine everywhere; all the mirth of the land has ceased, all the mirth of the land has departed.",
    "neighbour_english": "The mirth of timbrels has ceased, the sound of the harp has ceased."
-  },
-  {
-   "kind": "weak",
-   "id": "verified-sinaiticus-isa-28",
-   "section": "28.25-29",
-   "greek": "26",
-   "english": [
-    "26"
-   ],
-   "score": 0.01,
-   "best_neighbour": 0.05,
-   "neighbour": "28:29",
-   "greek_text": "και πεδευθηϲη ·",
-   "english_text": "So thou shalt be chastened by the judgment of thy God, and shalt rejoice.",
-   "neighbour_english": "And these signs came forth from the Lord of hosts. Take counsel, exalt vain comfort."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-isa-28",
-   "section": "28.25-29",
-   "greek": "27",
-   "english": [
-    "27"
-   ],
-   "score": 1.48,
-   "best_neighbour": 1.89,
-   "neighbour": "28:25",
-   "greek_text": "ου γαρ μετα ϲκληροτητοϲ καθερεται το μελανθιον ˙ ουδε τροχοϲ αμαξηϲ περιαξι επι το κυμινον · αλʼλα ραβδω εκτιναϲϲεται το μελαθιον · το δε κυμινον",
-   "english_text": "For the black poppy is not cleansed with harsh treatment, nor will a waggon-wheel pass over the cumin; but the black poppy is threshed with a rod, and the cumin shall be ",
-   "neighbour_english": "Does he not, when he has levelled the surface thereof, then sow the small black poppy, or cumin, and afterward sow wheat"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-isa-30",
-   "section": "30.1-8",
-   "greek": "2",
-   "english": [
-    "2"
-   ],
-   "score": 1.84,
-   "best_neighbour": 2.26,
-   "neighbour": "30:3",
-   "greek_text": "οι πορευομενοι καταβηναι ειϲ εγυπτον · εμαι ουκ επηρωτηϲαν του βοηθηναι ϋπο φαραω · και ϲκεπαϲθηναι ϋπο αιγυπτιων ˙",
-   "english_text": "even they that proceed to go down into Egypt, but they have not enquired of me, that they might be helped by Pharao, and protected by the Egyptians.",
-   "neighbour_english": "For the protection of Pharao shall be to you a disgrace, and there shall be a reproach to them that trust in Egypt."
   },
   {
    "kind": "neighbour_fits_better",
@@ -302,8 +1168,8 @@
    "english": [
     "3"
    ],
-   "score": 1.62,
-   "best_neighbour": 2.1,
+   "score": 1.57,
+   "best_neighbour": 2.04,
    "neighbour": "37:5",
    "greek_text": "και ειπαν αυτω · ταδε λεγει εζεκιαϲ · ημερα θλιψεωϲ και ονιδιϲμου · και ελεγμου και οργηϲ · η ϲημερον ημερα · οτι ηκι ωδι τη τικουϲη · ϊϲχυν δε οκ εχι",
    "english_text": "To-day is a day of affliction, and reproach, and rebuke, and anger: for the pangs are come upon the travailing woman, but she has not strength to bring forth.",
@@ -317,42 +1183,12 @@
    "english": [
     "6"
    ],
-   "score": 2.63,
-   "best_neighbour": 3.3,
+   "score": 2.61,
+   "best_neighbour": 3.33,
    "neighbour": "40:7",
    "greek_text": "φωνη λεγοντοϲ . βοηϲον · και ειπα · τι βοηϲω · παϲα ϲαρξʼ χορτοϲ · και παϲα δοξα ανθρωπου · ωϲ ανθοϲ χορτου ·",
    "english_text": "The voice of one saying, Cry; and I said, What shall I cry? All flesh is grass, and all the glory of man as the flower of grass.",
    "neighbour_english": "The grass withers, and the flower fades:"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-isa-40",
-   "section": "40.9-16",
-   "greek": "15",
-   "english": [
-    "15"
-   ],
-   "score": 1.38,
-   "best_neighbour": 1.8,
-   "neighbour": "40:17",
-   "greek_text": "ει παντα τα εθνη ωϲ ϲταγων απο καδου · και ωϲ ροπη ζυγου ελογειϲθηϲαν · και ωϲ ϲιελοϲ λογιϲθηϲονται ·",
-   "english_text": "since all the nations are counted as a drop from a bucket, and as the turning of a balance, and shall be counted as spittle?",
-   "neighbour_english": "and all the nations are as nothing, and counted as nothing."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-isa-40",
-   "section": "40.17-24",
-   "greek": "20",
-   "english": [
-    "20"
-   ],
-   "score": 1.91,
-   "best_neighbour": 2.32,
-   "neighbour": "40:19",
-   "greek_text": "ξυλον γαρ αϲηπτον εκλεγεται τεκτων ˙ και ϲοφωϲ ζητηϲι · πωϲʼ ϲτηϲι αυτο εικονα · και εινα μη ϲαλευηται ·",
-   "english_text": "For the artificer chooses out a wood that will not rot, and will wisely enquire how he shall set up his image, and that so that it should not be moved.",
-   "neighbour_english": "Has not the artificer made an image, or the goldsmith having melted gold, gilt it over, and made it a similitude?"
   },
   {
    "kind": "neighbour_fits_better",
@@ -362,8 +1198,8 @@
    "english": [
     "31"
    ],
-   "score": 1.43,
-   "best_neighbour": 1.89,
+   "score": 1.45,
+   "best_neighbour": 1.87,
    "neighbour": "40:30",
    "greek_text": "οι δε ϋπομενοντεϲ τον θν · αλʼλαξουϲιν ϊϲχυν · πτεροφυηϲουϲιν · ωϲ αετοι · δραμουνται · και ου κοπιαϲουϲιν · βαδιουνται και ου πιναϲουϲιν ˙",
    "english_text": "but they that wait on God shall renew their strength; they shall put forth new feathers like eagles; they shall run, and not be weary; they shall walk, and not hunger.",
@@ -377,8 +1213,8 @@
    "english": [
     "14"
    ],
-   "score": 0.91,
-   "best_neighbour": 1.43,
+   "score": 0.92,
+   "best_neighbour": 1.36,
    "neighbour": "42:15",
    "greek_text": "εϲιωπηϲα · μη και αει ϲιωπηϲωμαι και ανεξομαι ˙ εκαρτερηϲα ωϲ η τικουϲα · εκτηϲω και ξηρανω αμα :",
    "english_text": "I have been silent: shall I also always be silent and forbear? I have endured like a travailing woman: I will now amaze and wither at once.",
@@ -392,8 +1228,8 @@
    "english": [
     "19"
    ],
-   "score": 2.07,
-   "best_neighbour": 2.93,
+   "score": 2.05,
+   "best_neighbour": 2.95,
    "neighbour": "42:18",
    "greek_text": "και τιϲ τυφλοϲ · αλʼλ οι πεδεϲ μου ˙ και οι κωφοι ˙ αλλ οι κυριευοντεϲ αυτω . και ετυφλωθηϲαν οι δουλοι του θυ ·",
    "english_text": "And who is blind, but my servants? and deaf, but they that rule over them? yea, the servants of God have been made blind.",
@@ -407,8 +1243,8 @@
    "english": [
     "20"
    ],
-   "score": 1.36,
-   "best_neighbour": 1.97,
+   "score": 1.34,
+   "best_neighbour": 1.89,
    "neighbour": "42:18",
    "greek_text": "ειδε πλεονακειϲ · και ουκ εφυλαξαϲθε · ηνοιγμενα τα ωτα · και ηκουϲατε ˙",
    "english_text": "Ye have often seen, and have not taken heed; your ears have been opened, and ye have not heard.",
@@ -418,27 +1254,12 @@
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-isa-44",
    "section": "44.9-16",
-   "greek": "9",
-   "english": [
-    "9"
-   ],
-   "score": 1.49,
-   "best_neighbour": 1.96,
-   "neighbour": "44:10",
-   "greek_text": "οι πλαϲϲονταιϲ · και οι γλυφοταιϲ · παντεϲ ματεα οι ποιουνταιϲ τα καταθυμια αυτων · α ουκ ωφεληϲει αυτουϲ · αλλα εϲχυνθηϲονται",
-   "english_text": "But they that framed false gods did not then hearken; and they that graved images are all vain, performing their own desires, which shall not profit them, but they shall ",
-   "neighbour_english": "that form a god, and all that grave worthless things:"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-isa-44",
-   "section": "44.9-16",
    "greek": "10",
    "english": [
     "10"
    ],
-   "score": 0.97,
-   "best_neighbour": 1.67,
+   "score": 0.76,
+   "best_neighbour": 1.41,
    "neighbour": "44:9",
    "greek_text": "παντεϲ οι πλαϲϲοτεϲ θν · και γλυφοτεϲ ανωφελη ·",
    "english_text": "that form a god, and all that grave worthless things:",
@@ -452,8 +1273,8 @@
    "english": [
     "13"
    ],
-   "score": 1.34,
-   "best_neighbour": 1.96,
+   "score": 1.39,
+   "best_neighbour": 1.9,
    "neighbour": "44:12",
    "greek_text": "τεκτων ξυλον . εϲτηϲεν αυτο εν μετρω · και εν κολλη ερυθμιϲεν αυτο · εποιηϲεν αυτο ωϲ μορφην ανδροϲ · και ωϲ ωρεοτητα ανθρωπου ϲτηϲε αυτο",
    "english_text": "The artificer having chosen a piece of wood, marks it out with a rule, and fits it with glue, and makes it as the form of a man, and as the beauty of a man, to set it up ",
@@ -467,8 +1288,8 @@
    "english": [
     "15"
    ],
-   "score": 1.68,
-   "best_neighbour": 2.43,
+   "score": 1.86,
+   "best_neighbour": 2.33,
    "neighbour": "44:16",
    "greek_text": "ϊνα ην ανοϲ ειϲ καυϲιν · και λαβων απ αυτου εθερμανθη · και καυϲατεϲ επεψαν αρτουϲ επ αυτων · το δε λοιπον . ειργαϲαντο ειϲ θεουϲ · και προϲκυνουϲιν α",
    "english_text": "that it might be for men to burn: and having taken part of it he warms himself; yea, they burn part of it, and bake loaves thereon; and of the rest they make for themselv",
@@ -476,33 +1297,153 @@
   },
   {
    "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-jonah-1",
-   "section": "1.11-15",
-   "greek": "11",
+   "id": "verified-sinaiticus-isa-63",
+   "section": "63.1-5",
+   "greek": "3",
    "english": [
-    "11"
+    "3"
    ],
-   "score": 1.32,
-   "best_neighbour": 1.73,
-   "neighbour": "1:12",
-   "greek_text": "και ειπαν προϲ αυτον · τι ϲοι ποιηϲωμεν · και κοπαϲι η θαλαϲϲα αφ ημων · οτι η θαλαϲϲα επορευετο · και εξηγιρεν μαλλον κλυδωνα ·",
-   "english_text": "And they said to him, What shall we do to thee, that the sea may be calm to us? for the sea rose, and lifted its wave exceedingly.",
-   "neighbour_english": "And Jonas said to them, Take me up, and cast me into the sea, and the sea shall be calm to you: for I know that for my s"
+   "score": 1.56,
+   "best_neighbour": 2.02,
+   "neighbour": "63:6",
+   "greek_text": "πληρουϲ καταπεπατημενηϲ : και των εθνω ουκ εϲτιν ανηρ μετ εμου · και κατεπατηϲαʼ αυτουϲ εν θυμω · και κατεθλαϲαʼ αυτουϲ ωϲ γην · και κατηγαγο τα ϊματι",
+   "english_text": "I am full of trodden grape, and of the nations there is not a man with me; and I trampled them in my fury, and dashed them to pieces as earth, and brought down their bloo",
+   "neighbour_english": "And I trampled them in mine anger, and brought down their blood to the earth."
   },
   {
    "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-jonah-1",
-   "section": "1.11-15",
-   "greek": "15",
+   "id": "verified-sinaiticus-jer-18",
+   "section": "18.1-8",
+   "greek": "7",
    "english": [
-    "15"
+    "7"
    ],
-   "score": 1.65,
-   "best_neighbour": 2.16,
-   "neighbour": "3:1",
-   "greek_text": "και ελαβον τον ϊωναν · και εβαλον αυτον ειϲ την θαλαϲϲαν · και εϲτη η θαλαϲϲα εκ του ϲαλου αυτηϲ ·",
-   "english_text": "So they took Jonas, and cast him out into the sea: and the sea ceased from its raging.",
-   "neighbour_english": "And the word of the Lord came to Jonas the second time, saying,"
+   "score": 1.22,
+   "best_neighbour": 1.66,
+   "neighbour": "18:9",
+   "greek_text": "περαϲ λαληϲω επι εθνη · και επι βαϲιλιαν του εξαρε αυτουϲ · και του απολλυειν",
+   "english_text": "If I shall pronounce a decree upon a nation, or upon a kingdom, to cut them off, and to destroy them;",
+   "neighbour_english": "And if I shall pronounce a decree upon a nation and kingdom, to rebuild and to plant it;"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-jer-25",
+   "section": "25.9-16",
+   "greek": "16",
+   "english": [
+    "16"
+   ],
+   "score": 1.91,
+   "best_neighbour": 2.48,
+   "neighbour": "25:14",
+   "greek_text": "και επαξω επι ελαμ ʼ ταϲϲαραϲ ανεμουϲ απο των τεϲϲαρων ακρων του ουρανου · και διαϲπιρω αυτουϲ · εν παϲι τοιϲ ανεμοιϲ τουτοιϲ · κ(αι) ουκ αιϲτε εθνοϲ ",
+   "english_text": "And I will bring upon Ælam the four winds from the four corners of heaven, and I will disperse them toward all these winds; and there shall be no nation to which they sha",
+   "neighbour_english": "The Prophecies of Jeremias against the Nations of Ælam."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-jer-25",
+   "section": "25.17-20",
+   "greek": "19",
+   "english": [
+    "19"
+   ],
+   "score": 1.78,
+   "best_neighbour": 2.19,
+   "neighbour": "25:18",
+   "greek_text": "και εϲτε επ εϲχατου των ημω · και αποϲτρεψω την αιγμαλωϲια ελαμ ʼ λεγει κϲ :",
+   "english_text": "But it shall come to pass at the end of days, that I will turn the captivity of Ælam, saith the Lord.",
+   "neighbour_english": "And I will set my throne in Ælam, and will send forth thence king and rulers."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-jer-31",
+   "section": "31.1-8",
+   "greek": "1",
+   "english": [
+    "1"
+   ],
+   "score": 1.89,
+   "best_neighbour": 2.64,
+   "neighbour": "31:4",
+   "greek_text": "τη μωάβ ουτωϲ ειπεν κϲ · ουαι επι ναβαυ οτι ωλετο ˙ ελημφθη καραθαιμ · ηϲχυθη το κρατεωμα και ητ ʼτηθη ·",
+   "english_text": "Thus has the Lord said concerning Moab, Woe to Nabau! for it has perished: Cariathaim is taken: Amath and Agath are put to shame.",
+   "neighbour_english": "Moab is ruined, proclaim it to Zogora:"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-jer-31",
+   "section": "31.17-24",
+   "greek": "18",
+   "english": [
+    "18"
+   ],
+   "score": 1.61,
+   "best_neighbour": 2.58,
+   "neighbour": "31:20",
+   "greek_text": "καθιϲον ε ϋγραϲια καθημενη · δεβων εκτιβηται · οτι ωλετο μωαβ ʼ · ανεβη ειϲ ϲε λοιμενομενοϲ οχυρωμα ϲου ·",
+   "english_text": "Come down from thy glory, and sit down in a damp place: Dæbon shall be broken, because Moab is destroyed: there has gone up against thee one to ravage thy strong-hold.",
+   "neighbour_english": "Moab is put to shame, because he is broken: howl and cry; proclaim in Arnon, that Moab has perished."
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-jer-34",
+   "section": "34.11-22",
+   "greek": "19",
+   "english": [
+    "19"
+   ],
+   "score": 0.22,
+   "best_neighbour": 0.75,
+   "neighbour": "34:18",
+   "greek_text": "οτι ουτωϲ ειπεν κϲ · και τω ϋπολοιπων ϲκευων ·",
+   "english_text": "And as for the remaining vessels,",
+   "neighbour_english": "If they are prophets, and if the word of the Lord is in them, let them meet me, for thus has the Lord said."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-jer-37",
+   "section": "37.9-19",
+   "greek": "13",
+   "english": [
+    "13"
+   ],
+   "score": 1.48,
+   "best_neighbour": 2.22,
+   "neighbour": "37:17",
+   "greek_text": "ουκ εϲτιν κρινων κριϲιν ϲου · ειϲ αλγηρον ϊατρευθηϲ · ωφελια ουκ εϲτι ϲοι ·",
+   "english_text": "There is none to judge thy cause: thou hast been painfully treated for healing, there is no help for thee.",
+   "neighbour_english": "For I will bring about thy healing, I will heal thee of thy grievous wound, saith the Lord; for thou art called Disperse"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-jer-39",
+   "section": "39.11-18",
+   "greek": "13",
+   "english": [
+    "13"
+   ],
+   "score": 1.49,
+   "best_neighbour": 2.0,
+   "neighbour": "39:16",
+   "greek_text": "και ϲυνεταξα τω βαρουχ ʼ κατ οφθαλμουϲ αυτων λεγων ˙",
+   "english_text": "And I charged Baruch in their presence, saying, Thus saith the Lord Almighty;",
+   "neighbour_english": "And I prayed to the Lord after I had given the book of the purchase to Baruch the son of Nerias, saying,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-jer-44",
+   "section": "44.1-8",
+   "greek": "4",
+   "english": [
+    "4"
+   ],
+   "score": 1.99,
+   "best_neighbour": 2.61,
+   "neighbour": "44:6",
+   "greek_text": "και ϊερεμιαϲ ηλθε και διηλθεν δια μεϲου τηϲ πολεωϲ · και ουκ εδωκαν αυτον ειϲ οικιαν τηϲ φυλακηϲ ·",
+   "english_text": "Now Jeremias came and went through the midst of the city: for they had not put him into the house of the prison.",
+   "neighbour_english": "And the word of the Lord came to Jeremias, saying,"
   },
   {
    "kind": "neighbour_fits_better",
@@ -512,8 +1453,8 @@
    "english": [
     "9"
    ],
-   "score": 1.91,
-   "best_neighbour": 2.51,
+   "score": 1.93,
+   "best_neighbour": 2.49,
    "neighbour": "4:7",
    "greek_text": "και ειπε ο θϲ προϲ ϊωνα · ει ϲφοδρα λελυπηϲε ϲυ · επι τη κολοκυνθη · και ειπεν ϲφοδρα λελυπημε εγω · εωϲ θανατου :",
    "english_text": "And God said to Jonas, Art thou very much grieved for the gourd? And he said, I am very much grieved, even to death.",
@@ -527,8 +1468,8 @@
    "english": [
     "10"
    ],
-   "score": 1.31,
-   "best_neighbour": 2.51,
+   "score": 1.57,
+   "best_neighbour": 2.49,
    "neighbour": "4:7",
    "greek_text": "και ειπεν κϲ · ϲυ εφιϲω ϋπερ τηϲ κολοκυνθηϲ · υπερ ηϲ ουκ αικακοπαθηϲαϲ επ αυτηϲ και ουκ εξεθρεψαϲ αυτην · η εγενηθη ϋπο νυκτα · και υ̇πο νυκτα απωλετ",
    "english_text": "And the Lord said, Thou hadst pity on the gourd, for which thou hast not suffered, neither didst thou rear it; which came up before night, and perished before another nig",
@@ -542,42 +1483,12 @@
    "english": [
     "16"
    ],
-   "score": 0.22,
-   "best_neighbour": 0.37,
-   "neighbour": "3:18",
+   "score": 0.23,
+   "best_neighbour": 0.39,
+   "neighbour": "3:19",
    "greek_text": "ωρμηϲεν και εξεπεταϲθη ˙",
    "english_text": "Thou hast multiplied thy merchandise beyond the stars of heaven: the palmerworm has attacked it, and has flown away.",
-   "neighbour_english": "Thy shepherds have slumbered, the Assyrian king has laid low thy mighty men: thy people departed to the mountains, and t"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-zeph-2",
-   "section": "2.6-10",
-   "greek": "7",
-   "english": [
-    "7"
-   ],
-   "score": 1.66,
-   "best_neighbour": 2.2,
-   "neighbour": "2:4",
-   "greek_text": "και εϲτε το ϲχυνιϲμα τηϲ θαλαϲϲηϲ τοιϲ καταλοιποιϲ οικου ιουδα ˙ εξ αυτουϲ νεμηϲονται εν τοιϲ οικοιϲ αϲκαλωνοϲ · διληϲ καταλυϲουϲιν απο προϲωπου ϋϊων ",
-   "english_text": "And the sea coast shall be for the remnant of the house of Juda; they shall pasture upon them in the houses of Ascalon; they shall rest in the evening because of the chil",
-   "neighbour_english": "For Gaza shall be utterly spoiled, and Ascalon shall be destroyed; and Azotus shall be cast forth at noon-day, and Accar"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-hag-1",
-   "section": "1.6-10",
-   "greek": "6",
-   "english": [
-    "6"
-   ],
-   "score": 1.55,
-   "best_neighbour": 1.98,
-   "neighbour": "1:9",
-   "greek_text": "εϲπιρατε πολλα ˙ και ειϲηνεγκατε ολιγα · εφαγετε και και ουκ ειϲ πληϲμονην · επιετε και ουκ ειϲ μεθην · περιεβαλεϲθε · και ουκ εθερμαρθητε εν αυτοιϲ ·",
-   "english_text": "Ye have sown much, but brought in little; ye have eaten, and are not satisfied; ye have drunk, and are not satisfied with drink, ye have clothed yourselves, and have not ",
-   "neighbour_english": "Ye looked for much, and there came little; and it was brought into the house, and I blew it away. Therefore thus saith t"
+   "neighbour_english": "There is no healing for thy bruise; thy wound has rankled: all that hear the report of thee shall clap their hands again"
   },
   {
    "kind": "neighbour_fits_better",
@@ -587,8 +1498,8 @@
    "english": [
     "14"
    ],
-   "score": 2.57,
-   "best_neighbour": 3.09,
+   "score": 2.54,
+   "best_neighbour": 2.97,
    "neighbour": "2:2",
    "greek_text": "και εξηγειρεν κϲ το πνα ζοροβαβελʼ του ϲαλαθιηλʼ εκʼ φυληϲ ιουδα · και το πνα ϊηϲου του ϊωϲεδεκʼ του ϊερεωϲ του μεγαλου και το πνα των καταλοιπων παντ",
    "english_text": "And the Lord stirred up the spirit of Zorobabel the son of Salathiel, of the tribe of Juda, and the spirit of Jesus the son of Josedec, the high priest, and the spirit of",
@@ -602,8 +1513,8 @@
    "english": [
     "4"
    ],
-   "score": 2.14,
-   "best_neighbour": 2.94,
+   "score": 2.12,
+   "best_neighbour": 2.77,
    "neighbour": "2:2",
    "greek_text": "και νυν ˙ κατϊϲχυε ξοροβαβελʼ λεγει κϲ · και κατιϲχυ ϊηϲου ο του ϊωϲεδεκʼ ο ϊερευϲ ο μεγαϲ · και κατϊϲχυετω παϲ ο λαοϲ τηϲ γηϲ λεγει κϲ · και ποιειται",
    "english_text": "Yet now be strong, O Zorobabel, saith the Lord; and strengthen thyself, O Jesus the high priest, the son of Josedec; and let all the people of the land strengthen themsel",
@@ -617,8 +1528,8 @@
    "english": [
     "13"
    ],
-   "score": 2.03,
-   "best_neighbour": 2.67,
+   "score": 2.11,
+   "best_neighbour": 2.7,
    "neighbour": "2:10",
    "greek_text": "και ειπεν αγγεοϲ · εαν αψητε μεμιαϲμενοϲ ακαθαρτοϲ · επι ψυχη απο παντοϲ τουτων · ει μιανθηϲεται · και απεκριθηϲα οι ϊερειϲ και ειπα · μιανθηϲεται ·",
    "english_text": "And Aggæus said, If a defiled person who is unclean by reason of a dead body, touch any of these, shall it be defiled? And the priests answered and said, It shall be defi",
@@ -626,33 +1537,18 @@
   },
   {
    "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-zech-1",
-   "section": "1.17-2:4",
-   "greek": "2:4",
-   "english": [
-    "2:4"
-   ],
-   "score": 2.1,
-   "best_neighbour": 2.69,
-   "neighbour": "1:2:1",
-   "greek_text": "και ειπα · τι ουτοι ερχοντε ποιηϲαι · και ειπεν · ταυτα τα καιρατα τα διαϲκορπιϲαντα τον ϊουδαν · και τον ϊϲλ κατεαξαν · και ουδιϲ αυτων ηρεν καιφαλην",
-   "english_text": "And I said, What are these coming to do? And he said, These are the horns that scattered Juda, and they broke Israel in pieces, and none of them lifted up his head: and t",
-   "neighbour_english": "And I lifted up mine eyes and looked, and behold four horns."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-zech-3",
-   "section": "3.1-5",
+   "id": "verified-sinaiticus-zech-4",
+   "section": "4.1-5",
    "greek": "5",
    "english": [
     "5"
    ],
-   "score": 1.89,
-   "best_neighbour": 2.3,
-   "neighbour": "3:3",
-   "greek_text": "και επιθετε κιδαριν καθαραν επι την καιφαλην αυτου · και περιεβαλον αυτον ϊματια · και ο αγγελοϲ κυ ϊϲτηκι ·",
-   "english_text": "and place a pure mitre upon his head. So they placed a pure mitre upon his head, and clothed him with garments: and the angel of the Lord stood by.",
-   "neighbour_english": "Now Jesus was clothed in filthy raiment, and stood before the angel."
+   "score": 1.52,
+   "best_neighbour": 2.05,
+   "neighbour": "4:8",
+   "greek_text": "και απεκριθη ο αγγελοϲ ο λαλων εν εμοι · και ειπε προϲ με λεγων ·",
+   "english_text": "And the angel that talked with me answered, and spoke to me, saying, Knowest thou not what these things are? And I said, No, my lord.",
+   "neighbour_english": "And the word of the Lord came to me, saying,"
   },
   {
    "kind": "neighbour_fits_better",
@@ -662,27 +1558,12 @@
    "english": [
     "6"
    ],
-   "score": 1.95,
-   "best_neighbour": 2.45,
+   "score": 2.09,
+   "best_neighbour": 2.76,
    "neighbour": "4:8",
    "greek_text": "ουτοϲ ο λογοϲ κυ προϲ ζοβαβελ λεγων · ουκ εν δυναμι μεγαλη · ουδε εν ϊϲχυει · αλλ η εν πνευματι μ(ου) λεγει κϲ παντοκρατωρʼ ·",
    "english_text": "And he answered and spoke to me, saying, This is the word of the Lord to Zorobabel, saying, Not by mighty power, nor by strength, but by my Spirit, saith the Lord Almight",
    "neighbour_english": "And the word of the Lord came to me, saying,"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-zech-5",
-   "section": "5.6-10",
-   "greek": "10",
-   "english": [
-    "10"
-   ],
-   "score": 1.81,
-   "best_neighbour": 2.36,
-   "neighbour": "5:7",
-   "greek_text": "και ειπα προϲ το αγγελον τον λαλουντα εν εμοι ˙ που αυτε αποφερουϲιν το μετρο ·",
-   "english_text": "And I said to the angel that spoke with me, Whither do these carry away the measure?",
-   "neighbour_english": "And behold a talent of lead lifted up: and behold a woman sat in the midst of the measure."
   },
   {
    "kind": "neighbour_fits_better",
@@ -692,8 +1573,8 @@
    "english": [
     "6"
    ],
-   "score": 2.31,
-   "best_neighbour": 2.9,
+   "score": 2.25,
+   "best_neighbour": 2.91,
    "neighbour": "6:3",
    "greek_text": "εν ω ηϲαν ϊπʼποι οι μελανεϲ · εξεπορευοντο εγγηϲ βορʼραν κ(αι) οι λευκοι εξεπορευοντο καθοπιϲθεν και οι ποικιλοι εξεπορευοντο επι γην νοτου ·",
    "english_text": "As for the chariot in which were the black horses, they went out to the land of the north; and the white went out after them; and the piebald went out to the land of the ",
@@ -701,18 +1582,18 @@
   },
   {
    "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-zech-12",
-   "section": "12.11-14",
-   "greek": "14",
+   "id": "verified-sinaiticus-zech-9",
+   "section": "9.1-5",
+   "greek": "2",
    "english": [
-    "14"
+    "2"
    ],
-   "score": 2.09,
-   "best_neighbour": 2.58,
-   "neighbour": "12:13",
-   "greek_text": "παϲε ε ϋπολελιμμαιναι φυλαι · φυλη καθ εαυτην · και ε γυναικεϲ αυτων καθ εαυταϲ ·",
-   "english_text": "all the families that are left, each family by itself, and their wives by themselves.",
-   "neighbour_english": "the family of the house of Levi by itself, and their wives by themselves; the family of Symeon by itself, and their wive"
+   "score": 1.65,
+   "best_neighbour": 2.18,
+   "neighbour": "9:3",
+   "greek_text": "και εμαθʼ ε τοιϲ οριοιϲ αυτηϲ · τυροϲ · και ϲιδων · διοτι εφρορηϲα ϲφοδρα ·",
+   "english_text": "And in Emath, even in her coasts, are Tyre and Sidon, because they were very wise.",
+   "neighbour_english": "And Tyrus built strong-holds for herself, and heaped up silver as dust, and gathered gold as the mire of the ways."
   },
   {
    "kind": "neighbour_fits_better",
@@ -722,27 +1603,12 @@
    "english": [
     "18"
    ],
-   "score": 2.18,
-   "best_neighbour": 2.77,
+   "score": 2.16,
+   "best_neighbour": 2.61,
    "neighbour": "14:19",
    "greek_text": "εαν δε φυλη αιγυπτου μη αναβη μηδε ελθη · και επι τουτουϲ εϲτε η πτωϲειϲ · ην παταξι κϲ παντα τα εθνη · οϲα εαν μη αναβη του εορταϲαι τη εορτην τηϲ ϲκ",
    "english_text": "And if the family of Egypt shall not go up, nor come; then upon them shall be the overthrow with which the Lord shall smite all the nations, whichever of them shall not c",
    "neighbour_english": "This shall be the sin of Egypt, and the sin of all the nations, whosoever shall not come up to keep the feast of taberna"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-mal-3",
-   "section": "3.1-8",
-   "greek": "8",
-   "english": [
-    "8"
-   ],
-   "score": 1.46,
-   "best_neighbour": 1.93,
-   "neighbour": "3:9",
-   "greek_text": "μητι πτερνιει ανοϲ θν · διοτι ϋμιϲ πτερνιζεται με και εριτε ε τινι επερνιϲαμε ϲε · οτι τα επιδεκατα και ε αρχαι μεθ υμων ειϲιν ·",
-   "english_text": "Will a man insult God? for ye insult me. But ye say, Wherein have we insulted thee? In that the tithes and first-fruits are with you still.",
-   "neighbour_english": "And ye do surely look off from me, and ye insult me."
   },
   {
    "kind": "neighbour_fits_better",
@@ -752,12 +1618,132 @@
    "english": [
     "2"
    ],
-   "score": 1.75,
-   "best_neighbour": 2.85,
+   "score": 2.01,
+   "best_neighbour": 2.79,
    "neighbour": "12:1",
    "greek_text": "εωϲ ποτε κε επιληϲη μου ειϲ τελοϲ εωϲ ποτε αποϲτρεψειϲ το προϲωπον ϲου απ εμου",
    "english_text": "How long, O Lord, wilt thou forget me? for ever? how long wilt thou turn away thy face from me?",
    "neighbour_english": "For the end, a Psalm of David."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-ps-17",
+   "section": "17.46-51",
+   "greek": "51",
+   "english": [
+    "51"
+   ],
+   "score": 1.63,
+   "best_neighbour": 2.97,
+   "neighbour": "18:1",
+   "greek_text": "μεγαλυνων ταϲ ϲωτηριαϲ του βαϲιλεωϲ αυτου και ποιων ελεοϲ τω χω αυτου τω δαυειδ και τω ϲπερματι αυτου εωϲ αιωνοϲ",
+   "english_text": "God magnifies the deliverances of his king; and deals mercifully with David his anointed, and his seed, for ever.",
+   "neighbour_english": "For the end, a Psalm of David."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-ps-18",
+   "section": "18.11-15",
+   "greek": "13",
+   "english": [
+    "13"
+   ],
+   "score": 1.36,
+   "best_neighbour": 1.88,
+   "neighbour": "19:1",
+   "greek_text": "παραπτωματα τιϲ ϲυνηϲει εκ των κρυφιων μου καθαριϲον με",
+   "english_text": "Who will understand his transgressions? purge thou me from my secret sins.",
+   "neighbour_english": "For the end, a Psalm of David."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-ps-36",
+   "section": "36.6-10",
+   "greek": "7",
+   "english": [
+    "7"
+   ],
+   "score": 1.69,
+   "best_neighbour": 2.27,
+   "neighbour": "36:8",
+   "greek_text": "ϋποταγηθι τω κω και ϊκετευϲον αυτο μη παραζηλου εν τω κατευοδουμενω εν τη ζωη αυτου εν ανθρωπω ποιουντι παρανομιαϲ",
+   "english_text": "Submit thyself to the Lord, and supplicate him: fret not thyself because of him that prospers in his way, at the man that does unlawful deeds.",
+   "neighbour_english": "Cease from anger, and forsake wrath: fret not thyself so as to do evil."
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-ps-54",
+   "section": "54.21-24",
+   "greek": "21",
+   "english": [
+    "21"
+   ],
+   "score": -0.27,
+   "best_neighbour": 0.01,
+   "neighbour": "54:20",
+   "greek_text": "εν τω αποδιδοναι",
+   "english_text": "He has reached forth his hand for retribution; they have profaned his covenant.",
+   "neighbour_english": "God shall hear, and bring them low, even he that has existed from eternity. Pause. For they suffer no reverse, and there"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-ps-61",
+   "section": "61.6-10",
+   "greek": "7",
+   "english": [
+    "7"
+   ],
+   "score": 1.22,
+   "best_neighbour": 1.65,
+   "neighbour": "61:8",
+   "greek_text": "οτι αυτοϲ θϲ μου και ϲωτηρ μου αντιλημπτωρ μου ου μεταναϲτευϲω",
+   "english_text": "For he is my God and my Saviour; my helper, I shall not be moved.",
+   "neighbour_english": "In God is my salvation and my glory: he is the God of my help, and my hope is in God."
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-ps-67",
+   "section": "67.11-15",
+   "greek": "15",
+   "english": [
+    "15"
+   ],
+   "score": 0.51,
+   "best_neighbour": 0.52,
+   "neighbour": "67:13",
+   "greek_text": "εν τω διαϲτελλειν τον επουρανιον βαϲιλειϲ επ αυτηϲ χιονωθηϲονται εν ϲελμων",
+   "english_text": "When the heavenly One scatters kings upon it, they shall be made snow-white in Selmon.",
+   "neighbour_english": "The king of the forces of the beloved, of the beloved, will even grant them for the beauty of the house to divide the sp"
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-ps-73",
+   "section": "73.1-5",
+   "greek": "5",
+   "english": [
+    "5"
+   ],
+   "score": 0.47,
+   "best_neighbour": 0.33,
+   "neighbour": "73:2",
+   "greek_text": "ωϲ ειϲ την οδον υπερανω",
+   "english_text": "ignorantly as it were in the entrance above;",
+   "neighbour_english": "Remember thy congregation which thou hast purchased from the beginning; thou didst ransom the rod of thine inheritance; "
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-ps-76",
+   "section": "76.1-5",
+   "greek": "4",
+   "english": [
+    "4"
+   ],
+   "score": 1.45,
+   "best_neighbour": 2.03,
+   "neighbour": "76:7",
+   "greek_text": "εμνηϲθην του θυ και ευφρανθην ηδολεϲχηϲα και ωλιγοψυχηϲεν το πνευμα μου διαψαλμα",
+   "english_text": "I remembered God, and rejoiced; I poured out my complaint, and my soul fainted. Pause.",
+   "neighbour_english": "And I meditated; I communed with my heart by night, and diligently searched my spirit, saying,"
   },
   {
    "kind": "weak",
@@ -765,29 +1751,14 @@
    "section": "91.11-15",
    "greek": "15",
    "english": [
-    "15"
+    "15 (first part)"
    ],
-   "score": 0.48,
-   "best_neighbour": 1.08,
+   "score": 0.57,
+   "best_neighbour": 0.96,
    "neighbour": "91:13",
    "greek_text": "πληθυνθηϲονται εν γηρει πιονι και ευπαθουντεϲ εϲονται",
-   "english_text": "Then shall they be increased in a fine old age; and they shall be prosperous; that they may declare",
+   "english_text": "Then shall they be increased in a fine old age; and they shall be prosperous;",
    "neighbour_english": "The righteous shall flourish as a palm-tree: he shall be increased as the cedar in Libanus."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-ps-95",
-   "section": "95.6-10",
-   "greek": "8",
-   "english": [
-    "8"
-   ],
-   "score": 1.87,
-   "best_neighbour": 2.35,
-   "neighbour": "95:7",
-   "greek_text": "ενεγκατε τω κω δοξαν ονοματι αυτου αρατε θυϲιαϲ και ειϲπορευεϲθε ειϲ ταϲ αυλαϲ αυτου",
-   "english_text": "Bring to the Lord the glory becoming his name: take offerings, and go into his courts.",
-   "neighbour_english": "Bring to the Lord, ye families of the Gentiles, bring to the Lord glory and honour."
   },
   {
    "kind": "neighbour_fits_better",
@@ -797,27 +1768,57 @@
    "english": [
     "35"
    ],
-   "score": 1.85,
-   "best_neighbour": 2.28,
+   "score": 1.8,
+   "best_neighbour": 2.23,
    "neighbour": "106:33",
    "greek_text": "εθετο ερημον ειϲ λιμεναϲ ϋδατω",
    "english_text": "He turns a wilderness into pools of water, and a dry land into streams of water.",
    "neighbour_english": "He turns rivers into a desert, and streams of water into a dry land;"
   },
   {
-   "kind": "weak",
-   "id": "verified-sinaiticus-prov-1",
-   "section": "1.17-24",
-   "greek": "17",
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-ps-108",
+   "section": "108.11-15",
+   "greek": "12",
    "english": [
-    "17"
+    "12"
    ],
-   "score": 0.41,
-   "best_neighbour": 0.64,
-   "neighbour": "1:15",
-   "greek_text": "ου γαρ αδικωϲ · εκτινετε δικτυα πτερωτοιϲ .",
-   "english_text": "for nets are not without cause spread for birds.",
-   "neighbour_english": "go not in the way with them, but turn aside thy foot from their paths:"
+   "score": 1.63,
+   "best_neighbour": 2.07,
+   "neighbour": "108:9",
+   "greek_text": "μη ϋπαρξατω αυτω αντιλημπτωρ μηδε γενηθητω οικτιρμων τοιϲ φοβουμ ορφανοιϲ αυτου",
+   "english_text": "Let him have no helper; neither let there be any one to have compassion on his fatherless children.",
+   "neighbour_english": "Let his children be orphans, and his wife a widow."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-ps-113",
+   "section": "113.1-5",
+   "greek": "5",
+   "english": [
+    "5"
+   ],
+   "score": 1.59,
+   "best_neighbour": 2.58,
+   "neighbour": "113:3",
+   "greek_text": "τι εϲτιν θαλαϲϲα οτι εφυγεϲ και ϲυ ϊορδανη · οτι ανεχωρηϲαϲ ειϲ τα οπιϲω",
+   "english_text": "What ailed thee, O sea, that thou fleddest? and thou Jordan, that thou wast turned back?",
+   "neighbour_english": "The sea saw and fled: Jordan was turned back."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-ps-135",
+   "section": "135.11-15",
+   "greek": "13",
+   "english": [
+    "13"
+   ],
+   "score": 2.01,
+   "best_neighbour": 2.48,
+   "neighbour": "135:15",
+   "greek_text": "τω καταδιελοντι την ερυθραν θαλαϲϲαν ειϲ διερεϲειϲ οτι ειϲ τον αιωνα το ελεοϲ αυτου",
+   "english_text": "To him who divided the Red Sea into parts: for his mercy endures for ever:",
+   "neighbour_english": "and overthrew Pharao and his host in the Red Sea: for his mercy endures for ever."
   },
   {
    "kind": "weak",
@@ -827,8 +1828,8 @@
    "english": [
     "30"
    ],
-   "score": 0.54,
-   "best_neighbour": 0.6,
+   "score": 0.55,
+   "best_neighbour": 0.63,
    "neighbour": "3:29",
    "greek_text": "μη φιλεχθρηϲηϲ προϲ ανθρωπον ματη μη τι εργαϲηται κακον ·",
    "english_text": "Be not ready to quarrel with a man without a cause, lest he do thee some harm.",
@@ -843,27 +1844,11 @@
     "3"
    ],
    "score": 1.29,
-   "best_neighbour": 1.88,
+   "best_neighbour": 1.83,
    "neighbour": "6:1",
    "greek_text": "ποιει ϋϊε · α εγω ϲοι εντελλομαι · και ϲωζου ηκειϲ γαρ ειϲ χιραϲ κακων · δια ϲον φιλον ϊϲθι μη εκλυομενοϲ παροξυνε δε και τον ϲον φιλον . ον ενεγυηϲω",
    "english_text": "My son, do what I command thee, and deliver thyself; for on thy friend's account thou art come into the power of evil men: faint not, but stir up even thy friend for whom",
    "neighbour_english": "My son, if thou become surety for thy friend, thou shalt deliver thine hand to an enemy."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-prov-7",
-   "section": "7.1-8",
-   "greek": "1",
-   "english": [
-    "1",
-    "1a"
-   ],
-   "score": 1.85,
-   "best_neighbour": 2.31,
-   "neighbour": "7:2",
-   "greek_text": "ϋϊε μου · φυλαϲϲε εμουϲ λογουϲ ταϲ δε εμαϲ εντολαϲ · κρυψον παρα ϲεαυτω ϋϊε · τιμα τον κν · και ϊϲχυϲειϲ πλην δε αυτου · μη φοβου αλλον",
-   "english_text": "My son, keep my words, and hide with thee my commandments. My son, honour the Lord, and thou shalt be strong; and fear none but him:",
-   "neighbour_english": "keep my commandments, and thou shalt live; and keep my words as the pupils of thine eyes."
   },
   {
    "kind": "neighbour_fits_better",
@@ -873,8 +1858,8 @@
    "english": [
     "30"
    ],
-   "score": 1.1,
-   "best_neighbour": 1.65,
+   "score": 1.14,
+   "best_neighbour": 1.55,
    "neighbour": "14:33",
    "greek_text": "πραυθυμοϲ ανηρ · καρδιαϲ ϊατροϲ ϲηϲ δε οϲτεων · καρδια αιϲθητικη",
    "english_text": "A meek-spirited man is a healer of the heart: but a sensitive heart is a corruption of the bones.",
@@ -888,12 +1873,12 @@
    "english": [
     "19"
    ],
-   "score": 0.53,
-   "best_neighbour": 0.15,
-   "neighbour": "17:17",
+   "score": 0.48,
+   "best_neighbour": 0.29,
+   "neighbour": "17:18",
    "greek_text": "φιλαμαρτημων · χαιρει μαχαιϲ",
    "english_text": "A lover of sin rejoices in strifes;",
-   "neighbour_english": "Have thou a friend for every time, and let brethren be useful in distress; for on this account are they born."
+   "neighbour_english": "A foolish man applauds and rejoices over himself, as he also that becomes surety would make himself responsible for his "
   },
   {
    "kind": "neighbour_fits_better",
@@ -903,8 +1888,8 @@
    "english": [
     "28"
    ],
-   "score": 1.17,
-   "best_neighbour": 1.67,
+   "score": 1.18,
+   "best_neighbour": 1.76,
    "neighbour": "18:2",
    "greek_text": "ανοητω επερωτηϲαντι ϲοφιαν ϲοφια λογιϲθηϲεται ενεον δε τιϲ εαυτον ποιηϲαϲ . δοξει φρονιμοϲ ειναι",
    "english_text": "Wisdom shall be imputed to a fool who asks after wisdom: and he who holds his peace shall seem to be sensible.",
@@ -918,42 +1903,12 @@
    "english": [
     "18"
    ],
-   "score": 0.58,
-   "best_neighbour": 0.85,
+   "score": 0.59,
+   "best_neighbour": 0.66,
    "neighbour": "18:16",
    "greek_text": "αντιλογιαϲ παυει · ϲιγηροϲ εν δε δυναϲτιαιϲ · οριζει",
    "english_text": "A silent man quells strifes, and determines between great powers.",
    "neighbour_english": "A man's gift enlarges him, and seats him among princes."
-  },
-  {
-   "kind": "weak",
-   "id": "verified-sinaiticus-prov-22",
-   "section": "22.25-29",
-   "greek": "29",
-   "english": [
-    "29"
-   ],
-   "score": 0.6,
-   "best_neighbour": 0.77,
-   "neighbour": "23:1",
-   "greek_text": "ορατικον ανδρα και οξυν . εν τοιϲ εργοιϲ αυτου βαϲιλευϲιν δει παρεϲταναι και μη παρεϲταναι · ανδραϲιν νωθροιϲ",
-   "english_text": "It is fit that an observant man and one diligent in his business should attend on kings, and not attend on slothful men.",
-   "neighbour_english": "If thou sit to sup at the table of a prince, consider attentively the things set before thee:"
-  },
-  {
-   "kind": "weak",
-   "id": "verified-sinaiticus-prov-25",
-   "section": "25.9-16",
-   "greek": "9",
-   "english": [
-    "9"
-   ],
-   "score": 0.55,
-   "best_neighbour": 0.17,
-   "neighbour": "25:10",
-   "greek_text": "αναχωρι ειϲ τα οπιϲω · μη καταφρονι",
-   "english_text": "Whenever thy friend shall reproach thee, retreat backward, despise him not;",
-   "neighbour_english": "lest thy friend continue to reproach thee, so thy quarrel and enmity shall not depart, but shall be to thee like death. "
   },
   {
    "kind": "weak",
@@ -963,72 +1918,27 @@
    "english": [
     "17"
    ],
-   "score": 0.6,
+   "score": 0.49,
    "best_neighbour": 0.54,
-   "neighbour": "26:14",
+   "neighbour": "26:19",
    "greek_text": "ωϲπερ ο κρατων κερκου κυνοϲ · ουτωϲ ο προεϲτωϲ · αλλοτριαϲ κριϲεωϲ",
    "english_text": "As he that lays hold of a dog's tail, so is he that makes himself the champion of another's cause.",
-   "neighbour_english": "As a door turns on the hinge, so does a sluggard on his bed."
+   "neighbour_english": "so are all that lay wait for their own friends, and when they are discovered, say, I did it in jest."
   },
   {
    "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-prov-30",
-   "section": "30.17-24",
-   "greek": "18",
+   "id": "verified-sinaiticus-prov-31",
+   "section": "31.9-16",
+   "greek": "14",
    "english": [
-    "24:38"
+    "14"
    ],
-   "score": 1.63,
-   "best_neighbour": 2.06,
-   "neighbour": "30:21",
-   "greek_text": "τρια δε εϲτιν · αδυνατα μοι νοηϲαι · και το τεταρτον ουκ επιγινωϲκω",
-   "english_text": "Moreover there are three things impossible for me to comprehend, and the fourth I know not:",
-   "neighbour_english": "By three things the earth is troubled, and the fourth it cannot bear:"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-eccl-2",
-   "section": "2.17-24",
-   "greek": "20",
-   "english": [
-    "20"
-   ],
-   "score": 1.71,
-   "best_neighbour": 2.18,
-   "neighbour": "2:22",
-   "greek_text": "και επεϲτρεψα εγω του αποταξαϲθαι τη καρδια μου εν παντι μοχθω μου · ω εμοχθηϲα ϋπο τον ηλιον",
-   "english_text": "So I went about to dismiss from my heart all my labour wherein I had laboured under the sun.",
-   "neighbour_english": "For it happens to a man in all his labour, and in the purpose of his heart wherein he labours under the sun."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-eccl-3",
-   "section": "3.17-22",
-   "greek": "19",
-   "english": [
-    "19"
-   ],
-   "score": 1.88,
-   "best_neighbour": 2.3,
-   "neighbour": "3:21",
-   "greek_text": "ωϲ ϲυναντημα ϋϊων του ανθρωπου και ϲυναντημα του κτηνουϲ ϲυναντημα εν αυτοιϲ ωϲ ο θανατοϲ τουτου ουτωϲ και ο θανατοϲ τουτου και πνα εν αυτοιϲ παϲιν κα",
-   "english_text": "Also to them is the event of the sons of man, and the event of the brute; one event befalls them: as is the death of the one, so also the death of the other; and there is",
-   "neighbour_english": "And who has seen the spirit of the sons of man, whether it goes upward? and the spirit of the beast, whether it goes dow"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-song-2",
-   "section": "2.11-15",
-   "greek": "13",
-   "english": [
-    "13"
-   ],
-   "score": 2.01,
-   "best_neighbour": 2.42,
-   "neighbour": "2:10",
-   "greek_text": "η ϲυκη · εξηνεγκεν ολυνθουϲ αυτηϲ αι αμπελοι κυπριζουϲιν · εδωκαν οϲμην αναϲτα ελθε η πληϲιον μου · καλη μου περιϲτερα μου ·",
-   "english_text": "The fig-tree has put forth its young figs, the vines put forth the tender grape, they yield a smell: arise, come, my companion, my fair one, my dove; yea, come.",
-   "neighbour_english": "My kinsman answers, and says to me, Rise up, come, my companion, my fair one, my dove."
+   "score": 1.03,
+   "best_neighbour": 1.65,
+   "neighbour": "31:12",
+   "greek_text": "εγενετο ωϲ η ναυϲ · εμπορευομενη μακροθεν ϲυναγει δε εαυτη τον βιον ·",
+   "english_text": "She is like a ship trading from a distance: so she procures her livelihood.",
+   "neighbour_english": "For she employs all her living for her husband's good."
   },
   {
    "kind": "neighbour_fits_better",
@@ -1038,12 +1948,12 @@
    "english": [
     "13"
    ],
-   "score": 1.49,
-   "best_neighbour": 2.27,
+   "score": 1.82,
+   "best_neighbour": 2.32,
    "neighbour": "4:16",
    "greek_text": "αποϲτολαι ϲου · παραδειϲοϲ μετα καρπου ακροδρυων κυπροι μετα ναρδων",
    "english_text": "Thy shoots are a garden of pomegranates, with the fruit of choice berries; camphor, with spikenard:",
-   "neighbour_english": "Awake, O north wind; and come, O south; and blow through my garden, and let my spices flow out."
+   "neighbour_english": "Awake, O north wind; and come, O south; and blow through my garden, and let my spices flow out. Let my kinsman come down"
   },
   {
    "kind": "neighbour_fits_better",
@@ -1051,14 +1961,15 @@
    "section": "4.16",
    "greek": "16",
    "english": [
-    "16"
+    "16",
+    "5:1 (first part)"
    ],
-   "score": 1.94,
-   "best_neighbour": 2.47,
-   "neighbour": "5:1",
+   "score": 2.16,
+   "best_neighbour": 2.56,
+   "neighbour": "4:13",
    "greek_text": "εξεγερθητι βορρα και ερχου νοτε και διαπνευϲον κηπον μου και ρευϲατωϲαν · αρωματα μου · η νυμφη αιτειται τον πρα ϊνα καταβη ο νυμφιοϲ αυτου καταβητω α",
-   "english_text": "Awake, O north wind; and come, O south; and blow through my garden, and let my spices flow out.",
-   "neighbour_english": "Let my kinsman come down into his garden, and eat the fruit of his choice berries. I am come into my garden, my sister, "
+   "english_text": "Awake, O north wind; and come, O south; and blow through my garden, and let my spices flow out. Let my kinsman come down into his garden, and eat the fruit of his choice ",
+   "neighbour_english": "Thy shoots are a garden of pomegranates, with the fruit of choice berries; camphor, with spikenard:"
   },
   {
    "kind": "neighbour_fits_better",
@@ -1068,8 +1979,8 @@
    "english": [
     "9"
    ],
-   "score": 1.83,
-   "best_neighbour": 2.37,
+   "score": 1.67,
+   "best_neighbour": 2.1,
    "neighbour": "5:8",
    "greek_text": "αι θυγατερεϲ ϊηλμʼ και οι φυλακεϲ πυν των τιχεων πυνθανονται τηϲ νυμφηϲ τι αδελφιδοϲ μου απο αδελφιδου μου η καλη εν γυναιξιν τι αδελφιδοϲ ϲου απο αδε",
    "english_text": "What is thy kinsman more than another kinsman, O thou beautiful among women? what is thy kinsman more than another kinsman, that thou hast so charged us?",
@@ -1083,27 +1994,12 @@
    "english": [
     "8"
    ],
-   "score": 2.01,
-   "best_neighbour": 2.42,
+   "score": 1.98,
+   "best_neighbour": 2.41,
    "neighbour": "7:9",
    "greek_text": "τουτο μεγεθοϲ ϲου ομοιωθητι · τω φοινικει και οι μαϲτοι ϲου · τοιϲ βοτρυϲιν",
    "english_text": "This is thy greatness in thy delights: thou wast made like a palm tree, and thy breasts to clusters.",
    "neighbour_english": "I said, I will go up to the palm tree, I will take hold of its high boughs: and now shall thy breasts be as clusters of "
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-job-4",
-   "section": "4.1-8",
-   "greek": "4",
-   "english": [
-    "4"
-   ],
-   "score": 0.7,
-   "best_neighbour": 1.14,
-   "neighbour": "4:3",
-   "greek_text": "αϲθενουνταϲ τε εξανεϲτηϲαϲ ρημαϲιν γοναϲιν τε αδυνατουϲιν · θαρϲοϲ περιεθηκαϲ",
-   "english_text": "and hast supported the failing with words, and hast imparted courage to feeble knees.",
-   "neighbour_english": "For whereas thou hast instructed many, and hast strengthened the hands of the weak one,"
   },
   {
    "kind": "neighbour_fits_better",
@@ -1113,8 +2009,8 @@
    "english": [
     "5"
    ],
-   "score": 1.32,
-   "best_neighbour": 2.08,
+   "score": 1.34,
+   "best_neighbour": 2.0,
    "neighbour": "6:7",
    "greek_text": "τι γαρ · μη δια κενηϲ κεκραξεται ονοϲ αγριοϲ · αλλʼ η τα ϲιτα ζητω ει δε και ρηξει φωνην βουϲ · επι παθμηϲ εχων τα βρωματα",
    "english_text": "What then? will the wild ass bray for nothing, if he is not seeking food? or again, will the ox low at the manger, when he has fodder?",
@@ -1128,12 +2024,27 @@
    "english": [
     "6"
    ],
-   "score": 0.47,
-   "best_neighbour": 0.7,
+   "score": 0.48,
+   "best_neighbour": 0.73,
    "neighbour": "6:3",
    "greek_text": "ει δε και εϲτιν γευμα εν ρημαϲιν κ(αι)νοιϲ",
    "english_text": "Shall bread be eaten without salt? or again, is there taste in empty words?",
    "neighbour_english": "And verily they would be heavier than the sand by the seashore: but, as it seems, my words are vain."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-job-8",
+   "section": "8.9-16",
+   "greek": "12",
+   "english": [
+    "12"
+   ],
+   "score": 0.93,
+   "best_neighbour": 1.41,
+   "neighbour": "8:11",
+   "greek_text": "προ του πιειν παϲα βοτανη ουχι ξηρενεται",
+   "english_text": "When it is yet on the root, and though it has not been cut down, does not any herb wither before it has received moisture?",
+   "neighbour_english": "Does the rush flourish without water, or shall the flag grow up without moisture?"
   },
   {
    "kind": "neighbour_fits_better",
@@ -1143,8 +2054,8 @@
    "english": [
     "32"
    ],
-   "score": 0.96,
-   "best_neighbour": 2.11,
+   "score": 0.92,
+   "best_neighbour": 2.0,
    "neighbour": "15:33",
    "greek_text": "η τομη αυτου προ ωραϲ φθαρηϲεται και ο ραδαμνοϲ αυτου · ου μη πυκαϲει",
    "english_text": "His harvest shall perish before the time, and his branch shall not flourish.",
@@ -1158,42 +2069,27 @@
    "english": [
     "7"
    ],
-   "score": 0.54,
-   "best_neighbour": 0.35,
-   "neighbour": "16:8",
+   "score": 0.57,
+   "best_neighbour": 0.31,
+   "neighbour": "16:10",
    "greek_text": "νυν δε κατακοπον με πεποιηκεν μωρον ϲεϲηποτα",
    "english_text": "But now he has made me weary, and a worn-out fool; and thou hast laid hold of me.",
-   "neighbour_english": "My falsehood has become a testimony, and has risen up against me: it has confronted me to my face."
+   "neighbour_english": "He has attacked me with the keen glances of his eyes; with his sharp spear he has smitten me down upon my knees; and the"
   },
   {
-   "kind": "weak",
+   "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-job-19",
    "section": "19.1-8",
    "greek": "3",
    "english": [
     "3"
    ],
-   "score": 0.6,
-   "best_neighbour": 1.8,
+   "score": 0.77,
+   "best_neighbour": 1.61,
    "neighbour": "19:6",
    "greek_text": "γνωτε μονον . οτι κϲ εποιηϲεν με καταλαλειται μου · ουκ εϲχυνομενοι με επικειϲθαι μοι",
    "english_text": "Ye speak against me; ye do not feel for me, but bear hard upon me.",
    "neighbour_english": "Know then that it is the Lord that has troubled me, and has raised his bulwark against me."
-  },
-  {
-   "kind": "weak",
-   "id": "verified-sinaiticus-job-21",
-   "section": "21.25-32",
-   "greek": "32",
-   "english": [
-    "32"
-   ],
-   "score": 0.27,
-   "best_neighbour": 0.34,
-   "neighbour": "21:31",
-   "greek_text": "και αυτοϲ ειϲ ταφουϲ απηνεχθη ˙ και αυτοϲ επι ϲωρω ηγρυπνηϲεν",
-   "english_text": "And he has been led away to the tombs, and he has watched over the heaps.",
-   "neighbour_english": "Who will tell him his way to his face, whereas he has done it? who shall recompense him?"
   },
   {
    "kind": "weak",
@@ -1203,8 +2099,8 @@
    "english": [
     "1"
    ],
-   "score": 0.31,
-   "best_neighbour": 0.18,
+   "score": 0.3,
+   "best_neighbour": 0.13,
    "neighbour": "24:3",
    "greek_text": "δια τι δε κν ελαθον ωραι",
    "english_text": "But why have the seasons been hidden from the Lord,",
@@ -1214,27 +2110,12 @@
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-job-24",
    "section": "24.9-16",
-   "greek": "10",
-   "english": [
-    "10"
-   ],
-   "score": 1.76,
-   "best_neighbour": 2.17,
-   "neighbour": "24:7",
-   "greek_text": "γυμνουϲ δε εκοιμιϲαν αδικωϲ πινωντων δε τον ψωμον αφιλαντο",
-   "english_text": "And they have wrongfully caused others to sleep without clothing, and taken away the morsel of the hungry.",
-   "neighbour_english": "They have caused many naked to sleep without clothes, and they have taken away the covering of their body."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-job-24",
-   "section": "24.9-16",
    "greek": "13",
    "english": [
     "13"
    ],
-   "score": 1.39,
-   "best_neighbour": 2.09,
+   "score": 1.43,
+   "best_neighbour": 1.98,
    "neighbour": "24:11",
    "greek_text": "επι γηϲ οντων αυτων και ουκ επεγνωϲα οδον δε δικαιοϲυνηϲ ουκ ηδιϲαν ουδε ατραπουϲ αυτων επορευθηϲα",
    "english_text": "Why then has he not visited these? forasmuch as they were upon the earth, and took no notice, and they knew not the way of righteousness, neither have they walked in thei",
@@ -1248,27 +2129,12 @@
    "english": [
     "3"
    ],
-   "score": 1.21,
-   "best_neighbour": 2.24,
+   "score": 1.16,
+   "best_neighbour": 2.17,
    "neighbour": "25:1",
    "greek_text": "μη γαρ τιϲ ϋπολαβοι · οτι εϲτιν παρελκυϲιϲ πιραταιϲ επι τιναϲ δε · ουκ επελευϲεται ενεδρα παρ αυτου",
    "english_text": "For let none think that there is a respite for robbers: and upon whom will there not come a snare from him?",
    "neighbour_english": "Then Baldad the Sauchite answered and said,"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-job-26",
-   "section": "26.1-5",
-   "greek": "5",
-   "english": [
-    "5"
-   ],
-   "score": 1.07,
-   "best_neighbour": 1.87,
-   "neighbour": "26:8",
-   "greek_text": "μη γειτονεϲ ματαιωθηϲονται ϋποκατωθεν υδατοϲ και τω γειτονων αυτου",
-   "english_text": "Shall giants be born from under the water and the inhabitants thereof?",
-   "neighbour_english": "binding water in his clouds, and the cloud is not rent under it."
   },
   {
    "kind": "neighbour_fits_better",
@@ -1278,12 +2144,42 @@
    "english": [
     "9"
    ],
-   "score": 0.61,
-   "best_neighbour": 1.95,
+   "score": 0.69,
+   "best_neighbour": 1.61,
    "neighbour": "26:8",
    "greek_text": "εκπεταζων επ αυτον νεφοϲ αυτου",
    "english_text": "He keeps back the face of his throne, stretching out his cloud upon it.",
    "neighbour_english": "binding water in his clouds, and the cloud is not rent under it."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-job-28",
+   "section": "28.17-24",
+   "greek": "18",
+   "english": [
+    "18"
+   ],
+   "score": 0.81,
+   "best_neighbour": 1.4,
+   "neighbour": "28:20",
+   "greek_text": "μετεωρα και γαβειϲ · ου μη μνηϲθηϲεται ελκυϲον ϲοφιαν υπερ τα εϲωτατα ·",
+   "english_text": "Coral and fine pearl shall not be mentioned: but do thou esteem wisdom above the most precious things.",
+   "neighbour_english": "Whence then is wisdom found? and of what kind is the place of understanding?"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-job-31",
+   "section": "31.33-40",
+   "greek": "34",
+   "english": [
+    "34"
+   ],
+   "score": 1.4,
+   "best_neighbour": 2.09,
+   "neighbour": "31:33",
+   "greek_text": "ου γαρ διετραπην πολυοχλιαν πληθουϲ του μη εξαγορευϲαι ενωπιον αυτου ει δε και ειαϲα αδυνατον εξελθειν θυραν μου · κολπω κενω",
+   "english_text": "(for I did not stand in awe of a great multitude, so as not to declare boldly before them:) and if too I permitted a poor man to go out of my door with an empty bosom:",
+   "neighbour_english": "or if too having sinned unintentionally, I hid my sin;"
   },
   {
    "kind": "weak",
@@ -1293,8 +2189,8 @@
    "english": [
     "36"
    ],
-   "score": 0.33,
-   "best_neighbour": 0.39,
+   "score": 0.42,
+   "best_neighbour": 0.3,
    "neighbour": "31:37",
    "greek_text": "επ ωμοιϲ αν περιθεμενοϲ ϲτεφανον ανεγινωϲκον",
    "english_text": "I would place it as a chaplet on my shoulders, and read it.",
@@ -1308,12 +2204,27 @@
    "english": [
     "19"
    ],
-   "score": 0.04,
-   "best_neighbour": 0.7,
+   "score": 0.48,
+   "best_neighbour": 1.19,
    "neighbour": "32:18",
    "greek_text": "η δε γαϲτηρ μου . ωϲπερ αϲκοϲ γλευκουϲ ζεων δεμενοϲ η ωϲπερ φυϲητηϲ χαλκεωϲ",
    "english_text": "And my belly is as a skin of sweet wine bound up and ready to burst; or as a brazier's labouring bellows.",
    "neighbour_english": "for I am full of words, for the spirit of my belly destroys me."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-job-33",
+   "section": "33.33",
+   "greek": "33",
+   "english": [
+    "33"
+   ],
+   "score": 1.87,
+   "best_neighbour": 2.3,
+   "neighbour": "33:31",
+   "greek_text": "ει μη ϲυ ακουϲον μου κωφευϲον και διδαξω ϲε ϲοφιαν",
+   "english_text": "If not, do thou hear me: be silent, and I will teach thee.",
+   "neighbour_english": "Hearken, Job, and hear me: be silent, and I will speak."
   },
   {
    "kind": "weak",
@@ -1324,7 +2235,7 @@
     "9"
    ],
    "score": 0.55,
-   "best_neighbour": 0.72,
+   "best_neighbour": 0.7,
    "neighbour": "37:7",
    "greek_text": "εκ ταμιων επερχονται ο δυναι απο δε ακρωτηριων ψυχοϲ",
    "english_text": "Troubles come on out of the secret chambers, and cold from the mountain-tops.",
@@ -1338,8 +2249,8 @@
    "english": [
     "27"
    ],
-   "score": 0.51,
-   "best_neighbour": 1.01,
+   "score": 0.59,
+   "best_neighbour": 0.98,
    "neighbour": "38:26",
    "greek_text": "του χορταϲαι αβατον και αοικητον και του εκβλαϲτηϲαι εξοδον χλοηϲ",
    "english_text": "and cause it to send forth a crop of green herbs?",
@@ -1353,8 +2264,8 @@
    "english": [
     "1"
    ],
-   "score": 1.12,
-   "best_neighbour": 1.98,
+   "score": 1.22,
+   "best_neighbour": 1.97,
    "neighbour": "39:3",
    "greek_text": "ει εγνωϲ κερον τοκετου τραγελαφων πετραϲ εφυλαξαϲ δε ωδειναϲ ελαφων",
    "english_text": "Say if thou knowest the time of the bringing forth of the wild goats of the rock, and if thou hast marked the calving of the hinds:",
@@ -1368,8 +2279,8 @@
    "english": [
     "13"
    ],
-   "score": 0.23,
-   "best_neighbour": 0.58,
+   "score": 0.48,
+   "best_neighbour": 0.57,
    "neighbour": "39:16",
    "greek_text": "πτερυξ τερπομενων εαν ϲυνλαβη η αϲειδα και νεϲϲα",
    "english_text": "The peacock has a beautiful wing: if the stork and the ostrich conceive, it is worthy of notice,",
@@ -1383,8 +2294,8 @@
    "english": [
     "23"
    ],
-   "score": 1.25,
-   "best_neighbour": 1.66,
+   "score": 1.01,
+   "best_neighbour": 1.65,
    "neighbour": "39:21",
    "greek_text": "επ αυτω γαρ γαυρια τοξον και μαχαιρα",
    "english_text": "The bow and sword resound against him; and his rage will swallow up the ground:",
@@ -1392,18 +2303,108 @@
   },
   {
    "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-tobit-1",
-   "section": "1.1-8",
-   "greek": "4",
+   "id": "verified-sinaiticus-job-40",
+   "section": "40.1-8",
+   "greek": "1",
    "english": [
-    "4"
+    "1"
    ],
-   "score": 1.95,
-   "best_neighbour": 2.44,
-   "neighbour": "1:1",
-   "greek_text": "και ο>τε ημην εν τη χωρα μου εν γη ϊϲραηλ και οτε ημην νεοϲ παϲα η φυλη > νεφθαλειμ του πατροϲ μου απεϲτηϲαν απο του οικου δαυειδ του πατροϲ μου και α",
-   "english_text": "And when I was in mine own country, in the land of Israel being but young, all the tribe of Nephthali my father fell from the house of Jerusalem, which was chosen out of ",
-   "neighbour_english": "The book of the words of Tobit, son of Tobiel, the son of Ananiel, the son of Aduel, the son of Gabael, of the seed of A"
+   "score": 2.42,
+   "best_neighbour": 3.13,
+   "neighbour": "40:3",
+   "greek_text": "και απεκριθη κϲ ο θϲ τω ϊωβ ʼ και ειπε",
+   "english_text": "And the Lord God answered Job, and said,",
+   "neighbour_english": "And Job answered and said to the Lord,"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-job-40",
+   "section": "40.1-8",
+   "greek": "6",
+   "english": [
+    "6"
+   ],
+   "score": 1.48,
+   "best_neighbour": 3.08,
+   "neighbour": "40:3",
+   "greek_text": "ετι ϋπολαβων θ κϲ ειπεν τω ϊωβ ʼ · εκ του νεφουϲ",
+   "english_text": "And the Lord yet again answered and spoke to Job out of the cloud, saying,",
+   "neighbour_english": "And Job answered and said to the Lord,"
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-job-40",
+   "section": "40.17-24",
+   "greek": "24",
+   "english": [
+    "24"
+   ],
+   "score": 0.46,
+   "best_neighbour": 0.79,
+   "neighbour": "40:25",
+   "greek_text": "εν τω οφθαλμω αυτου δεξεται αυτο ενϲκολιευομενοϲ · τρηϲει ρινα",
+   "english_text": "Yet one shall take him in his sight; one shall catch him with a cord, and pierce his nose.",
+   "neighbour_english": "But wilt thou catch the serpent with a hook, and put a halter about his nose?"
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-job-40",
+   "section": "40.25-32",
+   "greek": "26",
+   "english": [
+    "26"
+   ],
+   "score": 0.57,
+   "best_neighbour": 0.56,
+   "neighbour": "40:25",
+   "greek_text": "ει δηϲειϲ κρικον εν τω μυκτηρι αυτου ψελιω δε τρυπηϲειϲ το χιλοϲ αυτου",
+   "english_text": "Or wilt thou fasten a ring in his nostril, and bore his lip with a clasp?",
+   "neighbour_english": "But wilt thou catch the serpent with a hook, and put a halter about his nose?"
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-job-41",
+   "section": "41.9-16",
+   "greek": "9",
+   "english": [
+    "9"
+   ],
+   "score": 0.45,
+   "best_neighbour": 0.66,
+   "neighbour": "41:6",
+   "greek_text": "ανηρ τω αδελφω εαυτου προϲκολληθηϲεται ϲυνεχονται · και ου μη παθωϲιν",
+   "english_text": "They will remain united each to the other: they are closely joined, and cannot be separated.",
+   "neighbour_english": "Who will open the doors of his face? terror is round about his teeth."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-job-41",
+   "section": "41.17-26",
+   "greek": "20",
+   "english": [
+    "20"
+   ],
+   "score": 2.06,
+   "best_neighbour": 2.61,
+   "neighbour": "41:19",
+   "greek_text": "ου μη τρωϲη αυτον τοξον χαλκειο ηγηται μεν πετροβολον χορτον",
+   "english_text": "The bow of brass shall not wound him, he deems a slinger as grass.",
+   "neighbour_english": "For he considers iron as chaff, and brass as rotten wood."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-job-41",
+   "section": "41.17-26",
+   "greek": "23",
+   "english": [
+    "23"
+   ],
+   "score": 1.4,
+   "best_neighbour": 2.21,
+   "neighbour": "41:20",
+   "greek_text": "αναζει την αβυϲϲον ωϲπερ χαλκίο ηγηται δε την θαλαϲϲαν ωϲπερ εξαλιπτρον",
+   "english_text": "He makes the deep boil like a brazen caldron; and he regards the sea as a pot of ointment,",
+   "neighbour_english": "The bow of brass shall not wound him, he deems a slinger as grass."
   },
   {
    "kind": "weak",
@@ -1413,27 +2414,12 @@
    "english": [
     "11"
    ],
-   "score": 0.56,
-   "best_neighbour": 1.71,
+   "score": 0.52,
+   "best_neighbour": 1.64,
    "neighbour": "1:10",
    "greek_text": "εγω δε ϲυνετηρηϲα την ψυχην μου μη φαγειν εκ τω αρτων των εθνω",
    "english_text": "But I kept myself from eating;",
    "neighbour_english": "And when we were carried away captives to Nineve, all my brethren and those that were of my kindred did eat of the bread"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-tobit-2",
-   "section": "2.1-5",
-   "greek": "5",
-   "english": [
-    "5"
-   ],
-   "score": 0.81,
-   "best_neighbour": 1.4,
-   "neighbour": "2:6",
-   "greek_text": "επιϲτρεψαϲ ουν ελουϲαμην και ηϲθιον τον αρτον μετα πενθουϲ",
-   "english_text": "Then I returned, and washed myself, and ate my meat in heaviness,",
-   "neighbour_english": "Remembering that prophecy of Amos, as he said, Your feasts shall be turned into mourning, and all your mirth into lament"
   },
   {
    "kind": "neighbour_fits_better",
@@ -1443,8 +2429,8 @@
    "english": [
     "5"
    ],
-   "score": 1.21,
-   "best_neighbour": 1.68,
+   "score": 1.03,
+   "best_neighbour": 1.57,
    "neighbour": "5:6",
    "greek_text": "και ειπεν αυτω ποθεν ει νεανιϲκε ˙ και ειπεν αυτω εκ των υϊων ιϲλ των αδελφων ϲου και εληλυθα ωδε εργατευεϲθαι και ειπεν αυτω ε>πιϲτη την οδον > πορευ",
    "english_text": "But he knew not; and he said unto him, Canst thou go with me to Rages? and knowest thou those places well?",
@@ -1458,8 +2444,8 @@
    "english": [
     "13"
    ],
-   "score": 1.78,
-   "best_neighbour": 2.57,
+   "score": 1.67,
+   "best_neighbour": 2.44,
    "neighbour": "5:13",
    "greek_text": "και ειπεν αυτω ϋγιαινων ελθοιϲ και ϲωζομενοϲ αδελφε και > μη μοι πικρανθηϲ αδελφε οτι την αληθειαν εβουλο>μην γνωναι και την πατριαν ϲου και ϲυ τυγχαν",
    "english_text": "Then Tobit said, Thou art welcome, brother; be not now angry with me, because I have enquired to know thy tribe and thy family; for thou art my brother, of an honest and ",
@@ -1473,12 +2459,12 @@
    "english": [
     "22"
    ],
-   "score": 0.04,
-   "best_neighbour": 0.33,
-   "neighbour": "5:21",
+   "score": 0.03,
+   "best_neighbour": 0.3,
+   "neighbour": "5:22",
    "greek_text": "και εϲιγηϲεν κλαιουϲα",
    "english_text": "Then she made an end of weeping.",
-   "neighbour_english": "Then said Tobit to her, Take no care, my sister; he shall return in safety, and thine eyes shall see him."
+   "neighbour_english": "For the good angel will keep him company, and his journey shall be prosperous, and he shall return safe."
   },
   {
    "kind": "neighbour_fits_better",
@@ -1488,8 +2474,8 @@
    "english": [
     "5 (first part)"
    ],
-   "score": 1.59,
-   "best_neighbour": 2.46,
+   "score": 1.54,
+   "best_neighbour": 2.47,
    "neighbour": "6:4",
    "greek_text": "και αναϲχι>ϲαϲ το παιδαριον τον ϊχθυν ϲυνηγαγεν την χολην και την καρδιαν > και το ηπαρ και ωπτηϲεν του ϊχθυοϲ και εφαγεν και αφηκεν εξ αυτου ηλιϲμενο",
    "english_text": "So the young man did as the angel commanded him; and when they had roasted the fish, they did eat it:",
@@ -1503,27 +2489,12 @@
    "english": [
     "11"
    ],
-   "score": 1.61,
-   "best_neighbour": 2.13,
+   "score": 1.55,
+   "best_neighbour": 1.99,
    "neighbour": "7:10",
    "greek_text": "εδωκα αυτη ζ ανδραϲιν των αδελφων ημων κ(αι) παντεϲ απεθανο την νυκτα οποτε ειϲεπορευοντο > προϲ αυτην και νυ παιδιον φαγε και πιε και κϲ ποιηϲει εν υ",
    "english_text": "I have given my daughter in marriage to seven men, who died that night they came in unto her: nevertheless for the present be merry. But Tobias said, I will eat nothing h",
    "neighbour_english": "So he communicated the matter with Raguel: and Raguel said to Tobias, Eat and drink, and make merry: For it is meet that"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-tobit-7",
-   "section": "7.11-15",
-   "greek": "12",
-   "english": [
-    "12"
-   ],
-   "score": 1.66,
-   "best_neighbour": 2.2,
-   "neighbour": "7:14",
-   "greek_text": "και ειπεν τωβειαϲ ου μη φαγω εντευθεν ουδε μη πιω > εωϲ αν διαϲτηϲηϲ τα προϲ εμε και ειπεν αυτω ρα>γουηλ οτι ποιω κ(αι) αυτη διδοται ϲοι κατα την κριϲ",
-   "english_text": "Raguel said, Then take her from henceforth according to the manner, for thou art her cousin, and she is thine, and the merciful God give you good success in all things.",
-   "neighbour_english": "And called Edna his wife, and took paper, and did write an instrument of covenants, and sealed it. Then they began to ea"
   },
   {
    "kind": "neighbour_fits_better",
@@ -1533,8 +2504,8 @@
    "english": [
     "20"
    ],
-   "score": 1.58,
-   "best_neighbour": 2.27,
+   "score": 1.45,
+   "best_neighbour": 2.26,
    "neighbour": "9:1",
    "greek_text": "και εκαλεϲεν τωβειαν και ειπεν αυτω δεκα τεϲϲαρων ημερων ου μη κεινηθηϲ εντευθε αλλ αυτου μενειϲ εϲθων και πεινω παρ εμοι και ευφρανειϲ την ψυχην τηϲ ",
    "english_text": "For before the days of the marriage were finished, Raguel had said unto him by an oath, that he should not depart till the fourteen days of the marriage were expired;",
@@ -1548,8 +2519,8 @@
    "english": [
     "5"
    ],
-   "score": 1.76,
-   "best_neighbour": 2.47,
+   "score": 2.0,
+   "best_neighbour": 2.45,
    "neighbour": "9:2",
    "greek_text": "και επορευθη ραφαηλ και οι τεϲϲαρεϲ οικεται και αι δυο καμηλοι ειϲ ραγαϲ τηϲ μηδιαϲ και ηϋλιϲθηϲαν παρα γαβαηλω και εδωκεν αυτω το χειρογραφον αυτου κ",
    "english_text": "So Raphael went out, and lodged with Gabael, and gave him the handwriting: who brought forth bags which were sealed up, and gave them to him.",
@@ -1564,7 +2535,7 @@
     "3"
    ],
    "score": 0.07,
-   "best_neighbour": 0.08,
+   "best_neighbour": 0.07,
    "neighbour": "10:1",
    "greek_text": "και ηρξα το λυπειϲθαι ˙",
    "english_text": "Therefore he was very sorry.",
@@ -1578,42 +2549,12 @@
    "english": [
     "15"
    ],
-   "score": 1.69,
-   "best_neighbour": 2.38,
+   "score": 1.67,
+   "best_neighbour": 2.35,
    "neighbour": "11:16",
    "greek_text": "και ειϲηλθεν τω>βειαϲ χαιρων και ευλογων τον θν εν ολω τω ϲωματι αυτου και επεδειξεν τωβειαϲ τω > πατρι αυτου οτι ευοδωθη η οδοϲ αυτου και οτι ενηνοχε",
    "english_text": "For thou hast scourged, and hast taken pity on me: for, behold, I see my son Tobias. And his son went in rejoicing, and told his father the great things that had happened",
    "neighbour_english": "Then Tobit went out to meet his daughter in law at the gate of Nineve, rejoicing and praising God: and they which saw hi"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-tobit-11",
-   "section": "11.16-19",
-   "greek": "17",
-   "english": [
-    "17"
-   ],
-   "score": 1.75,
-   "best_neighbour": 2.17,
-   "neighbour": "11:18",
-   "greek_text": "και ηγγιϲεν τωβειθ ϲαρρα τη γυναικι τωβια του υϊου αυτου > και ευλογηϲεν αυτην και ειπεν αυτη ειϲελθοιϲ υγιαινουϲα θυγατερ και ευλογητοϲ ο θϲ ϲου οϲ η",
-   "english_text": "But Tobias gave thanks before them, because God had mercy on him. And when he came near to Sara his daughter in law, he blessed her, saying, Thou art welcome, daughter: G",
-   "neighbour_english": "And Achiacharus, and Nasbas his brother’s son, came:"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-tobit-12",
-   "section": "12.1-8",
-   "greek": "4",
-   "english": [
-    "4"
-   ],
-   "score": 1.17,
-   "best_neighbour": 1.7,
-   "neighbour": "12:5",
-   "greek_text": "και ειπεν αυτω τωβειϲ δικαιουται αυτω παιδιον λαβει το ημιϲυ παντω ων εχων ηλθεν",
-   "english_text": "Then the old man said, It is due unto him.",
-   "neighbour_english": "So he called the angel, and he said unto him, Take half of all that ye have brought and go away in safety."
   },
   {
    "kind": "weak",
@@ -1623,8 +2564,8 @@
    "english": [
     "1"
    ],
-   "score": 0.46,
-   "best_neighbour": 0.46,
+   "score": 0.33,
+   "best_neighbour": 0.36,
    "neighbour": "12:22",
    "greek_text": "και ειπε",
    "english_text": "Then Tobit wrote a prayer of rejoicing, and said, Blessed be God that liveth for ever, and blessed be his kingdom.",
@@ -1638,12 +2579,12 @@
    "english": [
     "4"
    ],
-   "score": 1.9,
-   "best_neighbour": 2.58,
-   "neighbour": "1:2",
+   "score": 1.82,
+   "best_neighbour": 2.39,
+   "neighbour": "1:3",
    "greek_text": "και εποιηϲεν ταϲ πυλαϲ αυτηϲ πυλαϲ διεγηγερμεναϲ ειϲ υψοϲ πηχω εξηκοντα ˙ και το πλατοϲ αυτηϲ πηχεων τεϲϲερακοτα ειϲ εξοδοντω αρματων αυτων",
    "english_text": "And he made the gates thereof, even gates that were raised to the height of seventy cubits, and the breadth of them was forty cubits, for the going forth of his mighty ar",
-   "neighbour_english": "And built in Ecbatane walls round about of stones hewn three cubits broad and six cubits long, and made the height of th"
+   "neighbour_english": "And set the towers thereof upon the gates of it an hundred cubits high, and the breadth thereof in the foundation threes"
   },
   {
    "kind": "neighbour_fits_better",
@@ -1653,7 +2594,7 @@
    "english": [
     "23"
    ],
-   "score": 1.63,
+   "score": 1.64,
    "best_neighbour": 2.15,
    "neighbour": "2:26",
    "greek_text": "κ(αι) διεκοψεν τουϲ > φουδʼ και λουδʼ και επρονομευϲεν αυτουϲ πανταϲ και > τουϲ υϊουϲ ρααϲϲειϲ και υϊουϲ μαηκ κατα προϲωπον τηϲ ερημου προϲ νοτο τηϲ χ",
@@ -1668,8 +2609,8 @@
    "english": [
     "22"
    ],
-   "score": 0.55,
-   "best_neighbour": 0.82,
+   "score": 0.5,
+   "best_neighbour": 0.68,
    "neighbour": "11:20",
    "greek_text": "και ειπεν προϲ αυτην̣",
    "english_text": "Likewise Holofernes said unto her. God hath done well to send thee before the people, that strength might be in our hands and destruction upon them that lightly regard my",
@@ -1683,8 +2624,8 @@
    "english": [
     "10"
    ],
-   "score": 0.2,
-   "best_neighbour": 0.41,
+   "score": 0.22,
+   "best_neighbour": 0.38,
    "neighbour": "12:11",
    "greek_text": "π̣ρ̣ο̣ϲ ταιϲ χ̣ρ̣ειαιϲ",
    "english_text": "And in the fourth day Holofernes made a feast to his own servants only, and called none of the officers to the banquet.",
@@ -1698,8 +2639,8 @@
    "english": [
     "13"
    ],
-   "score": 1.7,
-   "best_neighbour": 2.14,
+   "score": 1.67,
+   "best_neighbour": 2.15,
    "neighbour": "12:11",
    "greek_text": "και εξηλθεν βαγωαϲ απο προϲωπου ολοφερνου και ειϲηλθεν προϲ α̣υτην και ειπε προϲ αυτην μη οκνηϲατω η παιδι̣̣ϲκη η καλη ελθουϲα προϲ τον κν μου δοξαϲ̣θ",
    "english_text": "Then went Bagoas from the presence of Holofernes, and came to her, and he said, Let not this fair damsel fear to come to my lord, and to be honoured in his presence, and ",
@@ -1713,8 +2654,8 @@
    "english": [
     "15"
    ],
-   "score": 1.55,
-   "best_neighbour": 2.08,
+   "score": 1.44,
+   "best_neighbour": 1.98,
    "neighbour": "12:19",
    "greek_text": "και αναϲταϲα εκοϲμηθη τω ιματιϲμω και πα̣τι τω κοϲμω τω γυναικειω και προϲηλθεν η δουλη αυτηϲ και εϲτρωϲεν αυτη κατεναντι ολοφερνου χαμαι τα κωδια α ε",
    "english_text": "So she arose, and decked herself with her apparel and all her woman’s attire, and her maid went and laid soft skins on the ground for her over against Holofernes, which s",
@@ -1728,27 +2669,12 @@
    "english": [
     "18"
    ],
-   "score": 0.32,
-   "best_neighbour": 0.45,
+   "score": 0.26,
+   "best_neighbour": 0.36,
    "neighbour": "12:20",
    "greek_text": "ραϲ τ̣ηϲ γενεϲεωϲ μου",
    "english_text": "So Judith said, I will drink now, my lord, because my life is magnified in me this day more than all the days since I was born.",
    "neighbour_english": "And Holofernes took great delight in her, and drank more wine than he had drunk at any time in one day since he was born"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-judith-12",
-   "section": "12.16-20",
-   "greek": "19",
-   "english": [
-    "19"
-   ],
-   "score": 1.39,
-   "best_neighbour": 1.98,
-   "neighbour": "12:15",
-   "greek_text": "και λαβουϲα ε̣π̣ι̣εν και εφαγεν κατε̣ναντι αυτου α η̣τ̣ο̣ιμαϲεν η δο̣υλη αυτηϲ",
-   "english_text": "Then she took and ate and drank before him what her maid had prepared.",
-   "neighbour_english": "So she arose, and decked herself with her apparel and all her woman’s attire, and her maid went and laid soft skins on t"
   },
   {
    "kind": "weak",
@@ -1758,8 +2684,8 @@
    "english": [
     "10"
    ],
-   "score": 0.42,
-   "best_neighbour": 0.47,
+   "score": 0.48,
+   "best_neighbour": 0.44,
    "neighbour": "16:9",
    "greek_text": "εφριξαν περϲαι την τολμαν αυτηϲ και μηδοι το θραϲοϲ αυτηϲ ˙ ερρα>χθηϲαν ·",
    "english_text": "The Persians quaked at her boldness, and the Medes were daunted at her hardiness.",
@@ -1773,27 +2699,12 @@
    "english": [
     "12"
    ],
-   "score": 0.42,
-   "best_neighbour": 0.49,
+   "score": 0.41,
+   "best_neighbour": 0.45,
    "neighbour": "1:10",
    "greek_text": "και ηγαθυνθη ο λογοϲ εν οφθαλμοιϲ αυτων",
    "english_text": "So this device pleased them well.",
    "neighbour_english": "And there came out of them a wicked root Antiochus surnamed Epiphanes, son of Antiochus the king, who had been an hostag"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-1macc-1",
-   "section": "1.61-64",
-   "greek": "61",
-   "english": [
-    "61"
-   ],
-   "score": 1.08,
-   "best_neighbour": 1.55,
-   "neighbour": "1:60",
-   "greek_text": "και εκρεμαϲαν τα βρεφη εκ των τραχηλων αυτω και τουϲ οικουϲ αυτων και τουϲ περιτετμηκοταϲ αυτουϲ",
-   "english_text": "And they hanged the infants about their necks, and rifled their houses, and slew them that had circumcised them.",
-   "neighbour_english": "At which time according to the commandment they put to death certain women, that had caused their children to be circumc"
   },
   {
    "kind": "neighbour_fits_better",
@@ -1803,11 +2714,26 @@
    "english": [
     "2"
    ],
-   "score": 1.5,
-   "best_neighbour": 1.97,
+   "score": 1.42,
+   "best_neighbour": 1.9,
    "neighbour": "2:3",
    "greek_text": "και αυτω υϊοι πετε ˙ ϊωαννηϲ επικαλουμενοϲ γαδδει ˙",
    "english_text": "And he had five sons, Joannan, called Caddis:",
+   "neighbour_english": "Simon; called Thassi:"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-1macc-2",
+   "section": "2.1-10",
+   "greek": "4",
+   "english": [
+    "4"
+   ],
+   "score": 1.62,
+   "best_neighbour": 2.07,
+   "neighbour": "2:3",
+   "greek_text": "ϊουδαϲ ο καλουμενοϲ",
+   "english_text": "Judas, who was called Maccabeus:",
    "neighbour_english": "Simon; called Thassi:"
   },
   {
@@ -1818,27 +2744,12 @@
    "english": [
     "5"
    ],
-   "score": 1.43,
-   "best_neighbour": 2.18,
+   "score": 1.45,
+   "best_neighbour": 2.22,
    "neighbour": "2:3",
    "greek_text": "ιελεαζαροϲ καλουμενοϲ αυαραν · ϊωναθηϲ ο καλουμενοϲ ϲαπφουϲ ·",
    "english_text": "Eleazar, called Avaran: and Jonathan, whose surname was Apphus.",
    "neighbour_english": "Simon; called Thassi:"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-1macc-2",
-   "section": "2.21-30",
-   "greek": "24",
-   "english": [
-    "24"
-   ],
-   "score": 1.52,
-   "best_neighbour": 2.11,
-   "neighbour": "2:25",
-   "greek_text": "και ειδεν ματταθιαϲ και εζηλωϲεν και ετρομηϲαν οι νεφροι αυτου και ανηνεγκεν θυμον κατα το κριμα και δραμων εϲφαξεν αυτον επι τον βωμον",
-   "english_text": "Which thing when Mattathias saw, he was inflamed with zeal, and his reins trembled, neither could he forbear to shew his anger according to judgment: wherefore he ran, an",
-   "neighbour_english": "Also the king’s commissioner, who compelled men to sacrifice, he killed at that time, and the altar he pulled down."
   },
   {
    "kind": "neighbour_fits_better",
@@ -1848,8 +2759,8 @@
    "english": [
     "9"
    ],
-   "score": 1.07,
-   "best_neighbour": 1.58,
+   "score": 1.01,
+   "best_neighbour": 1.55,
    "neighbour": "3:10",
    "greek_text": "και ωνομαϲθη εωϲ εϲχατου γηϲ και ϲυνηγαγεν απολλυμενουϲ",
    "english_text": "So that he was renowned unto the utmost part of the earth, and he received unto him such as were ready to perish.",
@@ -1857,18 +2768,48 @@
   },
   {
    "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-1macc-4",
-   "section": "4.51-60",
-   "greek": "57",
+   "id": "verified-sinaiticus-1macc-5",
+   "section": "5.31-40",
+   "greek": "40",
    "english": [
-    "57"
+    "40"
    ],
-   "score": 1.4,
-   "best_neighbour": 1.8,
-   "neighbour": "4:56",
-   "greek_text": "και κατεκοϲμηϲαν το κατα προϲωπον του ναου ϲτεφανοιϲ και αϲπιδιϲκαιϲ και ενεκαινιϲαν ταϲ πυλαϲ και τα παϲτοφορια και εθυϲαν αυτα",
-   "english_text": "They decked also the forefront of the temple with crowns of gold, and with shields; and the gates and the chambers they renewed, and hanged doors upon them.",
-   "neighbour_english": "And so they kept the dedication of the altar eight days and offered burnt offerings with gladness, and sacrificed the sa"
+   "score": 1.9,
+   "best_neighbour": 2.3,
+   "neighbour": "5:37",
+   "greek_text": "και ειπεν τιμοθεοϲ τοιϲ αρχουϲιν τηϲ δυναμεωϲ αυτου εν τω εγγιζει ϊουδαν και την παρεμβολην αυτου επι τον χι μαρρουν του ϋδατοϲ εαν διαβη προϲ ημαϲ πρ",
+   "english_text": "Then Timotheus said unto the captains of his host, When Judas and his host come near the brook, if he pass over first unto us, we shall not be able to withstand him; for ",
+   "neighbour_english": "After these things gathered Timotheus another host and encamped against Raphon beyond the brook."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-1macc-8",
+   "section": "8.1-8",
+   "greek": "4",
+   "english": [
+    "4"
+   ],
+   "score": 1.81,
+   "best_neighbour": 2.24,
+   "neighbour": "8:7",
+   "greek_text": "και κατεκρατηϲαν του τοπου παντοϲ τη βουλη αυτω και τη μακροθυμια και ο τοποϲ η απεχων μακραν απ αυτων ϲφοδρα και των βαϲιλεω των επελθοντω επ αυτουϲ ",
+   "english_text": "And that by their policy and patience they had conquered all the place, though it were very far from them; and the kings also that came against them from the uttermost pa",
+   "neighbour_english": "And how they took him alive, and covenanted that he and such as reigned after him should pay a great tribute, and give h"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-1macc-8",
+   "section": "8.1-8",
+   "greek": "7",
+   "english": [
+    "7"
+   ],
+   "score": 1.61,
+   "best_neighbour": 2.06,
+   "neighbour": "8:4",
+   "greek_text": "και ελαβο αυτον ζωντα και εϲτηϲαν αυτοιϲ δουναι αυτον τε και τουϲ βαϲιλευονταϲ μετ αυτον φορον μεγαλην διδοναι ομηρον και διαϲτολην",
+   "english_text": "And how they took him alive, and covenanted that he and such as reigned after him should pay a great tribute, and give hostages, and that which was agreed upon,",
+   "neighbour_english": "And that by their policy and patience they had conquered all the place, though it were very far from them; and the kings"
   },
   {
    "kind": "neighbour_fits_better",
@@ -1878,8 +2819,8 @@
    "english": [
     "26"
    ],
-   "score": 2.07,
-   "best_neighbour": 2.55,
+   "score": 2.09,
+   "best_neighbour": 2.58,
    "neighbour": "8:28",
    "greek_text": "και τοιϲ πλεμουϲιν ουδε επαρκεϲουϲιν ϲιτον οπλα αργυριο πλοιον ωϲ εδοξε ρωμη και φυλαξοται τα φυλαγματα αυτων ουθεν λαβοντεϲ",
    "english_text": "Neither shall they give any thing unto them that make war upon them, or aid them with victuals, weapons, money, or ships, as it hath seemed good unto the Romans; but they",
@@ -1893,8 +2834,8 @@
    "english": [
     "27"
    ],
-   "score": 1.57,
-   "best_neighbour": 2.07,
+   "score": 1.6,
+   "best_neighbour": 2.04,
    "neighbour": "8:29",
    "greek_text": "κατα τα αυτα δε εαν εθνει ϊουδαιων ϲυμβη προτεροιϲ πολεμοϲ ϲυνμαχηϲουϲιν οι ρωμαιοι εκ ψυχηϲ ωϲ αν αυτοιϲ ο καιροϲ ϋπογραφη",
    "english_text": "In the same manner also, if war come first upon the nation of the Jews, the Romans shall help them with all their heart, according as the time shall be appointed them:",
@@ -1908,27 +2849,12 @@
    "english": [
     "23"
    ],
-   "score": 1.37,
-   "best_neighbour": 1.94,
+   "score": 1.48,
+   "best_neighbour": 1.97,
    "neighbour": "9:26",
    "greek_text": "και εγενετο μετα την τελευτην ϊουδου εξεκυψαν οι ανομοι εν παϲιν τοιϲ οριοιϲ ιϲλ και ανετιλαν παντεϲ οι εργαζομενοι την αδικια",
    "english_text": "Now after the death of Judas the wicked began to put forth their heads in all the coasts of Israel, and there arose up all such as wrought iniquity.",
    "neighbour_english": "And they made enquiry and search for Judas’ friends, and brought them unto Bacchides, who took vengeance of them, and us"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-1macc-9",
-   "section": "9.21-30",
-   "greek": "26",
-   "english": [
-    "26"
-   ],
-   "score": 1.68,
-   "best_neighbour": 2.09,
-   "neighbour": "9:28",
-   "greek_text": "και εξεζητουν και ηρευνουν τουϲ φιλουϲ ϊουδου και ηγον αυτουϲ προϲ βακχιδην και εξεδιωκε αυτουϲ και ενεπαιζεν αυτοιϲ",
-   "english_text": "And they made enquiry and search for Judas’ friends, and brought them unto Bacchides, who took vengeance of them, and used them despitefully.",
-   "neighbour_english": "For this cause all Judas’ friends came together, and said unto Jonathan,"
   },
   {
    "kind": "neighbour_fits_better",
@@ -1938,23 +2864,23 @@
    "english": [
     "55"
    ],
-   "score": 1.52,
-   "best_neighbour": 2.06,
+   "score": 1.46,
+   "best_neighbour": 2.04,
    "neighbour": "9:56",
    "greek_text": "εν τω καιρω εκεινω και επληγη αλκιμοϲ και ενεποδιϲθη τα εργα αυτου και απεφραγη το ϲτομα αυτου και παρελυθη και ουκ ηδυνατο ετι λαληϲαι λογον και εντι",
    "english_text": "And as he began to pull down, even at that time was Alcimus plagued, and his enterprizes hindered: for his mouth was stopped, and he was taken with a palsy, so that he co",
    "neighbour_english": "So Alcimus died at that time with great torment."
   },
   {
-   "kind": "weak",
+   "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-1macc-9",
    "section": "9.51-60",
    "greek": "59",
    "english": [
     "59"
    ],
-   "score": 0.57,
-   "best_neighbour": 1.47,
+   "score": 0.63,
+   "best_neighbour": 1.44,
    "neighbour": "9:61",
    "greek_text": "και πορευθεντεϲ ϲυνεβουλευϲαντο αυτω",
    "english_text": "So they went and consulted with him.",
@@ -1968,8 +2894,8 @@
    "english": [
     "15"
    ],
-   "score": 1.94,
-   "best_neighbour": 2.63,
+   "score": 1.86,
+   "best_neighbour": 2.43,
    "neighbour": "10:18",
    "greek_text": "και ηκουϲεν αλεξανδροϲ ο βαϲιλευϲ ταϲ επαγγελιαϲ οϲαϲ απεϲτιλεν δημητριοϲ τω ϊωναθα και διηγηϲατο αυτω τουϲ πολεμουϲ και τανδραγαθιαϲ αϲ εποιηϲεν αυτο",
    "english_text": "Now when king Alexander had heard what promises Demetrius had sent unto Jonathan: when also it was told him of the battles and noble acts which he and his brethren had do",
@@ -1979,31 +2905,16 @@
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-1macc-10",
    "section": "10.31-40",
-   "greek": "37",
-   "english": [
-    "37"
-   ],
-   "score": 1.15,
-   "best_neighbour": 1.65,
-   "neighbour": "10:34",
-   "greek_text": "ταιϲ μεγαλοιϲ και κριται καταϲταθηϲονται επι χριων τηϲ βαϲιλιαϲ των ουϲων ειϲ πιϲτιν και οι επ αυτων και οι αρχοντεϲ εϲτωϲα εαυτων και πορευεϲθωϲαν το",
-   "english_text": "And of them some shall be placed in the king’s strong holds, of whom also some shall be set over the affairs of the kingdom, which are of trust: and I will that their ove",
-   "neighbour_english": "Furthermore I will that all the feasts, and sabbaths, and new moons, and solemn days, and the three days before the feas"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-1macc-11",
-   "section": "11.31-40",
    "greek": "33",
    "english": [
     "33"
    ],
-   "score": 1.41,
-   "best_neighbour": 1.88,
-   "neighbour": "11:30",
-   "greek_text": "τω εθνι των ιουδαιω φιλοιϲ ουϲιν και ϲυτηρουϲιν τα προϲ ημαϲ δικαια εκριναμεν αγαθον ποιηϲαι χαριν τηϲ εξ αυτων ευνοιαϲ προϲ ημαϲ",
-   "english_text": "We are determined to do good to the people of the Jews, who are our friends, and keep covenants with us, because of their good will toward us.",
-   "neighbour_english": "King Demetrius unto his brother Jonathan, and unto the nation of the Jews, sendeth greeting:"
+   "score": 1.68,
+   "best_neighbour": 2.1,
+   "neighbour": "10:32",
+   "greek_text": "και παϲα ψυχην ιουδαιω την εχμαλωτιϲθιϲαν απο γηϲ ϊουδα ειϲ παϲαν βαϲιλιαν μου αφιημι ελευθεραν δωρεαν και παντεϲ αφιετωϲα τουϲ φορουϲ και των κτηνων ",
+   "english_text": "Moreover I freely set at liberty every one of the Jews, that were carried captives out of the land of Judea into any part of my kingdom, and I will that all my officers r",
+   "neighbour_english": "And as for the tower which is at Jerusalem, I yield up authority over it, and give the high priest, that he may set in i"
   },
   {
    "kind": "neighbour_fits_better",
@@ -2013,12 +2924,27 @@
    "english": [
     "7"
    ],
-   "score": 1.64,
-   "best_neighbour": 2.35,
+   "score": 1.68,
+   "best_neighbour": 2.21,
    "neighbour": "12:5",
    "greek_text": "ετι προτερο απεϲταληϲαν επιϲτολαι προϲ ονιαν τον αρχϊερεαν παρα δαριου του βαϲιλευοντοϲ εν υ̇μιν οτι εϲται αδελφοι ημω ω το αντιγραφον ϋποκειται",
    "english_text": "There were letters sent in times past unto Onias the high priest from Darius, who reigned then among you, to signify that ye are our brethren, as the copy here underwritt",
    "neighbour_english": "And this is the copy of the letters which Jonathan wrote to the Lacedemonians:"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-4macc-1",
+   "section": "1.1-8",
+   "greek": "4",
+   "english": [
+    "4"
+   ],
+   "score": 1.65,
+   "best_neighbour": 2.11,
+   "neighbour": "1:3",
+   "greek_text": "αλλα κ(αι) των τηϲ δικαιοϲυνηϲ εμποδιϲτι>κων παθων κυριευειν αναφαινεται ˙ οιον κακοηθιαϲ και των τηϲ ανδριαϲ εμποδιϲτικων παθων . θυμου τε και φοβου ",
+   "english_text": "it surely also and manifestly has the rule over the affections which are contrary to justice, such as malice; and of those which are hindrances to manliness, as wrath, an",
+   "neighbour_english": "If, then, reasoning appears to hold the mastery over the passions which stand in the way of temperance, such as gluttony"
   },
   {
    "kind": "neighbour_fits_better",
@@ -2029,7 +2955,7 @@
     "6"
    ],
    "score": 1.71,
-   "best_neighbour": 2.14,
+   "best_neighbour": 2.12,
    "neighbour": "1:3",
    "greek_text": "ου γαρ > των αυτου παθω ο λογιϲμοϲ κρατει αλλα των τηϲ δι>καιοϲυνηϲ και ανδριαϲ και ϲωφροϲυνηϲ εναντιων κ(αι) των τοιουτων > ουχ ωϲτε αυτα καταλυϲαι ·",
    "english_text": "For reasoning does not rule over its own affections, but over such as are contrary to justice, and manliness, and temperance, and prudence; and yet over these, so as to w",
@@ -2043,8 +2969,8 @@
    "english": [
     "14"
    ],
-   "score": 1.73,
-   "best_neighbour": 2.17,
+   "score": 1.7,
+   "best_neighbour": 2.21,
    "neighbour": "1:13",
    "greek_text": "διακρινομεν · τι ποτε εϲτιν λογιϲμοϲ και παθοϲ · και ποϲαι > παθων ειδεαι · και ει παντων επικρα>τει τουτων ο λογιϲμοϲ :",
    "english_text": "Let us determine, then, What is reasoning? and what passion? and how many forms of the passions? and whether reasoning bears sway over all of these?",
@@ -2058,8 +2984,8 @@
    "english": [
     "15"
    ],
-   "score": 1.44,
-   "best_neighbour": 1.92,
+   "score": 1.49,
+   "best_neighbour": 1.95,
    "neighbour": "1:13",
    "greek_text": "λογιϲμοϲ δη τοινυ εϲτιν νουϲ μετα ορθου λογου προτιμων τον ϲοφιαϲ βιον ˙",
    "english_text": "Reasoning is, then, intellect accompanied by a life of rectitude, putting foremost the consideration of wisdom.",
@@ -2068,32 +2994,17 @@
   {
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-4macc-1",
-   "section": "1.25-32",
-   "greek": "25",
+   "section": "1.17-24",
+   "greek": "24",
    "english": [
-    "25"
+    "24"
    ],
-   "score": 1.53,
-   "best_neighbour": 2.08,
-   "neighbour": "1:28",
-   "greek_text": "εν τη ηδονη δε ενεϲτι και η κακοηθηϲ διαθεϲιϲ πολυτροπωτατη παντω ουϲα των παθω ·",
-   "english_text": "And there exists in pleasure a malicious disposition, which is the most multiform of all the affections.",
-   "neighbour_english": "As pleasure and pain are, therefore, two growths of the body and the soul, so there are many offshoots of these passions"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-4macc-1",
-   "section": "1.25-32",
-   "greek": "29",
-   "english": [
-    "29"
-   ],
-   "score": 0.98,
-   "best_neighbour": 1.39,
-   "neighbour": "1:30",
-   "greek_text": "ων εκαϲτη ο πανγεωργοϲ λογιϲμοϲ περικαθαιρων και αποκνι>ζων και περιπλεκων και επαρδων και παντα τροπο μεταχεων εξϊμεροι ταϲ των ηθω και παθων ϋλαϲ",
-   "english_text": "And reasoning, the universal husbandman, purging, and pruning these severally, and binding round, and watering, and transplanting, in every way improves the materials of ",
-   "neighbour_english": "For reasoning is the leader of the virtues, but it is the sole ruler of the passions. Observe then first, through the ve"
+   "score": 1.78,
+   "best_neighbour": 2.24,
+   "neighbour": "1:21",
+   "greek_text": "θυμοϲ δε > κοινον παθοϲ εϲτιν · ηδονηϲ και πονου ˙ εαν εννοηθη τιϲ οτι αυτω περιεπεϲεν ·",
+   "english_text": "Wrath is an affection, common to pleasure and to pain, if any one will pay attention when it comes upon him.",
+   "neighbour_english": "And there are many attendant affections surrounding pleasure and pain."
   },
   {
    "kind": "neighbour_fits_better",
@@ -2103,27 +3014,12 @@
    "english": [
     "33"
    ],
-   "score": 1.34,
-   "best_neighbour": 2.12,
+   "score": 1.39,
+   "best_neighbour": 2.16,
    "neighbour": "1:35",
    "greek_text": "επει > ποθεν κεινουμενοι προϲ ταϲ απειρημεναϲ τροφαϲ · αποϲτρεφομεθα ταϲ εξ αυτω ηδοναϲ . ουχ οτι δυναται των ορεξεων επικρατει ο λογιϲμοϲ · εγω γαρ ο",
    "english_text": "For whence is it, otherwise, that when urged on to forbidden meats, we reject the gratification which would ensue from them? Is it not because reasoning is able to comman",
    "neighbour_english": "For the affections of our appetites are resisted by the temperate understanding, and bent back again, and all the impuls"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-4macc-1",
-   "section": "1.33-35",
-   "greek": "35",
-   "english": [
-    "35"
-   ],
-   "score": 1.7,
-   "best_neighbour": 2.19,
-   "neighbour": "1:33",
-   "greek_text": "ανεχεται γαρ τα των ορεξεων παθη ϋπο του ϲωφρονοϲ > νοοϲ ανακοπτομενα και φειμουται παντα τα του ϲωματοϲ κινηματα ϋπο του λογι>ϲμου",
-   "english_text": "For the affections of our appetites are resisted by the temperate understanding, and bent back again, and all the impulses of the body are reined in by reasoning.",
-   "neighbour_english": "For whence is it, otherwise, that when urged on to forbidden meats, we reject the gratification which would ensue from t"
   },
   {
    "kind": "neighbour_fits_better",
@@ -2133,8 +3029,8 @@
    "english": [
     "8"
    ],
-   "score": 1.03,
-   "best_neighbour": 1.59,
+   "score": 0.97,
+   "best_neighbour": 1.5,
    "neighbour": "2:9",
    "greek_text": "αυτικα γουν τω νομω πολιτευομενοϲ καν φιλαργυροϲ τιϲ η βιαζεται τον αυτου τροπον τοιϲ δεομενοιϲ δανιζων χωριϲ τοκων · και το δανιο των εβδομαδων ενϲτα",
    "english_text": "A man, therefore, who regulates his course by the law, even if he be a lover of money, straightway puts force upon his own disposition; lending to the needy without inter",
@@ -2144,27 +3040,12 @@
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-4macc-2",
    "section": "2.9-16",
-   "greek": "13",
-   "english": [
-    "13"
-   ],
-   "score": 0.88,
-   "best_neighbour": 1.41,
-   "neighbour": "2:10",
-   "greek_text": "και τηϲ φιλων ϲυνηθιαϲ δεϲποζει δια πο>νηριαν αυτουϲ εξʼελεγχων ˙",
-   "english_text": "And think it not a strange assertion that reasoning can in behalf of the law conquer even enmity.",
-   "neighbour_english": "For the law conquers even affection toward parents, not surrendering virtue on their account."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-4macc-2",
-   "section": "2.9-16",
    "greek": "16",
    "english": [
     "16"
    ],
-   "score": 1.93,
-   "best_neighbour": 2.47,
+   "score": 1.98,
+   "best_neighbour": 2.48,
    "neighbour": "2:18",
    "greek_text": "παντα γαρ ταυτα κακοηθη παθη ο ϲωφρων νουϲ απωθειται ωϲπερ και τον θυμον · κ(αι) γαρ τουτου δεϲποζει ˙",
    "english_text": "For the temperate understanding repels all these malignant passions, as it does wrath: for it masters even this.",
@@ -2178,8 +3059,8 @@
    "english": [
     "18"
    ],
-   "score": 1.62,
-   "best_neighbour": 2.22,
+   "score": 1.73,
+   "best_neighbour": 2.25,
    "neighbour": "2:16",
    "greek_text": "ϊκανοϲ γαρ ο ϲωφρω νουϲ ωϲ εφην κατα των παθων α>ριϲτευϲαι και τα με αυτων μεταθει>ναι · τα δε και ακυ>ρωϲαι ˙",
    "english_text": "For the temperate mind is able, as I said, to be superior to the passions, and to transfer some, and destroy others.",
@@ -2193,8 +3074,8 @@
    "english": [
     "2"
    ],
-   "score": 1.56,
-   "best_neighbour": 2.31,
+   "score": 1.4,
+   "best_neighbour": 2.03,
    "neighbour": "3:5",
    "greek_text": "οιον επιθυμιαν τιϲ εκκοψαι ου δυναται ημων αλλα μη δουλωθηναι τη επιθυμια δυναται ο λογιϲμοϲ παρεχεϲθαι ·",
    "english_text": "in such a way as that any one of you may not be able to root out desire, but reasoning will enable you to avoid being enslaved to it.",
@@ -2208,42 +3089,12 @@
    "english": [
     "3"
    ],
-   "score": 1.21,
-   "best_neighbour": 2.31,
+   "score": 1.2,
+   "best_neighbour": 2.03,
    "neighbour": "3:5",
    "greek_text": "θυμον τιϲ ου δυναται ϋμων εκκο>ψαι τηϲ ψυχηϲ · αλλα τω θυμω δυνατον τον λογιϲμον βοηθηϲαι ˙",
    "english_text": "One may not be able to root out anger from the soul, but it is possible to withstand anger.",
    "neighbour_english": "For reasoning is not an eradicator, but an antagonist of the passions."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-4macc-3",
-   "section": "3.1-8",
-   "greek": "4",
-   "english": [
-    "4"
-   ],
-   "score": 1.78,
-   "best_neighbour": 2.31,
-   "neighbour": "3:5",
-   "greek_text": "κακοηθιαν τιϲ ϋμων ου δυναται εκκοψαι · αλλα το μη καμφθηναι τη κακοηθια ˙ δυναιτ αν ο λογιϲμοϲ ϲυμμαχηϲαι ·",
-   "english_text": "Any one of you may not be able to eradicate malice, but reasoning has force to work with you to prevent your yielding to malice.",
-   "neighbour_english": "For reasoning is not an eradicator, but an antagonist of the passions."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-4macc-3",
-   "section": "3.9-16",
-   "greek": "14",
-   "english": [
-    "14"
-   ],
-   "score": 1.2,
-   "best_neighbour": 1.78,
-   "neighbour": "3:15",
-   "greek_text": "και ανευραμενοι τη πηγην εξ αυτηϲ θαρραλεωϲ εκομιϲαν τω βαϲιλει το ποτον ˙",
-   "english_text": "And having boldly discovered the fountain, they filled out of it the draught for the king.",
-   "neighbour_english": "But he, though parched up with thirst, reasoned that a draught reputed of equal value to blood, would be terribly danger"
   },
   {
    "kind": "neighbour_fits_better",
@@ -2253,12 +3104,27 @@
    "english": [
     "3"
    ],
-   "score": 1.45,
-   "best_neighbour": 2.08,
+   "score": 1.51,
+   "best_neighbour": 2.06,
    "neighbour": "4:4",
    "greek_text": "ευνουϲ ων τοιϲ του βαϲιλεωϲ πραγμαϲιν ηκω μηνυω πολλαϲ ϊδιωτικω χρηματων μυριαδαϲ εν τοιϲ ϊεροϲολυμων γαζοφυ>λακιοιϲ τεθηϲαυ>ριϲθαι · τοιϲ ϊεροιϲ μη ε",
    "english_text": "Having good will to the king's affairs, I am come to inform thee that infinite private wealth is laid up in the treasuries of Jerusalem which do not belong to the temple,",
    "neighbour_english": "Apollonius, acquainting himself with the particulars of this, praised Simon for his care of the king's interests, and go"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-4macc-4",
+   "section": "4.17-24",
+   "greek": "23",
+   "english": [
+    "23"
+   ],
+   "score": 1.1,
+   "best_neighbour": 1.95,
+   "neighbour": "4:24",
+   "greek_text": "και ωϲ επορθηϲεν αυτουϲ δογμα εθετο οπωϲ ει τιϲ αυτων φα>νοιεν τω πατριω πολιτευομενοι νομω θανοιεν",
+   "english_text": "And having subdued them, he established a decree that if any of them lived according to the laws of his country, he should die.",
+   "neighbour_english": "And when he could by no means destroy by his decrees the obedience to the law of the nation, but saw all his threats and"
   },
   {
    "kind": "neighbour_fits_better",
@@ -2268,8 +3134,8 @@
    "english": [
     "26"
    ],
-   "score": 1.28,
-   "best_neighbour": 2.17,
+   "score": 1.24,
+   "best_neighbour": 2.02,
    "neighbour": "5:2",
    "greek_text": "επει ουν τα δο γματα αυτου κατεφρονειτο ϋπο του λαου αυτοϲ δια βαϲανων ενα εκαϲτον του εθνουϲ ηναγκαζεν μιαρων απογευομενουϲ τροφων εξομνυϲθαι τον ϊου",
    "english_text": "When, therefore, his decrees were disregarded by the people, he himself compelled by means of tortures every one of this race, by tasting forbidden meats, to abjure the J",
@@ -2279,31 +3145,16 @@
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-4macc-5",
    "section": "5.1-8",
-   "greek": "7",
+   "greek": "8",
    "english": [
     "7"
    ],
-   "score": 0.88,
-   "best_neighbour": 1.42,
-   "neighbour": "5:6",
-   "greek_text": "αιδουμαι γαρ ϲου την ηλικιαν και την πολιαν η μετα τοϲουτον εχων χρονον ου > μοι δοκειϲ φιλοϲοφειν τη ϊουδαιων χρωμενοϲ θρηϲκια ˙",
-   "english_text": "For wherefore, since nature has conferred upon you the most excellent flesh of this animal, do you loathe it?",
-   "neighbour_english": "I would counsel thee, old man, before thy tortures begin, to taste the swine's flesh, and save your life; for I feel res"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-4macc-5",
-   "section": "5.1-8",
-   "greek": "8",
-   "english": [
-    "8"
-   ],
-   "score": 1.09,
-   "best_neighbour": 2.16,
+   "score": 1.02,
+   "best_neighbour": 2.23,
    "neighbour": "5:9",
    "greek_text": "δια τι γαρ τηϲ φυϲεωϲ κεχαριϲμενηϲ καλλιϲτην τη τουδε του ζωου ϲαρκοφαγιαν βδελυττη ˙",
-   "english_text": "It seems senseless not to enjoy what is pleasant, yet not disgraceful; and from notions of sinfulness, to reject the boons of nature.",
-   "neighbour_english": "And you will be acting, I think, still more senselessly, if you follow vain conceits about the truth."
+   "english_text": "For wherefore, since nature has conferred upon you the most excellent flesh of this animal, do you loathe it?",
+   "neighbour_english": "It seems senseless not to enjoy what is pleasant, yet not disgraceful; and from notions of sinfulness, to reject the boo"
   },
   {
    "kind": "neighbour_fits_better",
@@ -2311,29 +3162,44 @@
    "section": "5.9-16",
    "greek": "9",
    "english": [
-    "9"
+    "8"
    ],
-   "score": 0.79,
-   "best_neighbour": 2.53,
+   "score": 1.48,
+   "best_neighbour": 2.16,
    "neighbour": "5:8",
    "greek_text": "και γαρ ανοητο τουτο το μη απολαυειν των χωριϲ ονειδουϲ ηδεων και αδικον αποϲτρεφει ταϲ τηϲ φυϲεωϲ χαριταϲ ˙",
-   "english_text": "And you will be acting, I think, still more senselessly, if you follow vain conceits about the truth.",
-   "neighbour_english": "It seems senseless not to enjoy what is pleasant, yet not disgraceful; and from notions of sinfulness, to reject the boo"
+   "english_text": "It seems senseless not to enjoy what is pleasant, yet not disgraceful; and from notions of sinfulness, to reject the boons of nature.",
+   "neighbour_english": "For wherefore, since nature has conferred upon you the most excellent flesh of this animal, do you loathe it?"
   },
   {
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-4macc-5",
    "section": "5.17-24",
-   "greek": "18",
+   "greek": "23",
    "english": [
-    "18"
+    "23"
    ],
-   "score": 1.61,
-   "best_neighbour": 2.09,
-   "neighbour": "5:21",
-   "greek_text": "καιτοι ει κατα αληθειαν μη ην ο νομοϲ η ωϲ ϋπολαμβανειϲ θειοϲ αλλωϲ δε ενομιζομεν αυτον ειναι θειον ουδε > ουτωϲ εξον ην ημι την επι τη ευϲεβια δοξαν ",
-   "english_text": "And indeed, were our law (as you suppose) not truly divine, and if we wrongly think it divine, we should have no right even in that case to destroy our sense of religion.",
-   "neighbour_english": "for in either case the law is equally slighted."
+   "score": 1.42,
+   "best_neighbour": 2.26,
+   "neighbour": "5:24",
+   "greek_text": "ϲωφροϲυνην τε γαρ ημαϲ εκδιδαϲκει ˙ ωϲτε παϲων των ηδονων και επιθυμιω κρατειν και ανδριαν εκδιδαϲκειν ˙ ωϲτε παντα πονο εκουϲιωϲ ϋπομενειν",
+   "english_text": "Yet it instructs us in temperance, so that we are superior to all pleasures and lusts; and it exercises us in manliness, so that we cheerfully undergo every grievance.",
+   "neighbour_english": "And it instructs us in justice, so that in all our dealings we render what is due; and it teaches us piety, so that we w"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-4macc-5",
+   "section": "5.17-24",
+   "greek": "24",
+   "english": [
+    "24"
+   ],
+   "score": 1.26,
+   "best_neighbour": 2.28,
+   "neighbour": "5:23",
+   "greek_text": "και δικαιοϲυνην παιδευει ωϲτε δια παντων τω ηθων ϊϲονομει και ευϲεβειαν εκδιδαϲκει ω˙ϲτε μονο τον οντα θν ϲεβει μεγαλοπρεπωϲ :",
+   "english_text": "And it instructs us in justice, so that in all our dealings we render what is due; and it teaches us piety, so that we worship the one only God becomingly.",
+   "neighbour_english": "Yet it instructs us in temperance, so that we are superior to all pleasures and lusts; and it exercises us in manliness,"
   },
   {
    "kind": "neighbour_fits_better",
@@ -2344,11 +3210,26 @@
     "8"
    ],
    "score": 1.17,
-   "best_neighbour": 2.06,
+   "best_neighbour": 2.03,
    "neighbour": "6:7",
    "greek_text": "λαξʼ γε τοι τω πικρων τιϲ δορυφορων ειϲ τουϲ κενεωναϲ εναλλομενοϲ ετυπτε οπωϲ εξανιϲτατο πιπτων",
    "english_text": "Then one of the harsh spearbearers leaped upon his belly as he was falling, to force him upright.",
    "neighbour_english": "And falling upon the ground, from his body having no power to support the pains, he yet kept his reasoning upright and u"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-4macc-6",
+   "section": "6.17-24",
+   "greek": "17",
+   "english": [
+    "17"
+   ],
+   "score": 1.01,
+   "best_neighbour": 1.6,
+   "neighbour": "6:15",
+   "greek_text": "μη ουτωϲ κακωϲ φρονηϲαιμεν οι αβρααμ παιδεϲ · ωϲτε μαλακοψυχηϲανταϲ α>πρεπεϲ ημιν δραμα ϋποκριναϲθαι",
+   "english_text": "Let not us who are children of Abraham be so evil advised as by giving way to make use of an unbecoming pretence;",
+   "neighbour_english": "We will bring you some meat cooked by yourself, and do you save yourself by pretending that you have eaten swine's flesh"
   },
   {
    "kind": "neighbour_fits_better",
@@ -2358,8 +3239,8 @@
    "english": [
     "32"
    ],
-   "score": 1.48,
-   "best_neighbour": 2.05,
+   "score": 1.5,
+   "best_neighbour": 2.12,
    "neighbour": "6:31",
    "greek_text": "ει γαρ τα παθη του λογιϲμου κεκρατηκει τουτοιϲ αν απεδομην την τηϲ επικρα>τιαϲ μαρτυριαν",
    "english_text": "For had the passions been superior to reasoning, I would have given them the witness of this mastery.",
@@ -2373,8 +3254,8 @@
    "english": [
     "34"
    ],
-   "score": 1.78,
-   "best_neighbour": 2.76,
+   "score": 1.61,
+   "best_neighbour": 2.65,
    "neighbour": "6:31",
    "greek_text": "και δικαιο εϲτιν ομολογειν ημαϲ το κρατοϲ ειναι του λογιϲμου οπου γε και των εξωθεν αλγηδονων επι>κρατει επει και γελοιον",
    "english_text": "And it is but fair that we should allow, that the power belongs to reasoning, since it masters external miseries.",
@@ -2388,8 +3269,8 @@
    "english": [
     "9"
    ],
-   "score": 1.37,
-   "best_neighbour": 1.86,
+   "score": 1.31,
+   "best_neighbour": 1.72,
    "neighbour": "7:7",
    "greek_text": "ϲυ περ την ευνομιαν ημων δια των ϋπομονων ειϲ δοξα εκυρωϲαϲ και την αγιαϲτιαν ϲεμνολογηϲαϲ ου κατελυϲαϲ και δια των εργων επιϲτοποιηϲαϲ τουϲ τηϲ θειαϲ",
    "english_text": "Thou, father, hast gloriously established our right government by thy endurance; and making of much account our service past, prevented its destruction, and, by thy deeds",
@@ -2403,27 +3284,12 @@
    "english": [
     "19"
    ],
-   "score": 0.86,
-   "best_neighbour": 1.47,
+   "score": 0.87,
+   "best_neighbour": 1.35,
    "neighbour": "9:17",
    "greek_text": "και ταυτα ειπων υ̇πεϲτρωϲαν πυρ και το διερεθιζον τον τροχο και προϲεκατετινον ˙",
    "english_text": "While he was saying this, they heaped up fuel, and setting fire to it, strained him upon the wheel still more.",
    "neighbour_english": "he answered, Not so powerful, O accursed ministers, is your wheel, as to stifle my reasoning; cut my limbs, and burn my "
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-4macc-10",
-   "section": "10.1-6",
-   "greek": "5",
-   "english": [
-    "5"
-   ],
-   "score": 1.11,
-   "best_neighbour": 1.76,
-   "neighbour": "10:7",
-   "greek_text": "οι δε πικρωϲ ενεγʼ καντεϲ την παρρηϲιαν του ανδροϲ αρθρεμβολοιϲ οργανοιϲ ταϲ χειραϲ αυτου και τουϲ ποδαϲ εξηρθρουν και εξ αρμων αναμοκλευοτεϲ εξεμελιζ",
-   "english_text": "But they, highly incensed at his boldness of speech, dislocated his hands and feet with racking engines, and wrenching them from their sockets, dismembered him.",
-   "neighbour_english": "And not being able by any means to strangle him, they tore off his skin, together with the extreme tips of his fingers, "
   },
   {
    "kind": "neighbour_fits_better",
@@ -2433,8 +3299,8 @@
    "english": [
     "17"
    ],
-   "score": 1.78,
-   "best_neighbour": 2.34,
+   "score": 1.75,
+   "best_neighbour": 2.19,
    "neighbour": "10:19",
    "greek_text": "ταυτα ακουϲαϲ ο αιμοβοροϲ και φονιωδηϲ και παμμιαρωτατοϲ αντιοχοϲ εκελευϲεν την γλωτταν αυτου εκτεμνει ·",
    "english_text": "When he had said this, the bloodthirsty, and murderous, and unhallowed Antiochus ordered his tongue to be cut out.",
@@ -2448,8 +3314,8 @@
    "english": [
     "20"
    ],
-   "score": 0.43,
-   "best_neighbour": 0.93,
+   "score": 0.36,
+   "best_neighbour": 0.8,
    "neighbour": "10:19",
    "greek_text": "ηδεωϲ ϋπερ του τ θυ τα του ϲωματοϲ βελη ακρωτηριαζομεθα ·",
    "english_text": "Gladly do we lose our limbs in behalf of God.",
@@ -2463,8 +3329,8 @@
    "english": [
     "21"
    ],
-   "score": 1.44,
-   "best_neighbour": 2.34,
+   "score": 1.49,
+   "best_neighbour": 2.19,
    "neighbour": "10:19",
    "greek_text": "ϲε δε ταχεωϲ μετελευϲεται ο θϲ · την γαρ των θιων υμνον μελωδαν γλωττα εκτεμνειϲ",
    "english_text": "But God shall speedily find you, since you cut off the tongue, the instrument of divine melody.",
@@ -2474,12 +3340,28 @@
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-4macc-12",
    "section": "12.1-5",
+   "greek": "2",
+   "english": [
+    "2",
+    "3"
+   ],
+   "score": 1.53,
+   "best_neighbour": 2.16,
+   "neighbour": "12:6",
+   "greek_text": "ο κατοικτιραϲ ο τυραννοϲ καιπερ δινωϲ ϋπο των αδελφων αυτου κακιϲθειϲ ορων ηδη τα δεϲμα περικειμενον πληϲιετερον αυτον μετεπεμψατο και παρηγορειν επει",
+   "english_text": "whom the tyrant pitying, though he had been dreadfully reproached by his brethren, seeing him already encompassed with chains, had him brought nearer, and endeavoured to ",
+   "neighbour_english": "And having thus exhorted him, he sent for the mother of the boy; that, by condoling with her for the loss of so many son"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-4macc-12",
+   "section": "12.1-5",
    "greek": "3+4",
    "english": [
     "4"
    ],
-   "score": 1.51,
-   "best_neighbour": 2.14,
+   "score": 1.75,
+   "best_neighbour": 2.16,
    "neighbour": "12:5",
    "greek_text": "τηϲ με των αδελφων ϲου απονοιαϲ τελοϲ οραϲ ˙ δια γαρ απιϲτιαν ϲτρεβλωθεντεϲ τεθνεαϲιν ϲυ δε ει μεν μη πιϲθειϲ ταλαϲ βαϲανιϲθειϲ και αυτοϲ τεθνηξη προ ",
    "english_text": "Thou seest the end of the madness of thy brethren: for they have died in torture through disobedience; and you, if disobedient, having been miserably tormented, will your",
@@ -2493,58 +3375,27 @@
    "english": [
     "5"
    ],
-   "score": 1.48,
-   "best_neighbour": 2.06,
+   "score": 1.57,
+   "best_neighbour": 2.07,
    "neighbour": "12:3+4",
    "greek_text": "πιϲθειϲ δε φιλοϲ εϲη και των επι τηϲ βαϲιλιαϲ αφηγηϲη πραγματων ·",
    "english_text": "But if you obey, you shall be my friend, and have a charge over the affairs of the kingdom.",
    "neighbour_english": "Thou seest the end of the madness of thy brethren: for they have died in torture through disobedience; and you, if disob"
   },
   {
-   "kind": "weak",
+   "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-4macc-12",
    "section": "12.6-10",
-   "greek": "10",
+   "greek": "6",
    "english": [
-    "10"
+    "6"
    ],
-   "score": 0.31,
-   "best_neighbour": 0.4,
-   "neighbour": "12:8",
-   "greek_text": "και δραμων επι πληϲιο των τηγανων ·",
-   "english_text": "And he, running up to the pans, said,",
-   "neighbour_english": "Release me, that I may speak to the king and all his friends."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-4macc-12",
-   "section": "12.11-15",
-   "greek": "11",
-   "english": [
-    "11"
-   ],
-   "score": 1.1,
-   "best_neighbour": 1.77,
-   "neighbour": "12:8",
-   "greek_text": "ανοϲιε φηϲιν και παντων αϲεβεϲτατε πονηρων · ουκ ηδεϲθηϲ παρα του θυ λαβων τα αγαθα και την βαϲιλιαν τουϲ θεραπονταϲ αυτου κατακτειναι και τουϲ ευϲεβε",
-   "english_text": "Impious tyrant, and most blasphemous man, wert thou not ashamed, having received prosperity and a kingdom from God, to slay His servants, and to rack the doers of godline",
-   "neighbour_english": "Release me, that I may speak to the king and all his friends."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-4macc-12",
-   "section": "12.11-15",
-   "greek": "14",
-   "english": [
-    "14",
-    "15"
-   ],
-   "score": 0.89,
-   "best_neighbour": 1.33,
-   "neighbour": "12:15",
-   "greek_text": "αλλ οι μεν ευγενωϲ αποθανοντεϲ επληρωϲαν την ειϲ τον θν ευϲεβιαν ˙ ϲυ δε κακωϲ οιμωξειϲ τουϲ τηϲ αρετηϲ αγωνιϲταϲ αναιτιωϲ αποκτιναϲ ·",
-   "english_text": "But they, bravely dying, fulfilled their religion towards God. But thou shalt groan according to thy deserts for having slain without cause the champions of virtue.",
-   "neighbour_english": "Wherefore, he continued, I myself, being about to die,"
+   "score": 1.4,
+   "best_neighbour": 2.13,
+   "neighbour": "12:2",
+   "greek_text": "και ταυτα παρακαλω την μητερα του παιδοϲ μετεπεμψατο οπωϲ αυτην ελεηϲαϲα τοϲουτων υϊων ϲτερηθειαν παρορμηϲειεν επι την ϲωτηριον ευπιθια τον περιλιπομε",
+   "english_text": "And having thus exhorted him, he sent for the mother of the boy; that, by condoling with her for the loss of so many sons, he might incline her, through the hope of safet",
+   "neighbour_english": "whom the tyrant pitying, though he had been dreadfully reproached by his brethren, seeing him already encompassed with c"
   },
   {
    "kind": "weak",
@@ -2554,8 +3405,8 @@
    "english": [
     "17"
    ],
-   "score": 0.36,
-   "best_neighbour": 0.57,
+   "score": 0.58,
+   "best_neighbour": 0.58,
    "neighbour": "12:14",
    "greek_text": "ουκ απαυτομολωʼ τηϲ των παιδων αριϲτιαϲ ·",
    "english_text": "will not forsake the testimony of my brethren.",
@@ -2569,27 +3420,12 @@
    "english": [
     "2"
    ],
-   "score": 0.38,
-   "best_neighbour": 0.67,
-   "neighbour": "13:3",
+   "score": 0.37,
+   "best_neighbour": 0.57,
+   "neighbour": "12:18",
    "greek_text": "ει γαρ τοιϲ παθεϲι δουλωθεντεϲ εμιεροφαγηϲαν ελεγαμεν αν τουτοιϲ αυτουϲ νενικηϲθαι ·",
    "english_text": "For just as if, had they as slaves to the passions eaten of the unholy, we should have said that they had been conquered by them;",
-   "neighbour_english": "now it is not so: but by means of the reasoning which is praised by God, they mastered their passions."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-4macc-13",
-   "section": "13.1-8",
-   "greek": "4",
-   "english": [
-    "4"
-   ],
-   "score": 0.92,
-   "best_neighbour": 1.35,
-   "neighbour": "13:1",
-   "greek_text": "ων ουκ εϲτιν παρειδιν την ηγεμονιαν τηϲ διανοιαϲ : επεκρατηϲαν γαρ και παθουϲ και πονων",
-   "english_text": "And it is impossible to overlook the leadership of reflection: for it gained the victory over both passions and troubles.",
-   "neighbour_english": "If then, the seven brethren despised troubles even unto death, it is confessed on all sides that righteous reasoning is "
+   "neighbour_english": "But thee, both living and dead, he will punish."
   },
   {
    "kind": "neighbour_fits_better",
@@ -2599,8 +3435,8 @@
    "english": [
     "6"
    ],
-   "score": 1.78,
-   "best_neighbour": 2.25,
+   "score": 1.74,
+   "best_neighbour": 2.29,
    "neighbour": "13:7",
    "greek_text": "καθαπερ γαρ προβληταιϲ λιμενω πυργοι ταϲ των κυματων απειλαϲʼ ανακοπτοντεϲ γαληνον παρεχουϲι τοιϲ ειϲπλεουϲι τον ορμον ·",
    "english_text": "For just as by means of towers projecting in front of harbours men break the threatening waves, and thus assure a still course to vessels entering port,",
@@ -2614,8 +3450,8 @@
    "english": [
     "21"
    ],
-   "score": 1.32,
-   "best_neighbour": 2.28,
+   "score": 1.53,
+   "best_neighbour": 2.32,
    "neighbour": "13:23",
    "greek_text": "και δια των ϊϲων αποτεχθεντεϲ χρονων · και απο των αυτων γαλακτοτροφουντεϲ πηγων · αφ ω ϲυνϲτρεφονται εναγκαλιϲματω φιλαδελφων ψυχαι",
    "english_text": "and having been brought forth at equal intervals, and having sucked milk from the same fountains, hence their brotherly souls are reared up lovingly together;",
@@ -2629,8 +3465,8 @@
    "english": [
     "24"
    ],
-   "score": 1.11,
-   "best_neighbour": 1.6,
+   "score": 1.07,
+   "best_neighbour": 1.59,
    "neighbour": "13:22",
    "greek_text": "νομω γαρ τω αυτω παιδευθεντεϲ · και ταϲ αυταϲ εξαϲκηϲαντεϲ αρεταϲ · και τω δικαιω ϲυϲτραφεντεϲ βιω · μαλλον εαυτουϲ ηγαπων ˙",
    "english_text": "For being educated in the same law, and practising the same virtues, and reared up in a just course of life, they increased this harmony with each other.",
@@ -2644,8 +3480,8 @@
    "english": [
     "26"
    ],
-   "score": 1.36,
-   "best_neighbour": 2.28,
+   "score": 1.42,
+   "best_neighbour": 2.3,
    "neighbour": "13:23",
    "greek_text": "ϲυν γαρ τη ευϲεβεια την ποθινοτεραν αυτοιϲ κατεϲκευαζον την φιλαδελφιαν ·",
    "english_text": "For it acting along with religion, made their brotherly feeling more desirable to them.",
@@ -2659,8 +3495,8 @@
    "english": [
     "1"
    ],
-   "score": 1.44,
-   "best_neighbour": 2.03,
+   "score": 1.43,
+   "best_neighbour": 2.06,
    "neighbour": "13:26",
    "greek_text": "προϲετι και επι τον αικιϲμον εποτρυνοντεϲ · ωϲ μη μονον των αλγηδονων περιφρονηϲαι αυτουϲ · αλλα και τηϲ των αδελφων φιλαδελφιαϲ παθων κρατηϲαι :",
    "english_text": "And more than this, they even urged them on to this ill-treatment; so that they not only despised pains themselves, but they even got the better of their affections of br",
@@ -2674,8 +3510,8 @@
    "english": [
     "6"
    ],
-   "score": 2.04,
-   "best_neighbour": 2.56,
+   "score": 1.99,
+   "best_neighbour": 2.55,
    "neighbour": "14:3",
    "greek_text": "καθαπερʼ αι χειρεϲ και οι ποδεϲ ϲυμφωνωϲ τοιϲ τηϲ ψυχηϲ αφηγημαϲιν κινουνται . ουτωϲ οι ϊεροι μιρακεϲ εκεινοι · ωϲ υπο ψυχηϲ αθανατου τηϲ ευϲεβιαϲ προ",
    "english_text": "For just as hands and feet are moved sympathetically with the directions of the soul, so those holy youths agreed unto death for religion's sake, as through the immortal ",
@@ -2689,8 +3525,8 @@
    "english": [
     "19"
    ],
-   "score": 1.12,
-   "best_neighbour": 1.59,
+   "score": 1.15,
+   "best_neighbour": 1.66,
    "neighbour": "14:16",
    "greek_text": "οπου γε και μελιϲϲαι περι τον τηϲ κηρογονιαϲ καιρον επαμυνονται τουϲ προϲϊονταϲ · και καθαπερ ϲιδηρω τω κεντρω πληϲϲουϲι τουϲ προϲιονταϲ τη νοϲϲια αυτ",
    "english_text": "The very bees, at the season of honey-making, attack all who approach; and pierce with their sting, as with a sword, those who draw near their hive, and repel them even u",
@@ -2704,8 +3540,8 @@
    "english": [
     "23"
    ],
-   "score": 1.39,
-   "best_neighbour": 1.98,
+   "score": 1.46,
+   "best_neighbour": 2.01,
    "neighbour": "15:25",
    "greek_text": "αλλα τα ϲπλαγχνα αυτηϲ ο ευϲεβηϲ λογιϲμοϲ εν αυτοιϲ τοιϲ παθεϲιν ανδριωϲαϲ · επετεινεν̣ την προϲκαιρον φιλοτεκνιαν παρϊδιν ·",
    "english_text": "But religious reasoning, having strengthened her courage in the midst of sufferings, enabled her to forego, for the time, parental love.",
@@ -2713,18 +3549,33 @@
   },
   {
    "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-4macc-16",
-   "section": "16.9-16",
-   "greek": "11",
+   "id": "verified-sinaiticus-4macc-15",
+   "section": "15.17-24",
+   "greek": "24",
    "english": [
-    "11"
+    "24"
    ],
-   "score": 0.86,
-   "best_neighbour": 1.3,
-   "neighbour": "16:12",
-   "greek_text": "ουδ αν αποθανω . θαπτοντα των υϊων εξω τινα ·",
-   "english_text": "Nor, should I die, shall I have a son to bury me. But with such a lament as this the holy and God-fearing mother bewailed none of them.",
-   "neighbour_english": "Nor did she divert any of them from death, nor grieve for them as for the dead."
+   "score": 1.7,
+   "best_neighbour": 2.11,
+   "neighbour": "15:25",
+   "greek_text": "καιπερ επτα τεκνων ορωϲα απωλιαν · και την των τεκνω ϲτρεβλων πολυτροπον ποικιλιαν αϲ απαϲαϲ η γεννεα μητηρ εξελυϲεν δια την προϲ τον θν πιϲτιν ˙",
+   "english_text": "Although beholding the destruction of seven children, the noble mother, after one embrace, stripped off [her feelings] through faith in God.",
+   "neighbour_english": "For just as in a council-room, beholding in her own soul vehement counsellors, nature and parentage and love of her chil"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-4macc-15",
+   "section": "15.25-32",
+   "greek": "32",
+   "english": [
+    "32"
+   ],
+   "score": 1.48,
+   "best_neighbour": 1.89,
+   "neighbour": "15:30",
+   "greek_text": "ουτωϲ ϲυ η νομοφυλαξʼ πανταχοθεν εν τω των παθων περιαντλουμενη κατακλυϲμω · και καρτεροιϲ ανεμοιϲ . ταιϲ των υϊων βαϲανοιϲ ϲυνεχομενη · γενναιωϲ υπεμ",
+   "english_text": "so thou, the guardian of the law, when surrounded on every side by the flood of passions, and straitened by violent storms which were the torments of thy children, didst ",
+   "neighbour_english": "O thou nobler in endurance than males, and more manly than men in patience!"
   },
   {
    "kind": "neighbour_fits_better",
@@ -2734,27 +3585,12 @@
    "english": [
     "19"
    ],
-   "score": 0.71,
-   "best_neighbour": 1.2,
+   "score": 0.62,
+   "best_neighbour": 1.16,
    "neighbour": "16:17",
    "greek_text": "και δια τουτο οφιλεται παντα ϋπομιναι πονον δια τον θν ·",
    "english_text": "And on this account ye ought to bear every affliction because of God.",
    "neighbour_english": "For it were disgraceful that this old man should endure pains for the sake of righteousness, and that you who are younge"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-4macc-17",
-   "section": "17.9-16",
-   "greek": "11",
-   "english": [
-    "11"
-   ],
-   "score": 0.8,
-   "best_neighbour": 1.24,
-   "neighbour": "17:13",
-   "greek_text": "αληθωϲ γαρʼ ην αγων θιοϲ ο δι αυτων γεγενημενοϲ ·",
-   "english_text": "For it was a truly divine contest which was carried through by them.",
-   "neighbour_english": "Eleazar was the first to contend: and the mother of the seven children entered the contest; and the brethren contended."
   },
   {
    "kind": "neighbour_fits_better",
@@ -2764,7 +3600,7 @@
    "english": [
     "5"
    ],
-   "score": 1.4,
+   "score": 1.38,
    "best_neighbour": 1.91,
    "neighbour": "2:7",
    "greek_text": "ϲκιαϲ γαρ παροδοϲ · ο καιροϲ ημων και ουκ εϲτιν ανταποδιϲμοϲ · τηϲ τελευτηϲ ημων οτι κατεϲφραγιϲθη · και ουδιϲ αναϲτρεφι",
@@ -2779,8 +3615,8 @@
    "english": [
     "8"
    ],
-   "score": 0.28,
-   "best_neighbour": 0.23,
+   "score": 0.29,
+   "best_neighbour": 0.24,
    "neighbour": "2:7",
    "greek_text": "ϲτεψωμεθα ροδων καλυξι · πριν η μαρανθηναι",
    "english_text": "Let us crown ourselves with rosebuds, before they be withered:",
@@ -2794,12 +3630,12 @@
    "english": [
     "8"
    ],
-   "score": 0.51,
-   "best_neighbour": 0.56,
-   "neighbour": "6:11",
+   "score": 0.49,
+   "best_neighbour": 0.53,
+   "neighbour": "6:6",
    "greek_text": "τοιϲ δε κραταιοιϲ ϊϲχυρα εφιϲταται ερευνα",
    "english_text": "But a sore trial shall come upon the mighty.",
-   "neighbour_english": "Wherefore set your affection upon my words; desire them, and ye shall be instructed."
+   "neighbour_english": "For mercy will soon pardon the meanest: but mighty men shall be mightily tormented."
   },
   {
    "kind": "neighbour_fits_better",
@@ -2809,8 +3645,8 @@
    "english": [
     "19"
    ],
-   "score": 0.98,
-   "best_neighbour": 1.94,
+   "score": 1.25,
+   "best_neighbour": 2.47,
    "neighbour": "10:16",
    "greek_text": "τουϲ δε εχθρουϲ αυτων · κατεπαυϲε και εκ θαμβουϲ · αβραϲεν αυτουϲ ειϲηλθεν ειϲ ψυχην θεραποντοϲ κυ και αντεϲτη βαϲιλευϲιν φοβεροιϲ εν τεραϲιν και ϲημι",
    "english_text": "But she drowned their enemies, and cast them up out of the bottom of the deep.",
@@ -2824,57 +3660,12 @@
    "english": [
     "26"
    ],
-   "score": 0.49,
-   "best_neighbour": 0.81,
+   "score": 0.44,
+   "best_neighbour": 0.78,
    "neighbour": "12:1",
    "greek_text": "φιδη δε παντων · οτι ϲα εϲτιν δεϲποτα φιλοψυχε ·",
    "english_text": "But thou sparest all: for they are thine, O Lord, thou lover of souls.",
    "neighbour_english": "For thine incorruptible Spirit is in all things."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-wisdom-12",
-   "section": "12.1-8",
-   "greek": "8",
-   "english": [
-    "8"
-   ],
-   "score": 1.24,
-   "best_neighbour": 1.82,
-   "neighbour": "12:10",
-   "greek_text": "αλλα και τουτων ωϲ ανθρωπων εφιϲω απεϲτιλαϲ τε προδρομουϲ · τουϲ ϲτρατοπεδουϲ ϲου ϲφηκαϲ · ϊνα αυτουϲ κατα βραχυ . εξολοθρευϲωϲιν",
-   "english_text": "Nevertheless even those thou sparedst as men, and didst send wasps, forerunners of thine host, to destroy them by little and little.",
-   "neighbour_english": "But executing thy judgments upon them by little and little, thou gavest them place of repentance, not being ignorant tha"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-wisdom-12",
-   "section": "12.9-16",
-   "greek": "10",
-   "english": [
-    "10"
-   ],
-   "score": 1.42,
-   "best_neighbour": 1.87,
-   "neighbour": "12:8",
-   "greek_text": "κεινων γαρ κατα βραχυ . εδιδουϲ τοπον μετανοιαϲ · ουκ αγνοων · οτι πονηρα η γενεϲιϲ αυτω · και εμφυτοϲ · η κακια αυτων · και ου μη αλλαγη ο λογιϲμοϲ α",
-   "english_text": "But executing thy judgments upon them by little and little, thou gavest them place of repentance, not being ignorant that they were a naughty generation, and that their m",
-   "neighbour_english": "Nevertheless even those thou sparedst as men, and didst send wasps, forerunners of thine host, to destroy them by little"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-wisdom-13",
-   "section": "13.1-5",
-   "greek": "3",
-   "english": [
-    "3"
-   ],
-   "score": 1.24,
-   "best_neighbour": 1.66,
-   "neighbour": "13:5",
-   "greek_text": "ων · ει μεν τη καλλονη τερπομενοι · ταυθ ϋπελαμβανον · γνωτωϲαν · ποϲω τουτων ο δεϲποτηϲ εϲτιν βελτειον ˙ ο γαρ του καλλουϲ γενεϲιαρχηϲ · εκτιϲεν αυτα",
-   "english_text": "With whose beauty if they being delighted took them to be gods; let them know how much better the Lord of them is: for the first author of beauty hath created them.",
-   "neighbour_english": "For by the greatness and beauty of the creatures proportionably the maker of them is seen."
   },
   {
    "kind": "neighbour_fits_better",
@@ -2884,8 +3675,8 @@
    "english": [
     "11"
    ],
-   "score": 1.18,
-   "best_neighbour": 1.7,
+   "score": 1.19,
+   "best_neighbour": 1.72,
    "neighbour": "13:10",
    "greek_text": "ει δε και τιϲ υλοτομοϲ τεκτων · ευκινητον φυτον εκπριϲαϲ περιεξυϲεν ευμαθωϲ · παντα τον φλοιον αυτου · και τεχνηϲαμενοϲ ευτρεπωϲ . κατεϲκευαϲεν χρηϲιμ",
    "english_text": "Now a carpenter that felleth timber, after he hath sawn down a tree meet for the purpose, and taken off all the bark skilfully round about, and hath wrought it handsomely",
@@ -2893,48 +3684,63 @@
   },
   {
    "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-wisdom-14",
-   "section": "14.25-31",
-   "greek": "29",
-   "english": [
-    "29"
-   ],
-   "score": 1.18,
-   "best_neighbour": 1.76,
-   "neighbour": "14:30",
-   "greek_text": "αψυχοιϲ γαρ πεποιθοτεϲ ειδωλοιϲ · κακωϲ ομοϲαντεϲ · αδικηθηναι ου προϲδεχονται",
-   "english_text": "For insomuch as their trust is in idols, which have no life; though they swear falsely, yet they look not to be hurt.",
-   "neighbour_english": "Howbeit for both causes shall they be justly punished: both because they thought not well of God, giving heed unto idols"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-wisdom-15",
-   "section": "15.6-10",
-   "greek": "8",
-   "english": [
-    "8"
-   ],
-   "score": 1.59,
-   "best_neighbour": 2.07,
-   "neighbour": "15:7",
-   "greek_text": "και κακομοχθοϲ θν ματαιον · εκ του αυτου πλαϲϲι πηλου · οϲ προ μικρου . εκ γηϲ γεννηθιϲ · μετ ολιγον πορευεται . εξ ηϲ ελημφθη το τηϲ ψυχηϲ απαιτηθιϲ ",
-   "english_text": "And employing his labours lewdly, he maketh a vain god of the same clay, even he which a little before was made of earth himself, and within a little while after returnet",
-   "neighbour_english": "For the potter, tempering soft earth, fashioneth every vessel with much labour for our service: yea, of the same clay he"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-wisdom-15",
-   "section": "15.11-15",
+   "id": "verified-sinaiticus-wisdom-13",
+   "section": "13.11-15",
    "greek": "12",
    "english": [
     "12"
    ],
-   "score": 1.18,
-   "best_neighbour": 1.61,
-   "neighbour": "15:9",
-   "greek_text": "αλλ ελογιϲαντο παιγνιον ειναι · την ζωην ημων και τον βιον · πανηγυριϲμον επικερδη δειν γαρ φηϲιν · καν εκ κακου ποριζειν",
-   "english_text": "But they counted our life a pastime, and our time here a market for gain: for, say they, we must be getting every way, though it be by evil means.",
-   "neighbour_english": "Notwithstanding his care is, not that he shall have much labour, nor that his life is short: but striveth to excel golds"
+   "score": 1.5,
+   "best_neighbour": 1.99,
+   "neighbour": "13:13",
+   "greek_text": "τα δε αποβληματα τηϲ εργαϲιαϲ · ειϲ ετοιμαϲιαν τροφηϲ αναλωϲεωϲ ενεπληϲθη",
+   "english_text": "And after spending the refuse of his work to dress his meat, hath filled himself;",
+   "neighbour_english": "And taking the very refuse among those which served to no use, being a crooked piece of wood, and full of knots, hath ca"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-wisdom-13",
+   "section": "13.11-15",
+   "greek": "13",
+   "english": [
+    "13"
+   ],
+   "score": 1.2,
+   "best_neighbour": 2.15,
+   "neighbour": "13:12",
+   "greek_text": "το δε εξ αυτων αποβλημα · ειϲ ουθεν ευχρηϲτον ξυλον ϲκολιον · και οζοιϲ ϲυμπεφυκωϲ · ι̣αβων εγλυψεν · επιμελεια αργιαϲ αυτου · και εμπιρια ανεϲεωϲ · ε",
+   "english_text": "And taking the very refuse among those which served to no use, being a crooked piece of wood, and full of knots, hath carved it diligently, when he had nothing else to do",
+   "neighbour_english": "And after spending the refuse of his work to dress his meat, hath filled himself;"
+  },
+  {
+   "kind": "weak",
+   "id": "verified-sinaiticus-wisdom-13",
+   "section": "13.11-15",
+   "greek": "14",
+   "english": [
+    "14"
+   ],
+   "score": 0.58,
+   "best_neighbour": 0.54,
+   "neighbour": "13:13",
+   "greek_text": "η ζωω τινι ευτελι · αφ ωμοιωϲεν αυτο καταχριϲαϲ μιλτω και φυκι · ερυθημα χροαϲ αυτου · και παϲαν κηλιδα την εν αυτω καταχριϲαϲ ·",
+   "english_text": "Or made it like some vile beast, laying it over with vermilion, and with paint colouring it red, and covering every spot therein;",
+   "neighbour_english": "And taking the very refuse among those which served to no use, being a crooked piece of wood, and full of knots, hath ca"
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-wisdom-16",
+   "section": "16.1-8",
+   "greek": "2",
+   "english": [
+    "2"
+   ],
+   "score": 1.64,
+   "best_neighbour": 2.08,
+   "neighbour": "16:3",
+   "greek_text": "ανθ ηϲ κολαϲεωϲ · ευηργετηϲεν τον λαον ϲου · ειϲ επιθυμιαν ορεξεωϲ · ξενην γευϲεωϲ · τροφην ητοιμαϲαϲ ορτυγομητραν",
+   "english_text": "Instead of which punishment, dealing graciously with thine own people, thou preparedst for them meat of a strange taste, even quails to stir up their appetite:",
+   "neighbour_english": "To the end that they, desiring food, might for the ugly sight of the beasts sent among them lothe even that, which they "
   },
   {
    "kind": "neighbour_fits_better",
@@ -2944,8 +3750,8 @@
    "english": [
     "25"
    ],
-   "score": 0.88,
-   "best_neighbour": 1.38,
+   "score": 0.9,
+   "best_neighbour": 1.35,
    "neighbour": "16:24",
    "greek_text": "δια τουτο και τοτε μεταλλευομενη τη παντοτροφω ϲου δωραια ϋπηρετι · προϲ την των δεομενων θεληϲιν ·",
    "english_text": "Therefore even then was it altered into all fashions, and was obedient to thy grace, that nourisheth all things, according to the desire of them that had need:",
@@ -2959,8 +3765,8 @@
    "english": [
     "4"
    ],
-   "score": 1.41,
-   "best_neighbour": 1.86,
+   "score": 1.45,
+   "best_neighbour": 1.95,
    "neighbour": "3:6",
    "greek_text": "και ωϲ ο αποθηϲαυριζων · ο δοξαζων μρα αυτου",
    "english_text": "And he that honoureth his mother is as one that layeth up treasure.",
@@ -2970,31 +3776,31 @@
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-sirach-3",
    "section": "3.1-8",
-   "greek": "6",
+   "greek": "5",
    "english": [
-    "6"
+    "5"
    ],
-   "score": 1.53,
-   "best_neighbour": 2.32,
-   "neighbour": "3:4",
-   "greek_text": "ο δοξαζων πρα · μακροημερευϲει · και ο ειϲακουων κυ · αναπαυϲει μρα αυτου",
-   "english_text": "He that honoureth his father shall have a long life; and he that is obedient unto the Lord shall be a comfort to his mother.",
-   "neighbour_english": "And he that honoureth his mother is as one that layeth up treasure."
+   "score": 1.87,
+   "best_neighbour": 2.68,
+   "neighbour": "3:3",
+   "greek_text": "ο τιμων πρα · ευφρανθηϲεται ϋπο τεκνω · και εν ημερα προϲευχηϲ αυτου · ειϲακουϲθηϲεται",
+   "english_text": "Whoso honoureth his father shall have joy of his own children; and when he maketh his prayer, he shall be heard.",
+   "neighbour_english": "Whoso honoureth his father maketh an atonement for his sins:"
   },
   {
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-sirach-3",
-   "section": "3.9-16",
-   "greek": "13",
+   "section": "3.1-8",
+   "greek": "6",
    "english": [
-    "13"
+    "6"
    ],
-   "score": 1.23,
-   "best_neighbour": 1.68,
-   "neighbour": "3:10",
-   "greek_text": "και εαν απολιπη ϲυνεϲιν · ϲυγγνωμην εχε · και μη ατιμαϲηϲ αυτον · εν παϲη ϊϲχυι ϲου",
-   "english_text": "And if his understanding fail, have patience with him; and despise him not when thou art in thy full strength.",
-   "neighbour_english": "Glory not in the dishonour of thy father; for thy father’s dishonour is no glory unto thee."
+   "score": 1.75,
+   "best_neighbour": 2.19,
+   "neighbour": "3:4",
+   "greek_text": "ο δοξαζων πρα · μακροημερευϲει · και ο ειϲακουων κυ · αναπαυϲει μρα αυτου",
+   "english_text": "He that honoureth his father shall have a long life; and he that is obedient unto the Lord shall be a comfort to his mother.",
+   "neighbour_english": "And he that honoureth his mother is as one that layeth up treasure."
   },
   {
    "kind": "weak",
@@ -3004,27 +3810,12 @@
    "english": [
     "3"
    ],
-   "score": 0.42,
-   "best_neighbour": 0.4,
+   "score": 0.36,
+   "best_neighbour": 0.38,
    "neighbour": "5:6",
    "greek_text": "ο γαρ κϲ · εκδικων εκδικηϲει",
    "english_text": "And say not, Who shall controul me for my works? for the Lord will surely revenge thy pride.",
    "neighbour_english": "And say not His mercy is great; he will be pacified for the multitude of my sins: for mercy and wrath come from him, and"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-sirach-9",
-   "section": "9.1-5",
-   "greek": "5",
-   "english": [
-    "5"
-   ],
-   "score": 1.04,
-   "best_neighbour": 1.49,
-   "neighbour": "9:8",
-   "greek_text": "παρθενον · μη καταμανθανε ˙ μηποτε εκανδαλιϲη ϲε · εν τοιϲ επιτιμιοιϲ αυτηϲ",
-   "english_text": "Gaze not on a maid, that thou fall not by those things that are precious in her.",
-   "neighbour_english": "Turn away thine eye from a beautiful woman, and look not upon another’s beauty; for many have been deceived by the beaut"
   },
   {
    "kind": "neighbour_fits_better",
@@ -3034,8 +3825,8 @@
    "english": [
     "9"
    ],
-   "score": 1.4,
-   "best_neighbour": 1.83,
+   "score": 1.36,
+   "best_neighbour": 1.78,
    "neighbour": "12:8",
    "greek_text": "εν αγαθοιϲ ανδροϲ · οι εχθροι αυτου εν λυπη · και εν τοιϲ κακοιϲ αυτου · και ο φιλοϲ διαχωριϲθηϲεται ·",
    "english_text": "In the prosperity of a man enemies will be grieved: but in his adversity even a friend will depart.",
@@ -3049,8 +3840,8 @@
    "english": [
     "5"
    ],
-   "score": 1.31,
-   "best_neighbour": 2.06,
+   "score": 1.21,
+   "best_neighbour": 1.79,
    "neighbour": "13:7",
    "greek_text": "εαν εχηϲ · ϲυμβιωϲεται ϲοι · και αποκενωϲει ϲε · και αυτοϲ ου πονεϲει ˙",
    "english_text": "If thou have any thing, he will live with thee: yea, he will make thee bare, and will not be sorry for it.",
@@ -3059,17 +3850,17 @@
   {
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-sirach-13",
-   "section": "13.25-26",
-   "greek": "26",
+   "section": "13.1-8",
+   "greek": "8",
    "english": [
-    "26"
+    "8"
    ],
-   "score": 1.46,
-   "best_neighbour": 1.87,
-   "neighbour": "13:25",
-   "greek_text": "ϊχνοϲ καρδιαϲ εν αγαθοιϲ · προϲωπον ϊλαρον και ευρεϲιϲ παραβολων · διαλογιϲμοι μετα κοπων ·",
-   "english_text": "A cheerful countenance is a token of a heart that is in prosperity; and the finding out of parables is a wearisome labour of the mind.",
-   "neighbour_english": "The heart of a man changeth his countenance, whether it be for good or evil: and a merry heart maketh a cheerful counten"
+   "score": 1.22,
+   "best_neighbour": 1.62,
+   "neighbour": "13:6",
+   "greek_text": "προϲεχε μη αποπλανηθηϲ · και ταπινωθηϲ εν ευφροϲυνη ϲου ·",
+   "english_text": "Beware that thou be not deceived and brought down in thy jollity.",
+   "neighbour_english": "If he have need of thee, he will deceive thee, and smile upon thee, and put thee in hope; he will speak thee fair, and s"
   },
   {
    "kind": "neighbour_fits_better",
@@ -3079,42 +3870,12 @@
    "english": [
     "25"
    ],
-   "score": 1.48,
-   "best_neighbour": 2.3,
+   "score": 1.46,
+   "best_neighbour": 2.07,
    "neighbour": "14:26",
    "greek_text": "ϲτηϲει την ϲκηνην αυτου · κατα χιραϲ αυτηϲ · και καταλυϲει · εν καταλυματι αγαθω ·",
    "english_text": "He shall pitch his tent nigh unto her, and shall lodge in a lodging where good things are.",
    "neighbour_english": "He shall set his children under her shelter, and shall lodge under her branches."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-sirach-18",
-   "section": "18.1-8",
-   "greek": "6",
-   "english": [
-    "6"
-   ],
-   "score": 0.97,
-   "best_neighbour": 1.48,
-   "neighbour": "18:4",
-   "greek_text": "ουκ εϲτιν ελαττωϲαι · ουδε προϲθειναι ˙ και ουκ εϲτιν εξϊχνιαϲαι · τα θαυμαϲια κυ ˙",
-   "english_text": "As for the wondrous works of the Lord, there may nothing be taken from them, neither may any thing be put unto them, neither can the ground of them be found out.",
-   "neighbour_english": "To whom hath he given power to declare his works? and who shall find out his noble acts?"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-sirach-19",
-   "section": "19.1-8",
-   "greek": "2",
-   "english": [
-    "2"
-   ],
-   "score": 1.24,
-   "best_neighbour": 1.84,
-   "neighbour": "19:3",
-   "greek_text": "οινοϲ και γυναικεϲ · αποϲτηϲουϲιν ϲυνετουϲ ˙ και ο κολλωμενοϲ πορναιϲ · τολμηροϲ εϲται ·",
-   "english_text": "Wine and women will make men of understanding to fall away: and he that cleaveth to harlots will become impudent.",
-   "neighbour_english": "Moths and worms shall have him to heritage, and a bold man shall be taken away."
   },
   {
    "kind": "weak",
@@ -3124,42 +3885,12 @@
    "english": [
     "5"
    ],
-   "score": 0.58,
-   "best_neighbour": 0.39,
-   "neighbour": "19:4",
+   "score": 0.48,
+   "best_neighbour": 0.37,
+   "neighbour": "19:6",
    "greek_text": "ο ευφραινομενοϲ πονηρα καταγνωϲθηϲεται ·",
    "english_text": "Whoso taketh pleasure in wickedness shall be condemned: but he that resisteth pleasures crowneth his life.",
-   "neighbour_english": "He that is hasty to give credit is lightminded; and he that sinneth shall offend against his own soul."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-sirach-19",
-   "section": "19.1-8",
-   "greek": "7",
-   "english": [
-    "7"
-   ],
-   "score": 0.77,
-   "best_neighbour": 1.23,
-   "neighbour": "19:6",
-   "greek_text": "μηποτε δευτερωϲηϲ λογον . και ουθεν ϲοι · ου μη ελαττονωθη ·",
-   "english_text": "Rehearse not unto another that which is told unto thee, and thou shalt fare never the worse.",
    "neighbour_english": "He that can rule his tongue shall live without strife; and he that hateth babbling shall have less evil."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-sirach-20",
-   "section": "20.25-32",
-   "greek": "27",
-   "english": [
-    "27"
-   ],
-   "score": 1.69,
-   "best_neighbour": 2.4,
-   "neighbour": "20:28",
-   "greek_text": "ο ϲοφοϲ εν λογοιϲ · προαξει εαυτον ˙ και ανοϲ φρονιμοϲ · αρεϲκει μεγιϲταϲιν ˙",
-   "english_text": "A wise man shall promote himself to honour with his words: and he that hath understanding will please great men.",
-   "neighbour_english": "He that tilleth his land shall increase his heap: and he that pleaseth great men shall get pardon for iniquity."
   },
   {
    "kind": "neighbour_fits_better",
@@ -3169,8 +3900,8 @@
    "english": [
     "8"
    ],
-   "score": 1.65,
-   "best_neighbour": 2.07,
+   "score": 1.69,
+   "best_neighbour": 2.12,
    "neighbour": "22:11",
    "greek_text": "διηγουμενοϲ νυϲταζοντι . ο διηγουμενοϲ μωρω ˙ και επι ϲυντελια ερει · τι εϲτιν ˙",
    "english_text": "He that telleth a tale to a fool speaketh to one in a slumber: when he hath told his tale, he will say, What is the matter?",
@@ -3184,8 +3915,8 @@
    "english": [
     "14"
    ],
-   "score": 0.97,
-   "best_neighbour": 1.89,
+   "score": 0.88,
+   "best_neighbour": 1.96,
    "neighbour": "27:15",
    "greek_text": "λαλια πολορκου · ορθωϲει τριχαϲ ˙ και η μαχη αυτων · ϲτεναγμοϲ ωτιω",
    "english_text": "The talk of him that sweareth much maketh the hair stand upright; and their brawls make one stop his ears.",
@@ -3195,27 +3926,12 @@
    "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-sirach-29",
    "section": "29.1-8",
-   "greek": "5",
-   "english": [
-    "5"
-   ],
-   "score": 1.31,
-   "best_neighbour": 1.71,
-   "neighbour": "29:2",
-   "greek_text": "εωϲ ου λαβη · καταφιληϲει χιραϲ αυτου και επι των χρηματων του πληϲιο · ταπινωϲει φωνην · και εν καιρω αποδοϲεωϲ · παρελκυϲει χρονον · και αποδωϲει λο",
-   "english_text": "Till he hath received, he will kiss a man’s hand; and for his neighbour’s money he will speak submissly: but when he should repay, he will prolong the time, and return wo",
-   "neighbour_english": "Lend to thy neighbour in time of his need, and pay thou thy neighbour again in due season."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-sirach-29",
-   "section": "29.1-8",
    "greek": "7",
    "english": [
     "7"
    ],
-   "score": 0.68,
-   "best_neighbour": 1.45,
+   "score": 0.72,
+   "best_neighbour": 1.25,
    "neighbour": "29:6",
    "greek_text": "πολλοι · ουν χαριν πονηριαϲ απεϲτρεψαν · αποϲτερηθηναι δωρεαν · ευλαβηθηϲαν ·",
    "english_text": "Many therefore have refused to lend for other men’s ill dealing, fearing to be defrauded.",
@@ -3229,57 +3945,12 @@
    "english": [
     "15"
    ],
-   "score": 1.11,
-   "best_neighbour": 1.91,
+   "score": 1.02,
+   "best_neighbour": 1.45,
    "neighbour": "30:16",
    "greek_text": "ϋγεια και ευεξεια · βελτειον παντοϲ χρυϲιου · και ϲωμα ευρωϲτον · η ολβοϲ αμετρητοϲ ·",
    "english_text": "Health and good estate of body are above all gold, and a strong body above infinite wealth.",
    "neighbour_english": "There is no riches above a sound body, and no joy above the joy of the heart."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-sirach-31",
-   "section": "31.17-24",
-   "greek": "23",
-   "english": [
-    "23"
-   ],
-   "score": 1.01,
-   "best_neighbour": 1.49,
-   "neighbour": "31:24",
-   "greek_text": "λαμπρον επ αρτοιϲ · ευλογηϲει χιλη · και μαρτυρια τηϲ καλλονηϲ αυτου πιϲτη ˙",
-   "english_text": "Whoso is liberal of his meat, men shall speak well of him; and the report of his good housekeeping will be believed.",
-   "neighbour_english": "But against him that is a niggard of his meat the whole city shall murmur; and the testimonies of his niggardness shall "
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-sirach-31",
-   "section": "31.25-31",
-   "greek": "29",
-   "english": [
-    "29"
-   ],
-   "score": 1.38,
-   "best_neighbour": 1.78,
-   "neighbour": "31:26",
-   "greek_text": "πικρια ψυχηϲ · οινοϲ πινομενοϲ πολυϲ · εν ερεθιϲμω · και αντιπτωμα ˙",
-   "english_text": "But wine drunken with excess maketh bitterness of the mind, with brawling and quarrelling.",
-   "neighbour_english": "The furnace proveth the edge by dipping: so doth wine the hearts of the proud by drunkeness."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-sirach-32",
-   "section": "32.1-8",
-   "greek": "3",
-   "english": [
-    "3"
-   ],
-   "score": 1.83,
-   "best_neighbour": 2.32,
-   "neighbour": "32:5",
-   "greek_text": "λαληϲον πρεϲβυτερε · πρεπι γαρ ϲοι · εν ακριβη επιϲτημη μη εμποδιϲηϲ μουϲικα ˙",
-   "english_text": "Speak, thou that art the elder, for it becometh thee, but with sound judgment; and hinder not musick.",
-   "neighbour_english": "A concert of musick in a banquet of wine is as a signet of carbuncle set in gold."
   },
   {
    "kind": "neighbour_fits_better",
@@ -3289,8 +3960,8 @@
    "english": [
     "6"
    ],
-   "score": 2.04,
-   "best_neighbour": 2.73,
+   "score": 1.93,
+   "best_neighbour": 2.62,
    "neighbour": "32:5",
    "greek_text": "εν καταϲκευαϲματι χρυϲω · ϲφραγιϲ ζϲμαραγδου · μελοϲ μουϲικων . εφ ηδει οινω ·",
    "english_text": "As a signet of an emerald set in a work of gold, so is the melody of musick with pleasant wine.",
@@ -3304,27 +3975,12 @@
    "english": [
     "11"
    ],
-   "score": 0.14,
-   "best_neighbour": 0.79,
+   "score": 0.41,
+   "best_neighbour": 0.65,
    "neighbour": "32:13",
    "greek_text": "κ εν ωρα εξεγιρου · και μη ουραγει ˙ αποτρεχε ειϲ οικον · και μη ραθυμει ·",
    "english_text": "Rise up betimes, and be not the last; but get thee home without delay.",
    "neighbour_english": "And for these things bless him that made thee, and hath replenished thee with his good things."
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-sirach-32",
-   "section": "32.17-24",
-   "greek": "20",
-   "english": [
-    "20"
-   ],
-   "score": 1.02,
-   "best_neighbour": 1.5,
-   "neighbour": "32:21",
-   "greek_text": "εν οδω αντιπτωματοϲ · μη πορευου · και μη προϲκοψηϲ · εν λιθωδεϲιν ·",
-   "english_text": "Go not in a way wherein thou mayest fall, and stumble not among the stones.",
-   "neighbour_english": "Be not confident in a plain way."
   },
   {
    "kind": "neighbour_fits_better",
@@ -3334,12 +3990,27 @@
    "english": [
     "11"
    ],
-   "score": 1.12,
+   "score": 1.13,
    "best_neighbour": 1.71,
    "neighbour": "33:8",
    "greek_text": "εμ πληθει επιϲτημηϲ · κϲ διεχωριϲεν αυτουϲ · και ηλλοιωϲεν ταϲ οδουϲ αυτων ·",
    "english_text": "In much knowledge the Lord hath divided them, and made their ways diverse.",
    "neighbour_english": "By the knowledge of the Lord they were distinguished: and he altered seasons and feasts."
+  },
+  {
+   "kind": "neighbour_fits_better",
+   "id": "verified-sinaiticus-sirach-34",
+   "section": "34.17-24",
+   "greek": "18",
+   "english": [
+    "18"
+   ],
+   "score": 1.25,
+   "best_neighbour": 1.66,
+   "neighbour": "34:19",
+   "greek_text": "θυϲιαζων εξ αδικου · προϲφορα μεμωκημενη · και ουκ ειϲ ευδοκιαν · μωκηματα ανομων ·",
+   "english_text": "He that sacrificeth of a thing wrongfully gotten, his offering is ridiculous; and the gifts of unjust men are not accepted.",
+   "neighbour_english": "The most High is not pleased with the offerings of the wicked; neither is he pacified for sin by the multitude of sacrif"
   },
   {
    "kind": "neighbour_fits_better",
@@ -3349,27 +4020,27 @@
    "english": [
     "29"
    ],
-   "score": 1.26,
-   "best_neighbour": 1.71,
+   "score": 1.17,
+   "best_neighbour": 1.72,
    "neighbour": "37:30",
    "greek_text": "μη απληϲτευου · εν παϲη τρυφη · και μη εκχυθηϲ · επι εδεϲματων ˙",
    "english_text": "Be not unsatiable in any dainty thing, nor too greedy upon meats:",
    "neighbour_english": "For excess of meats bringeth sickness, and surfeiting will turn into choler."
   },
   {
-   "kind": "weak",
+   "kind": "neighbour_fits_better",
    "id": "verified-sinaiticus-sirach-37",
    "section": "37.25-31",
    "greek": "30",
    "english": [
     "30"
    ],
-   "score": 0.59,
-   "best_neighbour": 1.74,
-   "neighbour": "37:29",
+   "score": 0.8,
+   "best_neighbour": 1.67,
+   "neighbour": "37:31",
    "greek_text": "εν πολλοιϲ γαρ βρωμαϲιν . εϲται νοϲοϲ · και η απληϲτια εγγιει . εωϲ χολεραϲ ·",
    "english_text": "For excess of meats bringeth sickness, and surfeiting will turn into choler.",
-   "neighbour_english": "Be not unsatiable in any dainty thing, nor too greedy upon meats:"
+   "neighbour_english": "By surfeiting have many perished; but he that taketh heed prolongeth his life."
   },
   {
    "kind": "neighbour_fits_better",
@@ -3379,8 +4050,8 @@
    "english": [
     "31"
    ],
-   "score": 1.12,
-   "best_neighbour": 1.79,
+   "score": 1.1,
+   "best_neighbour": 1.63,
    "neighbour": "37:29",
    "greek_text": "δι απληϲτιαν · πολλοι ετελευτηϲαν · ο δε προϲεχων · προϲθηϲει ζωην ·",
    "english_text": "By surfeiting have many perished; but he that taketh heed prolongeth his life.",
@@ -3394,27 +4065,12 @@
    "english": [
     "7"
    ],
-   "score": 0.37,
-   "best_neighbour": 0.91,
+   "score": 0.3,
+   "best_neighbour": 1.02,
    "neighbour": "38:8",
    "greek_text": "εν αυτοιϲ εθεραπευϲεν . και ηρεν τον πονον αυτου · μυρεψοϲ εν τουτοιϲ · ποιηϲει μιγμα ·",
    "english_text": "With such doth he heal men, and taketh away their pains.",
    "neighbour_english": "Of such doth the apothecary make a confection; and of his works there is no end; and from him is peace over all the eart"
-  },
-  {
-   "kind": "neighbour_fits_better",
-   "id": "verified-sinaiticus-sirach-38",
-   "section": "38.9-16",
-   "greek": "13",
-   "english": [
-    "13"
-   ],
-   "score": 1.78,
-   "best_neighbour": 2.38,
-   "neighbour": "38:11",
-   "greek_text": "εϲτιν · καιροϲ · οτε και εν χερϲιν αυτων ευωδια ˙",
-   "english_text": "There is a time when in their hands there is good success.",
-   "neighbour_english": "Give a sweet savour, and a memorial of fine flour; and make a fat offering, as not being."
   },
   {
    "kind": "neighbour_fits_better",
@@ -3424,8 +4080,8 @@
    "english": [
     "24"
    ],
-   "score": 1.39,
-   "best_neighbour": 2.18,
+   "score": 1.33,
+   "best_neighbour": 2.08,
    "neighbour": "38:25",
    "greek_text": "ϲοφια γραμματεωϲ · εν ευκαιρια ϲχοληϲ · και ο ελαϲϲουμενοϲ πραξει αυτου · ϲοφιϲθηϲεται",
    "english_text": "The wisdom of a learned man cometh by opportunity of leisure: and he that hath little business shall become wise.",
@@ -3439,27 +4095,12 @@
    "english": [
     "25"
    ],
-   "score": 1.26,
-   "best_neighbour": 2.18,
+   "score": 1.27,
+   "best_neighbour": 2.15,
    "neighbour": "38:24",
    "greek_text": "τι ϲοφιϲθηϲεται · ο κρατων αροτρου · καυχωμενοϲ εν δορατι κεντρου · βοαϲ ελαυνων και αναϲτρεφομενοϲ · εν εργοιϲ αυτων · και η διηγηϲιϲ αυτων · εν ϋϊοι",
    "english_text": "How can he get wisdom that holdeth the plough, and that glorieth in the goad, that driveth oxen, and is occupied in their labours, and whose talk is of bullocks?",
    "neighbour_english": "The wisdom of a learned man cometh by opportunity of leisure: and he that hath little business shall become wise."
-  },
-  {
-   "kind": "weak",
-   "id": "verified-sinaiticus-sirach-47",
-   "section": "47.1-8",
-   "greek": "3",
-   "english": [
-    "3"
-   ],
-   "score": 0.19,
-   "best_neighbour": 0.34,
-   "neighbour": "47:6",
-   "greek_text": "εν λεουϲιν επαιξεν · ωϲ εν εριφοιϲ · και λ εν αρκειϲ · ωϲ εν αρναϲι προβατων ·",
-   "english_text": "He played with lions as with kids, and with bears as with lambs.",
-   "neighbour_english": "So the people honoured him with ten thousands, and praised him in the blessings of the Lord, in that he gave him a crown"
   },
   {
    "kind": "neighbour_fits_better",
@@ -3469,8 +4110,8 @@
    "english": [
     "5"
    ],
-   "score": 1.35,
-   "best_neighbour": 2.33,
+   "score": 1.22,
+   "best_neighbour": 1.68,
    "neighbour": "50:8",
    "greek_text": "ωϲ εδοξαϲθη εν περιϲτροφη λαου εν εξοδω οικου καταπεταϲματοϲ",
    "english_text": "How was he honoured in the midst of the people in his coming out of the sanctuary!",
@@ -3484,8 +4125,8 @@
    "english": [
     "11"
    ],
-   "score": 1.03,
-   "best_neighbour": 1.48,
+   "score": 0.88,
+   "best_neighbour": 1.44,
    "neighbour": "51:12",
    "greek_text": "και ειϲηκουϲθη η δεηϲιϲ μου εϲωϲαϲ γαρ με εξ απωλειαϲ και εξειλου με εκ καιρου πονηρου",
    "english_text": "I will praise thy name continually, and will sing praises with thanksgiving; and so my prayer was heard:",
