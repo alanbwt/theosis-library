@@ -3301,7 +3301,7 @@ section > h2:first-child {
 }
 .tl-footer-in {
   max-width: 1320px; margin: 0 auto; padding: 3rem 1.5rem 2rem;
-  display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 2.5rem;
+  display: grid; grid-template-columns: 1.6fr 1fr 1.2fr .8fr; gap: 2.5rem;
 }
 .tl-footer-brand .tl-mark { width: 34px; height: 34px; margin-bottom: 0.6rem; }
 .tl-footer-name { font-family: 'IM Fell English SC', 'Palatino Linotype', Palatino, serif; color: #efe0bd; letter-spacing: 0.13em; font-size: 1.15rem; margin: 0 0 0.4rem; }

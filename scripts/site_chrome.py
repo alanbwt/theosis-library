@@ -20,6 +20,11 @@ NAV = [
 BRAND_FONT = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
               '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap&text=THEOSILBRAYtheosilbray%20">')
 
+# the free phone app: Safari on iPhone and iPad shows its own install banner from this tag
+APP_IOS = "https://apps.apple.com/us/app/id6851944651"
+APP_ANDROID = "https://play.google.com/store/apps/details?id=com.theosislibrary.app"
+APP_META = '<meta name="apple-itunes-app" content="app-id=6851944651">'
+
 # first focusable thing on every page: keyboard and screen-reader users jump past the navigation (shown on focus only)
 SKIP = '<a class="tl-skip" href="#main">Skip to content</a>'
 
@@ -61,6 +66,8 @@ def footer():
             '      <nav class="tl-footer-nav" aria-label="About"><p class="tl-footer-h">About</p>'
             '<a href="/coverage/">Coverage: what is in and what is not</a><a href="/sources/">Sources and licences</a><a href="/about">About the library</a>'
             '<a href="mailto:contact@theosislibrary.com">contact@theosislibrary.com</a></nav>\n'
+            f'      <nav class="tl-footer-nav" aria-label="Free app"><p class="tl-footer-h">Free app</p>'
+            f'<a href="{APP_IOS}">iPhone and iPad</a><a href="{APP_ANDROID}">Android</a></nav>\n'
             '    </div>\n'
             '    <div class="tl-footer-base"><img src="/assets/hyperborean-press-logo-s.webp" alt="Hyperborean Press" width="44" height="44" loading="lazy">'
             '<p>&copy; Hyperborean Press 2026</p><p class="ng-credit">Built by <a href="https://noblegrowth.co" rel="author">Noble Growth</a></p></div>\n'
@@ -80,4 +87,6 @@ def apply(html, path):
         out = _MAIN_RE.sub('<main id="main"', out, count=1)
     if 'class="tl-header"' in out and "family=IM+Fell+English+SC" not in out and 'href="/css/fonts.css"' not in out:
         out = out.replace("</head>", BRAND_FONT + "\n</head>", 1)
+    if 'class="tl-footer"' in out and 'name="apple-itunes-app"' not in out:
+        out = out.replace("</head>", APP_META + "\n</head>", 1)
     return out
